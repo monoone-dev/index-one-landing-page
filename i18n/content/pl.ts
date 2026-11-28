@@ -4,12 +4,12 @@ const content: SiteContent = {
   meta: {
     home: {
       title: 'IndexOne — prywatne notatki ze spotkań z AI na Twoim Macu',
-      description: 'Nagrywaj obie strony rozmowy na Macu bez bota, transkrybuj je na urządzeniu, pytaj Ivy i sprawdzaj notatki z nagraniem. Za darmo na Macu; przestrzenie w chmurze otworzysz w każdej przeglądarce.',
+      description: 'Nagrywaj na Macu bez bota, transkrybuj na urządzeniu, pytaj Ivy i sprawdzaj notatki z nagraniem. Aby nagrać rozmówców, włącz dźwięk systemowy i zezwól na jego przechwytywanie w macOS. Za darmo na Macu; przestrzenie w chmurze otworzysz w każdej przeglądarce.',
     },
     features: {
       breadcrumb: 'Funkcje',
       title: 'Funkcje — transkrypcja spotkań, Ivy i notatki na Maca',
-      description: 'Transkrypcja dwóch strumieni na Macu, Ivy w trakcie rozmów, pytania o wszystkie spotkania, dowody, projekty, wtyczki, lokalne serwery AI i eksport do Markdown.',
+      description: 'Transkrypcja dwóch strumieni na Macu (przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS), Ivy w trakcie rozmów, pytania o wszystkie spotkania, dowody, projekty, wtyczki, lokalne serwery AI i eksport do Markdown.',
     },
     privacy: {
       breadcrumb: 'Prywatność',
@@ -82,7 +82,7 @@ const content: SiteContent = {
       lead: 'Trzy rzeczy, które IndexOne robi z każdą rozmową — i gdzie każda z nich się dzieje.',
       items: {
         capture: {
-          title: 'Słyszy obie strony rozmowy',
+          title: 'Nagrywanie rozmów na Macu',
           body: 'Nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także rozmówców z Zooma, Teams, Google Meet i innych aplikacji. Wymaga Maca z Apple Silicon (macOS 13.4+). Po pobraniu modeli mowy możesz nagrywać i transkrybować na Macu bez internetu w przestrzeni «Na tym Macu».',
           link: 'Nagrywanie i transkrypcja',
         },
@@ -107,7 +107,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne w liczbach',
       labels: [
-        'strumienie audio na rozmowę: Ty i wszyscy pozostali',
+        'obsługiwane źródła dźwięku',
         'kont potrzebnych do nagrywania i transkrypcji',
         'blokady Touch ID dla dowolnego folderu',
         'akcji Ivy w edytorze notatek',
@@ -144,7 +144,7 @@ const content: SiteContent = {
   unique: {
     eyebrow: 'Funkcje',
     title: 'Narzędzie do spotkań, które naprawdę pamięta.',
-    lead: 'Wiele aplikacji przechowuje notatki albo transkrybuje rozmowy. IndexOne nagrywa obie strony rozmowy na Twoim Macu, pozwala pytać Ivy w trakcie spotkania i tam, gdzie się da, łączy twierdzenia z notatki z momentem w nagraniu.',
+    lead: 'Wiele aplikacji przechowuje notatki albo transkrybuje rozmowy. IndexOne nagrywa obie strony rozmowy na Twoim Macu (przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS), pozwala pytać Ivy w trakcie spotkania i tam, gdzie się da, łączy twierdzenia z notatki z momentem w nagraniu.',
     items: {
       'live': {
         title: 'Pytaj Ivy w trakcie spotkania — wszystko zostaje na Macu',
@@ -152,8 +152,8 @@ const content: SiteContent = {
         link: 'Jak działa Ivy',
       },
       'capture': {
-        title: 'Obie strony rozmowy, transkrybowane na Twoim Macu',
-        body: 'Twój mikrofon i dźwięk systemowy pozostałych uczestników są nagrywane jako dwa strumienie, a Whisper na urządzeniu łączy je w transkrypcję Me / Others. W przestrzeni «Na tym Macu» nie ma transkrypcji w chmurze.',
+        title: 'Transkrypcja rozmów na Macu',
+        body: 'Przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS Twój mikrofon i dźwięk systemowy pozostałych uczestników są nagrywane jako dwa strumienie, a Whisper na urządzeniu łączy je w transkrypcję Me / Others. W przestrzeni «Na tym Macu» nie ma transkrypcji w chmurze.',
         link: 'Nagrywanie i transkrypcja',
       },
       'receipts': {
@@ -314,11 +314,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Nagrywanie i transkrypcja',
-        title: 'Słyszy obie strony rozmowy.',
-        body: 'Nagrywanie dwóch strumieni rejestruje Twój mikrofon i dźwięk systemowy drugiej strony, każdy transkrybuje osobno na urządzeniu i łączy je według czasu w czytelną transkrypcję Me / Others, z napisami na żywo, gdy mówisz.',
+        title: 'Nagrywaj i transkrybuj na Macu.',
+        body: 'Przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS nagrywanie dwóch strumieni rejestruje Twój mikrofon i dźwięk systemowy drugiej strony, każdy transkrybuje osobno na urządzeniu i łączy je według czasu w czytelną transkrypcję Me / Others, z napisami na żywo, gdy mówisz.',
         points: [
           'Whisper na urządzeniu — od tiny po large-v3, w tym szybsza wersja turbo, plus warianty kwantyzowane',
-          'Przypisanie z dwóch strumieni: Ty i wszyscy pozostali, plus wykrywanie aktywności głosowej',
+          'Wykrywanie aktywności głosowej',
           'Pływający pasek nagrywania — nagrywaj z dowolnego miejsca (⌘⇧R)',
           'Głos + ekran: nagrywaj ekran razem ze spotkaniem (macOS 14+), za darmo na Macu',
         ],
@@ -411,7 +411,7 @@ const content: SiteContent = {
     after: "Free obejmuje podstawowe notatki, edycję, zwykłe wyszukiwanie, synchronizację, odczyt i eksport w ramach 1 GB oraz miesięczny limit w chmurze. Płatne plany dają więcej transkrypcji oraz więcej AI i miejsca w chmurze.",
     team: "Personal i każda organizacja mają osobne abonamenty i salda. Team: 2,25 mln interaktywnych jednostek Ivy i 250 tys. jednostek automatów na miejsce; automaty mają wspólną pulę. Przestrzeń dyskowa jest wspólna dla organizacji. Miejsce nie zmienia praw dostępu. Do 2 darmowych organizacji po 5 członków dzieli storage konta założyciela.",
     lifecycle: "Audio w chmurze: domyślnie 30 dni; Free: 7/14/30 dni, płatne także 90. Kosz w chmurze: do czasu opróżnienia. Anulowanie nie kasuje treści; uprawnienia płatne do końca okresu. Eksportuj audio przed końcem retencji.",
-    docs: "Plany i rozliczenia · dokumentacja po angielsku",
+    docs: "Plany i rozliczenia",
     comparison: "Porównaj plany",
     feature: "Funkcja planu",
     local: "Lokalne narzędzia Mac",
@@ -433,6 +433,7 @@ const content: SiteContent = {
     title: "Zacznij za darmo. Zyskaj więcej możliwości.",
     lead: "Lokalne narzędzia na Macu są darmowe. Wybierz plan chmurowy, gdy potrzebujesz więcej.",
     recommended: "Polecany",
+    currencyLabel: "Waluta",
     note: "Personal zawiera VAT. Team od {seats} miejsc: łącznie {total} netto miesięcznie. Podatki i końcową cenę zobaczysz w aplikacji web przed zakupem.",
     compareLink: "Porównaj wszystkie szczegóły",
     peek: { benefit: "Więcej transkrypcji w chmurze", link: "Zobacz plan Personal" },
@@ -491,7 +492,7 @@ const content: SiteContent = {
     rows: {
       'capture': {
         criterion: 'Nagrywa obie strony rozmowy',
-        cells: ['Mikrofon i dźwięk systemowy, jako dwa strumienie', 'Tylko mikrofon (podstawowy rejestrator audio)', 'Aplikacja desktopowa; w przeglądarce tylko mikrofon', 'Desktopowy rejestrator spotkań', 'Brak nagrywania', 'Desktop, bez bota'],
+        cells: ['Mikrofon i dźwięk systemowy, jako dwa strumienie (przechwytywanie dźwięku systemowego włączone, uprawnienie w macOS udzielone)', 'Tylko mikrofon (podstawowy rejestrator audio)', 'Aplikacja desktopowa; w przeglądarce tylko mikrofon', 'Desktopowy rejestrator spotkań', 'Brak nagrywania', 'Desktop, bez bota'],
       },
       'local-transcription': {
         criterion: 'Transkrypcja na Twoim urządzeniu',
@@ -530,7 +531,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'FAQ',
     title: 'Pytania, które padają najczęściej.',
-    leadHtml: 'Tu krótkie odpowiedzi; szczegóły znajdziesz w <a href="/docs/">dokumentacji</a>.',
+    leadHtml: 'Tu krótkie odpowiedzi; szczegóły znajdziesz w <a href="/pl/docs/">dokumentacji</a>.',
     items: [
       {
         question: 'Co obejmuje plan Free?',
@@ -562,7 +563,7 @@ const content: SiteContent = {
       },
       {
         question: 'Czy działa ze słuchawkami i na Macach z procesorem Intel?',
-        answer: 'Ze słuchawkami tak: dźwięk drugiej strony jest pobierany z systemu, a nie z głośników. Na Macach z procesorem Intel nie: aplikacja na Maca wymaga Apple Silicon (M1 lub nowszy). Na każdym innym komputerze korzystaj z IndexOne w przeglądarce.',
+        answer: 'Ze słuchawkami tak: przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS dźwięk drugiej strony jest pobierany z systemu, a nie z głośników. Na Macach z procesorem Intel nie: aplikacja na Maca wymaga Apple Silicon (M1 lub nowszy). Na każdym innym komputerze korzystaj z IndexOne w przeglądarce.',
       },
       {
         question: 'Czy jest aplikacja na iPhone albo Windows?',

@@ -4,12 +4,12 @@ const content: SiteContent = {
   meta: {
     home: {
       title: 'IndexOne — private AI meeting notes on your Mac',
-      description: 'Record both sides of a call on your Mac without a bot, transcribe it on-device, ask Ivy and check notes against the recording. Free on the Mac; your cloud spaces open in any browser.',
+      description: 'Record on your Mac without a bot, transcribe on-device, ask Ivy and check notes against the recording. To record other participants, enable system audio capture and grant macOS permission. Free on the Mac; your cloud spaces open in any browser.',
     },
     features: {
       breadcrumb: 'Features',
       title: 'Features — meeting transcription, Ivy and notes for Mac',
-      description: 'Two-stream meeting transcription on your Mac, Ivy during calls, Ask across every meeting, receipts, projects, plugins, local AI servers and Markdown export.',
+      description: 'Two-stream meeting transcription on your Mac (with system audio capture on and macOS permission granted), Ivy during calls, Ask across every meeting, receipts, projects, plugins, local AI servers and Markdown export.',
     },
     privacy: {
       breadcrumb: 'Privacy',
@@ -82,7 +82,7 @@ const content: SiteContent = {
       lead: 'Three things IndexOne does with every call, and where each of them runs.',
       items: {
         capture: {
-          title: 'Hears both sides of the call',
+          title: 'Record calls on your Mac',
           body: 'It records your mic and, with system audio capture on and macOS permission granted, the other people on Zoom, Teams, Google Meet and other apps. Requires a Mac with Apple Silicon (macOS 13.4+). After downloading the speech models, you can record and transcribe offline in the On this Mac space.',
           link: 'Capture and transcription',
         },
@@ -107,7 +107,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne in numbers',
       labels: [
-        'audio streams per call: you and everyone else',
+        'supported audio sources',
         'accounts needed to record and transcribe',
         'Touch ID locks for any folder',
         'Ivy actions in the note editor',
@@ -144,7 +144,7 @@ const content: SiteContent = {
   unique: {
     eyebrow: 'Features',
     title: 'A meeting tool that actually remembers.',
-    lead: 'Plenty of apps store notes or transcribe calls. IndexOne records both sides of the call on your Mac, lets you ask Ivy during the meeting, and links claims in its notes back to the moment in the recording, wherever it can match them.',
+    lead: 'Plenty of apps store notes or transcribe calls. IndexOne records both sides of the call on your Mac (with system audio capture on and macOS permission granted), lets you ask Ivy during the meeting, and links claims in its notes back to the moment in the recording, wherever it can match them.',
     items: {
       'live': {
         title: 'Ask Ivy mid-meeting — and keep it on your Mac',
@@ -152,8 +152,8 @@ const content: SiteContent = {
         link: 'How Ivy works',
       },
       'capture': {
-        title: 'Both sides of the call, transcribed on your Mac',
-        body: 'Your mic and the other participants\' system audio are captured as two streams and merged into a Me / Others transcript by on-device Whisper. In the On this Mac space there is no cloud transcription.',
+        title: 'Call transcription on your Mac',
+        body: 'With system audio capture on and macOS permission granted, your mic and the other participants\' system audio are captured as two streams and merged into a Me / Others transcript by on-device Whisper. In the On this Mac space there is no cloud transcription.',
         link: 'Capture and transcription',
       },
       'receipts': {
@@ -314,11 +314,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Capture & transcribe',
-        title: 'It hears both sides of the call.',
-        body: 'Dual-stream recording captures your mic and the other side\'s system audio, transcribes each independently on-device, and merges them by wall-clock into a clean Me / Others transcript with live captions as you speak.',
+        title: 'Record and transcribe on your Mac.',
+        body: 'With system audio capture on and macOS permission granted, dual-stream recording captures your mic and the other side\'s system audio, transcribes each independently on-device, and merges them by wall-clock into a clean Me / Others transcript with live captions as you speak.',
         points: [
           'On-device Whisper — tiny through large-v3, including the faster turbo build, plus quantized variants',
-          'Two-stream attribution: you and everyone else, plus voice-activity detection',
+          'Voice activity detection',
           'A floating recorder bar — record from anywhere (⌘⇧R)',
           'Voice + screen: record your screen with the meeting (macOS 14+), free on the Mac',
         ],
@@ -411,7 +411,7 @@ const content: SiteContent = {
     after: "Free includes basic notes, editing, ordinary search, sync, reading and export within 1 GB, plus the monthly cloud allowance. Paid plans add more transcription, more cloud AI and more storage.",
     team: "Personal and each organization have separate subscriptions and balances. Team has 2.25 million interactive Ivy units plus 250,000 automation units per seat; automation units form a shared pool. Storage is shared by the organization. A seat does not change access rights. Free organizations: up to 2 with 5 members each, sharing the founder’s account storage.",
     lifecycle: "Cloud audio: 30 days by default; Free can choose 7/14/30 days, paid plans also 90. Cloud trash: kept until you empty it. Canceling does not delete content; paid rights last to period end. Export audio before its retention expires.",
-    docs: "Plans and billing · English docs",
+    docs: "Plans and billing",
     comparison: "Compare the plans",
     feature: "Plan feature",
     local: "Local Mac tools",
@@ -433,6 +433,7 @@ const content: SiteContent = {
     title: "Start free. Make room for more.",
     lead: "Local Mac tools are free. Choose a cloud plan when you need more.",
     recommended: "Recommended",
+    currencyLabel: "Currency",
     note: "Personal includes VAT. Team starts at {seats} seats: {total} net per month in total. Taxes and the final price are shown in the web app before you buy.",
     compareLink: "Compare every plan detail",
     peek: { benefit: "More cloud transcription", link: "See the Personal plan" },
@@ -491,7 +492,7 @@ const content: SiteContent = {
     rows: {
       'capture': {
         criterion: 'Records both sides of a call',
-        cells: ['Mic and system audio, as two streams', 'Microphone only (core Audio recorder)', 'Desktop app; mic only in the browser', 'Desktop meeting recorder', 'No recording', 'Desktop, without a bot'],
+        cells: ['Mic and system audio, as two streams (system audio capture on, macOS permission granted)', 'Microphone only (core Audio recorder)', 'Desktop app; mic only in the browser', 'Desktop meeting recorder', 'No recording', 'Desktop, without a bot'],
       },
       'local-transcription': {
         criterion: 'Transcription on your device',
@@ -562,7 +563,7 @@ const content: SiteContent = {
       },
       {
         question: 'Does it work with headphones and on Intel Macs?',
-        answer: 'Headphones, yes: the other side\'s audio is captured from the system, not from your speakers. Intel Macs, no: the Mac app needs Apple Silicon (M1 or later). On any other computer, use IndexOne in the browser.',
+        answer: 'Headphones, yes: with system audio capture on and macOS permission granted, the other side\'s audio is captured from the system, not from your speakers. Intel Macs, no: the Mac app needs Apple Silicon (M1 or later). On any other computer, use IndexOne in the browser.',
       },
       {
         question: 'Is there an app for iPhone or Windows?',

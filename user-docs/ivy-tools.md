@@ -96,6 +96,8 @@ The top of the page counts the meetings, documents and notes Ivy can read, and l
 
 With **Cross-meeting memory** on (Settings › Ivy), Ivy keeps short facts about you that it learns across meetings, such as how you like to work and what you own, so its answers come with context. Each fact is listed with where Ivy learned it and **Forget**; **Forget all** clears everything. The facts are stored on your Mac and respect locked folders. You can also import memories exported from another assistant. Turn memory off and nothing new is kept.
 
+Memory also keeps useful **observations**, such as decisions and commitments, next to quotes from the meetings they came from. Review them, and correct or close one when things change. Give people **aliases** and relationships so Ivy knows that two names are one person. Briefs can be refreshed when their sources change, and your own notes stay apart from the text Ivy generates. What you see is always checked against the current source and your privacy settings. On the web, a Space has the same personal memory with its source evidence.
+
 ### Scheduled briefs
 
 A brief is a recurring digest of your recent meetings, open action items and what IndexOne knows, proposed for your review. Give it a **Name**, a **Day** (Daily or a weekday), a **Time**, how far to **Look back** (1 to 90 days) and an optional **Focus**, then choose **Schedule brief**. Each schedule can be paused, resumed or deleted.

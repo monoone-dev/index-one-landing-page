@@ -361,7 +361,7 @@ wewnątrz SVG; gradienty z `useId()`. Żadnych cudzych znaków, realnych nazw i 
 | Nagłówek | Turn meetings into answers. | Zamień spotkania w odpowiedzi. | — |
 | Lead | Record on your Mac. Ask Ivy. Keep your notes together. | Nagrywaj na Macu. Pytaj Ivy. Miej notatki w jednym miejscu. | — |
 | Korzyść 1 | Keep the conversation. | Zachowaj rozmowę. | Dwie fale audio przechodzą w kartę transkrypcji, akcent niebieski. |
-| Opis 1 | Capture both sides of the call and return to the transcript. | Nagraj obie strony rozmowy i wracaj do transkrypcji. | — |
+| Opis 1 | Record on your Mac and return to the transcript. | Nagrywaj na Macu i wracaj do transkrypcji. | — |
 | Korzyść 2 | Find the answer with Ivy. | Znajdź odpowiedź z Ivy. | Dymek pytania, krótka karta odpowiedzi i znaczek odnośnika do źródła; akcent → ivy. |
 | Opis 2 | Ask about your meeting and follow the answer back to its source. | Zapytaj o spotkanie i przejdź od odpowiedzi do źródła. | — |
 | Korzyść 3 | Keep notes within reach. | Miej notatki pod ręką. | Trzy karty dokumentów w folderze, bez zamka i obietnicy E2E. |

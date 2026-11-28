@@ -4,7 +4,7 @@ description: What IndexOne keeps on your Mac, the three small messages it sends 
 keywords: privacy, data flow, network, update check, usage statistics, telemetry, sign in, cloud, offline, what leaves this mac
 ---
 
-IndexOne is built to work on your Mac first. This page lists every kind of network traffic in IndexOne 3.19: what never leaves, the three small messages sent by default, and everything that leaves only after you choose it.
+IndexOne is built to work on your Mac first. This page lists every kind of network traffic in IndexOne 3.31: what never leaves, the three small messages sent by default, and everything that leaves only after you choose it.
 
 
 For the forthcoming cloud offer, see [Plans and billing](/docs/plans-and-billing/). Standard cloud content is stored and processed on servers readable by the operator, not end-to-end encrypted. Local Mac locks do not change that boundary. Pattern masking is not complete anonymization.

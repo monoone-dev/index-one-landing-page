@@ -19,9 +19,10 @@ const localizedRoutes = locales.flatMap(({ code }) =>
   pages.map(page => (code === 'en' ? page : `/${code}${page}`)),
 )
 
-// The documentation is English only: /docs/ and one page per entry in user-docs/nav.json.
+// The documentation, in every language: /docs/ and one page per entry in user-docs/nav.json.
 const docsNav = JSON.parse(readFileSync(new URL('./user-docs/nav.json', import.meta.url), 'utf8')) as { groups: { pages: string[] }[] }
-const docsRoutes = ['/docs/', ...docsNav.groups.flatMap(g => g.pages.map(slug => `/docs/${slug}/`))]
+const docsPaths = ['/docs/', ...docsNav.groups.flatMap(g => g.pages.map(slug => `/docs/${slug}/`))]
+const docsRoutes = locales.flatMap(({ code }) => docsPaths.map(path => (code === 'en' ? path : `/${code}${path}`)))
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-10-01',

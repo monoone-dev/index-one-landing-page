@@ -168,4 +168,29 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
     pointer-events: none;
   }
 }
+
+// Narrow and short phones (320×568, 360×640): tighter type and spacing, so the headline, the text
+// under it and the download button stay on the first screen in every language.
+@media (max-width: 374px) and (max-height: 680px) {
+  .hero {
+    padding-top: 12px;
+
+    &__announce {
+      margin-bottom: 12px;
+    }
+
+    &__title {
+      margin-bottom: 12px;
+      font-size: 30px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+
+    &__sub {
+      margin-bottom: 16px;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+  }
+}
 </style>

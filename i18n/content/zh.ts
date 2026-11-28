@@ -4,12 +4,12 @@ const content: SiteContent = {
   meta: {
     home: {
       title: 'IndexOne — 在你的 Mac 上的私密 AI 会议笔记',
-      description: '在 Mac 上无需机器人即可录下通话双方，在 Mac 上转写，向 Ivy 提问，并对照录音核对笔记。Mac 上免费；你的云端空间可在任何浏览器中打开。',
+      description: '在 Mac 上无需机器人即可录音，在 Mac 上转写，向 Ivy 提问，并对照录音核对笔记。如需录下其他参与者，请开启系统音频采集并授予 macOS 权限。Mac 上免费；你的云端空间可在任何浏览器中打开。',
     },
     features: {
       breadcrumb: '功能',
       title: '功能一览 — IndexOne Mac 会议转写、Ivy 与笔记',
-      description: 'Mac 上的双音轨会议转写、会中 Ivy、跨所有会议提问、出处凭证、项目、插件、本地 AI 服务器与 Markdown 导出——IndexOne 的全部功能。',
+      description: 'Mac 上的双音轨会议转写（开启系统音频采集并授予 macOS 权限后）、会中 Ivy、跨所有会议提问、出处凭证、项目、插件、本地 AI 服务器与 Markdown 导出——IndexOne 的全部功能。',
     },
     privacy: {
       breadcrumb: '隐私',
@@ -82,7 +82,7 @@ const content: SiteContent = {
       lead: 'IndexOne 对每次通话做的三件事，以及每件事在哪里运行。',
       items: {
         capture: {
-          title: '听到通话双方',
+          title: '在 Mac 上录制通话',
           body: '录制你的麦克风；开启系统音频采集并授予 macOS 权限后，还会录下 Zoom、Teams、Google Meet 及其他应用中对方的声音。需要搭载 Apple 芯片的 Mac（macOS 13.4+）。下载语音模型后，你可以在“在这台 Mac 上”空间中离线录音和转写。',
           link: '录制与转写',
         },
@@ -107,7 +107,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne 数据一览',
       labels: [
-        '每次通话的音频流：你和其他所有人',
+        '支持的音频来源',
         '录制和转写所需的账户',
         '可用于任何文件夹的 Touch ID 锁',
         '笔记编辑器中的 Ivy 操作',
@@ -144,7 +144,7 @@ const content: SiteContent = {
   unique: {
     eyebrow: '功能',
     title: '真正记得住的会议工具。',
-    lead: '能存笔记、能转写通话的应用很多。IndexOne 在你的 Mac 上同时录下通话双方，让你在会议中向 Ivy 提问，并尽可能把笔记中的结论关联到录音里的对应时刻。',
+    lead: '能存笔记、能转写通话的应用很多。IndexOne 在你的 Mac 上同时录下通话双方（开启系统音频采集并授予 macOS 权限后），让你在会议中向 Ivy 提问，并尽可能把笔记中的结论关联到录音里的对应时刻。',
     items: {
       'live': {
         title: '会议进行中即可询问 Ivy，一切都留在你的 Mac 上',
@@ -152,8 +152,8 @@ const content: SiteContent = {
         link: 'Ivy 如何工作',
       },
       'capture': {
-        title: '通话双方，都在你的 Mac 上转写',
-        body: '你的麦克风和其他参会者的系统音频分作两路音轨采集，再由设备端 Whisper 合并为 Me / Others 对照文字稿。在“在这台 Mac 上”空间中，没有任何云端转写。',
+        title: '在 Mac 上转写通话',
+        body: '开启系统音频采集并授予 macOS 权限后，你的麦克风和其他参会者的系统音频分作两路音轨采集，再由设备端 Whisper 合并为 Me / Others 对照文字稿。在“在这台 Mac 上”空间中，没有任何云端转写。',
         link: '采集与转写',
       },
       'receipts': {
@@ -314,11 +314,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: '采集与转写',
-        title: '通话双方，都听得见。',
-        body: '双音轨录制同时采集你的麦克风和对方的系统音频，在设备端分别独立转写，再按实际时间合并为清晰的 Me / Others 文字稿，你说话时还会显示实时字幕。',
+        title: '在 Mac 上录制并转写通话。',
+        body: '开启系统音频采集并授予 macOS 权限后，双音轨录制同时采集你的麦克风和对方的系统音频，在设备端分别独立转写，再按实际时间合并为清晰的 Me / Others 文字稿，你说话时还会显示实时字幕。',
         points: [
           '设备端 Whisper——从 tiny 到 large-v3，包括更快的 turbo 版本及量化版本',
-          '双音轨区分说话人：你和其他所有人，并配有语音活动检测',
+          '语音活动检测',
           '悬浮录音条——随处都能开始录制（⌘⇧R）',
           'Voice + screen：随会议一起录制屏幕（macOS 14+），Mac 上免费',
         ],
@@ -411,7 +411,7 @@ const content: SiteContent = {
     after: "Free 包含 1 GB 内的基础笔记、编辑、普通搜索、同步、阅读和导出，以及每月云端额度。付费方案提供更多云端 AI、转写和存储空间。",
     team: "Personal 与每个组织的订阅和余额独立。Team 每席位含 225 万交互 Ivy 单位和 25 万自动化单位；自动化共用单位池。存储由组织共享。席位不改变权限。最多 2 个免费组织，每个 5 名成员，共享创建者账户存储。",
     lifecycle: "云端音频默认保留 30 天；Free 可选 7/14/30 天，付费还可选 90 天。云端回收站：保留至你清空为止。取消不删除内容；付费权限持续至周期结束。请在音频保留期结束前导出。",
-    docs: "方案与计费 · 英文文档",
+    docs: "方案与计费",
     comparison: "比较方案",
     feature: "方案功能",
     local: "Mac 本地工具",
@@ -433,6 +433,7 @@ const content: SiteContent = {
     title: "免费开始，按需扩展。",
     lead: "Mac 本地工具免费。需要更多时再选择云端方案。",
     recommended: "推荐",
+    currencyLabel: "货币",
     note: "Personal 已含增值税。Team 至少 {seats} 个席位：每月合计 {total}（不含税）。购买前，网页版会显示税费和最终价格。",
     compareLink: "比较全部方案详情",
     peek: { benefit: "更多云端转写", link: "查看 Personal 方案" },
@@ -491,7 +492,7 @@ const content: SiteContent = {
     rows: {
       'capture': {
         criterion: '录制通话双方',
-        cells: ['麦克风与系统音频，分作两路音轨', '仅麦克风（核心插件“录音机”）', '桌面应用；浏览器中仅支持麦克风', '桌面端会议录制', '不支持录音', '桌面端，无需机器人入会'],
+        cells: ['麦克风与系统音频，分作两路音轨（需开启系统音频采集并授予 macOS 权限）', '仅麦克风（核心插件“录音机”）', '桌面应用；浏览器中仅支持麦克风', '桌面端会议录制', '不支持录音', '桌面端，无需机器人入会'],
       },
       'local-transcription': {
         criterion: '在设备上转写',
@@ -530,7 +531,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: '常见问题',
     title: '大家最先会问的问题。',
-    leadHtml: '这里是简短回答；详细内容请查看<a href="/docs/">文档</a>。',
+    leadHtml: '这里是简短回答；详细内容请查看<a href="/zh/docs/">文档</a>。',
     items: [
       {
         question: 'Free 包含哪些内容？',
@@ -562,7 +563,7 @@ const content: SiteContent = {
       },
       {
         question: '戴耳机能用吗？Intel Mac 上能用吗？',
-        answer: '戴耳机可以用：对方的音频是从系统中采集的，而不是从扬声器录制。Intel Mac 不支持：Mac 应用需要 Apple Silicon（M1 及更新机型）。在其他任何电脑上，请在浏览器中使用 IndexOne。',
+        answer: '戴耳机可以用：开启系统音频采集并授予 macOS 权限后，对方的音频是从系统中采集的，而不是从扬声器录制。Intel Mac 不支持：Mac 应用需要 Apple Silicon（M1 及更新机型）。在其他任何电脑上，请在浏览器中使用 IndexOne。',
       },
       {
         question: 'iPhone 或 Windows 上有应用吗？',

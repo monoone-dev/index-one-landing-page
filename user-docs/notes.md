@@ -14,7 +14,7 @@ When a recording is processed, Ivy writes a structured note from the transcript:
 
 - **Typing during the meeting.** Anything you type in the note while you record shapes the summary. In Settings › Notes › Your typed notes, **Enhance** (recommended) uses your notes as the outline and fills them in from the transcript; **Append** keeps them word for word at the end.
 - **Templates.** Settings › Notes sets the default structure, and you can add your own templates. For one meeting, choose **Choose note template** in its More menu.
-- **Rewriting.** **Re-summarize** in the More menu writes the note again from the transcript.
+- **Rewriting.** **Re-summarize** in the More menu writes the note again from the transcript. On the Mac, the note panel shows progress while it works and keeps the current note readable. If it fails, you see why and can try again.
 - **Unsupported claims.** With **Flag potentially unsupported claims** on in Settings › Notes, IndexOne checks the note against the transcript after writing it and marks lines that may need a second look. It runs on your Mac. A marker is a prompt to check, not proof either way.
 - **Convert to note.** **Convert to note** in the More menu turns a meeting into a linked standalone note.
 

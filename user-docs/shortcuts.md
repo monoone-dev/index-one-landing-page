@@ -1,6 +1,6 @@
 ---
 title: Keyboard shortcuts
-description: The keyboard shortcuts in IndexOne 3.19, from the one global shortcut for the recorder bar to the note editor, Ask Ivy and file previews.
+description: The keyboard shortcuts in IndexOne 3.31, from the one global shortcut for the recorder bar to the note editor, Ask Ivy and file previews.
 keywords: keyboard shortcuts, global shortcut, recorder bar, quick search, new note, bold, italic, strikethrough, checklist, heading, slash menu, ask ivy, cmd j, escape, file preview
 ---
 

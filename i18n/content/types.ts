@@ -198,6 +198,8 @@ export interface SiteContent {
     title: string
     lead: string
     recommended: string
+    /** Names the PLN / EUR / USD switch above the plan cards. */
+    currencyLabel: string
     /** Under the plan cards, with {seats} and {total} from the billing catalog. */
     note: string
     compareLink: string

@@ -10,7 +10,7 @@ IndexOne comes as a signed DMG and, from 3.8 on, updates itself from inside the 
 
 Download the latest DMG and `SHA256SUMS.txt` from the [latest release](https://github.com/monoone-dev/index-one-landing-page/releases/latest). The DMG is signed and notarized by Apple.
 
-IndexOne 3.19 runs on Apple Silicon Macs (M1 or later) with macOS 13.4 or later.
+IndexOne 3.31 runs on Apple Silicon Macs (M1 or later) with macOS 13.4 or later.
 
 ### Verify the download
 
@@ -37,6 +37,8 @@ From 3.8, IndexOne updates inside the app. You no longer download each release b
 - **Settings › About › Software update** has **Check for updates**. When a new version exists it says so, with a link to its release notes.
 - **Download** fetches the update and checks its signature. When it shows "Signature verified. Ready to install.", choose **Install update**.
 - When the update is installed, choose **Restart now**, or restart later.
+
+IndexOne also tells you when an update is recommended or required.
 
 Finish any recording or processing first. IndexOne does not install or restart while one is running.
 

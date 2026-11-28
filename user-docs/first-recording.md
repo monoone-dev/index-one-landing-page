@@ -21,7 +21,7 @@ The first launch opens a short setup. Choose **Get started**, then:
 
 The first time you start a recording, IndexOne asks you to let people know: everyone in the meeting must know it is being recorded. Tell them every time you record. IndexOne shows this reminder only once.
 
-To capture the other side of a Zoom, Meet or Teams call, IndexOne records your Mac's system audio. macOS asks for the Screen & System Audio Recording permission the first time. Use headphones, so the other participants' voices don't echo into your microphone.
+To record the other participants, turn on **Capture system audio** in Settings › Audio & Capture and grant the **Screen & System Audio Recording** permission in macOS. Use headphones to keep their voices out of your microphone track.
 
 ## The Record screen
 
@@ -48,7 +48,7 @@ Choose **Pop out**, or press `⌘⇧R` from any app, to open the small floating 
 There are two ways to stop:
 
 - **The stop button** creates the note now: the transcript is finished and Ivy writes a structured note.
-- **Process later** (on the bar, **Later**) stops the recording and saves it to the queue on this Mac. Use it when you need your Mac for something else.
+- **Process later** (a small icon button next to the other controls; on the bar, **Later**) stops the recording and saves it to the queue on this Mac. Use it when you need your Mac for something else.
 
 Recordings you process later wait in Browse › **Processing queue**. **Process now** handles the ones you select, **Process all** handles everything, and a recording that couldn't be processed says why and offers **Retry** or **Remove**.
 

@@ -1,4 +1,5 @@
 export type CurrencyCode = 'PLN' | 'EUR' | 'USD'
+export const currencyCodes: readonly CurrencyCode[] = ['PLN', 'EUR', 'USD']
 
 const euroTimeZones = new Set([
   'Europe/Berlin', 'Europe/Paris', 'Europe/Madrid', 'Europe/Rome', 'Europe/Amsterdam', 'Europe/Brussels',
@@ -24,5 +25,5 @@ export function useCurrency() {
   const { locale } = useI18n()
   const detected = useState<CurrencyCode | null>('visitor-currency', () => null)
   const byLanguage = computed<CurrencyCode>(() => locale.value === 'pl' ? 'PLN' : ['de', 'es', 'fr', 'it'].includes(locale.value) ? 'EUR' : 'USD')
-  return { currency: computed(() => detected.value ?? byLanguage.value), detected }
+  return { currency: computed(() => detected.value ?? byLanguage.value), detected, choose: (code: CurrencyCode) => { detected.value = code } }
 }
