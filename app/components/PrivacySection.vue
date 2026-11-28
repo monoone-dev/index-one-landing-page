@@ -11,6 +11,7 @@ const c = useContent()
     <div class="wrap">
       <SectionHead id="privacy-title" :level="level" :eyebrow="c.privacy.eyebrow" :title="c.privacy.title" tone="safe">
         <span v-html="c.privacy.leadHtml" />
+        <span class="requirement">{{ c.privacy.requirement }}</span>
       </SectionHead>
 
       <ul class="cards">
@@ -64,6 +65,14 @@ const c = useContent()
 
 <style lang="scss" scoped>
 @use '~/assets/scss/mixins' as *;
+
+// What the Mac app needs, readable before anything else on the page.
+.requirement {
+  display: block;
+  margin-top: 12px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
 
 .cards {
   display: grid;

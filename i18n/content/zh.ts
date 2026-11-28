@@ -148,12 +148,12 @@ const content: SiteContent = {
     items: {
       'live': {
         title: '会议进行中即可询问 Ivy，一切都留在你的 Mac 上',
-        body: '通话中输入问题——或在开启语音助手后直接说出来——即可获得基于你录制过的所有会议的回答，并附上可直接打开的来源；录音全程不中断。选择 Ivy on this Mac，会议文本不会离开你的 Mac；在你首次同意之前，Claude Code 和 Codex 始终保持关闭。',
+        body: '通话中输入问题——或在开启语音助手后直接说出来——即可获得基于你录制过的所有会议的回答，并附上可直接打开的来源；录音全程不中断。选择这台 Mac 上的 Ivy，会议文本不会离开你的 Mac；在你首次同意之前，Claude Code 和 Codex 始终保持关闭。',
         link: 'Ivy 如何工作',
       },
       'capture': {
         title: '在 Mac 上转写通话',
-        body: '开启系统音频采集并授予 macOS 权限后，你的麦克风和其他参会者的系统音频分作两路音轨采集，再由设备端 Whisper 合并为 Me / Others 对照文字稿。在 On this Mac 空间中，没有任何云端转写。',
+        body: '开启系统音频采集并授予 macOS 权限后，你的麦克风和其他参会者的系统音频分作两路音轨采集，再由设备端 Whisper 合并为 Me / Others 对照文字稿。在“在这台 Mac 上”空间中，没有任何云端转写。',
         link: '采集与转写',
       },
       'receipts': {
@@ -204,11 +204,12 @@ const content: SiteContent = {
     },
     eyebrow: '安全与隐私',
     title: '隐私不是一个开关，而是整个架构。',
-    leadHtml: '在 On this Mac 空间中，转写、搜索和 Ivy on this Mac 可以<b>完全不联网</b>运行，只需事先下载好语音模型。IndexOne 自行发送的少数几项内容不含任何会议内容，下方逐一列出。如果你选择 Claude Code 或 Codex，数据外发之前还有同意确认和脱敏防火墙两道关卡。',
+    leadHtml: '在“在这台 Mac 上”空间中，转写、搜索和这台 Mac 上的 Ivy 可以<b>完全不联网</b>运行，只需事先下载好语音模型。IndexOne 自行发送的少数几项内容不含任何会议内容，下方逐一列出。如果你选择 Claude Code 或 Codex，数据外发之前还有同意确认和脱敏防火墙两道关卡。',
+    requirement: 'macOS 版 IndexOne 应用需要配备 Apple Silicon（M1 及更新机型）的 Mac。',
     cards: {
       'offline': {
         title: '你的会议留在设备上',
-        body: '使用 Ivy on this Mac 和只需下载一次的模型，你的音频和文字稿都不会接触网络。推理全程在你的 Mac 上进行。',
+        body: '使用这台 Mac 上的 Ivy 和只需下载一次的模型，你的音频和文字稿都不会接触网络。推理全程在你的 Mac 上进行。',
       },
       'at-rest': {
         title: '双层静态加密',
@@ -238,7 +239,7 @@ const content: SiteContent = {
     tableCaption: '各 AI 服务商在哪里运行，以及会议文本是否会离开你的 Mac',
     tableHeaders: ['Ivy / 服务商', '运行位置', '会议文本会离开你的 Mac 吗？'],
     providers: {
-      'on-device': { name: 'Ivy on this Mac', note: 'Bielik / Qwen', where: '完全本地' },
+      'on-device': { name: '这台 Mac 上的 Ivy', note: 'Bielik / Qwen', where: '完全本地' },
       'ivy-web': { name: 'Ivy on the web', note: 'Personal 和组织', where: 'IndexOne 云端，使用 Anthropic Claude 模型', leaves: '会——该空间本身就在网页端' },
       'claude-code': { name: 'Claude Code', where: '本地 CLI → 云端' },
       'codex': { name: 'Codex', note: 'OpenAI 的 CLI，以无工具模式运行', where: '本地 CLI → 云端' },
@@ -247,7 +248,7 @@ const content: SiteContent = {
     leavesYes: '仅在你同意后，且经过脱敏防火墙处理',
     leavesNo: '不会',
     shotAlt: 'IndexOne 隐私设置：用平实的语言说明文本外发前会移除哪些内容、哪些服务商属于云端，以及云端处理是否已获允许',
-    footnote: 'IndexOne 用平实的语言告诉你，究竟有什么会离开你的 Mac——从你的 Mac 发起的每一次云端 AI 调用都会被记录并展示给你。每个空间只有一项 AI 选择：Ivy on this Mac、Ivy on the web、Claude Code、Codex，或你自己的本地 AI 服务器。在 On this Mac 空间中，除非你选择 Claude Code、Codex 或网络中其他位置的本地 AI 服务器，会议始终留在你的 Mac 上。',
+    footnote: 'IndexOne 用平实的语言告诉你，究竟有什么会离开你的 Mac——从你的 Mac 发起的每一次云端 AI 调用都会被记录并展示给你。每个空间只有一项 AI 选择：这台 Mac 上的 Ivy、Ivy on the web、Claude Code、Codex，或你自己的本地 AI 服务器。在“在这台 Mac 上”空间中，除非你选择 Claude Code、Codex 或网络中其他位置的本地 AI 服务器，会议始终留在你的 Mac 上。',
   },
   features: {
     eyebrow: '你将获得',
@@ -495,11 +496,11 @@ const content: SiteContent = {
       },
       'local-transcription': {
         criterion: '在设备上转写',
-        cells: ['On this Mac 空间中使用设备端 Whisper', '无内置转写', '云端', '云端', '不支持转写', '云端'],
+        cells: ['“在这台 Mac 上”空间中使用设备端 Whisper', '无内置转写', '云端', '云端', '不支持转写', '云端'],
       },
       'local-ai': {
         criterion: 'AI 可完全在设备上运行',
-        cells: ['Ivy on this Mac 或你自己的本地 AI 服务器', '无内置 AI；依赖社区插件', '仅限云端', '仅限云端', '无内置 AI', '仅限云端'],
+        cells: ['这台 Mac 上的 Ivy 或你自己的本地 AI 服务器', '无内置 AI；依赖社区插件', '仅限云端', '仅限云端', '无内置 AI', '仅限云端'],
       },
       'ask-all': {
         criterion: '跨所有历史会议和笔记提问',
@@ -507,7 +508,7 @@ const content: SiteContent = {
       },
       'local-data': {
         criterion: '数据默认留在设备上',
-        cells: ['在 On this Mac 空间中如此；云端空间位于网页端', '本地文件', 'Notion 云端', 'Evernote 云端', '本地数据库；Pro 版可通过 iCloud 同步', 'Amie 云端'],
+        cells: ['在“在这台 Mac 上”空间中如此；云端空间位于网页端', '本地文件', 'Notion 云端', 'Evernote 云端', '本地数据库；Pro 版可通过 iCloud 同步', 'Amie 云端'],
       },
       'markdown': {
         criterion: '笔记为归你所有的纯 Markdown 文件',
@@ -534,23 +535,23 @@ const content: SiteContent = {
     items: [
       {
         question: 'Free 包含哪些内容？',
-        answer: '在 Mac 上，一切都包含：录音、转写、笔记、Ivy on this Mac 和导出，无需账号，也没有方案限制。免费账户还可在浏览器中使用 1 GB 以内的云端笔记、编辑、搜索、同步、阅读和导出，并获得每月的 Ivy 单位和云端转写额度。付费方案提供更多云端转写、更多 Ivy 单位和更多存储空间。使用量很大时，之后的录音可能进入较慢的队列；额度限制和合理使用规则详见服务条款。',
+        answer: '在 Mac 上，一切都包含：录音、转写、笔记、这台 Mac 上的 Ivy 和导出，无需账号，也没有方案限制。免费账户还可在浏览器中使用 1 GB 以内的云端笔记、编辑、搜索、同步、阅读和导出，并获得每月的 Ivy 单位和云端转写额度。付费方案提供更多云端转写、更多 Ivy 单位和更多存储空间。使用量很大时，之后的录音可能进入较慢的队列；额度限制和合理使用规则详见服务条款。',
       },
       {
         question: '我的音频会上传到云端吗？',
-        answer: '在 On this Mac 空间中不会：转写通过 Whisper 在你的 Mac 上进行。只有文本可能外发：经过脱敏、在你同意后发送给 Claude Code 或 Codex；或在移除邮箱地址、银行卡号和电话号码、经你确认地址后，发送给你网络中的本地 AI 服务器。Personal 空间和组织空间位于网页版 IndexOne，因此它们的录音也存储在那里。',
+        answer: '在“在这台 Mac 上”空间中不会：转写通过 Whisper 在你的 Mac 上进行。只有文本可能外发：经过脱敏、在你同意后发送给 Claude Code 或 Codex；或在移除邮箱地址、银行卡号和电话号码、经你确认地址后，发送给你网络中的本地 AI 服务器。Personal 空间和组织空间位于网页版 IndexOne，因此它们的录音也存储在那里。',
       },
       {
         question: 'Ivy 是什么？',
-        answer: 'Ivy 是 IndexOne 内置的 AI。你可以在会议中向它提问而无需停止录音，也可以在会后针对你录制和写下的全部内容提问。每个回答都会注明它所依据的会议和笔记。每个空间选择一种 AI：Ivy on this Mac、面向 Personal 和组织的 Ivy on the web、你自己的本地 AI 服务器，或在你明确同意后使用 Claude Code 或 Codex。',
+        answer: 'Ivy 是 IndexOne 内置的 AI。你可以在会议中向它提问而无需停止录音，也可以在会后针对你录制和写下的全部内容提问。每个回答都会注明它所依据的会议和笔记。每个空间选择一种 AI：这台 Mac 上的 Ivy、面向 Personal 和组织的 Ivy on the web、你自己的本地 AI 服务器，或在你明确同意后使用 Claude Code 或 Codex。',
       },
       {
         question: '需要联网吗？',
-        answer: '只需联网一次，用来下载语音模型。此后，录音、转写、搜索和 Ivy on this Mac 都可离线使用。Personal 空间和组织空间可以从加密副本离线打开，并在你重新联网后发送你的修改。Ivy on the web、Claude Code、Codex 和连接器需要联网。',
+        answer: '只需联网一次，用来下载语音模型。此后，录音、转写、搜索和这台 Mac 上的 Ivy 都可离线使用。Personal 空间和组织空间可以从加密副本离线打开，并在你重新联网后发送你的修改。Ivy on the web、Claude Code、Codex 和连接器需要联网。',
       },
       {
         question: '我需要 Claude Code 吗？',
-        answer: '不需要。每个空间只有一项 AI 选择：Ivy on this Mac、Ivy on the web（Personal 和组织）、Claude Code、Codex，或你自己的本地 AI 服务器，如 Ollama、LM Studio、oMLX 或 llama.cpp。',
+        answer: '不需要。每个空间只有一项 AI 选择：这台 Mac 上的 Ivy、Ivy on the web（Personal 和组织）、Claude Code、Codex，或你自己的本地 AI 服务器，如 Ollama、LM Studio、oMLX 或 llama.cpp。',
       },
       {
         question: '支持哪些语言？',

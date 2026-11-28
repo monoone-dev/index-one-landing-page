@@ -148,12 +148,12 @@ const content: SiteContent = {
     items: {
       'live': {
         title: '会議中にIvyに質問。データはすべてMacの中に',
-        body: '通話中に質問を入力するか、音声アシスタントをオンにして話しかけるだけで、これまで録音したすべての会議に基づく回答が、開ける出典付きで返ってきます。録音は止まりません。Ivy on this Macを選べば、会議のテキストがMacの外に出ることはありません。Claude CodeとCodexは、一度同意するまでオフのままです。',
+        body: '通話中に質問を入力するか、音声アシスタントをオンにして話しかけるだけで、これまで録音したすべての会議に基づく回答が、開ける出典付きで返ってきます。録音は止まりません。このMacの Ivyを選べば、会議のテキストがMacの外に出ることはありません。Claude CodeとCodexは、一度同意するまでオフのままです。',
         link: 'Ivyの仕組み',
       },
       'capture': {
         title: 'Macでの通話の文字起こし',
-        body: 'システム音声の取り込みをオンにしてmacOSの許可を与えると、あなたのマイクと、他の参加者のシステム音声を2つのストリームとして取り込み、デバイス上のWhisperがMe / Othersの文字起こしにまとめます。On this Macスペースでは、クラウドでの文字起こしは一切ありません。',
+        body: 'システム音声の取り込みをオンにしてmacOSの許可を与えると、あなたのマイクと、他の参加者のシステム音声を2つのストリームとして取り込み、デバイス上のWhisperがMe / Othersの文字起こしにまとめます。「このMac上」のスペースでは、クラウドでの文字起こしは一切ありません。',
         link: '録音と文字起こし',
       },
       'receipts': {
@@ -204,11 +204,12 @@ const content: SiteContent = {
     },
     eyebrow: 'セキュリティとプライバシー',
     title: 'プライバシーは設定ではなく、設計そのものです。',
-    leadHtml: 'On this Macスペースでは、音声認識モデルをダウンロードした後なら、文字起こし、検索、Ivy on this Macが<b>ネットワークに一切つながらずに</b>動作します。IndexOneが自動で送信するわずかな通信には会議の内容は含まれず、そのすべてを以下に記載しています。Claude CodeやCodexを選んだ場合も、その送信の手前には同意と墨消しファイアウォールが置かれます。',
+    leadHtml: '「このMac上」のスペースでは、音声認識モデルをダウンロードした後なら、文字起こし、検索、このMacの Ivyが<b>ネットワークに一切つながらずに</b>動作します。IndexOneが自動で送信するわずかな通信には会議の内容は含まれず、そのすべてを以下に記載しています。Claude CodeやCodexを選んだ場合も、その送信の手前には同意と墨消しファイアウォールが置かれます。',
+    requirement: 'macOS版のIndexOneアプリには、Apple Silicon（M1以降）を搭載したMacが必要です。',
     cards: {
       'offline': {
         title: '会議はデバイスの中にとどまる',
-        body: 'Ivy on this Macと一度ダウンロードするだけのモデルを使えば、音声も文字起こしもネットワークに触れることはありません。推論はあなたのMacの中で行われます。',
+        body: 'このMacの Ivyと一度ダウンロードするだけのモデルを使えば、音声も文字起こしもネットワークに触れることはありません。推論はあなたのMacの中で行われます。',
       },
       'at-rest': {
         title: '保存データを二重に暗号化',
@@ -238,7 +239,7 @@ const content: SiteContent = {
     tableCaption: '各AIプロバイダーの実行場所と、会議のテキストがMacの外に出るかどうか',
     tableHeaders: ['Ivy / プロバイダー', '実行場所', '会議のテキストはMacの外に出るか'],
     providers: {
-      'on-device': { name: 'Ivy on this Mac', note: 'Bielik / Qwen', where: '完全にローカル' },
+      'on-device': { name: 'このMacの Ivy', note: 'Bielik / Qwen', where: '完全にローカル' },
       'ivy-web': { name: 'Ivy on the web', note: 'Personalと組織', where: 'IndexOneのクラウド（AnthropicのClaudeモデルを使用）', leaves: 'はい。スペース自体がWeb上にあります' },
       'claude-code': { name: 'Claude Code', where: 'ローカルCLI → クラウド' },
       'codex': { name: 'Codex', note: 'OpenAIのCLI、ツールなしで実行', where: 'ローカルCLI → クラウド' },
@@ -247,7 +248,7 @@ const content: SiteContent = {
     leavesYes: '同意後のみ。墨消しファイアウォールを適用',
     leavesNo: 'いいえ',
     shotAlt: 'IndexOneのプライバシー設定。テキストが外に出る前に何が取り除かれるか、どのプロバイダーがクラウドか、そしてクラウド処理が許可されているかどうかを、わかりやすい言葉で示しています',
-    footnote: 'IndexOneは、Macから何が出ていくのかをわかりやすい言葉で正確にお伝えします。Macから行われるクラウドAIへの呼び出しはすべて記録され、あなたに表示されます。各スペースで選べるAIは1つで、Ivy on this Mac、Ivy on the web、Claude Code、Codex、または自分のローカルAIサーバーから選びます。On this Macスペースでは、Claude Code、Codex、またはネットワーク上の別の場所にあるローカルAIサーバーを選ばない限り、会議はMacの中にとどまります。',
+    footnote: 'IndexOneは、Macから何が出ていくのかをわかりやすい言葉で正確にお伝えします。Macから行われるクラウドAIへの呼び出しはすべて記録され、あなたに表示されます。各スペースで選べるAIは1つで、このMacの Ivy、Ivy on the web、Claude Code、Codex、または自分のローカルAIサーバーから選びます。「このMac上」のスペースでは、Claude Code、Codex、またはネットワーク上の別の場所にあるローカルAIサーバーを選ばない限り、会議はMacの中にとどまります。',
   },
   features: {
     eyebrow: '機能',
@@ -495,11 +496,11 @@ const content: SiteContent = {
       },
       'local-transcription': {
         criterion: 'デバイス上での文字起こし',
-        cells: ['On this Macスペースではデバイス上のWhisper', '文字起こし機能は内蔵なし', 'クラウド', 'クラウド', '文字起こしなし', 'クラウド'],
+        cells: ['「このMac上」のスペースではデバイス上のWhisper', '文字起こし機能は内蔵なし', 'クラウド', 'クラウド', '文字起こしなし', 'クラウド'],
       },
       'local-ai': {
         criterion: '完全にデバイス上で動かせるAI',
-        cells: ['Ivy on this Mac、または自分のローカルAIサーバー', 'AIは内蔵なし。コミュニティプラグイン', 'クラウドのみ', 'クラウドのみ', 'AIは内蔵なし', 'クラウドのみ'],
+        cells: ['このMacの Ivy、または自分のローカルAIサーバー', 'AIは内蔵なし。コミュニティプラグイン', 'クラウドのみ', 'クラウドのみ', 'AIは内蔵なし', 'クラウドのみ'],
       },
       'ask-all': {
         criterion: '過去のすべての会議とノートを横断して質問',
@@ -507,7 +508,7 @@ const content: SiteContent = {
       },
       'local-data': {
         criterion: 'データは初期設定でデバイス上に保存',
-        cells: ['On this Macスペースではデバイス上に。クラウドスペースはWeb上', 'ローカルファイル', 'Notionのクラウド', 'Evernoteのクラウド', 'ローカルデータベース。ProでiCloud同期', 'Amieのクラウド'],
+        cells: ['「このMac上」のスペースではデバイス上に。クラウドスペースはWeb上', 'ローカルファイル', 'Notionのクラウド', 'Evernoteのクラウド', 'ローカルデータベース。ProでiCloud同期', 'Amieのクラウド'],
       },
       'markdown': {
         criterion: 'ノートを自分のものとしてプレーンなMarkdownファイルで所有',
@@ -534,23 +535,23 @@ const content: SiteContent = {
     items: [
       {
         question: 'Freeには何が含まれますか？',
-        answer: 'Macでは、すべてです。録音、文字起こし、ノート、Ivy on this Mac、エクスポートを、アカウントなし、プラン上限なしで使えます。無料アカウントを作ると、1 GBの範囲でブラウザーでのクラウドノート、編集、検索、同期、閲覧、エクスポートに加え、毎月のIvy 単位とクラウド文字起こしの枠が付きます。有料プランでは、クラウド文字起こし、Ivy 単位、ストレージが増えます。大量に使う場合、以降の録音は低速のキューに回ることがあります。上限とフェアユースのルールは利用規約に定められています。',
+        answer: 'Macでは、すべてです。録音、文字起こし、ノート、このMacの Ivy、エクスポートを、アカウントなし、プラン上限なしで使えます。無料アカウントを作ると、1 GBの範囲でブラウザーでのクラウドノート、編集、検索、同期、閲覧、エクスポートに加え、毎月のIvy 単位とクラウド文字起こしの枠が付きます。有料プランでは、クラウド文字起こし、Ivy 単位、ストレージが増えます。大量に使う場合、以降の録音は低速のキューに回ることがあります。上限とフェアユースのルールは利用規約に定められています。',
       },
       {
         question: '音声はクラウドに送られますか？',
-        answer: 'On this Macスペースでは出ません。そこでは文字起こしはWhisperでMac上で行われます。外に出る可能性があるのはテキストだけです。墨消ししたうえで、同意後にClaude CodeかCodexへ。またはメールアドレス、カード番号、電話番号を取り除いたうえで、アドレスを確認した後にネットワーク上のローカルAIサーバーへ。PersonalスペースとWeb組織スペースはWeb版IndexOne上にあるため、その録音もWeb上に保存されます。',
+        answer: '「このMac上」のスペースでは出ません。そこでは文字起こしはWhisperでMac上で行われます。外に出る可能性があるのはテキストだけです。墨消ししたうえで、同意後にClaude CodeかCodexへ。またはメールアドレス、カード番号、電話番号を取り除いたうえで、アドレスを確認した後にネットワーク上のローカルAIサーバーへ。PersonalスペースとWeb組織スペースはWeb版IndexOne上にあるため、その録音もWeb上に保存されます。',
       },
       {
         question: 'Ivyとは何ですか？',
-        answer: 'IvyはIndexOneに組み込まれたAIです。録音を止めずに会議中に質問することも、会議の後にこれまで録音し書いてきたすべてを対象に質問することもできます。どの回答にも、元になった会議やノートが示されます。各スペースでAIを1つ選びます。Ivy on this Mac、PersonalとWeb組織向けのIvy on the web、自分のローカルAIサーバー、または明示的な同意のうえでClaude CodeかCodexです。',
+        answer: 'IvyはIndexOneに組み込まれたAIです。録音を止めずに会議中に質問することも、会議の後にこれまで録音し書いてきたすべてを対象に質問することもできます。どの回答にも、元になった会議やノートが示されます。各スペースでAIを1つ選びます。このMacの Ivy、PersonalとWeb組織向けのIvy on the web、自分のローカルAIサーバー、または明示的な同意のうえでClaude CodeかCodexです。',
       },
       {
         question: 'インターネット接続は必要ですか？',
-        answer: '音声認識モデルをダウンロードする最初の1回だけ必要です。その後は、録音、文字起こし、検索、Ivy on this Macがオフラインで動作します。Personalスペースと組織スペースは暗号化されたコピーからオフラインで開き、オンラインに戻ったときに編集内容を送信します。Ivy on the web、Claude Code、Codex、コネクターにはインターネット接続が必要です。',
+        answer: '音声認識モデルをダウンロードする最初の1回だけ必要です。その後は、録音、文字起こし、検索、このMacの Ivyがオフラインで動作します。Personalスペースと組織スペースは暗号化されたコピーからオフラインで開き、オンラインに戻ったときに編集内容を送信します。Ivy on the web、Claude Code、Codex、コネクターにはインターネット接続が必要です。',
       },
       {
         question: 'Claude Codeは必要ですか？',
-        answer: 'いいえ。各スペースで選べるAIは1つです。Ivy on this Mac、Ivy on the web（Personalと組織）、Claude Code、Codex、またはOllama、LM Studio、oMLX、llama.cppなど自分のローカルAIサーバーのいずれかです。',
+        answer: 'いいえ。各スペースで選べるAIは1つです。このMacの Ivy、Ivy on the web（Personalと組織）、Claude Code、Codex、またはOllama、LM Studio、oMLX、llama.cppなど自分のローカルAIサーバーのいずれかです。',
       },
       {
         question: 'どの言語に対応していますか？',
