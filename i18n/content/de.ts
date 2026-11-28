@@ -4,12 +4,12 @@ const content: SiteContent = {
   meta: {
     home: {
       title: 'IndexOne — private KI-Meeting-Notizen auf deinem Mac',
-      description: 'Nimm auf deinem Mac beide Seiten eines Calls ohne Bot auf, transkribiere ihn auf deinem Mac, frag Ivy und prüf Notizen direkt an der Aufnahme. Auf dem Mac kostenlos; deine Cloud-Bereiche öffnen sich in jedem Browser.',
+      description: 'Nimm auf deinem Mac ohne Bot auf, transkribiere auf deinem Mac, frag Ivy und prüf Notizen direkt an der Aufnahme. Um die anderen Teilnehmenden aufzunehmen, aktiviere die Systemaudio-Erfassung und erteile die macOS-Berechtigung. Auf dem Mac kostenlos; deine Cloud-Bereiche öffnen sich in jedem Browser.',
     },
     features: {
       breadcrumb: 'Funktionen',
       title: 'Funktionen — Meeting-Transkription, Ivy und Notizen am Mac',
-      description: 'Zwei-Spur-Transkription auf dem Mac, Ivy im Call, Fragen über alle Meetings, Belege, Projekte, Plugins, lokale KI-Server und Markdown-Export.',
+      description: 'Zwei-Spur-Transkription auf dem Mac (bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung), Ivy im Call, Fragen über alle Meetings, Belege, Projekte, Plugins, lokale KI-Server und Markdown-Export.',
     },
     privacy: {
       breadcrumb: 'Datenschutz',
@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Drei Dinge, die IndexOne mit jedem Anruf macht, und wo jedes davon läuft.',
       items: {
         capture: {
-          title: 'Hört beide Seiten des Anrufs',
+          title: 'Hört beide Seiten des Anrufs, wenn du es erlaubst',
           body: 'Nimmt dein Mikrofon auf und bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung auch die anderen in Zoom, Teams, Google Meet und anderen Apps. Erfordert einen Mac mit Apple Silicon (macOS 13.4+). Nach dem Laden der Sprachmodelle kannst du im Bereich „Auf diesem Mac“ ohne Internet aufnehmen und transkribieren.',
           link: 'Aufnahme und Transkription',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne in Zahlen',
       labels: [
-        'Audiospuren pro Anruf: du und alle anderen',
+        'Audiospuren pro Anruf, wenn du es erlaubst',
         'Konten nötig zum Aufnehmen und Transkribieren',
         'Touch-ID-Sperren für jeden Ordner',
         'Ivy-Aktionen im Notizeditor',
@@ -143,7 +143,7 @@ const content: SiteContent = {
   unique: {
     eyebrow: 'Funktionen',
     title: 'Ein Meeting-Tool, das sich wirklich erinnert.',
-    lead: 'Viele Apps speichern Notizen oder transkribieren Calls. IndexOne nimmt beide Seiten des Calls auf deinem Mac auf, lässt dich Ivy schon während des Meetings fragen und verknüpft Aussagen in seinen Notizen, wo immer möglich, mit der Stelle in der Aufnahme.',
+    lead: 'Viele Apps speichern Notizen oder transkribieren Calls. IndexOne nimmt beide Seiten des Calls auf deinem Mac auf (bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung), lässt dich Ivy schon während des Meetings fragen und verknüpft Aussagen in seinen Notizen, wo immer möglich, mit der Stelle in der Aufnahme.',
     items: {
       'live': {
         title: 'Frag Ivy mitten im Meeting – alles bleibt auf deinem Mac',
@@ -151,8 +151,8 @@ const content: SiteContent = {
         link: 'So funktioniert Ivy',
       },
       'capture': {
-        title: 'Beide Seiten des Calls, transkribiert auf deinem Mac',
-        body: 'Dein Mikrofon und das Systemaudio der anderen Teilnehmenden werden als zwei Spuren aufgenommen und von Whisper auf dem Gerät zu einem Me / Others-Transkript zusammengeführt. Im Bereich On this Mac gibt es keine Cloud-Transkription.',
+        title: 'Beide Seiten transkribiert auf deinem Mac, wenn du es erlaubst',
+        body: 'Bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung werden dein Mikrofon und das Systemaudio der anderen Teilnehmenden als zwei Spuren aufgenommen und von Whisper auf dem Gerät zu einem Me / Others-Transkript zusammengeführt. Im Bereich On this Mac gibt es keine Cloud-Transkription.',
         link: 'Aufnahme und Transkription',
       },
       'receipts': {
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Aufnehmen & transkribieren',
-        title: 'Es hört beide Seiten des Calls.',
-        body: 'Die Zwei-Spur-Aufnahme erfasst dein Mikrofon und das Systemaudio der Gegenseite, transkribiert beides getrennt auf dem Gerät und führt sie nach Uhrzeit zu einem sauberen Me / Others-Transkript zusammen – mit Live-Untertiteln, während du sprichst.',
+        title: 'Es hört beide Seiten des Calls, wenn du es erlaubst.',
+        body: 'Bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung erfasst die Zwei-Spur-Aufnahme dein Mikrofon und das Systemaudio der Gegenseite, transkribiert beides getrennt auf dem Gerät und führt sie nach Uhrzeit zu einem sauberen Me / Others-Transkript zusammen – mit Live-Untertiteln, während du sprichst.',
         points: [
           'Whisper auf dem Gerät – von tiny bis large-v3, inklusive des schnelleren turbo-Builds und quantisierter Varianten',
-          'Zuordnung über zwei Spuren: du und alle anderen, dazu Sprachaktivitätserkennung',
+          'Zuordnung über zwei Spuren: du und, wenn du es erlaubst, alle anderen, dazu Sprachaktivitätserkennung',
           'Eine schwebende Aufnahmeleiste – nimm von überall auf (⌘⇧R)',
           'Voice + screen: nimm deinen Bildschirm mit dem Meeting auf (macOS 14+), kostenlos auf dem Mac',
         ],
@@ -489,7 +489,7 @@ const content: SiteContent = {
     rows: {
       'capture': {
         criterion: 'Nimmt beide Seiten eines Calls auf',
-        cells: ['Mikrofon und Systemaudio, als zwei Spuren', 'Nur Mikrofon (Kern-Plugin Audio recorder)', 'Desktop-App; im Browser nur Mikrofon', 'Meeting-Recorder am Desktop', 'Keine Aufnahme', 'Desktop, ohne Bot'],
+        cells: ['Mikrofon und Systemaudio, als zwei Spuren (Systemaudio-Erfassung aktiviert, macOS-Berechtigung erteilt)', 'Nur Mikrofon (Kern-Plugin Audio recorder)', 'Desktop-App; im Browser nur Mikrofon', 'Meeting-Recorder am Desktop', 'Keine Aufnahme', 'Desktop, ohne Bot'],
       },
       'local-transcription': {
         criterion: 'Transkription auf deinem Gerät',
@@ -560,7 +560,7 @@ const content: SiteContent = {
       },
       {
         question: 'Funktioniert es mit Kopfhörern und auf Intel-Macs?',
-        answer: 'Kopfhörer ja: Der Ton der Gegenseite wird vom System abgegriffen, nicht von deinen Lautsprechern. Intel-Macs nein: Die Mac-App braucht Apple Silicon (M1 oder neuer). Auf jedem anderen Computer nutzt du IndexOne im Browser.',
+        answer: 'Kopfhörer ja: Bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung wird der Ton der Gegenseite vom System abgegriffen, nicht von deinen Lautsprechern. Intel-Macs nein: Die Mac-App braucht Apple Silicon (M1 oder neuer). Auf jedem anderen Computer nutzt du IndexOne im Browser.',
       },
       {
         question: 'Gibt es eine App für iPhone oder Windows?',

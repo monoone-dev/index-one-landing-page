@@ -4,12 +4,12 @@ const content: SiteContent = {
   meta: {
     home: {
       title: 'IndexOne — notas de reunião privadas com IA no seu Mac',
-      description: 'Grave os dois lados de uma chamada no seu Mac sem bot, transcreva no seu Mac, pergunte à Ivy e confira as notas com a gravação. Grátis no Mac; seus espaços na nuvem abrem em qualquer navegador.',
+      description: 'Grave no seu Mac sem bot, transcreva no seu Mac, pergunte à Ivy e confira as notas com a gravação. Para gravar as outras pessoas, ative a captura do áudio do sistema e conceda a permissão do macOS. Grátis no Mac; seus espaços na nuvem abrem em qualquer navegador.',
     },
     features: {
       breadcrumb: 'Recursos',
       title: 'Recursos — transcrição de reuniões, Ivy e notas no Mac',
-      description: 'Transcrição em dois canais no Mac, Ivy durante as chamadas, perguntas sobre todas as reuniões, recibos, projetos, plugins, servidores de IA locais e exportação em Markdown.',
+      description: 'Transcrição em dois canais no Mac (com a captura do áudio do sistema ativada e a permissão do macOS concedida), Ivy durante as chamadas, perguntas sobre todas as reuniões, recibos, projetos, plugins, servidores de IA locais e exportação em Markdown.',
     },
     privacy: {
       breadcrumb: 'Privacidade',
@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Três coisas que o IndexOne faz com cada chamada, e onde cada uma é executada.',
       items: {
         capture: {
-          title: 'Ouve os dois lados da chamada',
+          title: 'Ouve os dois lados da chamada, quando você permite',
           body: 'Grava o seu microfone e, com a captura do áudio do sistema ativada e a permissão do macOS concedida, também as outras pessoas no Zoom, Teams, Google Meet e outros apps. Requer um Mac com Apple Silicon (macOS 13.4+). Depois de baixar os modelos de fala, você pode gravar e transcrever sem internet no espaço «Neste Mac».',
           link: 'Captura e transcrição',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne em números',
       labels: [
-        'fluxos de áudio por chamada: você e todos os outros',
+        'fluxos de áudio por chamada, quando você permite',
         'contas necessárias para gravar e transcrever',
         'bloqueios com Touch ID para qualquer pasta',
         'ações da Ivy no editor de notas',
@@ -143,7 +143,7 @@ const content: SiteContent = {
   unique: {
     eyebrow: 'Recursos',
     title: 'Uma ferramenta de reuniões que realmente lembra.',
-    lead: 'Muitos apps guardam notas ou transcrevem chamadas. O IndexOne grava os dois lados da chamada no seu Mac, deixa você perguntar à Ivy durante a reunião e, sempre que possível, liga as afirmações das notas ao momento da gravação de onde vieram.',
+    lead: 'Muitos apps guardam notas ou transcrevem chamadas. O IndexOne grava os dois lados da chamada no seu Mac (com a captura do áudio do sistema ativada e a permissão do macOS concedida), deixa você perguntar à Ivy durante a reunião e, sempre que possível, liga as afirmações das notas ao momento da gravação de onde vieram.',
     items: {
       'live': {
         title: 'Pergunte à Ivy no meio da reunião — e mantenha tudo no seu Mac',
@@ -151,8 +151,8 @@ const content: SiteContent = {
         link: 'Como a Ivy funciona',
       },
       'capture': {
-        title: 'Os dois lados da chamada, transcritos no seu Mac',
-        body: 'Seu microfone e o áudio do sistema dos outros participantes são capturados como dois canais e unidos pelo Whisper no dispositivo em uma transcrição Me / Others. No espaço On this Mac não existe transcrição na nuvem.',
+        title: 'Os dois lados transcritos no seu Mac, quando você permite',
+        body: 'Com a captura do áudio do sistema ativada e a permissão do macOS concedida, seu microfone e o áudio do sistema dos outros participantes são capturados como dois canais e unidos pelo Whisper no dispositivo em uma transcrição Me / Others. No espaço On this Mac não existe transcrição na nuvem.',
         link: 'Captura e transcrição',
       },
       'receipts': {
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Captura e transcrição',
-        title: 'Ele ouve os dois lados da chamada.',
-        body: 'A gravação em dois canais captura seu microfone e o áudio do sistema do outro lado, transcreve cada um de forma independente no dispositivo e os une pelo horário real em uma transcrição limpa Me / Others, com legendas ao vivo enquanto você fala.',
+        title: 'Ele ouve os dois lados da chamada, quando você permite.',
+        body: 'Com a captura do áudio do sistema ativada e a permissão do macOS concedida, a gravação em dois canais captura seu microfone e o áudio do sistema do outro lado, transcreve cada um de forma independente no dispositivo e os une pelo horário real em uma transcrição limpa Me / Others, com legendas ao vivo enquanto você fala.',
         points: [
           'Whisper no dispositivo — do tiny ao large-v3, incluindo a versão turbo mais rápida, além de variantes quantizadas',
-          'Atribuição em dois canais: você e todos os outros, mais detecção de atividade de voz',
+          'Atribuição em dois canais: você e, quando você permite, todos os outros, mais detecção de atividade de voz',
           'Uma barra de gravação flutuante — grave de qualquer lugar (⌘⇧R)',
           'Voice + screen: grave sua tela junto com a reunião (macOS 14+), grátis no Mac',
         ],
@@ -489,7 +489,7 @@ const content: SiteContent = {
     rows: {
       'capture': {
         criterion: 'Grava os dois lados de uma chamada',
-        cells: ['Microfone e áudio do sistema, em dois canais', 'Só microfone (gravador de áudio nativo)', 'App desktop; só microfone no navegador', 'Gravador de reuniões no desktop', 'Sem gravação', 'Desktop, sem bot'],
+        cells: ['Microfone e áudio do sistema, em dois canais (captura do áudio do sistema ativada, permissão do macOS concedida)', 'Só microfone (gravador de áudio nativo)', 'App desktop; só microfone no navegador', 'Gravador de reuniões no desktop', 'Sem gravação', 'Desktop, sem bot'],
       },
       'local-transcription': {
         criterion: 'Transcrição no seu dispositivo',
@@ -560,7 +560,7 @@ const content: SiteContent = {
       },
       {
         question: 'Funciona com fones de ouvido e em Macs Intel?',
-        answer: 'Com fones de ouvido, sim: o áudio do outro lado é capturado do sistema, não dos seus alto-falantes. Em Macs Intel, não: o app para Mac precisa de Apple Silicon (M1 ou posterior). Em qualquer outro computador, use o IndexOne no navegador.',
+        answer: 'Com fones de ouvido, sim: quando a captura do áudio do sistema está ativada e a permissão do macOS concedida, o áudio do outro lado é capturado do sistema, não dos seus alto-falantes. Em Macs Intel, não: o app para Mac precisa de Apple Silicon (M1 ou posterior). Em qualquer outro computador, use o IndexOne no navegador.',
       },
       {
         question: 'Existe um app para iPhone ou Windows?',
