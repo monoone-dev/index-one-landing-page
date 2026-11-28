@@ -50,6 +50,7 @@ const content: SiteContent = {
     github: 'GitHub',
     changelog: 'Änderungen',
     download: 'Download',
+    login: 'Anmelden',
   },
   theme: {
     label: 'Design',

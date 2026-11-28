@@ -24,7 +24,6 @@ export function useThemeMenu() {
     ],
   ])
 
-  const current = computed(() => modes.find(m => m.value === colorMode.preference) ?? modes[2])
-
-  return { items, icon: computed(() => current.value.icon) }
+  // One fixed icon: it never depends on the mode, so it cannot disappear while the mode resolves.
+  return { items, icon: computed(() => 'i-lucide-sun-moon') }
 }

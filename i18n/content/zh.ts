@@ -50,6 +50,7 @@ const content: SiteContent = {
     github: 'GitHub',
     changelog: '更新日志',
     download: '下载',
+    login: '登录',
   },
   theme: {
     label: '主题',
