@@ -432,6 +432,7 @@ const content: SiteContent = {
     title: "免费开始，按需扩展。",
     lead: "Mac 本地工具免费。需要更多时再选择云端方案。",
     recommended: "推荐",
+    currencyLabel: "货币",
     note: "Personal 已含增值税。Team 至少 {seats} 个席位：每月合计 {total}（不含税）。购买前，网页版会显示税费和最终价格。",
     compareLink: "比较全部方案详情",
     peek: { benefit: "更多云端转写", link: "查看 Personal 方案" },

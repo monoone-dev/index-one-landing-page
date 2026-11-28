@@ -432,6 +432,7 @@ const content: SiteContent = {
     title: "Start free. Make room for more.",
     lead: "Local Mac tools are free. Choose a cloud plan when you need more.",
     recommended: "Recommended",
+    currencyLabel: "Currency",
     note: "Personal includes VAT. Team starts at {seats} seats: {total} net per month in total. Taxes and the final price are shown in the web app before you buy.",
     compareLink: "Compare every plan detail",
     peek: { benefit: "More cloud transcription", link: "See the Personal plan" },

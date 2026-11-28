@@ -432,6 +432,7 @@ const content: SiteContent = {
     title: "Inizia gratis. Cresci quando vuoi.",
     lead: "Gli strumenti locali sul Mac sono gratuiti. Scegli un piano cloud quando ti serve di più.",
     recommended: "Consigliato",
+    currencyLabel: "Valuta",
     note: "Personal include l’IVA. Team da {seats} posti: in totale {total} netti al mese. Tasse e prezzo finale sono indicati nell’app web prima dell’acquisto.",
     compareLink: "Confronta tutti i dettagli",
     peek: { benefit: "Più trascrizione cloud", link: "Vedi il piano Personal" },

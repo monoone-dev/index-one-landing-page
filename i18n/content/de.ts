@@ -432,6 +432,7 @@ const content: SiteContent = {
     title: "Kostenlos starten. Bei Bedarf mehr Platz.",
     lead: "Lokale Mac-Werkzeuge sind kostenlos. Wähle einen Cloud-Plan, wenn du mehr brauchst.",
     recommended: "Empfohlen",
+    currencyLabel: "Währung",
     note: "Personal enthält die MwSt. Team ab {seats} Plätzen: insgesamt {total} netto pro Monat. Steuern und Endpreis siehst du vor dem Kauf in der Web-App.",
     compareLink: "Alle Details vergleichen",
     peek: { benefit: "Mehr Cloud-Transkription", link: "Personal-Plan ansehen" },

@@ -14,7 +14,7 @@ const c = useContent()
 const to = useLocalLink()
 const { locale } = useI18n()
 const legal = useLegalDocs()
-const { currency: visitorCurrency } = useCurrency()
+const { currency: visitorCurrency, choose: chooseCurrency } = useCurrency()
 
 // Every amount, allowance and seat minimum comes from the billing catalog. A plan missing from it
 // must stop the build, never render as a price of zero.
@@ -96,6 +96,17 @@ const rows = computed(() => {
           <a class="peek__link" :href="`#plan-card-${peek.id}`">{{ c.pricing.peek.link }}<UIcon name="i-lucide-arrow-down" /></a>
         </span>
       </p>
+
+      <div class="currency-switch" role="group" :aria-label="c.pricing.currencyLabel">
+        <button
+          v-for="code in currencyCodes"
+          :key="code"
+          type="button"
+          class="currency-switch__btn"
+          :aria-pressed="visitorCurrency === code"
+          @click="chooseCurrency(code)"
+        >{{ code }}</button>
+      </div>
 
       <ul class="plans">
         <li v-for="plan in cards" :id="`plan-card-${plan.id}`" :key="plan.id" v-reveal class="plan island" :class="{ 'plan--featured framed': plan.featured }">
@@ -188,6 +199,31 @@ const rows = computed(() => {
 .pricing--compact {
   :deep(.section-head) {
     margin-bottom: 40px;
+  }
+}
+
+.currency-switch {
+  display: flex;
+  justify-content: center;
+  gap: 0.25rem;
+  margin: 0 auto 1.5rem;
+  padding: 0.25rem;
+  width: fit-content;
+  border: 1px solid var(--ui-border);
+  border-radius: 999px;
+
+  &__btn {
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--ui-text-muted);
+    cursor: pointer;
+
+    &[aria-pressed='true'] {
+      background: var(--ui-primary);
+      color: var(--ui-bg);
+    }
   }
 }
 

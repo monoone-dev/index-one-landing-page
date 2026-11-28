@@ -432,6 +432,7 @@ const content: SiteContent = {
     title: "Zacznij za darmo. Zyskaj więcej możliwości.",
     lead: "Lokalne narzędzia na Macu są darmowe. Wybierz plan chmurowy, gdy potrzebujesz więcej.",
     recommended: "Polecany",
+    currencyLabel: "Waluta",
     note: "Personal zawiera VAT. Team od {seats} miejsc: łącznie {total} netto miesięcznie. Podatki i końcową cenę zobaczysz w aplikacji web przed zakupem.",
     compareLink: "Porównaj wszystkie szczegóły",
     peek: { benefit: "Więcej transkrypcji w chmurze", link: "Zobacz plan Personal" },
