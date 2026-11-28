@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { toc } from '#user-docs'
-
 const props = defineProps<{ current?: string }>()
 
+const { toc, t } = useDocs()
+const to = useLocalLink()
 const { query, results } = useDocsSearch()
 const open = ref(false)
 const route = useRoute()
@@ -13,40 +13,40 @@ watch(() => route.path, () => {
   query.value = ''
 })
 
-const currentTitle = computed(() => toc.groups.flatMap(g => g.pages).find(p => p.slug === props.current)?.title)
+const currentTitle = computed(() => toc.value.groups.flatMap(g => g.pages).find(p => p.slug === props.current)?.title)
 </script>
 
 <template>
-  <nav class="side" :class="{ 'is-open': open }" aria-label="Documentation">
+  <nav class="side" :class="{ 'is-open': open }" :aria-label="t('navLabel')">
     <button type="button" class="side__toggle island" :aria-expanded="open" aria-controls="docs-contents" @click="open = !open">
       <UIcon name="i-lucide-list" class="size-4 shrink-0" />
-      <span class="side__toggle-label">{{ currentTitle ?? 'Contents' }}</span>
+      <span class="side__toggle-label">{{ currentTitle ?? t('contents') }}</span>
       <UIcon name="i-lucide-chevron-down" class="side__chev size-4 shrink-0" />
     </button>
 
     <div id="docs-contents" class="side__panel island">
       <label class="side__search">
         <UIcon name="i-lucide-search" class="size-4 shrink-0" />
-        <span class="sr-only">Search the documentation</span>
-        <input v-model="query" type="search" placeholder="Search docs" autocomplete="off" spellcheck="false">
+        <span class="sr-only">{{ t('searchLabel') }}</span>
+        <input v-model="query" type="search" :placeholder="t('searchShort')" autocomplete="off" spellcheck="false">
       </label>
 
       <ol v-if="query" class="side__results" aria-live="polite">
         <li v-for="hit in results.slice(0, 12)" :key="hit.slug">
-          <NuxtLink :to="`/docs/${hit.slug}/`" class="side__link" :aria-current="hit.slug === current ? 'page' : undefined">
+          <NuxtLink :to="to(`/docs/${hit.slug}/`)" class="side__link" :aria-current="hit.slug === current ? 'page' : undefined">
             {{ hit.title }}
             <small>{{ hit.group }}</small>
           </NuxtLink>
         </li>
         <li v-if="!results.length" class="side__empty">
-          No pages match “{{ query }}”.
+          {{ t('noMatch', { query }) }}
         </li>
       </ol>
 
       <template v-else>
-        <NuxtLink to="/docs/" class="side__link side__home" :aria-current="!current ? 'page' : undefined">
+        <NuxtLink :to="to('/docs/')" class="side__link side__home" :aria-current="!current ? 'page' : undefined">
           <UIcon name="i-lucide-book-open" class="size-4 shrink-0" />
-          Overview
+          {{ t('overview') }}
         </NuxtLink>
         <div v-for="group in toc.groups" :key="group.title" class="side__group">
           <p class="side__title">
@@ -54,7 +54,7 @@ const currentTitle = computed(() => toc.groups.flatMap(g => g.pages).find(p => p
           </p>
           <ul>
             <li v-for="page in group.pages" :key="page.slug">
-              <NuxtLink :to="`/docs/${page.slug}/`" class="side__link" :aria-current="page.slug === current ? 'page' : undefined">
+              <NuxtLink :to="to(`/docs/${page.slug}/`)" class="side__link" :aria-current="page.slug === current ? 'page' : undefined">
                 {{ page.title }}
               </NuxtLink>
             </li>

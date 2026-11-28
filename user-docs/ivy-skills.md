@@ -1,7 +1,7 @@
 ---
 title: Ivy skills
-description: Ivy skills shape how Ivy writes your notes and answers your questions. Browse them in Plugins, choose where they work, and see which ones are on.
-keywords: ivy skills, skills, plugins, note style, answer style, skill shelf, rewrite, recording bar, ask ivy, organization skills, sign in
+description: Ivy skills shape how Ivy writes your notes and answers your questions. Install them, write your own, try them on a note and share them.
+keywords: ivy skills, skills, my skills, community, share a skill, note style, answer style, skill shelf, rewrite, recording bar, ask ivy, organization skills, sign in
 ---
 
 Ivy skills change how Ivy writes: the style and form of your meeting notes and of its answers in Ask. A skill never changes what a note says. Ivy still sticks to what was said in the meeting, keeps decisions and commitments as they were, and writes in the language you chose. Skills arrived in [3.19](/changelog/#v3.19.0).
@@ -34,6 +34,19 @@ At the top of Plugins, **Your skills in** (On this Mac, Personal or the organiza
 - **You**: a skill you installed. Turn it off with its switch.
 - **Organization … · for everyone**: an organization skill you can turn off for everyone, because you are an admin.
 - **Organization … · turned on by an admin**: an organization skill shown with a lock. Only its admins can turn it off.
+
+## Write your own skills
+
+Open **My skills** to create a skill, edit it and turn it on or off. A skill can be private, so only you see it, or disabled while you work on it.
+
+Before you turn a skill on, try it on a note from your account. IndexOne shows the result and leaves the original note as it was.
+
+## Share and discover skills
+
+- **Share** a skill with a link, or put it on the community shelf. Before anyone installs a shared skill, they can read its instructions.
+- Skill pages show a verified badge, how many people installed the skill and its rating.
+- You can rate a shared skill or report one that looks wrong. When a newer version appears, you can review it before you update.
+- To list a skill in the store, submit it for review.
 
 ## Where you see skills at work
 

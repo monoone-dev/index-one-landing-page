@@ -48,7 +48,7 @@ Choose **Pop out**, or press `⌘⇧R` from any app, to open the small floating 
 There are two ways to stop:
 
 - **The stop button** creates the note now: the transcript is finished and Ivy writes a structured note.
-- **Process later** (on the bar, **Later**) stops the recording and saves it to the queue on this Mac. Use it when you need your Mac for something else.
+- **Process later** (a small icon button next to the other controls; on the bar, **Later**) stops the recording and saves it to the queue on this Mac. Use it when you need your Mac for something else.
 
 Recordings you process later wait in Browse › **Processing queue**. **Process now** handles the ones you select, **Process all** handles everything, and a recording that couldn't be processed says why and offers **Retry** or **Remove**.
 

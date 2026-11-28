@@ -116,7 +116,7 @@ const rows = computed(() => {
             </li>
           </ul>
           <UButton
-            :to="plan.available ? plan.href : '/docs/plans-and-billing/'"
+            :to="plan.available ? plan.href : to('/docs/plans-and-billing/')"
             :external="plan.available"
             block
             size="xl"
@@ -173,7 +173,7 @@ const rows = computed(() => {
           </details>
           <p class="details__links">
             <NuxtLink :to="to('/privacy')">{{ c.nav.privacy }}</NuxtLink>
-            <NuxtLink to="/docs/plans-and-billing/">{{ c.offer.docs }}</NuxtLink>
+            <NuxtLink :to="to('/docs/plans-and-billing/')">{{ c.offer.docs }}</NuxtLink>
             <NuxtLink :to="legal.terms" external>{{ c.footer.terms }}</NuxtLink>
           </p>
         </aside>

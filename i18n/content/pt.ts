@@ -410,7 +410,7 @@ const content: SiteContent = {
     after: "O Free inclui notas básicas, edição, pesquisa comum, sincronização, leitura e exportação até 1 GB, além da cota mensal na nuvem. Os planos pagos acrescentam mais IA, transcrição e armazenamento na nuvem.",
     team: "Personal e cada organização têm assinaturas e saldos separados. Team: 2,25 milhões de unidades Ivy interativas e 250.000 de automação por lugar; automações usam um fundo comum. Armazenamento compartilhado pela organização. Lugares não alteram permissões. Até 2 organizações gratuitas de 5 membros compartilham o armazenamento da conta fundadora.",
     lifecycle: "Áudio na nuvem: padrão de 30 dias; Free 7/14/30, pagos também 90. Lixeira na nuvem: mantida até você esvaziá-la. Cancelar não apaga conteúdo; direitos pagos até o fim do período. Exporte áudio antes de expirar.",
-    docs: "Planos e cobrança · documentação em inglês",
+    docs: "Planos e cobrança",
     comparison: "Comparar planos",
     feature: "Recurso do plano",
     local: "Ferramentas locais do Mac",
@@ -529,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'Perguntas frequentes',
     title: 'O que as pessoas perguntam primeiro.',
-    leadHtml: 'Respostas curtas aqui; a <a href="/docs/">documentação</a> tem os detalhes.',
+    leadHtml: 'Respostas curtas aqui; a <a href="/pt/docs/">documentação</a> tem os detalhes.',
     items: [
       {
         question: 'O que o Free inclui?',

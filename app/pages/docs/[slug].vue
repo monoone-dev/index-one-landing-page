@@ -1,32 +1,32 @@
 <script setup lang="ts">
-import { loaders, toc } from '#user-docs'
+import { loaders } from '#user-docs'
 import { appId, organizationId } from '~/composables/usePageSeo'
 import { absoluteUrl, site } from '~/data/site'
 
-defineI18nRoute({ locales: ['en'] })
-
+const { locale, toc, t, checked, neighbours: neighboursOf } = useDocs()
+const to = useLocalLink()
 const route = useRoute()
 const slug = computed(() => String(route.params.slug))
 
-const { data: page } = await useAsyncData(() => `docs-${slug.value}`, async () => {
-  const load = loaders[slug.value]
+const { data: page } = await useAsyncData(() => `docs-${locale.value}-${slug.value}`, async () => {
+  const load = (loaders[locale.value] ?? loaders.en!)[slug.value]
   if (!load) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
   return load()
-}, { watch: [slug] })
+}, { watch: [slug, locale] })
 
 if (!page.value) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 
-const neighbours = computed(() => docsNeighbours(slug.value))
+const neighbours = computed(() => neighboursOf(slug.value))
 const path = computed(() => `/docs/${slug.value}/`)
 
 usePageSeo({
   path: path.value,
   type: 'article',
   meta: () => ({
-    title: `${page.value!.title} — IndexOne docs`,
+    title: `${page.value!.title} — ${t('docsSuffix')}`,
     description: page.value!.description,
     breadcrumb: page.value!.title,
-    trail: [{ name: 'Docs', path: '/docs/' }],
+    trail: [{ name: t('docs'), path: '/docs/' }],
   }),
   image: () => {
     const shot = page.value?.shots[0]
@@ -42,24 +42,24 @@ usePageSeo({
       'description': p.description,
       'url': url,
       'mainEntityOfPage': { '@id': `${url}#webpage` },
-      'inLanguage': 'en',
+      'inLanguage': locale.value,
       'articleSection': p.group,
       'keywords': p.keywords.join(', '),
-      'dateModified': toc.updated,
+      'dateModified': toc.value.updated,
       'proficiencyLevel': 'Beginner',
       'author': { '@id': organizationId },
       'publisher': { '@id': organizationId },
       'about': { '@id': appId },
-      'isPartOf': { '@type': 'CollectionPage', '@id': `${absoluteUrl('/docs/')}#webpage`, 'name': 'IndexOne documentation', 'url': absoluteUrl('/docs/') },
+      'isPartOf': { '@type': 'CollectionPage', '@id': `${absoluteUrl('/docs/')}#webpage`, 'name': t('docsName'), 'url': absoluteUrl('/docs/') },
       ...(p.shots.length && {
         image: p.shots.map(s => ({ '@type': 'ImageObject', 'url': absoluteUrl(s.src), 'width': s.width, 'height': s.height, 'caption': s.alt })),
       }),
-      'version': toc.version,
+      'version': toc.value.version,
     }]
   },
 })
 
-useHead({ meta: [{ property: 'article:modified_time', content: toc.updated }, { property: 'article:section', content: () => page.value?.group ?? '' }] })
+useHead({ meta: [{ property: 'article:modified_time', content: toc.value.updated }, { property: 'article:section', content: () => page.value?.group ?? '' }] })
 
 // Links inside the page text that point at other docs pages stay inside the app.
 async function follow(event: MouseEvent) {
@@ -95,9 +95,9 @@ onBeforeUnmount(() => observer?.disconnect())
       <DocsSidebar :current="page.slug" />
 
       <article class="doc" aria-labelledby="doc-title">
-        <nav class="crumbs" aria-label="Breadcrumb">
+        <nav class="crumbs" :aria-label="t('crumbsLabel')">
           <ol>
-            <li><NuxtLink to="/docs/">Docs</NuxtLink></li>
+            <li><NuxtLink :to="to('/docs/')">{{ t('docs') }}</NuxtLink></li>
             <li aria-hidden="true">
               <UIcon name="i-lucide-chevron-right" class="size-3.5" />
             </li>
@@ -113,35 +113,35 @@ onBeforeUnmount(() => observer?.disconnect())
           <p v-if="page.lede" class="doc__lede" v-html="page.lede" />
           <p class="doc__version">
             <UIcon name="i-lucide-badge-check" class="size-4 shrink-0" />
-            <span>Checked against IndexOne <b>{{ toc.version }}</b>, released {{ docsVersionDate(toc.released) }}.</span>
+            <span>{{ checked.before }}<b>{{ checked.version }}</b>{{ checked.after }}</span>
           </p>
         </header>
 
         <!-- eslint-disable-next-line vue/no-v-html -- built from this repository's user-docs/*.md -->
         <div ref="body" class="doc-prose" @click="follow" v-html="page.html" />
 
-        <nav class="pager" aria-label="Previous and next page">
-          <NuxtLink v-if="neighbours.prev" :to="`/docs/${neighbours.prev.slug}/`" class="pager__link island" rel="prev">
-            <small><UIcon name="i-lucide-arrow-left" class="size-3.5" /> Previous</small>
+        <nav class="pager" :aria-label="t('pagerLabel')">
+          <NuxtLink v-if="neighbours.prev" :to="to(`/docs/${neighbours.prev.slug}/`)" class="pager__link island" rel="prev">
+            <small><UIcon name="i-lucide-arrow-left" class="size-3.5" /> {{ t('previous') }}</small>
             <span>{{ neighbours.prev.title }}</span>
           </NuxtLink>
           <span v-else />
-          <NuxtLink v-if="neighbours.next" :to="`/docs/${neighbours.next.slug}/`" class="pager__link pager__link--next island" rel="next">
-            <small>Next <UIcon name="i-lucide-arrow-right" class="size-3.5" /></small>
+          <NuxtLink v-if="neighbours.next" :to="to(`/docs/${neighbours.next.slug}/`)" class="pager__link pager__link--next island" rel="next">
+            <small>{{ t('next') }} <UIcon name="i-lucide-arrow-right" class="size-3.5" /></small>
             <span>{{ neighbours.next.title }}</span>
           </NuxtLink>
         </nav>
 
         <p class="doc__help">
-          Something missing or out of date?
-          <a :href="site.links.discussions" target="_blank" rel="noopener">Tell us in GitHub Discussions</a>,
-          or send a report from IndexOne with <b>Send feedback</b>.
+          {{ t('helpLead') }}
+          <a :href="site.links.discussions" target="_blank" rel="noopener">{{ t('helpLink') }}</a>,
+          {{ t('helpTail') }}
         </p>
       </article>
 
       <aside v-if="page.headings.length > 1" class="toc" aria-labelledby="toc-title">
         <p id="toc-title" class="toc__title">
-          On this page
+          {{ t('onThisPage') }}
         </p>
         <ol>
           <li v-for="h in page.headings" :key="h.id" :class="`toc__item--${h.depth}`">
