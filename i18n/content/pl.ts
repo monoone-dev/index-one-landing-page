@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Trzy rzeczy, które IndexOne robi z każdą rozmową — i gdzie każda z nich się dzieje.',
       items: {
         capture: {
-          title: 'Słyszy obie strony rozmowy, gdy na to zezwolisz',
+          title: 'Nagrywanie rozmów na Macu',
           body: 'Nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także rozmówców z Zooma, Teams, Google Meet i innych aplikacji. Wymaga Maca z Apple Silicon (macOS 13.4+). Po pobraniu modeli mowy możesz nagrywać i transkrybować na Macu bez internetu w przestrzeni «Na tym Macu».',
           link: 'Nagrywanie i transkrypcja',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne w liczbach',
       labels: [
-        'strumienie audio na rozmowę, gdy na to zezwolisz',
+        'obsługiwane źródła dźwięku',
         'kont potrzebnych do nagrywania i transkrypcji',
         'blokady Touch ID dla dowolnego folderu',
         'akcji Ivy w edytorze notatek',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'Jak działa Ivy',
       },
       'capture': {
-        title: 'Obie strony transkrybowane na Twoim Macu, gdy na to zezwolisz',
+        title: 'Transkrypcja rozmów na Macu',
         body: 'Przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS Twój mikrofon i dźwięk systemowy pozostałych uczestników są nagrywane jako dwa strumienie, a Whisper na urządzeniu łączy je w transkrypcję Me / Others. W przestrzeni On this Mac nie ma transkrypcji w chmurze.',
         link: 'Nagrywanie i transkrypcja',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Nagrywanie i transkrypcja',
-        title: 'Słyszy obie strony rozmowy, gdy na to zezwolisz.',
+        title: 'Nagrywaj i transkrybuj na Macu.',
         body: 'Przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS nagrywanie dwóch strumieni rejestruje Twój mikrofon i dźwięk systemowy drugiej strony, każdy transkrybuje osobno na urządzeniu i łączy je według czasu w czytelną transkrypcję Me / Others, z napisami na żywo, gdy mówisz.',
         points: [
           'Whisper na urządzeniu — od tiny po large-v3, w tym szybsza wersja turbo, plus warianty kwantyzowane',
-          'Przypisanie z dwóch strumieni: Ty i, gdy na to zezwolisz, wszyscy pozostali, plus wykrywanie aktywności głosowej',
+          'Wykrywanie aktywności głosowej',
           'Pływający pasek nagrywania — nagrywaj z dowolnego miejsca (⌘⇧R)',
           'Głos + ekran: nagrywaj ekran razem ze spotkaniem (macOS 14+), za darmo na Macu',
         ],

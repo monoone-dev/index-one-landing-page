@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'IndexOne 对每次通话做的三件事，以及每件事在哪里运行。',
       items: {
         capture: {
-          title: '经你允许，听到通话双方',
+          title: '在 Mac 上录制通话',
           body: '录制你的麦克风；开启系统音频采集并授予 macOS 权限后，还会录下 Zoom、Teams、Google Meet 及其他应用中对方的声音。需要搭载 Apple 芯片的 Mac（macOS 13.4+）。下载语音模型后，你可以在“在这台 Mac 上”空间中离线录音和转写。',
           link: '录制与转写',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne 数据一览',
       labels: [
-        '每次通话的音频流（经你允许）',
+        '支持的音频来源',
         '录制和转写所需的账户',
         '可用于任何文件夹的 Touch ID 锁',
         '笔记编辑器中的 Ivy 操作',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'Ivy 如何工作',
       },
       'capture': {
-        title: '经你允许，通话双方都在你的 Mac 上转写',
+        title: '在 Mac 上转写通话',
         body: '开启系统音频采集并授予 macOS 权限后，你的麦克风和其他参会者的系统音频分作两路音轨采集，再由设备端 Whisper 合并为 Me / Others 对照文字稿。在 On this Mac 空间中，没有任何云端转写。',
         link: '采集与转写',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: '采集与转写',
-        title: '经你允许，通话双方都听得见。',
+        title: '在 Mac 上录制并转写通话。',
         body: '开启系统音频采集并授予 macOS 权限后，双音轨录制同时采集你的麦克风和对方的系统音频，在设备端分别独立转写，再按实际时间合并为清晰的 Me / Others 文字稿，你说话时还会显示实时字幕。',
         points: [
           '设备端 Whisper——从 tiny 到 large-v3，包括更快的 turbo 版本及量化版本',
-          '双音轨区分说话人：你和（经你允许后）其他所有人，并配有语音活动检测',
+          '语音活动检测',
           '悬浮录音条——随处都能开始录制（⌘⇧R）',
           'Voice + screen：随会议一起录制屏幕（macOS 14+），Mac 上免费',
         ],

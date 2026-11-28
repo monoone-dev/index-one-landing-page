@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Drei Dinge, die IndexOne mit jedem Anruf macht, und wo jedes davon läuft.',
       items: {
         capture: {
-          title: 'Hört beide Seiten des Anrufs, wenn du es erlaubst',
+          title: 'Calls auf dem Mac aufnehmen',
           body: 'Nimmt dein Mikrofon auf und bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung auch die anderen in Zoom, Teams, Google Meet und anderen Apps. Erfordert einen Mac mit Apple Silicon (macOS 13.4+). Nach dem Laden der Sprachmodelle kannst du im Bereich „Auf diesem Mac“ ohne Internet aufnehmen und transkribieren.',
           link: 'Aufnahme und Transkription',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne in Zahlen',
       labels: [
-        'Audiospuren pro Anruf, wenn du es erlaubst',
+        'unterstützte Audioquellen',
         'Konten nötig zum Aufnehmen und Transkribieren',
         'Touch-ID-Sperren für jeden Ordner',
         'Ivy-Aktionen im Notizeditor',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'So funktioniert Ivy',
       },
       'capture': {
-        title: 'Beide Seiten transkribiert auf deinem Mac, wenn du es erlaubst',
+        title: 'Call-Transkription auf deinem Mac',
         body: 'Bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung werden dein Mikrofon und das Systemaudio der anderen Teilnehmenden als zwei Spuren aufgenommen und von Whisper auf dem Gerät zu einem Me / Others-Transkript zusammengeführt. Im Bereich On this Mac gibt es keine Cloud-Transkription.',
         link: 'Aufnahme und Transkription',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Aufnehmen & transkribieren',
-        title: 'Es hört beide Seiten des Calls, wenn du es erlaubst.',
+        title: 'Nimm auf und transkribiere auf deinem Mac.',
         body: 'Bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung erfasst die Zwei-Spur-Aufnahme dein Mikrofon und das Systemaudio der Gegenseite, transkribiert beides getrennt auf dem Gerät und führt sie nach Uhrzeit zu einem sauberen Me / Others-Transkript zusammen – mit Live-Untertiteln, während du sprichst.',
         points: [
           'Whisper auf dem Gerät – von tiny bis large-v3, inklusive des schnelleren turbo-Builds und quantisierter Varianten',
-          'Zuordnung über zwei Spuren: du und, wenn du es erlaubst, alle anderen, dazu Sprachaktivitätserkennung',
+          'Sprachaktivitätserkennung',
           'Eine schwebende Aufnahmeleiste – nimm von überall auf (⌘⇧R)',
           'Voice + screen: nimm deinen Bildschirm mit dem Meeting auf (macOS 14+), kostenlos auf dem Mac',
         ],

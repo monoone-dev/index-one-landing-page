@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Tres cosas que IndexOne hace con cada llamada, y dónde se ejecuta cada una.',
       items: {
         capture: {
-          title: 'Escucha a ambos lados de la llamada, si lo permites',
+          title: 'Graba llamadas en tu Mac',
           body: 'Graba tu micrófono y, con la captura del audio del sistema activada y el permiso de macOS concedido, también a las demás personas en Zoom, Teams, Google Meet y otras apps. Requiere un Mac con Apple Silicon (macOS 13.4+). Después de descargar los modelos de voz, puedes grabar y transcribir sin internet en el espacio «En este Mac».',
           link: 'Captura y transcripción',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne en cifras',
       labels: [
-        'pistas de audio por llamada, si lo permites',
+        'fuentes de audio compatibles',
         'cuentas necesarias para grabar y transcribir',
         'bloqueos con Touch ID para cualquier carpeta',
         'acciones de Ivy en el editor de notas',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'Cómo funciona Ivy',
       },
       'capture': {
-        title: 'Ambos lados transcritos en tu Mac, si lo permites',
+        title: 'Transcripción de llamadas en tu Mac',
         body: 'Con la captura del audio del sistema activada y el permiso de macOS concedido, tu micrófono y el audio del sistema de los demás participantes se capturan como dos canales y Whisper, en el propio dispositivo, los fusiona en una transcripción Me / Others. En el espacio On this Mac no hay transcripción en la nube.',
         link: 'Captura y transcripción',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Captura y transcripción',
-        title: 'Escucha ambos lados de la llamada, si lo permites.',
+        title: 'Graba y transcribe en tu Mac.',
         body: 'Con la captura del audio del sistema activada y el permiso de macOS concedido, la grabación de doble canal captura tu micrófono y el audio del sistema del otro lado, transcribe cada uno por separado en el dispositivo y los fusiona según la hora real en una transcripción limpia Me / Others, con subtítulos en directo mientras hablas.',
         points: [
           'Whisper en el dispositivo, de tiny a large-v3, incluida la versión turbo más rápida y variantes cuantizadas',
-          'Atribución en dos canales: tú y, si lo permites, todos los demás, con detección de actividad de voz',
+          'Detección de actividad de voz',
           'Una barra de grabación flotante para grabar desde cualquier sitio (⌘⇧R)',
           'Voice + screen: graba tu pantalla junto con la reunión (macOS 14+), gratis en el Mac',
         ],

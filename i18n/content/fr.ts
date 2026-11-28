@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Trois choses qu\'IndexOne fait de chaque appel, et où chacune s\'exécute.',
       items: {
         capture: {
-          title: 'Entend les deux côtés de l\'appel, si vous l’autorisez',
+          title: 'Enregistrez vos appels sur Mac',
           body: 'Enregistre votre micro et, avec la capture du son système activée et l’autorisation macOS accordée, aussi vos interlocuteurs sur Zoom, Teams, Google Meet et d’autres apps. Nécessite un Mac avec Apple Silicon (macOS 13.4+). Après le téléchargement des modèles vocaux, vous pouvez enregistrer et transcrire sans internet dans l’espace « Sur ce Mac ».',
           link: 'Capture et transcription',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne en chiffres',
       labels: [
-        'flux audio par appel, si vous l’autorisez',
+        'sources audio prises en charge',
         'compte nécessaire pour enregistrer et transcrire',
         'verrous Touch ID pour n\'importe quel dossier',
         'actions Ivy dans l\'éditeur de notes',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'Comment fonctionne Ivy',
       },
       'capture': {
-        title: 'Les deux côtés transcrits sur votre Mac, si vous l’autorisez',
+        title: 'Transcription des appels sur votre Mac',
         body: 'Avec la capture du son système activée et l’autorisation macOS accordée, votre micro et l’audio système des autres participants sont captés en deux flux, puis fusionnés en une transcription Me / Others par Whisper, sur l’appareil. Dans l’espace On this Mac, aucune transcription dans le cloud.',
         link: 'Capture et transcription',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Capture et transcription',
-        title: 'Elle entend les deux côtés de l’appel, si vous l’autorisez.',
+        title: 'Enregistrez et transcrivez sur votre Mac.',
         body: 'Avec la capture du son système activée et l’autorisation macOS accordée, l’enregistrement double flux capte votre micro et l’audio système de l’autre côté, transcrit chacun séparément sur l’appareil, puis les fusionne selon l’heure réelle en une transcription Me / Others propre, avec des sous-titres en direct pendant que vous parlez.',
         points: [
           'Whisper sur l’appareil — de tiny à large-v3, y compris la version turbo plus rapide, plus des variantes quantifiées',
-          'Attribution sur deux flux : vous et, si vous l’autorisez, tous les autres, avec détection d’activité vocale',
+          'Détection d’activité vocale',
           'Une barre d’enregistrement flottante — enregistrez de n’importe où (⌘⇧R)',
           'Voice + screen : enregistrez votre écran avec la réunion (macOS 14+), gratuit sur Mac',
         ],

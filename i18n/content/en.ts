@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Three things IndexOne does with every call, and where each of them runs.',
       items: {
         capture: {
-          title: 'Hears both sides of the call, once you allow it',
+          title: 'Record calls on your Mac',
           body: 'It records your mic and, with system audio capture on and macOS permission granted, the other people on Zoom, Teams, Google Meet and other apps. Requires a Mac with Apple Silicon (macOS 13.4+). After downloading the speech models, you can record and transcribe offline in the On this Mac space.',
           link: 'Capture and transcription',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne in numbers',
       labels: [
-        'audio streams per call, once you allow it',
+        'supported audio sources',
         'accounts needed to record and transcribe',
         'Touch ID locks for any folder',
         'Ivy actions in the note editor',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'How Ivy works',
       },
       'capture': {
-        title: 'Both sides transcribed on your Mac, once you allow it',
+        title: 'Call transcription on your Mac',
         body: 'With system audio capture on and macOS permission granted, your mic and the other participants\' system audio are captured as two streams and merged into a Me / Others transcript by on-device Whisper. In the On this Mac space there is no cloud transcription.',
         link: 'Capture and transcription',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Capture & transcribe',
-        title: 'It hears both sides of the call once you allow it.',
+        title: 'Record and transcribe on your Mac.',
         body: 'With system audio capture on and macOS permission granted, dual-stream recording captures your mic and the other side\'s system audio, transcribes each independently on-device, and merges them by wall-clock into a clean Me / Others transcript with live captions as you speak.',
         points: [
           'On-device Whisper — tiny through large-v3, including the faster turbo build, plus quantized variants',
-          'Two-stream attribution: you and, once you allow it, everyone else, plus voice-activity detection',
+          'Voice activity detection',
           'A floating recorder bar — record from anywhere (⌘⇧R)',
           'Voice + screen: record your screen with the meeting (macOS 14+), free on the Mac',
         ],

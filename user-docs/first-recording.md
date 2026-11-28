@@ -21,7 +21,7 @@ The first launch opens a short setup. Choose **Get started**, then:
 
 The first time you start a recording, IndexOne asks you to let people know: everyone in the meeting must know it is being recorded. Tell them every time you record. IndexOne shows this reminder only once.
 
-To capture the other side of a Zoom, Meet or Teams call, IndexOne records your Mac's system audio. macOS asks for the Screen & System Audio Recording permission the first time. Use headphones, so the other participants' voices don't echo into your microphone.
+To record the other participants, turn on **Capture system audio** in Settings › Audio & Capture and grant the **Screen & System Audio Recording** permission in macOS. Use headphones to keep their voices out of your microphone track.
 
 ## The Record screen
 

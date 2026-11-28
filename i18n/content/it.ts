@@ -81,7 +81,7 @@ const content: SiteContent = {
       lead: 'Tre cose che IndexOne fa con ogni chiamata, e dove viene eseguita ciascuna.',
       items: {
         capture: {
-          title: 'Sente entrambi i lati della chiamata, se lo consenti',
+          title: 'Registra le chiamate sul Mac',
           body: 'Registra il tuo microfono e, con la cattura dell’audio di sistema attiva e il permesso di macOS concesso, anche gli altri partecipanti su Zoom, Teams, Google Meet e altre app. Richiede un Mac con Apple Silicon (macOS 13.4+). Dopo aver scaricato i modelli vocali, puoi registrare e trascrivere senza internet nello spazio «Su questo Mac».',
           link: 'Registrazione e trascrizione',
         },
@@ -106,7 +106,7 @@ const content: SiteContent = {
     stats: {
       aria: 'IndexOne in numeri',
       labels: [
-        'flussi audio per chiamata, se lo consenti',
+        'fonti audio supportate',
         'account necessari per registrare e trascrivere',
         'blocchi Touch ID per qualsiasi cartella',
         'azioni di Ivy nell\'editor di note',
@@ -151,7 +151,7 @@ const content: SiteContent = {
         link: 'Come funziona Ivy',
       },
       'capture': {
-        title: 'Entrambi i lati trascritti sul tuo Mac, se lo consenti',
+        title: 'Trascrizione delle call sul tuo Mac',
         body: 'Con la cattura dell’audio di sistema attiva e il permesso di macOS concesso, il tuo microfono e l’audio di sistema degli altri partecipanti vengono acquisiti come due flussi e uniti in una trascrizione Me / Others da Whisper sul dispositivo. Nello spazio On this Mac non c’è trascrizione nel cloud.',
         link: 'Acquisizione e trascrizione',
       },
@@ -312,11 +312,11 @@ const content: SiteContent = {
       },
       'transcription': {
         eyebrow: 'Acquisisci e trascrivi',
-        title: 'Sente entrambi i lati della call, se lo consenti.',
+        title: 'Registra e trascrivi sul tuo Mac.',
         body: 'Con la cattura dell’audio di sistema attiva e il permesso di macOS concesso, la registrazione a doppio flusso acquisisce il tuo microfono e l’audio di sistema dell’altra parte, li trascrive separatamente sul dispositivo e li unisce in base all’orario in una trascrizione Me / Others pulita, con sottotitoli in diretta mentre parli.',
         points: [
           'Whisper sul dispositivo, da tiny a large-v3, compresa la versione turbo più veloce, più le varianti quantizzate',
-          'Attribuzione a due flussi: tu e, se lo consenti, tutti gli altri, più il rilevamento dell’attività vocale',
+          'Rilevamento dell’attività vocale',
           'Una barra di registrazione flottante: registra da qualsiasi punto (⌘⇧R)',
           'Voice + screen: registra lo schermo insieme alla riunione (macOS 14+), gratis sul Mac',
         ],
