@@ -21,7 +21,7 @@ Pierwsze uruchomienie otwiera krótką konfigurację. Wybierz **Get started**, a
 
 Przy pierwszym rozpoczęciu nagrania IndexOne prosi, abyś poinformował uczestników: wszyscy na spotkaniu muszą wiedzieć, że jest nagrywane. Mów im o tym za każdym razem, gdy nagrywasz. IndexOne pokazuje to przypomnienie tylko raz.
 
-Aby nagrać drugą stronę rozmowy w Zoom, Meet lub Teams, IndexOne nagrywa dźwięk systemowy Twojego Maca. macOS prosi o uprawnienie Screen & System Audio Recording przy pierwszym razie. Używaj słuchawek, aby głosy pozostałych uczestników nie wracały echem do Twojego mikrofonu.
+Aby nagrać pozostałych uczestników, włącz **Capture system audio** w Settings › Audio & Capture i udziel w macOS uprawnienia **Screen & System Audio Recording**. Używaj słuchawek, aby ich głosy nie trafiały na ścieżkę Twojego mikrofonu.
 
 ## Ekran nagrywania
 
@@ -31,7 +31,7 @@ Nad przyciskiem **Start recording** wiersz **Saves to** pokazuje w jednej linii 
 
 - **Gdzie zapisze się nagranie.** On this Mac, Personal albo przestrzeń w jednej z Twoich organizacji. Kliknij, aby wybrać. Gdy nie jesteś zalogowany, dostępne jest tylko On this Mac. Zobacz [Organizacje i Personal](/docs/organizations/).
 - **Plakietka przetwarzania.** Mówi, kto tworzy transkrypcję i notatkę, na przykład **Ivy on this Mac** lub **Ivy on the web**. Najedź na nią kursorem, aby zobaczyć szczegóły.
-- **Pozostały czas.** On this Mac pokazuje, kiedy nagranie zatrzyma się samo, na przykład „stops at 4:00:00”: nagranie trwa najwyżej cztery godziny. Miejsce na Twoim koncie pokazuje też, ile jest wolnej pamięci.
+- **Pozostały czas.** On this Mac pokazuje, kiedy nagranie zatrzyma się samo, na przykład „stops at 4:00:00”: nagranie trwa tam najwyżej cztery godziny. Miejsce na Twoim koncie pokazuje też, ile jest wolnej pamięci.
 
 Jeśli działa aplikacja do spotkań, ekran nagrywania może zaproponować, że rozpocznie nagrywanie za Ciebie.
 

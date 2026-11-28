@@ -1,10 +1,10 @@
 ---
 title: Grabación y transcripción
-description: Cómo IndexOne graba tu micrófono y el otro lado de una llamada, transcribe en tu Mac con Whisper, muestra subtítulos en directo y recupera una grabación fallida.
+description: Cómo IndexOne graba tu micrófono y, con la captura del audio del sistema activada y el permiso de macOS concedido, el otro lado de una llamada, transcribe en tu Mac con Whisper, muestra subtítulos en directo y recupera una grabación fallida.
 keywords: grabación, transcripción, whisper, subtítulos en directo, audio del sistema, micrófono, me others, procesar más tarde, recuperar grabación, generar nota de nuevo, límite de cuatro horas, eco, altavoces
 ---
 
-IndexOne graba tu micrófono y el otro lado de la llamada, convierte ambos en una única transcripción en tu Mac y después hace que Ivy escriba la nota. Esta página explica qué ocurre mientras grabas, qué ajustes influyen y qué hacer cuando una grabación no se convierte en nota.
+IndexOne graba tu micrófono y, con la captura del audio del sistema activada y el permiso de macOS concedido, el otro lado de la llamada, convierte ambos en una única transcripción en tu Mac y después hace que Ivy escriba la nota. Esta página explica qué ocurre mientras grabas, qué ajustes influyen y qué hacer cuando una grabación no se convierte en nota.
 
 ![Una grabación en curso con Ivy respondiendo a una pregunta junto a la transcripción en directo](shot:record-ivy "Grabando, con la transcripción en directo a la derecha y Ask Ivy abierto sobre la nota")
 
@@ -34,7 +34,7 @@ Cuando detienes la grabación, eliges:
 Puedes seguir trabajando mientras se transcribe una grabación larga.
 
 > [!NOTE]
-> Una sola grabación está limitada a 4 horas. IndexOne te avisa unos minutos antes del límite, y después detiene la grabación y escribe la nota. Cuando grabas en tu cuenta, el tiempo restante también puede estar limitado por tu almacenamiento.
+> En el espacio «En este Mac» (On this Mac), una sola grabación está limitada a 4 horas. Una grabación procesada en los servidores de IndexOne se detiene a las 2 horas, y una guardada en una organización, a las 2 horas de forma predeterminada. IndexOne te avisa unos minutos antes del límite, y después detiene la grabación y escribe la nota. Cuando grabas en tu cuenta, el tiempo restante también puede estar limitado por tu almacenamiento.
 
 ### Inicio con manos libres
 

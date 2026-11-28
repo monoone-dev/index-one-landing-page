@@ -1,10 +1,10 @@
 ---
 title: Enregistrement et transcription
-description: Comment IndexOne enregistre votre micro et l’autre côté d’un appel, transcrit avec Whisper sur votre Mac et récupère un enregistrement en échec.
+description: Comment IndexOne enregistre votre micro et, avec la capture du son système activée et l’autorisation macOS accordée, l’autre côté d’un appel, transcrit avec Whisper sur votre Mac et récupère un enregistrement en échec.
 keywords: enregistrement, transcription, whisper, sous-titres en direct, audio système, microphone, me others, process later, récupérer un enregistrement, régénérer la note, limite de quatre heures, écho, haut-parleurs
 ---
 
-IndexOne enregistre votre micro et l’autre côté de l’appel, réunit les deux dans une seule transcription sur votre Mac, puis demande à Ivy de rédiger la note. Cette page décrit ce qui se passe pendant l’enregistrement, les réglages qui l’influencent et ce qu’il faut faire quand un enregistrement ne devient pas une note.
+IndexOne enregistre votre micro et, avec la capture du son système activée et l’autorisation macOS accordée, l’autre côté de l’appel, réunit les deux dans une seule transcription sur votre Mac, puis demande à Ivy de rédiger la note. Cette page décrit ce qui se passe pendant l’enregistrement, les réglages qui l’influencent et ce qu’il faut faire quand un enregistrement ne devient pas une note.
 
 ![Un enregistrement en cours avec Ivy qui répond à une question à côté de la transcription en direct](shot:record-ivy "Enregistrement avec la transcription en direct à droite et Ask Ivy ouvert au-dessus de la note")
 
@@ -34,7 +34,7 @@ Quand vous arrêtez, vous choisissez :
 Vous pouvez continuer à travailler pendant la transcription d’un long enregistrement.
 
 > [!NOTE]
-> Un enregistrement est limité à 4 heures. IndexOne vous prévient quelques minutes avant la limite, puis arrête l’enregistrement et rédige la note. Quand vous enregistrez dans votre compte, le temps restant peut aussi être limité par votre stockage.
+> Dans l’espace « Sur ce Mac » (On this Mac), un enregistrement est limité à 4 heures. Un enregistrement traité sur les serveurs d’IndexOne s’arrête au bout de 2 heures, et un enregistrement destiné à une organisation, au bout de 2 heures par défaut. IndexOne vous prévient quelques minutes avant la limite, puis arrête l’enregistrement et rédige la note. Quand vous enregistrez dans votre compte, le temps restant peut aussi être limité par votre stockage.
 
 ### Démarrage mains libres
 

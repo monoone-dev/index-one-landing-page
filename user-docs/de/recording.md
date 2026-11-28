@@ -1,10 +1,10 @@
 ---
 title: Aufnahme und Transkription
-description: Wie IndexOne Mikrofon und Gegenseite eines Anrufs aufnimmt, mit Whisper auf Ihrem Mac transkribiert, Live-Untertitel zeigt und eine fehlgeschlagene Aufnahme rettet.
+description: Wie IndexOne das Mikrofon und, bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung, die Gegenseite eines Anrufs aufnimmt, mit Whisper auf Ihrem Mac transkribiert, Live-Untertitel zeigt und eine fehlgeschlagene Aufnahme rettet.
 keywords: aufnahme, transkription, whisper, live-untertitel, systemton, mikrofon, me others, später verarbeiten, aufnahme wiederherstellen, notiz neu erstellen, vier-stunden-limit, echo, sprecher
 ---
 
-IndexOne zeichnet Ihr Mikrofon und die Gegenseite des Anrufs auf, macht daraus auf Ihrem Mac ein Transkript und lässt dann Ivy die Notiz schreiben. Diese Seite behandelt, was während der Aufnahme passiert, welche Einstellungen es beeinflussen und was zu tun ist, wenn aus einer Aufnahme keine Notiz wird.
+IndexOne zeichnet Ihr Mikrofon und, bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung, die Gegenseite des Anrufs auf, macht daraus auf Ihrem Mac ein Transkript und lässt dann Ivy die Notiz schreiben. Diese Seite behandelt, was während der Aufnahme passiert, welche Einstellungen es beeinflussen und was zu tun ist, wenn aus einer Aufnahme keine Notiz wird.
 
 ![Eine laufende Aufnahme, bei der Ivy neben dem Live-Transkript eine Frage beantwortet](shot:record-ivy "Aufnahme mit dem Live-Transkript rechts und geöffnetem Ask Ivy über der Notiz")
 
@@ -34,7 +34,7 @@ Wenn Sie beenden, haben Sie die Wahl:
 Sie können weiterarbeiten, während eine lange Aufnahme transkribiert wird.
 
 > [!NOTE]
-> Eine einzelne Aufnahme ist auf 4 Stunden begrenzt. IndexOne warnt Sie einige Minuten vor dem Limit, beendet dann die Aufnahme und schreibt die Notiz. Wenn Sie in Ihr Konto aufnehmen, kann die verbleibende Zeit auch durch Ihren Speicher begrenzt sein.
+> Im Bereich „Auf diesem Mac“ (On this Mac) ist eine einzelne Aufnahme auf 4 Stunden begrenzt. Eine auf den Servern von IndexOne verarbeitete Aufnahme endet nach 2 Stunden, eine in einer Organisation gespeicherte standardmäßig nach 2 Stunden. IndexOne warnt Sie einige Minuten vor dem Limit, beendet dann die Aufnahme und schreibt die Notiz. Wenn Sie in Ihr Konto aufnehmen, kann die verbleibende Zeit auch durch Ihren Speicher begrenzt sein.
 
 ### Freihändig starten
 
