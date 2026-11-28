@@ -205,6 +205,7 @@ const content: SiteContent = {
     eyebrow: 'Security & Privacy',
     title: 'Privacy isn\'t a setting. It\'s the architecture.',
     leadHtml: 'In the On this Mac space, transcription, search and Ivy on this Mac can run <b>with no network at all</b> once the speech models are downloaded. The few things IndexOne sends on its own carry no meeting content, and each one is listed below. If you choose Claude Code or Codex, consent and a redaction firewall sit in front of that egress.',
+    requirement: 'The IndexOne app for macOS requires a Mac with Apple Silicon (M1 or later).',
     cards: {
       'offline': {
         title: 'Your meetings stay on the device',

@@ -148,12 +148,12 @@ const content: SiteContent = {
     items: {
       'live': {
         title: 'Interrogez Ivy en pleine réunion — tout reste sur votre Mac',
-        body: 'Tapez une question en plein appel — ou dites-la, avec l’assistant vocal activé — et obtenez une réponse fondée sur toutes les réunions que vous avez enregistrées, avec des sources à ouvrir ; l’enregistrement ne s’interrompt jamais. Choisissez Ivy on this Mac et aucun texte de réunion ne quitte votre Mac ; Claude Code et Codex restent désactivés tant que vous n’avez pas donné votre accord une fois.',
+        body: 'Tapez une question en plein appel — ou dites-la, avec l’assistant vocal activé — et obtenez une réponse fondée sur toutes les réunions que vous avez enregistrées, avec des sources à ouvrir ; l’enregistrement ne s’interrompt jamais. Choisissez Ivy sur ce Mac et aucun texte de réunion ne quitte votre Mac ; Claude Code et Codex restent désactivés tant que vous n’avez pas donné votre accord une fois.',
         link: 'Comment fonctionne Ivy',
       },
       'capture': {
         title: 'Les deux côtés de l’appel, transcrits sur votre Mac',
-        body: 'Votre micro et l’audio système des autres participants sont captés en deux flux, puis fusionnés en une transcription Me / Others par Whisper, sur l’appareil. Dans l’espace On this Mac, aucune transcription dans le cloud.',
+        body: 'Votre micro et l’audio système des autres participants sont captés en deux flux, puis fusionnés en une transcription Me / Others par Whisper, sur l’appareil. Dans l’espace « Sur ce Mac », aucune transcription dans le cloud.',
         link: 'Capture et transcription',
       },
       'receipts': {
@@ -204,11 +204,12 @@ const content: SiteContent = {
     },
     eyebrow: 'Sécurité et confidentialité',
     title: 'La confidentialité n’est pas un réglage. C’est l’architecture.',
-    leadHtml: 'Dans l’espace On this Mac, la transcription, la recherche et Ivy on this Mac peuvent fonctionner <b>sans aucun réseau</b> une fois les modèles vocaux téléchargés. Les rares éléments qu’IndexOne envoie de lui-même ne contiennent aucun contenu de réunion, et chacun est listé ci-dessous. Si vous choisissez Claude Code ou Codex, un consentement et un pare-feu d’anonymisation se placent devant cette sortie.',
+    leadHtml: 'Dans l’espace « Sur ce Mac », la transcription, la recherche et Ivy sur ce Mac peuvent fonctionner <b>sans aucun réseau</b> une fois les modèles vocaux téléchargés. Les rares éléments qu’IndexOne envoie de lui-même ne contiennent aucun contenu de réunion, et chacun est listé ci-dessous. Si vous choisissez Claude Code ou Codex, un consentement et un pare-feu d’anonymisation se placent devant cette sortie.',
+    requirement: 'L’app IndexOne pour macOS nécessite un Mac avec Apple Silicon (M1 ou plus récent).',
     cards: {
       'offline': {
         title: 'Vos réunions restent sur l’appareil',
-        body: 'Avec Ivy on this Mac et des modèles téléchargés une fois, votre audio et vos transcriptions ne touchent jamais le réseau. Le raisonnement se fait sur votre Mac.',
+        body: 'Avec Ivy sur ce Mac et des modèles téléchargés une fois, votre audio et vos transcriptions ne touchent jamais le réseau. Le raisonnement se fait sur votre Mac.',
       },
       'at-rest': {
         title: 'Deux couches de chiffrement au repos',
@@ -238,7 +239,7 @@ const content: SiteContent = {
     tableCaption: 'Où tourne chaque fournisseur d’IA, et si le texte des réunions quitte votre Mac',
     tableHeaders: ['Ivy / fournisseur', 'Où il tourne', 'Le texte des réunions quitte-t-il votre Mac ?'],
     providers: {
-      'on-device': { name: 'Ivy on this Mac', note: 'Bielik / Qwen', where: 'Entièrement local' },
+      'on-device': { name: 'Ivy sur ce Mac', note: 'Bielik / Qwen', where: 'Entièrement local' },
       'ivy-web': { name: 'Ivy on the web', note: 'Personal et organisations', where: 'Cloud IndexOne, avec les modèles Claude d’Anthropic', leaves: 'Oui — l’espace lui-même est sur le web' },
       'claude-code': { name: 'Claude Code', where: 'CLI locale → cloud' },
       'codex': { name: 'Codex', note: 'la CLI d’OpenAI, exécutée sans outils', where: 'CLI locale → cloud' },
@@ -247,7 +248,7 @@ const content: SiteContent = {
     leavesYes: 'Seulement après consentement, pare-feu d’anonymisation appliqué',
     leavesNo: 'Non',
     shotAlt: 'Les réglages de confidentialité d’IndexOne, qui indiquent en langage clair ce qui est retiré avant que le moindre texte ne sorte, quels fournisseurs sont dans le cloud, et si le traitement cloud a été autorisé',
-    footnote: 'IndexOne vous dit, en langage clair, exactement ce qui quitte votre Mac — et chaque appel à une IA cloud effectué depuis votre Mac est journalisé et vous est présenté. Chaque espace a un seul choix d’IA : Ivy on this Mac, Ivy on the web, Claude Code, Codex ou votre propre serveur d’IA local. Dans l’espace On this Mac, les réunions restent sur votre Mac, sauf si vous choisissez Claude Code, Codex ou un serveur d’IA local ailleurs sur votre réseau.',
+    footnote: 'IndexOne vous dit, en langage clair, exactement ce qui quitte votre Mac — et chaque appel à une IA cloud effectué depuis votre Mac est journalisé et vous est présenté. Chaque espace a un seul choix d’IA : Ivy sur ce Mac, Ivy on the web, Claude Code, Codex ou votre propre serveur d’IA local. Dans l’espace « Sur ce Mac », les réunions restent sur votre Mac, sauf si vous choisissez Claude Code, Codex ou un serveur d’IA local ailleurs sur votre réseau.',
   },
   features: {
     eyebrow: 'Ce que vous obtenez',
@@ -494,11 +495,11 @@ const content: SiteContent = {
       },
       'local-transcription': {
         criterion: 'Transcription sur votre appareil',
-        cells: ['Whisper sur l’appareil dans l’espace On this Mac', 'Pas de transcription intégrée', 'Cloud', 'Cloud', 'Pas de transcription', 'Cloud'],
+        cells: ['Whisper sur l’appareil dans l’espace « Sur ce Mac »', 'Pas de transcription intégrée', 'Cloud', 'Cloud', 'Pas de transcription', 'Cloud'],
       },
       'local-ai': {
         criterion: 'IA pouvant tourner entièrement sur votre appareil',
-        cells: ['Ivy on this Mac ou votre propre serveur d’IA local', 'Pas d’IA intégrée ; plugins de la communauté', 'Cloud uniquement', 'Cloud uniquement', 'Pas d’IA intégrée', 'Cloud uniquement'],
+        cells: ['Ivy sur ce Mac ou votre propre serveur d’IA local', 'Pas d’IA intégrée ; plugins de la communauté', 'Cloud uniquement', 'Cloud uniquement', 'Pas d’IA intégrée', 'Cloud uniquement'],
       },
       'ask-all': {
         criterion: 'Interroger toutes les réunions et notes passées',
@@ -506,7 +507,7 @@ const content: SiteContent = {
       },
       'local-data': {
         criterion: 'Données sur votre appareil par défaut',
-        cells: ['Dans l’espace On this Mac ; les espaces cloud sont sur le web', 'Fichiers locaux', 'Cloud de Notion', 'Cloud d’Evernote', 'Base locale ; synchro iCloud avec Pro', 'Cloud d’Amie'],
+        cells: ['Dans l’espace « Sur ce Mac » ; les espaces cloud sont sur le web', 'Fichiers locaux', 'Cloud de Notion', 'Cloud d’Evernote', 'Base locale ; synchro iCloud avec Pro', 'Cloud d’Amie'],
       },
       'markdown': {
         criterion: 'Notes en fichiers Markdown bruts qui vous appartiennent',
@@ -533,23 +534,23 @@ const content: SiteContent = {
     items: [
       {
         question: 'Que comprend Free ?',
-        answer: 'Sur Mac, tout : enregistrement, transcription, notes, Ivy on this Mac et exports, sans compte et sans limite d’offre. Un compte gratuit ajoute les notes cloud, l’édition, la recherche, la synchronisation, la lecture et l’export dans le navigateur dans la limite de 1 GB, ainsi qu’un quota mensuel d’unités Ivy et de transcription cloud. Les offres payantes ajoutent plus de transcription cloud, plus d’unités Ivy et plus de stockage. En cas d’usage intensif, les nouveaux enregistrements peuvent passer dans une file d’attente plus lente ; les limites et les règles d’utilisation raisonnable figurent dans les Conditions d’utilisation.',
+        answer: 'Sur Mac, tout : enregistrement, transcription, notes, Ivy sur ce Mac et exports, sans compte et sans limite d’offre. Un compte gratuit ajoute les notes cloud, l’édition, la recherche, la synchronisation, la lecture et l’export dans le navigateur dans la limite de 1 GB, ainsi qu’un quota mensuel d’unités Ivy et de transcription cloud. Les offres payantes ajoutent plus de transcription cloud, plus d’unités Ivy et plus de stockage. En cas d’usage intensif, les nouveaux enregistrements peuvent passer dans une file d’attente plus lente ; les limites et les règles d’utilisation raisonnable figurent dans les Conditions d’utilisation.',
       },
       {
         question: 'Mon audio part-il dans le cloud ?',
-        answer: 'Pas dans l’espace On this Mac : la transcription s’y fait sur votre Mac avec Whisper. Seul du texte peut sortir : anonymisé, vers Claude Code ou Codex une fois votre accord donné, ou avec les e-mails, numéros de carte et de téléphone supprimés, vers un serveur d’IA local de votre réseau une fois son adresse confirmée. Les espaces Personal et d’organisation vivent sur IndexOne sur le web : leurs enregistrements y sont donc stockés.',
+        answer: 'Pas dans l’espace « Sur ce Mac » : la transcription s’y fait sur votre Mac avec Whisper. Seul du texte peut sortir : anonymisé, vers Claude Code ou Codex une fois votre accord donné, ou avec les e-mails, numéros de carte et de téléphone supprimés, vers un serveur d’IA local de votre réseau une fois son adresse confirmée. Les espaces Personal et d’organisation vivent sur IndexOne sur le web : leurs enregistrements y sont donc stockés.',
       },
       {
         question: 'Qu’est-ce qu’Ivy ?',
-        answer: 'Ivy est l’IA intégrée à IndexOne. Interrogez-la pendant une réunion sans arrêter l’enregistrement, ou plus tard, sur tout ce que vous avez enregistré et écrit. Chaque réponse cite les réunions et les notes dont elle provient. Chaque espace choisit une IA : Ivy on this Mac, Ivy on the web pour Personal et les organisations, votre propre serveur d’IA local, ou Claude Code ou Codex après consentement explicite.',
+        answer: 'Ivy est l’IA intégrée à IndexOne. Interrogez-la pendant une réunion sans arrêter l’enregistrement, ou plus tard, sur tout ce que vous avez enregistré et écrit. Chaque réponse cite les réunions et les notes dont elle provient. Chaque espace choisit une IA : Ivy sur ce Mac, Ivy on the web pour Personal et les organisations, votre propre serveur d’IA local, ou Claude Code ou Codex après consentement explicite.',
       },
       {
         question: 'Ai-je besoin d’une connexion internet ?',
-        answer: 'Une fois, pour télécharger les modèles vocaux. Ensuite, l’enregistrement, la transcription, la recherche et Ivy on this Mac fonctionnent hors ligne. Les espaces Personal et d’organisation s’ouvrent hors ligne depuis leur copie chiffrée et envoient vos modifications dès que vous êtes de nouveau en ligne. Ivy on the web, Claude Code, Codex et les connecteurs nécessitent une connexion.',
+        answer: 'Une fois, pour télécharger les modèles vocaux. Ensuite, l’enregistrement, la transcription, la recherche et Ivy sur ce Mac fonctionnent hors ligne. Les espaces Personal et d’organisation s’ouvrent hors ligne depuis leur copie chiffrée et envoient vos modifications dès que vous êtes de nouveau en ligne. Ivy on the web, Claude Code, Codex et les connecteurs nécessitent une connexion.',
       },
       {
         question: 'Ai-je besoin de Claude Code ?',
-        answer: 'Non. Chaque espace a un seul choix d’IA : Ivy on this Mac, Ivy on the web (Personal et organisations), Claude Code, Codex ou votre propre serveur d’IA local, comme Ollama, LM Studio, oMLX ou llama.cpp.',
+        answer: 'Non. Chaque espace a un seul choix d’IA : Ivy sur ce Mac, Ivy on the web (Personal et organisations), Claude Code, Codex ou votre propre serveur d’IA local, comme Ollama, LM Studio, oMLX ou llama.cpp.',
       },
       {
         question: 'Quelles langues sont prises en charge ?',

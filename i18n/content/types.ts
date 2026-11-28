@@ -133,6 +133,7 @@ export interface SiteContent {
     eyebrow: string
     title: string
     leadHtml: string
+    requirement: string
     cards: Record<PrivacyCardId, Card>
     tableCaption: string
     tableHeaders: [string, string, string]
