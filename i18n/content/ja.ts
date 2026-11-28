@@ -432,6 +432,7 @@ const content: SiteContent = {
     title: "無料で始めて、必要なだけ広げる。",
     lead: "Macのローカルツールは無料です。もっと必要になったらクラウドプランを選べます。",
     recommended: "おすすめ",
+    currencyLabel: "通貨",
     note: "Personalは税込です。Teamは{seats}席から、合計で月額{total}（税抜）です。税金と最終価格は購入前にWebアプリに表示されます。",
     compareLink: "すべての詳細を比較",
     peek: { benefit: "クラウド文字起こしの枠を拡大", link: "Personal プランを見る" },
