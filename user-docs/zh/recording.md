@@ -1,10 +1,10 @@
 ---
 title: 录音与转录
-description: IndexOne 如何录制你的麦克风和通话对方的声音，在 Mac 上用 Whisper 转录，显示实时字幕，并恢复失败的录音。
+description: IndexOne 如何录制你的麦克风，以及（开启系统音频采集并授予 macOS 权限后）通话对方的声音，本地模式下在 Mac 上用 Whisper 转录、服务器模式下在 IndexOne 服务器上转录，显示实时字幕，并恢复失败的录音。
 keywords: 录音, 转录, whisper, 实时字幕, 系统音频, 麦克风, me others, 稍后处理, 恢复录音, 重新生成笔记, 四小时限制, 回声, 发言人
 ---
 
-IndexOne 会录制你的麦克风和通话对方的声音，在你的 Mac 上把两者合成一份转录，然后由 Ivy 撰写笔记。本页介绍录音时会发生什么、哪些设置会影响它，以及录音没能变成笔记时该怎么办。
+IndexOne 会录制你的麦克风；开启系统音频采集并授予 macOS 权限后，还会录制通话对方的声音，把两者合成一份转录，然后由 Ivy 撰写笔记。本地模式下，IndexOne 在你的 Mac 上用 Whisper 转录录音。服务器处理模式（Ivy on the web）下，转录在 IndexOne 服务器上生成。本页介绍录音时会发生什么、哪些设置会影响它，以及录音没能变成笔记时该怎么办。
 
 ![录音进行中，Ivy 在实时转录旁回答一个问题](shot:record-ivy "录音中：右侧是实时转录，Ask Ivy 在笔记上方展开")
 
@@ -34,15 +34,15 @@ IndexOne 分别录制两个来源：
 长时间录音在转录时，你可以继续工作。
 
 > [!NOTE]
-> 单次录音最长 4 小时。IndexOne 会在达到上限前几分钟提醒你，然后停止录音并写出笔记。当你录音到账户时，剩余时间还可能受存储空间限制。
+> 在“在这台 Mac 上”（On this Mac）空间中，单次录音最长 4 小时。在 IndexOne 服务器上处理的录音会在 2 小时后停止；保存到组织的录音默认也在 2 小时后停止。IndexOne 会在达到上限前几分钟提醒你，然后停止录音并写出笔记。当你录音到账户时，剩余时间还可能受存储空间限制。
 
 ### 免手动开始
 
 打开 **Voice trigger**（Settings › Audio & Capture）后，说出“start recording”，IndexOne 就会开始录音。空闲时，它用你的 Whisper 模型在你的 Mac 上监听。
 
-## 在你的 Mac 上转录
+## 转录
 
-转录始终在你的 Mac 上用 Whisper 运行。在 Settings › Transcription 中：
+本地模式下，IndexOne 在你的 Mac 上用 Whisper 转录录音。服务器处理模式（Ivy on the web）下，转录在 IndexOne 服务器上生成。在 Mac 上转录时，可在 Settings › Transcription 中设置：
 
 - **Language**：Auto-detect，或固定一种语言。如果你主要说一种语言，固定语言会有帮助，因为自动检测在短片段上可能出错。
 - **Model**：IndexOne 会为你的 Mac 推荐一个大小，并下载一次。**Show every size** 会列出其他大小。模型越大越准确，也越慢。

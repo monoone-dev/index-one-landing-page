@@ -44,8 +44,8 @@ IndexOne's public home. The app's source code is not public and is not here.
 
 ## What IndexOne does
 
-1. **Record** — press Record (or `⌘⇧R` from any app). Your microphone and the other side's audio are
-   captured as two streams.
+1. **Record** — press Record (or `⌘⇧R` from any app). With system audio capture on and macOS permission
+   granted, your microphone and the other side's audio are captured as two streams.
 2. **Transcribe** — in the On this Mac space, both streams are transcribed on your Mac with Whisper
    and merged into one **Me / Others** transcript, with no cloud transcription. Spaces you keep in
    your IndexOne account (Personal or an organization) can use Ivy on the web, which transcribes on

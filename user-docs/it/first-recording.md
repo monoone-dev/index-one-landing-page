@@ -21,7 +21,7 @@ Al primo avvio si apre una breve configurazione. Scegli **Get started**, poi:
 
 La prima volta che avvii una registrazione, IndexOne ti chiede di avvisare le persone: tutti i partecipanti alla riunione devono sapere che viene registrata. Avvisali ogni volta che registri. IndexOne mostra questo promemoria una sola volta.
 
-Per catturare l'altra parte di una chiamata Zoom, Meet o Teams, IndexOne registra l'audio di sistema del tuo Mac. macOS chiede il permesso Screen & System Audio Recording la prima volta. Usa le cuffie, così le voci degli altri partecipanti non fanno eco nel tuo microfono.
+Per registrare gli altri partecipanti, attiva **Capture system audio** in Settings › Audio & Capture e concedi in macOS il permesso **Screen & System Audio Recording**. Usa le cuffie, così le loro voci non finiscono nella traccia del tuo microfono.
 
 ## La schermata Record
 
@@ -31,7 +31,7 @@ Sopra **Start recording**, la riga **Saves to** mostra tre informazioni su una s
 
 - **Dove viene salvata la registrazione.** On this Mac, Personal o uno spazio in una delle tue organizzazioni. Fai clic per scegliere. Se non hai effettuato l'accesso, è disponibile solo On this Mac. Vedi [Organizations and Personal](/docs/organizations/).
 - **Un'etichetta di elaborazione.** Indica chi crea la trascrizione e la nota, per esempio **Ivy on this Mac** o **Ivy on the web**. Passa il puntatore sopra per i dettagli.
-- **Il tempo rimasto.** On this Mac mostra quando la registrazione si ferma da sola, per esempio "stops at 4:00:00": una registrazione dura al massimo quattro ore. Un luogo del tuo account mostra anche quanto spazio è libero.
+- **Il tempo rimasto.** On this Mac mostra quando la registrazione si ferma da sola, per esempio "stops at 4:00:00": lì una registrazione dura al massimo quattro ore. Un luogo del tuo account mostra anche quanto spazio è libero.
 
 Se un'app di riunione è in esecuzione, la schermata Record può proporti di avviare la registrazione al posto tuo.
 

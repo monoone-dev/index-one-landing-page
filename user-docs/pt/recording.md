@@ -1,10 +1,10 @@
 ---
 title: Gravação e transcrição
-description: Como o IndexOne grava seu microfone e o outro lado da chamada, transcreve no seu Mac com Whisper, mostra legendas ao vivo e recupera uma gravação que falhou.
+description: Como o IndexOne grava seu microfone e, com a captura do áudio do sistema ativada e a permissão do macOS concedida, o outro lado da chamada, transcreve com Whisper no seu Mac no modo local ou nos servidores do IndexOne no modo servidor, mostra legendas ao vivo e recupera uma gravação que falhou.
 keywords: gravação, transcrição, whisper, legendas ao vivo, áudio do sistema, microfone, me others, processar depois, recuperar gravação, gerar nota de novo, limite de quatro horas, eco, falantes
 ---
 
-O IndexOne grava seu microfone e o outro lado da chamada, junta os dois em uma única transcrição no seu Mac e depois pede ao Ivy que escreva a nota. Esta página explica o que acontece enquanto você grava, quais configurações influenciam o resultado e o que fazer quando uma gravação não vira uma nota.
+O IndexOne grava seu microfone e, com a captura do áudio do sistema ativada e a permissão do macOS concedida, o outro lado da chamada, junta os dois em uma única transcrição e depois pede ao Ivy que escreva a nota. No modo local, o IndexOne transcreve a gravação no seu Mac com Whisper. No modo de processamento nos servidores (Ivy on the web), a transcrição é gerada nos servidores do IndexOne. Esta página explica o que acontece enquanto você grava, quais configurações influenciam o resultado e o que fazer quando uma gravação não vira uma nota.
 
 ![Uma gravação em andamento com Ivy respondendo a uma pergunta ao lado da transcrição ao vivo](shot:record-ivy "Gravando com a transcrição ao vivo à direita e Ask Ivy aberto sobre a nota")
 
@@ -34,15 +34,15 @@ Ao parar, você escolhe:
 Você pode continuar trabalhando enquanto uma gravação longa é transcrita.
 
 > [!NOTE]
-> Uma única gravação é limitada a 4 horas. O IndexOne avisa alguns minutos antes do limite, depois para a gravação e escreve a nota. Quando você grava na sua conta, o tempo restante também pode ser limitado pelo seu armazenamento.
+> No espaço “Neste Mac” (On this Mac), uma única gravação é limitada a 4 horas. Uma gravação processada nos servidores do IndexOne para após 2 horas, e uma salva em uma organização, após 2 horas por padrão. O IndexOne avisa alguns minutos antes do limite, depois para a gravação e escreve a nota. Quando você grava na sua conta, o tempo restante também pode ser limitado pelo seu armazenamento.
 
 ### Início sem usar as mãos
 
 Com **Voice trigger** ativado (Settings › Audio & Capture), diga "start recording" e o IndexOne começa. Ele escuta com o seu modelo Whisper enquanto está ocioso, no seu Mac.
 
-## Transcrição no seu Mac
+## Transcrição
 
-A transcrição sempre roda no seu Mac com Whisper. Em Settings › Transcription:
+No modo local, o IndexOne transcreve a gravação no seu Mac com Whisper. No modo de processamento nos servidores (Ivy on the web), a transcrição é gerada nos servidores do IndexOne. Para a transcrição no seu Mac, em Settings › Transcription:
 
 - **Language**: Auto-detect, ou um idioma fixo. Fixar ajuda quando você fala quase sempre um só idioma, porque a detecção automática pode errar em trechos curtos.
 - **Model**: o IndexOne recomenda um tamanho para o seu Mac e o baixa uma vez. **Show every size** lista os outros. Modelos maiores são mais precisos e mais lentos.

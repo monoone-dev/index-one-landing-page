@@ -63,9 +63,12 @@ const stats = computed(() => homeStats.map((value, i) => ({ value, label: c.valu
     padding: 0;
     list-style: none;
 
+    // Without the ticker the list takes the band's width, so it wraps instead of running off both sides.
     @include reduced-motion {
+      flex: 1 1 100%;
       flex-wrap: wrap;
       justify-content: center;
+      min-width: 0;
       row-gap: 16px;
 
       &--copy {
@@ -82,6 +85,11 @@ const stats = computed(() => homeStats.map((value, i) => ({ value, label: c.valu
     border-right: 1px solid color-mix(in oklch, var(--text-on-accent) 22%, transparent);
     white-space: nowrap;
 
+    // A label longer than the screen breaks into lines when nothing scrolls it into view.
+    @include reduced-motion {
+      white-space: normal;
+    }
+
     strong {
       color: inherit;
       font-family: var(--font-display);
@@ -89,6 +97,7 @@ const stats = computed(() => homeStats.map((value, i) => ({ value, label: c.valu
       font-weight: 700;
       letter-spacing: -0.03em;
       line-height: 1;
+      white-space: nowrap;
     }
 
     span {

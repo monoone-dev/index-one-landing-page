@@ -1,10 +1,10 @@
 ---
 title: Enregistrement et transcription
-description: Comment IndexOne enregistre votre micro et l’autre côté d’un appel, transcrit avec Whisper sur votre Mac et récupère un enregistrement en échec.
+description: Comment IndexOne enregistre votre micro et, avec la capture du son système activée et l’autorisation macOS accordée, l’autre côté d’un appel, transcrit avec Whisper sur votre Mac en mode local ou sur les serveurs d’IndexOne en mode serveur, et récupère un enregistrement en échec.
 keywords: enregistrement, transcription, whisper, sous-titres en direct, audio système, microphone, me others, process later, récupérer un enregistrement, régénérer la note, limite de quatre heures, écho, haut-parleurs
 ---
 
-IndexOne enregistre votre micro et l’autre côté de l’appel, réunit les deux dans une seule transcription sur votre Mac, puis demande à Ivy de rédiger la note. Cette page décrit ce qui se passe pendant l’enregistrement, les réglages qui l’influencent et ce qu’il faut faire quand un enregistrement ne devient pas une note.
+IndexOne enregistre votre micro et, avec la capture du son système activée et l’autorisation macOS accordée, l’autre côté de l’appel, réunit les deux dans une seule transcription, puis demande à Ivy de rédiger la note. En mode local, IndexOne transcrit l’enregistrement sur votre Mac avec Whisper. En mode de traitement sur serveur (Ivy on the web), la transcription est produite sur les serveurs d’IndexOne. Cette page décrit ce qui se passe pendant l’enregistrement, les réglages qui l’influencent et ce qu’il faut faire quand un enregistrement ne devient pas une note.
 
 ![Un enregistrement en cours avec Ivy qui répond à une question à côté de la transcription en direct](shot:record-ivy "Enregistrement avec la transcription en direct à droite et Ask Ivy ouvert au-dessus de la note")
 
@@ -34,15 +34,15 @@ Quand vous arrêtez, vous choisissez :
 Vous pouvez continuer à travailler pendant la transcription d’un long enregistrement.
 
 > [!NOTE]
-> Un enregistrement est limité à 4 heures. IndexOne vous prévient quelques minutes avant la limite, puis arrête l’enregistrement et rédige la note. Quand vous enregistrez dans votre compte, le temps restant peut aussi être limité par votre stockage.
+> Dans l’espace « Sur ce Mac » (On this Mac), un enregistrement est limité à 4 heures. Un enregistrement traité sur les serveurs d’IndexOne s’arrête au bout de 2 heures, et un enregistrement destiné à une organisation, au bout de 2 heures par défaut. IndexOne vous prévient quelques minutes avant la limite, puis arrête l’enregistrement et rédige la note. Quand vous enregistrez dans votre compte, le temps restant peut aussi être limité par votre stockage.
 
 ### Démarrage mains libres
 
 Avec **Voice trigger** activé (Settings › Audio & Capture), dites « start recording » et IndexOne démarre. Il écoute avec votre modèle Whisper quand il est inactif, sur votre Mac.
 
-## La transcription sur votre Mac
+## La transcription
 
-La transcription s’exécute toujours sur votre Mac avec Whisper. Dans Settings › Transcription :
+En mode local, IndexOne transcrit l’enregistrement sur votre Mac avec Whisper. En mode de traitement sur serveur (Ivy on the web), la transcription est produite sur les serveurs d’IndexOne. Pour la transcription sur votre Mac, dans Settings › Transcription :
 
 - **Language** : Auto-detect, ou une seule langue imposée. Imposer une langue aide quand vous parlez surtout une seule langue, car la détection automatique peut se tromper sur de courts extraits.
 - **Model** : IndexOne recommande une taille adaptée à votre Mac et la télécharge une seule fois. **Show every size** liste les autres. Les modèles plus grands sont plus précis et plus lents.

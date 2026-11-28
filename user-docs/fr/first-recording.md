@@ -21,7 +21,7 @@ Le premier lancement ouvre une courte configuration. Choisissez **Get started**,
 
 La première fois que vous lancez un enregistrement, IndexOne vous demande de prévenir les participants : toutes les personnes présentes à la réunion doivent savoir qu’elle est enregistrée. Prévenez-les à chaque enregistrement. IndexOne n’affiche ce rappel qu’une seule fois.
 
-Pour capturer l’autre côté d’un appel Zoom, Meet ou Teams, IndexOne enregistre l’audio système de votre Mac. macOS demande l’autorisation Screen & System Audio Recording la première fois. Utilisez un casque, afin que la voix des autres participants ne revienne pas dans votre micro.
+Pour enregistrer les autres participants, activez **Capture system audio** dans Settings › Audio & Capture et accordez dans macOS l’autorisation **Screen & System Audio Recording**. Utilisez un casque pour que leur voix n’entre pas dans la piste de votre micro.
 
 ## L’écran Record
 
@@ -31,7 +31,7 @@ Au-dessus de **Start recording**, la ligne **Saves to** affiche trois informatio
 
 - **L’endroit où l’enregistrement est sauvegardé.** On this Mac, Personal ou un espace d’une de vos organisations. Cliquez dessus pour choisir. Si vous êtes déconnecté, seul On this Mac est proposé. Voir [Organisations et Personal](/docs/organizations/).
 - **Un badge de traitement.** Il indique qui produit la transcription et la note, par exemple **Ivy on this Mac** ou **Ivy on the web**. Survolez-le pour plus de détails.
-- **Le temps restant.** Sur On this Mac, il indique quand l’enregistrement s’arrête de lui-même, par exemple « stops at 4:00:00 » : un enregistrement dure au maximum quatre heures. Un emplacement de votre compte affiche aussi l’espace de stockage libre.
+- **Le temps restant.** Sur On this Mac, il indique quand l’enregistrement s’arrête de lui-même, par exemple « stops at 4:00:00 » : un enregistrement y dure au maximum quatre heures. Un emplacement de votre compte affiche aussi l’espace de stockage libre.
 
 Si une application de réunion est ouverte, l’écran Record peut proposer de lancer l’enregistrement pour vous.
 

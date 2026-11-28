@@ -21,7 +21,7 @@ Beim ersten Start öffnet sich eine kurze Einrichtung. Wählen Sie **Get started
 
 Beim ersten Start einer Aufnahme bittet IndexOne Sie, die Beteiligten zu informieren: Alle im Meeting müssen wissen, dass aufgenommen wird. Sagen Sie es ihnen bei jeder Aufnahme. IndexOne zeigt diesen Hinweis nur einmal.
 
-Um die Gegenseite eines Zoom-, Meet- oder Teams-Anrufs zu erfassen, zeichnet IndexOne den Systemton Ihres Macs auf. macOS fragt beim ersten Mal nach der Berechtigung Screen & System Audio Recording. Tragen Sie Kopfhörer, damit die Stimmen der anderen Teilnehmer nicht als Echo in Ihr Mikrofon gelangen.
+Um die anderen Teilnehmer aufzunehmen, schalten Sie **Capture system audio** in Settings › Audio & Capture ein und erteilen Sie in macOS die Berechtigung **Screen & System Audio Recording**. Tragen Sie Kopfhörer, damit ihre Stimmen nicht auf Ihre Mikrofonspur gelangen.
 
 ## Der Aufnahme-Bildschirm
 
@@ -31,7 +31,7 @@ Um die Gegenseite eines Zoom-, Meet- oder Teams-Anrufs zu erfassen, zeichnet Ind
 
 - **Wo die Aufnahme gespeichert wird.** On this Mac, Personal oder ein Space in einer Ihrer Organisationen. Klicken Sie darauf, um zu wählen. Ohne Anmeldung wird nur On this Mac angeboten. Siehe [Organisationen und Personal](/docs/organizations/).
 - **Ein Verarbeitungs-Abzeichen.** Es zeigt, wer Transkript und Notiz erstellt, zum Beispiel **Ivy on this Mac** oder **Ivy on the web**. Fahren Sie mit der Maus darüber, um Details zu sehen.
-- **Die verbleibende Zeit.** On this Mac zeigt, wann die Aufnahme von selbst endet, zum Beispiel „stops at 4:00:00“: Eine Aufnahme dauert höchstens vier Stunden. Bei einem Ort in Ihrem Konto sehen Sie außerdem, wie viel Speicher frei ist.
+- **Die verbleibende Zeit.** On this Mac zeigt, wann die Aufnahme von selbst endet, zum Beispiel „stops at 4:00:00“: Dort dauert eine Aufnahme höchstens vier Stunden. Bei einem Ort in Ihrem Konto sehen Sie außerdem, wie viel Speicher frei ist.
 
 Läuft eine Meeting-App, bietet der Aufnahme-Bildschirm möglicherweise an, die Aufnahme für Sie zu starten.
 

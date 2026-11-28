@@ -21,7 +21,7 @@ keywords: 第一次录音, 快速入门, 引导, 设置, 采集, 录音, 保存�
 
 第一次开始录音时，IndexOne 会请你告知他人：会议中的所有人都必须知道正在录音。每次录音都要告诉他们。IndexOne 只会显示一次这个提醒。
 
-要采集 Zoom、Meet 或 Teams 通话中对方的声音，IndexOne 会录制你 Mac 的系统音频。macOS 第一次会请求 Screen & System Audio Recording 权限。请使用耳机，以免其他参会者的声音回响进你的麦克风。
+要录下其他参与者，请在 Settings › Audio & Capture 中开启 **Capture system audio**，并在 macOS 中授予 **Screen & System Audio Recording** 权限。请使用耳机，以免他们的声音进入你的麦克风音轨。
 
 ## Record 屏幕
 
@@ -31,7 +31,7 @@ keywords: 第一次录音, 快速入门, 引导, 设置, 采集, 录音, 保存�
 
 - **录音保存到哪里。** On this Mac、Personal，或你某个组织中的一个空间。点击即可选择。未登录时只能选 On this Mac。参见[组织与 Personal](/docs/organizations/)。
 - **处理标记。** 它说明由谁生成转录和笔记，例如 **Ivy on this Mac** 或 **Ivy on the web**。将鼠标悬停在上面可查看详情。
-- **剩余时间。** On this Mac 会显示录音何时自动停止，例如“stops at 4:00:00”：一次录音最长四小时。账户中的位置还会显示剩余存储空间。
+- **剩余时间。** On this Mac 会显示录音何时自动停止，例如“stops at 4:00:00”：该空间中一次录音最长四小时。账户中的位置还会显示剩余存储空间。
 
 如果有会议应用正在运行，Record 屏幕可能会提议替你开始录音。
 

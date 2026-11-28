@@ -1,10 +1,10 @@
 ---
 title: Aufnahme und Transkription
-description: Wie IndexOne Mikrofon und Gegenseite eines Anrufs aufnimmt, mit Whisper auf Ihrem Mac transkribiert, Live-Untertitel zeigt und eine fehlgeschlagene Aufnahme rettet.
+description: Wie IndexOne das Mikrofon und, bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung, die Gegenseite eines Anrufs aufnimmt, im lokalen Modus mit Whisper auf Ihrem Mac oder im Servermodus auf den Servern von IndexOne transkribiert, Live-Untertitel zeigt und eine fehlgeschlagene Aufnahme rettet.
 keywords: aufnahme, transkription, whisper, live-untertitel, systemton, mikrofon, me others, später verarbeiten, aufnahme wiederherstellen, notiz neu erstellen, vier-stunden-limit, echo, sprecher
 ---
 
-IndexOne zeichnet Ihr Mikrofon und die Gegenseite des Anrufs auf, macht daraus auf Ihrem Mac ein Transkript und lässt dann Ivy die Notiz schreiben. Diese Seite behandelt, was während der Aufnahme passiert, welche Einstellungen es beeinflussen und was zu tun ist, wenn aus einer Aufnahme keine Notiz wird.
+IndexOne zeichnet Ihr Mikrofon und, bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung, die Gegenseite des Anrufs auf, macht daraus ein Transkript und lässt dann Ivy die Notiz schreiben. Im lokalen Modus transkribiert IndexOne die Aufnahme mit Whisper auf Ihrem Mac. Im Servermodus (Ivy on the web) entsteht das Transkript auf den Servern von IndexOne. Diese Seite behandelt, was während der Aufnahme passiert, welche Einstellungen es beeinflussen und was zu tun ist, wenn aus einer Aufnahme keine Notiz wird.
 
 ![Eine laufende Aufnahme, bei der Ivy neben dem Live-Transkript eine Frage beantwortet](shot:record-ivy "Aufnahme mit dem Live-Transkript rechts und geöffnetem Ask Ivy über der Notiz")
 
@@ -34,15 +34,15 @@ Wenn Sie beenden, haben Sie die Wahl:
 Sie können weiterarbeiten, während eine lange Aufnahme transkribiert wird.
 
 > [!NOTE]
-> Eine einzelne Aufnahme ist auf 4 Stunden begrenzt. IndexOne warnt Sie einige Minuten vor dem Limit, beendet dann die Aufnahme und schreibt die Notiz. Wenn Sie in Ihr Konto aufnehmen, kann die verbleibende Zeit auch durch Ihren Speicher begrenzt sein.
+> Im Bereich „Auf diesem Mac“ (On this Mac) ist eine einzelne Aufnahme auf 4 Stunden begrenzt. Eine auf den Servern von IndexOne verarbeitete Aufnahme endet nach 2 Stunden, eine in einer Organisation gespeicherte standardmäßig nach 2 Stunden. IndexOne warnt Sie einige Minuten vor dem Limit, beendet dann die Aufnahme und schreibt die Notiz. Wenn Sie in Ihr Konto aufnehmen, kann die verbleibende Zeit auch durch Ihren Speicher begrenzt sein.
 
 ### Freihändig starten
 
 Ist **Voice trigger** an (Settings › Audio & Capture), starten Sie mit den Worten „start recording“ die Aufnahme. IndexOne hört im Leerlauf mit Ihrem Whisper-Modell auf Ihrem Mac zu.
 
-## Transkription auf Ihrem Mac
+## Transkription
 
-Die Transkription läuft immer mit Whisper auf Ihrem Mac. In Settings › Transcription:
+Im lokalen Modus transkribiert IndexOne die Aufnahme mit Whisper auf Ihrem Mac. Im Servermodus (Ivy on the web) entsteht das Transkript auf den Servern von IndexOne. Für die Transkription auf dem Mac stellen Sie in Settings › Transcription ein:
 
 - **Language**: Auto-detect oder eine feste Sprache. Eine feste Sprache hilft, wenn Sie meist eine Sprache sprechen, denn die automatische Erkennung kann bei kurzen Clips danebenliegen.
 - **Model**: IndexOne empfiehlt eine Größe für Ihren Mac und lädt sie einmal herunter. **Show every size** listet die anderen auf. Größere Modelle sind genauer und langsamer.

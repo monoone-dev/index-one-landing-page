@@ -1,10 +1,10 @@
 ---
 title: Registrazione e trascrizione
-description: Come IndexOne registra il microfono e l'altro lato di una chiamata, trascrive sul tuo Mac con Whisper, mostra i sottotitoli in tempo reale e recupera una registrazione non riuscita.
+description: Come IndexOne registra il microfono e, con la cattura dell'audio di sistema attiva e il permesso di macOS concesso, l'altro lato di una chiamata, trascrive con Whisper sul tuo Mac in modalità locale o sui server di IndexOne in modalità server, mostra i sottotitoli in tempo reale e recupera una registrazione non riuscita.
 keywords: registrazione, trascrizione, whisper, sottotitoli in tempo reale, audio di sistema, microfono, me others, elabora dopo, recupera registrazione, rigenera la nota, limite di quattro ore, eco, interlocutori
 ---
 
-IndexOne registra il tuo microfono e l'altro lato della chiamata, li trasforma in un'unica trascrizione sul tuo Mac e poi fa scrivere la nota a Ivy. Questa pagina spiega cosa succede mentre registri, quali impostazioni lo influenzano e cosa fare quando una registrazione non diventa una nota.
+IndexOne registra il tuo microfono e, con la cattura dell'audio di sistema attiva e il permesso di macOS concesso, l'altro lato della chiamata, li trasforma in un'unica trascrizione e poi fa scrivere la nota a Ivy. In modalità locale, IndexOne trascrive la registrazione sul tuo Mac con Whisper. In modalità di elaborazione sui server (Ivy on the web), la trascrizione viene creata sui server di IndexOne. Questa pagina spiega cosa succede mentre registri, quali impostazioni lo influenzano e cosa fare quando una registrazione non diventa una nota.
 
 ![Una registrazione in corso con Ivy che risponde a una domanda accanto alla trascrizione in tempo reale](shot:record-ivy "Registrazione con la trascrizione in tempo reale a destra e Ask Ivy aperto sopra la nota")
 
@@ -34,15 +34,15 @@ Quando fermi la registrazione, scegli:
 Puoi continuare a lavorare mentre una registrazione lunga viene trascritta.
 
 > [!NOTE]
-> Una singola registrazione è limitata a 4 ore. IndexOne ti avvisa qualche minuto prima del limite, poi ferma la registrazione e scrive la nota. Quando registri nel tuo account, il tempo rimasto può essere limitato anche dal tuo spazio di archiviazione.
+> Nello spazio «Su questo Mac» (On this Mac) una singola registrazione è limitata a 4 ore. Una registrazione elaborata sui server di IndexOne si ferma dopo 2 ore, e una salvata in un'organizzazione dopo 2 ore per impostazione predefinita. IndexOne ti avvisa qualche minuto prima del limite, poi ferma la registrazione e scrive la nota. Quando registri nel tuo account, il tempo rimasto può essere limitato anche dal tuo spazio di archiviazione.
 
 ### Avvio a mani libere
 
 Con **Voice trigger** attivo (Settings › Audio & Capture), di' "start recording" e IndexOne parte. Quando è inattivo, ascolta con il tuo modello Whisper, sul tuo Mac.
 
-## Trascrizione sul tuo Mac
+## Trascrizione
 
-La trascrizione funziona sempre sul tuo Mac con Whisper. In Settings › Transcription:
+In modalità locale, IndexOne trascrive la registrazione sul tuo Mac con Whisper. In modalità di elaborazione sui server (Ivy on the web), la trascrizione viene creata sui server di IndexOne. Per la trascrizione sul tuo Mac, in Settings › Transcription:
 
 - **Language**: Auto-detect, oppure una sola lingua forzata. Forzarla aiuta quando parli quasi sempre una sola lingua, perché il rilevamento automatico può sbagliare sulle clip brevi.
 - **Model**: IndexOne consiglia una dimensione adatta al tuo Mac e la scarica una sola volta. **Show every size** elenca le altre. I modelli più grandi sono più precisi e più lenti.
