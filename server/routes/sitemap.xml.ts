@@ -29,9 +29,15 @@ export default defineEventHandler((event) => {
     const lastmod = page === '/changelog/' ? `\n    <lastmod>${latest.date}</lastmod>` : ''
     return `  <url>\n    <loc>${url(code, page)}</loc>${lastmod}\n${alternates}\n  </url>`
   }))
-  // The documentation is English only: no alternates, and the day its pages were last revised.
+  // The documentation exists in every language; lastmod is the day its pages were last revised.
   for (const page of docsPages()) {
-    entries.push(`  <url>\n    <loc>${base}${page}</loc>\n    <lastmod>${docs.updated}</lastmod>\n  </url>`)
+    for (const { code } of locales) {
+      const alternates = locales
+        .map(l => `    <xhtml:link rel="alternate" hreflang="${l.language}" href="${url(l.code, page)}"/>`)
+        .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${url('en', page)}"/>`)
+        .join('\n')
+      entries.push(`  <url>\n    <loc>${url(code, page)}</loc>\n    <lastmod>${docs.updated}</lastmod>\n${alternates}\n  </url>`)
+    }
   }
   setHeader(event, 'content-type', 'application/xml; charset=utf-8')
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`

@@ -217,7 +217,7 @@ npm run typecheck
 | `app/assets/scss/` | The Surface skin (light and dark), base styles and the docs' text styles |
 | `app/composables/usePageSeo.ts` | Meta tags, Open Graph and JSON-LD; `hreflang` and canonical come from Nuxt i18n |
 | `server/routes/sitemap.xml.ts` | The sitemap, with every language as an alternate |
-| `user-docs/` | The documentation (English only): one Markdown page per topic, ordered by `nav.json`, built into `/docs/` by `modules/user-docs.ts` |
+| `user-docs/` | The documentation, in nine languages: one Markdown page per topic (English in the folder itself, the other languages in `user-docs/<code>/`), ordered by `nav.json`, built into `/docs/` by `modules/user-docs.ts` |
 | `public/` | Static files served as they are: screenshots (`assets/screens/`, `assets/docs/`), fonts, icons, `robots.txt`, `CNAME`, and `docs.html`, which forwards old links to `/docs/` |
 
 The site makes no third-party requests: fonts and icons are bundled, and there is no analytics.

@@ -1,37 +1,52 @@
-import { toc, type DocsTocPage } from '#user-docs'
+import { tocs, ui as uis, type DocsTocPage } from '#user-docs'
 
 export interface DocsHit extends DocsTocPage {
   group: string
 }
 
-const pages: DocsHit[] = toc.groups.flatMap(g => g.pages.map(p => ({ ...p, group: g.title })))
-
-/** The docs' table of contents, flat and in reading order. */
-export const docsPages = pages
-
-/** The page before and after `slug` in reading order. */
-export function docsNeighbours(slug: string) {
-  const i = pages.findIndex(p => p.slug === slug)
-  return { prev: i > 0 ? pages[i - 1] : undefined, next: i >= 0 ? pages[i + 1] : undefined }
+/** The docs in the language of the page: table of contents, interface texts, flat page list. */
+export function useDocs() {
+  const { locale, localeProperties } = useI18n()
+  const toc = computed(() => tocs[locale.value] ?? tocs.en!)
+  const ui = computed(() => uis[locale.value] ?? uis.en!)
+  const pages = computed<DocsHit[]>(() => toc.value.groups.flatMap(g => g.pages.map(p => ({ ...p, group: g.title }))))
+  const t = (key: string, values: Record<string, string | number> = {}) =>
+    fill(String(ui.value[key] ?? uis.en![key] ?? key), values)
+  const date = (day: string) =>
+    new Intl.DateTimeFormat(localeProperties.value.language ?? 'en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`))
+  /** "Checked against IndexOne 3.31.2, released …" split around the version, so the version can be bold. */
+  const checked = computed(() => {
+    const [before = '', after = ''] = t('checked', { date: date(toc.value.released), version: '\u0000' }).split('\u0000')
+    return { before, after, version: toc.value.version }
+  })
+  const neighbours = (slug: string) => {
+    const i = pages.value.findIndex(p => p.slug === slug)
+    return { prev: i > 0 ? pages.value[i - 1] : undefined, next: i >= 0 ? pages.value[i + 1] : undefined }
+  }
+  return { locale, toc, ui, pages, t, checked, neighbours }
 }
-
-export const docsVersionDate = (date: string) =>
-  new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`))
 
 /**
  * Search over the docs: titles, descriptions and keywords right away, and the full text of every
  * page once it has loaded (only after the first keystroke, so the page itself stays light).
  */
 export function useDocsSearch() {
+  const { locale, pages } = useDocs()
   const query = ref('')
   const fullText = shallowRef<Map<string, string> | null>(null)
   let loading = false
 
-  watch(query, (q) => {
-    if (!q || fullText.value || loading) return
+  watch(locale, () => {
+    fullText.value = null
+    loading = false
+  })
+
+  watch([query, locale], () => {
+    if (!query.value || fullText.value || loading) return
     loading = true
-    import('#user-docs-search').then((m) => {
-      fullText.value = new Map(m.default.map(p => [p.slug, p.text]))
+    const code = locale.value
+    import('#user-docs-search').then(m => (m.default[code] ?? m.default.en!)()).then((all) => {
+      fullText.value = new Map(all.map(p => [p.slug, p.text]))
     }).catch(() => {
       loading = false
     })
@@ -40,7 +55,7 @@ export function useDocsSearch() {
   const results = computed<DocsHit[]>(() => {
     const words = query.value.toLowerCase().split(/\s+/).filter(Boolean)
     if (!words.length) return []
-    const scored = pages.map((p) => {
+    const scored = pages.value.map((p) => {
       const head = `${p.title} ${p.keywords.join(' ')}`.toLowerCase()
       const desc = p.description.toLowerCase()
       const body = fullText.value?.get(p.slug) ?? ''

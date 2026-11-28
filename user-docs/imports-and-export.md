@@ -1,7 +1,7 @@
 ---
 title: Imports and export
-description: Bring notes in from Notion, Obsidian, Apple Notes or Markdown, move folders to and from IndexOne on the web, and export meetings as Markdown or PDF.
-keywords: import, notion, obsidian, apple notes, markdown, backup, restore, indexone on the web, indexone.tar, export, pdf, migrate
+description: Bring notes in from Notion, Obsidian, Apple Notes or Markdown, import meeting transcripts, move folders to and from IndexOne on the web, and export meetings as Markdown or PDF.
+keywords: import, transcript, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, backup, restore, indexone on the web, indexone.tar, export, pdf, migrate
 ---
 
 Settings › Imports brings notes in from other apps and moves folders between your Mac and IndexOne on the web. A meeting can also leave the app as Markdown or a PDF.
@@ -18,6 +18,7 @@ Every import from another app runs on your Mac. Nothing is uploaded. Choose a so
 | Obsidian | Choose the vault folder. `[[wikilinks]]` and front matter are already the format IndexOne uses, so nothing is rewritten. The `.obsidian` settings and `.trash` are skipped. |
 | Apple Notes | Choose **Read my Notes**. Notes has no export, so IndexOne asks the app directly; macOS asks your permission the first time. |
 | Markdown files | Choose any folder of `.md` files. Every `.md` file inside, subfolders included, becomes a note. PNG and WebP images the notes link to come along. |
+| Meeting transcript | See below. |
 | IndexOne backup | Restores a backup made in Settings › Backups. See below. |
 
 ### Check before you import
@@ -27,6 +28,16 @@ Every import is planned before anything is written. **What this will do** shows 
 Running an import again doesn't duplicate anything: notes already imported are updated. If you stop an import, what was imported so far is kept, and running it again picks up the rest. IndexOne doesn't write into a locked folder; unlock it first.
 
 Imported notes are ordinary notes: filed in a folder, searchable, linkable and part of what Ivy can read.
+
+### Import a meeting transcript
+
+If you have a transcript but no recording, IndexOne can turn it into a meeting. It reads transcripts exported from Teams, Zoom or Google Meet, subtitle files (`.vtt` or `.srt`) and plain text.
+
+1. In Settings › Imports, choose the transcript import and pick the file.
+2. Enter the meeting's date. If it is missing, IndexOne shows an error under the field.
+3. Choose a folder, or leave the meeting unfiled.
+
+IndexOne opens the new meeting with its timestamps and speakers, then writes the note.
 
 ### Restore an IndexOne backup
 

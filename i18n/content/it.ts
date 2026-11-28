@@ -410,7 +410,7 @@ const content: SiteContent = {
     after: "Free include note di base, modifica, ricerca ordinaria, sincronizzazione, lettura ed esportazione entro 1 GB, più la quota cloud mensile. I piani a pagamento aggiungono più IA, trascrizione e spazio nel cloud.",
     team: "Personal e ogni organizzazione hanno abbonamenti e saldi separati. Team: 2,25 milioni di unità Ivy interattive e 250.000 per automazioni a posto; le seconde in un fondo comune. Spazio condiviso dall’organizzazione. Un posto non cambia i permessi. Fino a 2 organizzazioni gratuite da 5 membri condividono lo spazio dell’account fondatore.",
     lifecycle: "Audio cloud: 30 giorni predefiniti; Free 7/14/30, a pagamento anche 90. Cestino cloud: conservato finché non lo svuoti. Disdire non elimina contenuti; diritti pagati fino a fine periodo. Esporta l’audio prima della scadenza.",
-    docs: "Piani e fatturazione · documentazione inglese",
+    docs: "Piani e fatturazione",
     comparison: "Confronta i piani",
     feature: "Funzione del piano",
     local: "Strumenti Mac locali",
@@ -529,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'FAQ',
     title: 'Le prime domande che ci fanno.',
-    leadHtml: 'Qui trovi risposte brevi; la <a href="/docs/">documentazione</a> contiene i dettagli.',
+    leadHtml: 'Qui trovi risposte brevi; la <a href="/it/docs/">documentazione</a> contiene i dettagli.',
     items: [
       {
         question: 'Cosa include Free?',

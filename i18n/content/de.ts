@@ -410,7 +410,7 @@ const content: SiteContent = {
     after: "Free umfasst einfache Notizen, Bearbeitung, normale Suche, Synchronisierung, Lesen und Export innerhalb von 1 GB sowie das monatliche Cloud-Kontingent. Bezahlte Pläne bieten mehr Cloud-KI, Transkription und Speicher.",
     team: "Personal und jede Organisation haben eigene Abos und Guthaben. Team: 2,25 Mio. interaktive Ivy-Einheiten und 250.000 Automationseinheiten pro Platz; Automationen teilen einen Pool. Den Speicher teilt sich die Organisation. Plätze ändern keine Zugriffsrechte. Bis zu 2 kostenlose Organisationen mit je 5 Mitgliedern teilen den Kontospeicher des Gründers.",
     lifecycle: "Cloud-Audio: standardmäßig 30 Tage; Free 7/14/30, bezahlt auch 90. Cloud-Papierkorb: bleibt, bis du ihn leerst. Kündigung löscht keine Inhalte; bezahlte Rechte bis Periodenende. Audio vor Ablauf exportieren.",
-    docs: "Pläne und Abrechnung · englische Dokumentation",
+    docs: "Pläne und Abrechnung",
     comparison: "Pläne vergleichen",
     feature: "Planfunktion",
     local: "Lokale Mac-Werkzeuge",
@@ -529,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'FAQ',
     title: 'Was zuerst gefragt wird.',
-    leadHtml: 'Hier kurze Antworten; die <a href="/docs/">Dokumentation</a> hat die Details.',
+    leadHtml: 'Hier kurze Antworten; die <a href="/de/docs/">Dokumentation</a> hat die Details.',
     items: [
       {
         question: 'Was ist in Free enthalten?',

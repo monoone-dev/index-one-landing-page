@@ -19,7 +19,7 @@ description: Change what the IndexOne website says or shows — page copy in any
 | Sitemap | `server/routes/sitemap.xml.ts` |
 | IndexOne and Ivy icons (theme-aware inline SVG) | `app/components/BrandIcon.vue`; tile colours in `--icon-*` in `app/assets/scss/_base.scss`; source files in `public/assets/{icon,logo,ivy}.svg` |
 | The Surface skin and light/dark tokens | `app/assets/scss/_themes.scss`, `app/app.config.ts` |
-| Documentation (English only) | `user-docs/<slug>.md`, one page per topic, built into `/docs/<slug>/` by `modules/user-docs.ts`; order and groups in `user-docs/nav.json` |
+| Documentation | `user-docs/<slug>.md` (English) and `user-docs/<code>/<slug>.md` (the eight other languages, with `user-docs/<code>/ui.json` for the page chrome), one page per topic, built into `/docs/<slug>/` by `modules/user-docs.ts`; order and groups in `user-docs/nav.json` |
 | Docs screenshots | `![alt](shot:<name> "caption")` in a page; `<name>.webp` + `<name>-light.webp` in `public/assets/docs/` or `public/assets/screens/` (from the app's screenshot harness, never a real library) |
 | The app version the documentation describes | `version`, `released` and `updated` in `user-docs/nav.json` |
 | Old `docs.html#topic` links | `public/docs.html` forwards them to `/docs/<slug>/`; add a line there when a page is renamed |
@@ -45,6 +45,7 @@ description: Change what the IndexOne website says or shows — page copy in any
   search snippet) and `keywords`; the first paragraph is the lede; headings start at `##`; no inline
   HTML. The build fails on an unknown `shot:` name, a link to a missing `/docs/` page, or a page
   missing from `nav.json`.
+- **Docs translations.** Every English docs page has a translation in each of the eight other languages, with the same sections in the same order (heading ids and anchors come from the English page), the same screenshots (`shot:` names) and the same links to other docs pages. Change the English page first, then every translation; `npm test` (`i18n/docs.test.ts`) and the build fail when one drifts. Keep `IndexOne`, `MonoOne` and `Ivy`, file names, menu labels as shown in the app (`Settings › Imports`), code and URLs as they are.
 - Short sentences, no marketing superlatives. In-app UI labels ("Settings → Privacy") stay in English.
 - **No third-party requests.** No analytics, no CDN fonts or scripts, no runtime `fetch`, no `data:` URIs.
 

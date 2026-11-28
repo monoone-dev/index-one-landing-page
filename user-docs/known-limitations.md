@@ -1,10 +1,10 @@
 ---
 title: Known limitations
-description: What IndexOne 3.19 does not do or needs before it works, from Mac and macOS requirements to recording length, memory, accounts and privacy controls.
+description: What IndexOne 3.31 does not do or needs before it works, from Mac and macOS requirements to recording length, memory, accounts and privacy controls.
 keywords: known limitations, requirements, apple silicon, intel, macos, recording limit, memory, offline, name masking, limits
 ---
 
-This page lists the limits of IndexOne 3.19 that you may run into, stated plainly. Each one is true of the shipped app.
+This page lists the limits of IndexOne 3.31 that you may run into, stated plainly. Each one is true of the shipped app.
 
 ## Mac and macOS
 

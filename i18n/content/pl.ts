@@ -410,7 +410,7 @@ const content: SiteContent = {
     after: "Free obejmuje podstawowe notatki, edycję, zwykłe wyszukiwanie, synchronizację, odczyt i eksport w ramach 1 GB oraz miesięczny limit w chmurze. Płatne plany dają więcej transkrypcji oraz więcej AI i miejsca w chmurze.",
     team: "Personal i każda organizacja mają osobne abonamenty i salda. Team: 2,25 mln interaktywnych jednostek Ivy i 250 tys. jednostek automatów na miejsce; automaty mają wspólną pulę. Przestrzeń dyskowa jest wspólna dla organizacji. Miejsce nie zmienia praw dostępu. Do 2 darmowych organizacji po 5 członków dzieli storage konta założyciela.",
     lifecycle: "Audio w chmurze: domyślnie 30 dni; Free: 7/14/30 dni, płatne także 90. Kosz w chmurze: do czasu opróżnienia. Anulowanie nie kasuje treści; uprawnienia płatne do końca okresu. Eksportuj audio przed końcem retencji.",
-    docs: "Plany i rozliczenia · dokumentacja po angielsku",
+    docs: "Plany i rozliczenia",
     comparison: "Porównaj plany",
     feature: "Funkcja planu",
     local: "Lokalne narzędzia Mac",
@@ -529,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'FAQ',
     title: 'Pytania, które padają najczęściej.',
-    leadHtml: 'Tu krótkie odpowiedzi; szczegóły znajdziesz w <a href="/docs/">dokumentacji</a>.',
+    leadHtml: 'Tu krótkie odpowiedzi; szczegóły znajdziesz w <a href="/pl/docs/">dokumentacji</a>.',
     items: [
       {
         question: 'Co obejmuje plan Free?',
