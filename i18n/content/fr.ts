@@ -50,6 +50,7 @@ const content: SiteContent = {
     github: 'GitHub',
     changelog: 'Nouveautés',
     download: 'Télécharger',
+    login: 'Se connecter',
   },
   theme: {
     label: 'Thème',
@@ -409,7 +410,7 @@ const content: SiteContent = {
     after: "Free comprend les notes de base, l’édition, la recherche ordinaire, la synchronisation, la lecture et l’export dans la limite de 1 Go, ainsi que le quota cloud mensuel. Les offres payantes ajoutent plus d’IA, de transcription et de stockage cloud.",
     team: "Personal et chaque organisation ont des abonnements et soldes distincts. Team : 2,25 millions d’unités Ivy interactives et 250 000 d’automatisation par place, ces dernières dans un pool commun. Stockage partagé par l’organisation. Une place ne change pas les droits. Jusqu’à 2 organisations gratuites de 5 membres partagent le stockage du compte fondateur.",
     lifecycle: "Audio cloud : 30 jours par défaut ; Free 7/14/30, payant aussi 90. Corbeille cloud : conservée jusqu’à ce que vous la vidiez. Résilier ne supprime pas les contenus ; droits payants jusqu’à la fin de période. Exportez l’audio avant expiration.",
-    docs: "Offre et facturation · documentation en anglais",
+    docs: "Offre et facturation",
     comparison: "Comparer les offres",
     feature: "Fonction de l’offre",
     local: "Outils Mac locaux",
@@ -528,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'FAQ',
     title: 'Les questions qu’on nous pose en premier.',
-    leadHtml: 'Des réponses courtes ici ; la <a href="/docs/">documentation</a> donne tous les détails.',
+    leadHtml: 'Des réponses courtes ici ; la <a href="/fr/docs/">documentation</a> donne tous les détails.',
     items: [
       {
         question: 'Que comprend Free ?',

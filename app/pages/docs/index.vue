@@ -1,10 +1,9 @@
 <script setup lang="ts">
-import { toc } from '#user-docs'
 import { organizationId } from '~/composables/usePageSeo'
 import { absoluteUrl } from '~/data/site'
 
-defineI18nRoute({ locales: ['en'] })
-
+const { locale, toc, pages: docsPages, t, checked } = useDocs()
+const to = useLocalLink()
 const { query, results } = useDocsSearch()
 
 const start = [
@@ -12,27 +11,27 @@ const start = [
   { slug: 'ivy', icon: 'i-lucide-sparkles' },
   { slug: 'organizations', icon: 'i-lucide-users' },
   { slug: 'data-flow', icon: 'i-lucide-shield-check' },
-].map(s => ({ ...s, page: docsPages.find(p => p.slug === s.slug)! })).filter(s => s.page)
+].map(s => ({ ...s, page: docsPages.value.find(p => p.slug === s.slug)! })).filter(s => s.page)
 
 usePageSeo({
   path: '/docs/',
   meta: () => ({
-    title: 'IndexOne documentation — recording, Ivy, organizations and privacy',
-    description: `How to record and transcribe meetings, ask Ivy, work in organizations, choose your AI and keep your data private in IndexOne ${toc.version} for macOS.`,
-    breadcrumb: 'Docs',
+    title: t('homeTitle'),
+    description: t('homeDescription', { version: toc.value.version }),
+    breadcrumb: t('docs'),
   }),
   schema: () => [{
     '@type': 'CollectionPage',
     '@id': `${absoluteUrl('/docs/')}#collection`,
-    'name': 'IndexOne documentation',
+    'name': t('docsName'),
     'url': absoluteUrl('/docs/'),
-    'inLanguage': 'en',
-    'dateModified': toc.updated,
+    'inLanguage': locale.value,
+    'dateModified': toc.value.updated,
     'publisher': { '@id': organizationId },
     'mainEntity': {
       '@type': 'ItemList',
-      'numberOfItems': docsPages.length,
-      'itemListElement': docsPages.map((p, i) => ({
+      'numberOfItems': docsPages.value.length,
+      'itemListElement': docsPages.value.map((p, i) => ({
         '@type': 'ListItem',
         'position': i + 1,
         'name': p.title,
@@ -46,34 +45,33 @@ usePageSeo({
 <template>
   <main id="main" class="docs-home">
     <header class="hero">
-      <span class="eyebrow">Documentation</span>
-      <h1>How IndexOne works</h1>
+      <span class="eyebrow">{{ t('eyebrow') }}</span>
+      <h1>{{ t('heading') }}</h1>
       <p class="hero__lead">
-        Record and transcribe meetings on your Mac, ask Ivy about them, work with your team in organizations,
-        and choose which AI runs where. Release documentation describes the shipped app. Plans and billing is a clearly marked preview of the forthcoming cloud offer.
+        {{ t('lead') }}
       </p>
       <p class="hero__version">
         <UIcon name="i-lucide-badge-check" class="size-4 shrink-0" />
-        <span>Checked against IndexOne <b>{{ toc.version }}</b>, released {{ docsVersionDate(toc.released) }}.</span>
-        <NuxtLink to="/changelog/">
-          Release notes
+        <span>{{ checked.before }}<b>{{ checked.version }}</b>{{ checked.after }}</span>
+        <NuxtLink :to="to('/changelog/')">
+          {{ t('releaseNotes') }}
         </NuxtLink>
       </p>
 
       <label class="search island">
         <UIcon name="i-lucide-search" class="size-5 shrink-0" />
-        <span class="sr-only">Search the documentation</span>
-        <input v-model="query" type="search" placeholder="Search the docs — try “organization”, “Ollama” or “Touch ID”" autocomplete="off" spellcheck="false">
+        <span class="sr-only">{{ t('searchLabel') }}</span>
+        <input v-model="query" type="search" :placeholder="t('searchPlaceholder')" autocomplete="off" spellcheck="false">
       </label>
     </header>
 
-    <section v-if="query" class="results" aria-live="polite" aria-label="Search results">
+    <section v-if="query" class="results" aria-live="polite" :aria-label="t('resultsLabel')">
       <p class="results__count">
-        {{ results.length === 1 ? '1 page' : `${results.length} pages` }} match “{{ query }}”.
+        {{ results.length === 1 ? t('resultsOne', { query }) : t('resultsMany', { count: results.length, query }) }}
       </p>
       <ol>
         <li v-for="hit in results" :key="hit.slug">
-          <NuxtLink :to="`/docs/${hit.slug}/`" class="result island">
+          <NuxtLink :to="to(`/docs/${hit.slug}/`)" class="result island">
             <small>{{ hit.group }}</small>
             <span>{{ hit.title }}</span>
             <p>{{ hit.description }}</p>
@@ -85,16 +83,16 @@ usePageSeo({
     <template v-else>
       <section class="start" aria-labelledby="start-title">
         <h2 id="start-title" class="sr-only">
-          Start here
+          {{ t('startHere') }}
         </h2>
-        <NuxtLink v-for="s in start" :key="s.slug" :to="`/docs/${s.slug}/`" class="start__card island">
+        <NuxtLink v-for="s in start" :key="s.slug" :to="to(`/docs/${s.slug}/`)" class="start__card island">
           <span class="start__icon"><UIcon :name="s.icon" class="size-5" /></span>
           <span class="start__title">{{ s.page.title }}</span>
           <span class="start__desc">{{ s.page.description }}</span>
         </NuxtLink>
       </section>
 
-      <section class="groups" aria-label="All pages">
+      <section class="groups" :aria-label="t('allPages')">
         <div v-for="group in toc.groups" :key="group.title" class="group island">
           <h2>
             <UIcon :name="group.icon" class="size-5 shrink-0" />
@@ -102,7 +100,7 @@ usePageSeo({
           </h2>
           <ul>
             <li v-for="page in group.pages" :key="page.slug">
-              <NuxtLink :to="`/docs/${page.slug}/`">
+              <NuxtLink :to="to(`/docs/${page.slug}/`)">
                 {{ page.title }}
               </NuxtLink>
             </li>
@@ -112,10 +110,10 @@ usePageSeo({
     </template>
 
     <p class="more">
-      Using Claude Code or another agent with IndexOne? Read the
-      <a href="https://github.com/monoone-dev/index-one-landing-page/blob/main/docs/use-with-your-agent.md" target="_blank" rel="noopener">agent guide</a>
-      and the
-      <a href="https://github.com/monoone-dev/index-one-landing-page/tree/main/vault-skills" target="_blank" rel="noopener">skill pack</a>.
+      {{ t('moreLead') }}
+      <a href="https://github.com/monoone-dev/index-one-landing-page/blob/main/docs/use-with-your-agent.md" target="_blank" rel="noopener">{{ t('agentGuide') }}</a>
+      {{ t('moreAnd') }}
+      <a href="https://github.com/monoone-dev/index-one-landing-page/tree/main/vault-skills" target="_blank" rel="noopener">{{ t('skillPack') }}</a>.
     </p>
   </main>
 </template>

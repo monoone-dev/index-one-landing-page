@@ -18,7 +18,8 @@ This page is about On this Mac. Personal and organizations have their own spaces
 
 - **Inbox** holds what you have not filed yet, such as a new recording. Drag an item onto the Inbox to unfile it.
 - **Workspaces** is your tree. A workspace holds folders, and folders can hold folders. A folder holds your recordings, notes, tasks and projects side by side, so a meeting's note sits next to the work it belongs to. Use **+** next to Workspaces to create a workspace or a folder.
-- At the bottom: **Capture** opens the Record screen, the note button creates a **Quick note**, and **+** creates a new note, project or reminder. When some protected items are unlocked, the footer shows how many, with **Lock all**.
+- Icons are coloured by kind, so spaces, meetings and notes are easy to tell apart.
+- At the bottom: **Capture** opens the Record screen, the note button creates a **Quick note**, and **+** creates a new note, project or reminder. When some protected items are unlocked, the footer shows how many, with **Lock all**. Signed in, a card there also shows your plan limits; see [Plans and billing](/docs/plans-and-billing/).
 
 The slim rail on the far left has **Search** (`⌘K`), **Smart organize** and **Browse** at the top, and **Ask Ivy**, **Plugins**, **Send feedback**, **Settings** and your account at the bottom. When you collapse the sidebar, Capture and Quick note move to the rail.
 

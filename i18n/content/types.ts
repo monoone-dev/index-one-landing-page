@@ -66,6 +66,7 @@ export interface SiteContent {
     github: string
     changelog: string
     download: string
+    login: string
   }
   theme: {
     label: string

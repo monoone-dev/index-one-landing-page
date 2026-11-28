@@ -50,6 +50,7 @@ const content: SiteContent = {
     github: 'GitHub',
     changelog: '更新日志',
     download: '下载',
+    login: '登录',
   },
   theme: {
     label: '主题',
@@ -409,7 +410,7 @@ const content: SiteContent = {
     after: "Free 包含 1 GB 内的基础笔记、编辑、普通搜索、同步、阅读和导出，以及每月云端额度。付费方案提供更多云端 AI、转写和存储空间。",
     team: "Personal 与每个组织的订阅和余额独立。Team 每席位含 225 万交互 Ivy 单位和 25 万自动化单位；自动化共用单位池。存储由组织共享。席位不改变权限。最多 2 个免费组织，每个 5 名成员，共享创建者账户存储。",
     lifecycle: "云端音频默认保留 30 天；Free 可选 7/14/30 天，付费还可选 90 天。云端回收站：保留至你清空为止。取消不删除内容；付费权限持续至周期结束。请在音频保留期结束前导出。",
-    docs: "方案与计费 · 英文文档",
+    docs: "方案与计费",
     comparison: "比较方案",
     feature: "方案功能",
     local: "Mac 本地工具",
@@ -528,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: '常见问题',
     title: '大家最先会问的问题。',
-    leadHtml: '这里是简短回答；详细内容请查看<a href="/docs/">文档</a>。',
+    leadHtml: '这里是简短回答；详细内容请查看<a href="/zh/docs/">文档</a>。',
     items: [
       {
         question: 'Free 包含哪些内容？',

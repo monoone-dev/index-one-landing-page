@@ -24,7 +24,12 @@ export function useThemeMenu() {
     ],
   ])
 
-  const current = computed(() => modes.find(m => m.value === colorMode.preference) ?? modes[2])
+  // The saved mode is only known in the browser, so until the page is mounted it shows the same
+  // icon as the built page (system); a different one would not match what was rendered.
+  const mounted = ref(false)
+  onMounted(() => { mounted.value = true })
+  const mode = computed(() => mounted.value ? colorMode.preference : 'system')
+  const icon = computed(() => (modes.find(m => m.value === mode.value) ?? modes[2]).icon)
 
-  return { items, icon: computed(() => current.value.icon) }
+  return { items, icon, mode }
 }

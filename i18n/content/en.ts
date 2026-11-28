@@ -50,6 +50,7 @@ const content: SiteContent = {
     github: 'GitHub',
     changelog: 'Changelog',
     download: 'Download',
+    login: 'Login',
   },
   theme: {
     label: 'Theme',
@@ -409,7 +410,7 @@ const content: SiteContent = {
     after: "Free includes basic notes, editing, ordinary search, sync, reading and export within 1 GB, plus the monthly cloud allowance. Paid plans add more transcription, more cloud AI and more storage.",
     team: "Personal and each organization have separate subscriptions and balances. Team has 2.25 million interactive Ivy units plus 250,000 automation units per seat; automation units form a shared pool. Storage is shared by the organization. A seat does not change access rights. Free organizations: up to 2 with 5 members each, sharing the founder’s account storage.",
     lifecycle: "Cloud audio: 30 days by default; Free can choose 7/14/30 days, paid plans also 90. Cloud trash: kept until you empty it. Canceling does not delete content; paid rights last to period end. Export audio before its retention expires.",
-    docs: "Plans and billing · English docs",
+    docs: "Plans and billing",
     comparison: "Compare the plans",
     feature: "Plan feature",
     local: "Local Mac tools",

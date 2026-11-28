@@ -50,6 +50,7 @@ const content: SiteContent = {
     github: 'GitHub',
     changelog: '更新履歴',
     download: 'ダウンロード',
+    login: 'ログイン',
   },
   theme: {
     label: 'テーマ',
@@ -409,7 +410,7 @@ const content: SiteContent = {
     after: "Freeには、1 GBの範囲での基本的なノート、編集、通常の検索、同期、閲覧、エクスポートと、毎月のクラウド枠が含まれます。有料プランではクラウドAI、文字起こし、ストレージが増えます。",
     team: "Personal と各組織の契約・残高は別です。Team は 1 席あたり対話用 Ivy 225 万単位と自動処理用 25 万単位を含み、自動処理分を共同プールにします。容量は組織で共有。席はアクセス権を変えません。無料組織は最大 2、各 5 人で作成者のアカウント容量を共有します。",
     lifecycle: "クラウド音声は既定で 30 日。Free は 7/14/30 日、有料は 90 日も選択可能。クラウドのごみ箱は空にするまで保持。解約で内容は削除されず、有料権限は期間末まで有効。保持期限前に音声を書き出してください。",
-    docs: "プランと請求 · 英語の文書",
+    docs: "プランと請求",
     comparison: "プラン比較",
     feature: "プランの機能",
     local: "Mac のローカルツール",
@@ -528,7 +529,7 @@ const content: SiteContent = {
   faq: {
     eyebrow: 'よくある質問',
     title: 'まず多く寄せられる質問。',
-    leadHtml: 'ここでは簡潔にお答えします。詳しくは<a href="/docs/">ドキュメント</a>をご覧ください。',
+    leadHtml: 'ここでは簡潔にお答えします。詳しくは<a href="/ja/docs/">ドキュメント</a>をご覧ください。',
     items: [
       {
         question: 'Freeには何が含まれますか？',

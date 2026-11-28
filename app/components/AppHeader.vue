@@ -10,9 +10,8 @@ const links = computed(() => [
   { label: c.value.nav.features, to: to('/features') },
   { label: c.value.nav.privacy, to: to('/privacy') },
   { label: c.value.nav.pricing, to: to('/pricing') },
-  { label: c.value.offer.web, to: site.links.web },
   { label: c.value.nav.changelog, to: to('/changelog') },
-  { label: c.value.nav.docs, to: site.links.docs },
+  { label: c.value.nav.docs, to: to('/docs') },
 ])
 
 const language = useLanguageMenu()
@@ -27,7 +26,10 @@ const mobileMenuItems = computed<DropdownMenuItem[][]>(() => [
     { label: c.value.common.language, icon: language.icon.value, children: language.items.value },
     { label: c.value.theme.label, icon: theme.icon.value, children: theme.items.value },
   ],
-  [{ label: c.value.nav.download, icon: 'i-lucide-arrow-down-to-line', to: site.links.download, external: true }],
+  [
+    { label: c.value.nav.login, icon: 'i-lucide-log-in', to: site.links.web, external: true },
+    { label: c.value.nav.download, icon: 'i-lucide-arrow-down-to-line', to: site.links.download, external: true },
+  ],
 ])
 </script>
 
@@ -37,7 +39,7 @@ const mobileMenuItems = computed<DropdownMenuItem[][]>(() => [
       <div class="nav__inner glass">
         <BrandMark />
         <nav class="nav__links" :aria-label="c.common.primaryNav">
-          <NuxtLink v-for="link in links" :key="link.label" :to="link.to" class="nav__link" :data-section="link.to === site.links.docs && route.path.startsWith(site.links.docs) || undefined" :data-anchor="String(link.to).includes('#') || undefined">
+          <NuxtLink v-for="link in links" :key="link.label" :to="link.to" class="nav__link" :data-section="link.to === to('/docs') && route.path.includes('/docs/') || undefined" :data-anchor="String(link.to).includes('#') || undefined">
             {{ link.label }}
           </NuxtLink>
         </nav>
@@ -56,6 +58,7 @@ const mobileMenuItems = computed<DropdownMenuItem[][]>(() => [
             <UButton :to="site.links.repo" external color="neutral" variant="ghost" icon="i-simple-icons-github" :aria-label="c.hero.githubAria" />
             <LanguageSelect />
             <ThemeMenu />
+            <UButton :to="site.links.web" external color="neutral" variant="outline" :label="c.nav.login" />
             <UButton :to="site.links.download" external icon="i-lucide-arrow-down-to-line" :label="c.nav.download" />
           </div>
         </div>

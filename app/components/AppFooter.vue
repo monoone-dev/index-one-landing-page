@@ -12,7 +12,7 @@ const links = computed(() => [
   { label: c.value.nav.pricing, to: to('/pricing') },
   { label: c.value.offer.web, to: site.links.web },
   { label: c.value.nav.faq, to: to('/pricing#faq') },
-  { label: c.value.nav.docs, to: site.links.docs },
+  { label: c.value.nav.docs, to: to('/docs') },
   { label: c.value.nav.changelog, to: to('/changelog') },
   { label: c.value.nav.github, to: site.links.repo, external: true },
   { label: c.value.nav.download, to: site.links.download, external: true },
@@ -49,7 +49,7 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
           {{ link.label }}
         </NuxtLink>
       </nav>
-      <p class="foot__legal"><NuxtLink to="/docs/plans-and-billing/">{{ c.offer.docs }}</NuxtLink><template v-if="!isPricing"> · {{ c.offer.status }}</template></p>
+      <p class="foot__legal"><NuxtLink :to="to('/docs/plans-and-billing/')">{{ c.offer.docs }}</NuxtLink><template v-if="!isPricing"> · {{ c.offer.status }}</template></p>
       <p class="foot__legal" v-html="legal" />
       </div>
     </div>

@@ -9,7 +9,7 @@ Settings opens over the app, with its sections in a sidebar on the left. A **Sea
 ## General and Appearance
 
 - **General**: **Run setup again** reopens the first-run setup. Your existing settings are kept and prefilled.
-- **Appearance**: the **App language** (System by default; changing it reloads the window), **Light & dark** (Light, Dark or System), **Window transparency**, the **Accent color** (Warm orange by default, or Blue, Teal, Green, Orange or Pink) and where the note editor's **Formatting toolbar** sits (**Top bar** or **Dock**).
+- **Appearance**: the **App language** (System by default; changing it reloads the window), **Light & dark** (Light, Dark or System), **Window transparency**, the **Accent color** (Blue by default, or Warm orange, Teal, Green, Orange or Pink) and where the note editor's **Formatting toolbar** sits (**Top bar** or **Dock**).
 
 IndexOne has one look, called Surface, on the Mac and on the web; the older Studio, Paper and Minimalist looks were removed in [3.16](/changelog/#v3.16.0). The Mac window is see-through over the sidebar. Window transparency sets how much of your desktop shows through the frosted glass: 0% is the most frosted. When "Reduce transparency" is on in macOS, the window turns opaque.
 

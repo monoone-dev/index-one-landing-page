@@ -23,6 +23,7 @@ Settings › AI Models shows exactly which model writes notes and answers, for e
 
 **Ask Ivy** in the left rail opens a full-page chat over your whole library. Ask about decisions, owners, follow-ups or anything else in your meetings and notes.
 
+- **An AI answers.** The message box says that answers come from an AI system, so check anything important against the sources.
 - **Sources.** Under each answer, **Sources** lists the meetings and notes it used, with their dates. Click one to open it.
 - **History.** Your conversations are listed beside the chat, newest first, with **New chat** and a search field. Drag the edge of the history to resize it; the width is remembered on this Mac.
 - **Scope.** Use **Sources** in the question field (**Scope to a note or meeting…**) to pin a note or meeting, so Ivy answers from just that.

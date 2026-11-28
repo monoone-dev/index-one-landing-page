@@ -34,7 +34,7 @@ While you are signed in, Settings › Cloud storage shows everything you have re
 
 - How much of your storage you use, by category (recordings, uploaded files, attachments, shared files and trash) and by organization.
 - **Your files**, sorted largest or newest first. Select files and choose **Delete files**, or empty the trash in one step. Deleting files never deletes notes or transcripts; the note shows that the file was deleted, when and by whom.
-- **Keep recording files**: how long recording files are kept. After that time they are deleted automatically; transcripts, notes and attachments stay. Shortening it applies to existing recordings too, and IndexOne shows what gets deleted before you confirm. Longer retention comes with paid plans.
+- **Keep recording files**: how long recording files are kept. After that time they are deleted automatically; transcripts, notes and attachments stay. Shortening it applies to existing recordings too, and IndexOne shows what gets deleted before you confirm. Longer retention comes with paid plans. In cloud workspaces you can also choose whether to keep original recording files at all.
 
 ## Organization storage
 

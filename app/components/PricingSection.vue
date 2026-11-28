@@ -14,6 +14,7 @@ const c = useContent()
 const to = useLocalLink()
 const { locale } = useI18n()
 const legal = useLegalDocs()
+const { currency: visitorCurrency } = useCurrency()
 
 // Every amount, allowance and seat minimum comes from the billing catalog. A plan missing from it
 // must stop the build, never render as a price of zero.
@@ -21,6 +22,14 @@ function offerOf(id: PlanId) {
   const offer = catalog.offers.find(o => o.id === id)
   if (!offer) throw new Error(`billing-catalog.v1.json has no offer "${id}"`)
   return offer
+}
+// The catalog prices in PLN and lists the other currencies beside it; a missing one stops the build.
+function priceOf(id: PlanId, code: string) {
+  const { price } = offerOf(id)
+  if (code === price.currency) return price.amountMinor
+  const other = price.otherCurrencies.find(p => p.currency === code)
+  if (!other) throw new Error(`billing-catalog.v1.json has no ${code} price for "${id}"`)
+  return other.amountMinor
 }
 const currency = (code: string) => new Intl.NumberFormat(locale.value, { style: 'currency', currency: code, maximumFractionDigits: 0 })
 const quantity = (n: number) => new Intl.NumberFormat(locale.value).format(n)
@@ -41,7 +50,7 @@ const cards = computed(() => plans.map((plan) => {
     copy,
     featured: plan.id === 'personal',
     // Split so the number can be the hero and the currency sits beside it, in every locale's order.
-    price: currency(offer.price.currency).formatToParts(offer.price.amountMinor / 100),
+    price: currency(visitorCurrency.value).formatToParts(priceOf(plan.id, visitorCurrency.value) / 100),
     period: fill(copy.period, values),
     points: copy.points.map(point => fill(point, values)),
     trustIcon: trustIcons[plan.id],
@@ -55,7 +64,7 @@ const note = computed(() => {
   const team = offerOf('team')
   return fill(c.value.pricing.note, {
     seats: team.minSeats,
-    total: currency(team.price.currency).format(team.price.amountMinor * team.minSeats / 100),
+    total: currency(visitorCurrency.value).format(priceOf('team', visitorCurrency.value) * team.minSeats / 100),
   })
 })
 
@@ -107,7 +116,7 @@ const rows = computed(() => {
             </li>
           </ul>
           <UButton
-            :to="plan.available ? plan.href : '/docs/plans-and-billing/'"
+            :to="plan.available ? plan.href : to('/docs/plans-and-billing/')"
             :external="plan.available"
             block
             size="xl"
@@ -164,7 +173,7 @@ const rows = computed(() => {
           </details>
           <p class="details__links">
             <NuxtLink :to="to('/privacy')">{{ c.nav.privacy }}</NuxtLink>
-            <NuxtLink to="/docs/plans-and-billing/">{{ c.offer.docs }}</NuxtLink>
+            <NuxtLink :to="to('/docs/plans-and-billing/')">{{ c.offer.docs }}</NuxtLink>
             <NuxtLink :to="legal.terms" external>{{ c.footer.terms }}</NuxtLink>
           </p>
         </aside>

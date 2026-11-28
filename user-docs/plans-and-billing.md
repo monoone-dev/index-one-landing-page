@@ -28,6 +28,12 @@ Personal and Team include cloud transcription. With heavy use, new recordings ma
 
 Recordings that do not fit in the remaining fast allowance may go into the slower economy queue. When a recording does not fit in the remaining economy allowance, the service does not accept it for transcription. You can submit it again after the allowance renews. The Terms of Service set out how use is counted and how large each allowance is.
 
+## Buying and checking your plan
+
+When you buy, you accept the terms, the privacy policy and the withdrawal notice. A paid plan shows as a badge on your account. You can withdraw from a Personal subscription within 14 days in the billing settings. The Plugins screen shows which plugins your plan includes.
+
+In the Mac app, a card at the bottom of the sidebar shows your plan limits as three rings. A Free account sees its monthly Ivy allowance there.
+
 ## Free every month
 
 Every free personal account gets 200,000 Ivy units and 2 hours of cloud transcription each calendar month (UTC), without a card. Organizations do not receive a separate free allowance. Ordinary notes, editing, search, sync, reading and export remain Free within storage limits.

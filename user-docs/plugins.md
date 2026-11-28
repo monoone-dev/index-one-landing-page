@@ -37,7 +37,7 @@ A plugin runs only where it is installed, and each place has its own settings. T
 
 Only an organization's owners and admins can install or change plugins for that organization. Other members see "Only admins can install for an organization". A plugin that also works for one person can still be installed in your own places.
 
-## The plugins in 3.19
+## The plugins
 
 All three are free.
 
