@@ -24,6 +24,12 @@ export function useThemeMenu() {
     ],
   ])
 
-  // One fixed icon: it never depends on the mode, so it cannot disappear while the mode resolves.
-  return { items, icon: computed(() => 'i-lucide-sun-moon') }
+  // The saved mode is only known in the browser, so until the page is mounted it shows the same
+  // icon as the built page (system); a different one would not match what was rendered.
+  const mounted = ref(false)
+  onMounted(() => { mounted.value = true })
+  const mode = computed(() => mounted.value ? colorMode.preference : 'system')
+  const icon = computed(() => (modes.find(m => m.value === mode.value) ?? modes[2]).icon)
+
+  return { items, icon, mode }
 }
