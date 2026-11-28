@@ -1,10 +1,10 @@
 ---
 title: Recording and transcription
-description: How IndexOne records your mic and, with system audio capture on and macOS permission granted, the other side of a call, transcribes on your Mac with Whisper, shows live captions and recovers a failed recording.
+description: How IndexOne records your mic and, with system audio capture on and macOS permission granted, the other side of a call, transcribes on your Mac with Whisper in local mode or on IndexOne's servers in server processing mode, shows live captions and recovers a failed recording.
 keywords: recording, transcription, whisper, live captions, system audio, microphone, me others, process later, recover recording, generate note again, four hour limit, echo, speakers
 ---
 
-IndexOne records your microphone and, with system audio capture on and macOS permission granted, the other side of the call, turns both into one transcript on your Mac, and then has Ivy write the note. This page covers what happens while you record, which settings shape it, and what to do when a recording does not turn into a note.
+IndexOne records your microphone and, with system audio capture on and macOS permission granted, the other side of the call, turns both into one transcript, and then has Ivy write the note. In local mode, IndexOne transcribes the recording on your Mac with Whisper. In server processing mode (Ivy on the web), the transcript is made on IndexOne's servers. This page covers what happens while you record, which settings shape it, and what to do when a recording does not turn into a note.
 
 ![A recording in progress with Ivy answering a question beside the live transcript](shot:record-ivy "Recording with the live transcript on the right and Ask Ivy open over the note")
 
@@ -40,9 +40,9 @@ You can keep working while a long recording is transcribed.
 
 With **Voice trigger** on (Settings › Audio & Capture), say "start recording" and IndexOne starts. It listens with your Whisper model while idle, on your Mac.
 
-## Transcription on your Mac
+## Transcription
 
-Transcription always runs on your Mac with Whisper. In Settings › Transcription:
+In local mode, IndexOne transcribes the recording on your Mac with Whisper. In server processing mode (Ivy on the web), the transcript is made on IndexOne's servers. For transcription on your Mac, Settings › Transcription offers:
 
 - **Language**: Auto-detect, or force one language. Forcing helps when you mostly speak one language, because auto-detect can misfire on short clips.
 - **Model**: IndexOne recommends a size for your Mac and downloads it once. **Show every size** lists the others. Larger models are more accurate and slower.

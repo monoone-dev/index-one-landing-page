@@ -1,10 +1,10 @@
 ---
 title: Nagrywanie i transkrypcja
-description: Jak IndexOne nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także drugą stronę rozmowy, transkrybuje na Macu przez Whisper, pokazuje napisy na żywo i ratuje nieudane nagranie.
+description: Jak IndexOne nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także drugą stronę rozmowy, transkrybuje na Macu przez Whisper w trybie lokalnym albo na serwerach IndexOne w trybie serwerowym, pokazuje napisy na żywo i ratuje nieudane nagranie.
 keywords: nagrywanie, transkrypcja, whisper, napisy na żywo, dźwięk systemowy, mikrofon, me others, process later, odzyskiwanie nagrania, ponowne generowanie notatki, limit czterech godzin, echo, mówcy
 ---
 
-IndexOne nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także drugą stronę rozmowy, zamienia oba strumienie w jedną transkrypcję na Twoim Macu, a potem każe Ivy napisać notatkę. Ta strona opisuje, co dzieje się podczas nagrywania, jakie ustawienia na to wpływają i co zrobić, gdy nagranie nie zamieni się w notatkę.
+IndexOne nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także drugą stronę rozmowy, zamienia oba strumienie w jedną transkrypcję, a potem każe Ivy napisać notatkę. W trybie lokalnym IndexOne transkrybuje nagranie na Macu za pomocą Whisper. W trybie przetwarzania na serwerach IndexOne (Ivy on the web) transkrypcja powstaje na serwerach. Ta strona opisuje, co dzieje się podczas nagrywania, jakie ustawienia na to wpływają i co zrobić, gdy nagranie nie zamieni się w notatkę.
 
 ![Trwające nagranie, w którym Ivy odpowiada na pytanie obok transkrypcji na żywo](shot:record-ivy "Nagrywanie z transkrypcją na żywo po prawej i otwartym Ask Ivy nad notatką")
 
@@ -40,9 +40,9 @@ Możesz dalej pracować, gdy długie nagranie jest transkrybowane.
 
 Gdy włączone jest **Voice trigger** (Settings › Audio & Capture), powiedz „start recording”, a IndexOne zacznie nagrywać. W stanie bezczynności nasłuchuje przy użyciu Twojego modelu Whisper, na Twoim Macu.
 
-## Transkrypcja na Twoim Macu
+## Transkrypcja
 
-Transkrypcja zawsze działa na Twoim Macu przez Whisper. W Settings › Transcription:
+W trybie lokalnym IndexOne transkrybuje nagranie na Macu za pomocą Whisper. W trybie przetwarzania na serwerach IndexOne (Ivy on the web) transkrypcja powstaje na serwerach. Dla transkrypcji na Macu w Settings › Transcription ustawisz:
 
 - **Language**: Auto-detect albo wymuszenie jednego języka. Wymuszenie pomaga, gdy mówisz głównie w jednym języku, bo automatyczne wykrywanie może się mylić przy krótkich fragmentach.
 - **Model**: IndexOne poleca rozmiar dla Twojego Maca i pobiera go raz. **Show every size** wymienia pozostałe. Większe modele są dokładniejsze i wolniejsze.
