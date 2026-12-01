@@ -29,8 +29,6 @@ export type ProviderId = 'on-device' | 'ivy-web' | 'claude-code' | 'codex' | 'lo
 export type PlanId = 'free' | 'personal' | 'team'
 export type OfferBenefitId = 'local' | 'sync' | 'grow'
 
-export type ComparisonRowId = 'capture' | 'local-transcription' | 'local-ai' | 'ask-all' | 'local-data' | 'markdown' | 'encryption' | 'platforms' | 'price'
-
 export type PillarId = 'capture' | 'ivy' | 'privacy'
 
 export type ShowcaseTabId = 'record' | 'ask' | 'export'
@@ -60,7 +58,6 @@ export interface SiteContent {
     features: string
     privacy: string
     pricing: string
-    compare: string
     faq: string
     docs: string
     github: string
@@ -70,9 +67,7 @@ export interface SiteContent {
   }
   theme: {
     label: string
-    skinsGroup: string
     modesGroup: string
-    skins: Record<'studio' | 'paper' | 'minimalist', { label: string, description: string }>
     modes: Record<'light' | 'dark' | 'system', string>
   }
   hero: {
@@ -182,8 +177,18 @@ export interface SiteContent {
     basics: string
     ivy: string
     asr: string
-    asrPaid: string
+    /** Free's cloud transcription, with {hours} from the billing catalog. */
     asrBasic: string
+    /** Personal and Team: {hours} of fast transcription, then the economy queue. */
+    asrPaid: string
+    /** Plural forms by Intl.PluralRules category, with a {count} placeholder. */
+    hours: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }
+    /** Plural forms by Intl.PluralRules category; {count} may be a list such as "7, 14 or 30". */
+    days: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }
+    /** Comparison row: saving screen recordings in the cloud. */
+    screen: string
+    /** Comparison row: how long cloud audio can be kept, from the billing catalog. */
+    retention: string
     storage: string
     /** Gigabyte unit in the comparison table ("GB", in French "Go"). */
     gb: string
@@ -202,22 +207,13 @@ export interface SiteContent {
     currencyLabel: string
     /** Under the plan cards, with {seats} and {total} from the billing catalog. */
     note: string
+    /** One sentence under the plan cards: checkout charges PLN, with {personal} and {team} in PLN from the billing catalog. */
+    billing: string
     compareLink: string
     /** Phones only: a one-line Personal summary above the cards, with a link down to its card. */
     peek: { benefit: string, link: string }
-    /** `period` may use {seats}; `points` may use {ivy} and {storage}, all from the billing catalog. */
+    /** `period` may use {seats}; `points` may use {ivy}, {storage} and {asr}, all from the billing catalog. */
     plans: Record<PlanId, { name: string, audience: string, period: string, points: string[], cta: string, trust: string }>
-  }
-  compare: {
-    eyebrow: string
-    title: string
-    lead: string
-    capability: string
-    caption: string
-    labels: { yes: string, partial: string, no: string, unknown: string }
-    notStated: string
-    footnote: string
-    rows: Record<ComparisonRowId, { criterion: string, cells: [string, string, string, string, string, string] }>
   }
   faq: {
     eyebrow: string
@@ -277,6 +273,9 @@ export interface SiteContent {
     withdrawal: string
     dpa: string
     meetingBot: string
+    /** The support e-mail link. */
     contact: string
+    /** The public questions and answers on GitHub Discussions. */
+    community: string
   }
 }

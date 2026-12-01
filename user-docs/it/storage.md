@@ -7,7 +7,7 @@ keywords: archiviazione, spazio su disco, limite di archiviazione, liberare spaz
 IndexOne ha due tipi di archiviazione. Settings › Storage riguarda il disco di questo Mac. Settings › Cloud storage riguarda ciò che conservi nel tuo account IndexOne. Note e trascrizioni non vengono mai eliminate da nessuna delle due: contano solo i file di registrazione e gli altri file.
 
 
-Per la futura offerta cloud, vedi [Plans and billing](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei modelli di testo non è un'anonimizzazione completa.
+Per i piani e le quote cloud, vedi [Plans and billing](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei modelli di testo non è un'anonimizzazione completa.
 
 ## Archiviazione su questo Mac
 

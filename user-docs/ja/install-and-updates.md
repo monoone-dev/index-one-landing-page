@@ -10,7 +10,7 @@ IndexOne は署名つきの DMG で配布され、3.8 以降はアプリの中�
 
 最新の DMG と `SHA256SUMS.txt` を、[最新リリース](https://github.com/monoone-dev/index-one-landing-page/releases/latest)からダウンロードします。DMG は Apple による署名と公証を受けています。
 
-IndexOne 3.31 は、macOS 13.4 以降を搭載した Apple Silicon Mac（M1 以降）で動作します。
+IndexOne は、macOS 13.4 以降を搭載した Apple Silicon Mac（M1 以降）で動作します。
 
 ### ダウンロードを検証する
 

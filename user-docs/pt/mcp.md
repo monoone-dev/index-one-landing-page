@@ -1,7 +1,7 @@
 ---
 title: O servidor MCP local e apps de IA
-description: Deixe o Claude Desktop, o Claude Code e outros apps de IA lerem suas reuniões do IndexOne por um servidor MCP somente leitura que roda apenas no seu Mac.
-keywords: mcp, servidor local, claude desktop, claude code, apps de ia, config, bearer token, somente leitura, workspaces, organizações, guia do agente, pacote de skills, vault skills
+description: Deixe o Claude e outros apps de IA lerem suas reuniões: um servidor MCP somente leitura no seu Mac e um remoto para os espaços na nuvem, com token pessoal.
+keywords: mcp, servidor local, mcp remoto, token mcp, claude desktop, claude code, apps de ia, config, bearer token, somente leitura, workspaces, organizações, guia do agente, pacote de skills, vault skills
 ---
 
 O IndexOne pode rodar um pequeno servidor no seu Mac que permite a apps de IA, como o Claude Desktop e o Claude Code, ler suas reuniões e notas. Ele usa o MCP, o Model Context Protocol. O servidor é somente leitura, escuta apenas neste Mac e fica desligado até você ativá-lo.
@@ -11,6 +11,7 @@ O IndexOne pode rodar um pequeno servidor no seu Mac que permite a apps de IA, c
 - **Somente local.** Ele escuta em `127.0.0.1:8765`. Nada nele é acessível pela internet, e pedidos endereçados a qualquer outro nome de host são recusados.
 - **Somente leitura.** Um app de IA pode pesquisar e ler suas reuniões, nunca escrever nem alterá-las.
 - **Protegido por uma chave.** Todo pedido precisa levar a chave privada da sua configuração.
+- **O app que você conecta decide o que acontece depois.** O servidor só responde neste Mac, mas um app de IA que lê suas reuniões pode enviar o que leu ao próprio modelo na nuvem. Conecte apenas apps em que você confia com esse conteúdo.
 - **Respeita os bloqueios.** As reuniões de uma pasta bloqueada ficam ocultas dos apps de IA, a menos que você tenha desbloqueado essa pasta no IndexOne, e as cópias de Personal e das suas organizações não podem ser lidas enquanto o próprio IndexOne está bloqueado. Veja [O modelo de bloqueio](/docs/lock-model/).
 
 Os apps de IA podem pesquisar reuniões, transcrições, notas e documentos importados, por palavras ou pelo sentido; ler a nota, a transcrição e os tópicos de uma reunião; listar compromissos em aberto; montar um resumo de tudo sobre uma pessoa ou projeto; e navegar pelos seus workspaces, pastas de notas, projetos e tarefas da organização.
@@ -56,6 +57,26 @@ Se um app de IA usava uma organização antes da [3.17](/changelog/#v3.17.0), at
 ## Programas que o IndexOne inicia
 
 Antes de iniciar um programa em seu nome, como um novo caminho para o Claude Code definido em Settings › Connectors, o IndexOne pede que você confirme em uma caixa de diálogo que cita o programa. Se você disser não, nada é executado.
+
+## MCP remoto para seus espaços na nuvem
+
+Os espaços Personal e de organizações ficam no IndexOne na web e têm o próprio servidor MCP somente leitura em `https://api.index-one.io/mcp`. Ele funciona sem o app para Mac.
+
+1. No IndexOne na web, abra Settings › Connectors e crie um token MCP pessoal. Escolha quais organizações ele pode ler e quando ele expira.
+2. Copie o token. Ele aparece uma única vez.
+3. Adicione o servidor ao seu app de IA com o token. No Claude Code, por exemplo:
+
+```bash
+claude mcp add --transport http --scope user index-one https://api.index-one.io/mcp --header "Authorization: Bearer <your-token>"
+```
+
+- Ele lê as reuniões, transcrições, notas, documentos, pessoas e compromissos que você pode ler nesses espaços, e nunca escreve.
+- O conteúdo que você não pode abrir e os espaços com o processamento de IA desativado ficam invisíveis para ele.
+- Uma organização só pode ser lida enquanto os proprietários e administradores dela permitirem o acesso por MCP. Em uma organização nova, ele fica desativado.
+- Apague ou gere de novo um token em Settings › Connectors para cortar o acesso de um app na hora.
+
+> [!WARNING]
+> Qualquer pessoa que tenha o token pode ler o conteúdo que ele permite. Guarde-o só para você e nunca o cole em uma issue ou em um chat.
 
 ## Ensine o IndexOne ao seu agente
 

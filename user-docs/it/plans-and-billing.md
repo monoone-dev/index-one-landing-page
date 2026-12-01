@@ -18,7 +18,7 @@ I piani cloud qui sotto seguono il catalogo **2026-11-15.v1**. Acquista un piano
 | Bot di Google Meet | — | — | Incluso |
 | Registrazioni dello schermo nel cloud | — | Incluse | Incluse |
 
-Team parte da 150 PLN netti al mese. Con un'aliquota IVA illustrativa del 23%, sono 92,25 PLN per postazione e 184,50 PLN per due. L'imposta applicabile a te può essere diversa. L'applicazione deve mostrare postazioni, imposta e totale finale prima di qualsiasi acquisto. Al lancio non sono offerti piani annuali, altre valute né componenti aggiuntivi a pagamento. Registrare lo schermo su un Mac è gratuito. Salvare le registrazioni dello schermo nel cloud richiede Personal o Team.
+Team parte da 150 PLN netti al mese. Con un'aliquota IVA illustrativa del 23%, sono 92,25 PLN per postazione e 184,50 PLN per due. L'imposta applicabile a te può essere diversa. L'applicazione deve mostrare postazioni, imposta e totale finale prima di qualsiasi acquisto. Al lancio non sono offerti piani annuali, altre valute né componenti aggiuntivi a pagamento; i prezzi che il sito mostra in EUR o USD sono indicativi, mentre pagamento e fatture sono in PLN. Registrare lo schermo su un Mac è gratuito. Salvare le registrazioni dello schermo nel cloud richiede Personal o Team.
 
 Le unità di Ivy misurano un budget di elaborazione, non i token grezzi del modello né un numero garantito di risposte. Team divide la quota di ogni postazione in 2,25 milioni di unità interattive e 250.000 unità per un pool di automazione condiviso. La trascrizione automatica (ASR) è per postazione. Cambiare l'assegnazione di una postazione non azzera la quota già consumata. La quota Free si rinnova all'inizio di ogni mese di calendario in UTC. Le quote Personal e Team si rinnovano all'inizio di ogni periodo di fatturazione. GB indica un miliardo di byte.
 
@@ -32,7 +32,7 @@ Le registrazioni che non rientrano nella quota fast rimanente possono finire nel
 
 Quando acquisti, accetti i termini, l'informativa sulla privacy e l'informativa sul recesso. Un piano a pagamento compare come etichetta sul tuo account. Puoi recedere da un abbonamento Personal entro 14 giorni nelle impostazioni di fatturazione. La schermata Plugins mostra quali plugin sono inclusi nel tuo piano.
 
-Nell'app per Mac, una scheda in fondo alla barra laterale mostra i limiti del tuo piano come tre anelli. Un account Free vi vede la sua quota mensile di Ivy.
+Nell'app per Mac, una scheda in fondo alla barra laterale mostra i limiti del tuo piano come due anelli: unità Ivy e spazio cloud. Un account Free vi vede la sua quota mensile di Ivy.
 
 ## Gratis ogni mese
 
@@ -58,7 +58,7 @@ L'audio nel cloud è conservato per 30 giorni per impostazione predefinita. Free
 
 La disdetta mantiene i diritti a pagamento fino alla fine del periodo pagato. Un rinnovo non riuscito ha un periodo di tolleranza di 14 giorni secondo il contratto di fatturazione. Dopo un passaggio a un piano inferiore, superare lo spazio di archiviazione limita la nuova crescita, mentre lettura, esportazione ed eliminazione restano disponibili, con 90 giorni di protezione dopo il passaggio. La fatturazione non elimina automaticamente i contenuti. Il lavoro già accettato e le bozze devono essere conservati.
 
-Acquisti, fatture, metodo di pagamento e disdetta si gestiscono nell'app web, che apre Stripe Checkout e il portale clienti di Stripe. Stripe mostra il prezzo finale con le imposte prima del pagamento. Non viene promesso alcun SLA. Per l'assistenza attuale, usa le [discussioni pubbliche](https://github.com/monoone-dev/index-one-landing-page/discussions) senza pubblicare contenuti personali delle riunioni.
+Acquisti, fatture, metodo di pagamento e disdetta si gestiscono nell'app web, che apre Stripe Checkout e il portale clienti di Stripe. Stripe mostra il prezzo finale con le imposte prima del pagamento. Non viene promesso alcun SLA. Per assistenza sul tuo account o sulla fatturazione, scrivi a [support@index-one.io](mailto:support@index-one.io). Per domande generali, usa le [discussioni pubbliche](https://github.com/monoone-dev/index-one-landing-page/discussions) senza pubblicare contenuti personali delle riunioni.
 
 ## Piattaforme e privacy
 

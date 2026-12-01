@@ -7,7 +7,7 @@ keywords: ocultação de dados, redação, processamento na nuvem, consentimento
 Antes de o texto ir para uma IA na nuvem, o IndexOne remove os dados pessoais dele e os coloca de volta nas suas notas depois. Nada vai para o Claude Code ou o Codex até você permitir o processamento na nuvem uma vez, e cada chamada fica listada no Analytics.
 
 
-Para a futura oferta na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. A ocultação por padrões não é anonimização completa.
+Para os planos e as cotas na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. A ocultação por padrões não é anonimização completa.
 
 ## Quando a ocultação se aplica
 

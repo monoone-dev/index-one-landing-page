@@ -1,6 +1,6 @@
 ---
 title: Skróty klawiszowe
-description: Skróty klawiszowe w IndexOne 3.31, od jedynego skrótu globalnego dla paska nagrywania po edytor notatek, Ask Ivy i podglądy plików.
+description: Skróty klawiszowe w IndexOne, od jedynego skrótu globalnego dla paska nagrywania po edytor notatek, Ask Ivy i podglądy plików.
 keywords: skróty klawiszowe, skrót globalny, pasek nagrywania, szybkie wyszukiwanie, nowa notatka, pogrubienie, kursywa, przekreślenie, lista kontrolna, nagłówek, menu ukośnika, ask ivy, cmd j, escape, podgląd pliku
 ---
 

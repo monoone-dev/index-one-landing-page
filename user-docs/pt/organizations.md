@@ -7,7 +7,7 @@ keywords: organizações, personal, conta, entrar, convidar, funções, espaços
 Personal e as organizações são os lugares que ficam na sua conta IndexOne. Personal é só seu; uma organização é compartilhada com uma equipe. Ambos são os mesmos que você vê no IndexOne na web, e ambos abrem no seu Mac com as mesmas telas de On this Mac.
 
 
-Para a futura oferta na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
+Para os planos e as cotas na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
 
 ## Entrar na conta
 

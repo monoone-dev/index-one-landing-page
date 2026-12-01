@@ -7,7 +7,7 @@ keywords: bienvenue, présentation, premiers pas, local d’abord, on this mac, 
 IndexOne enregistre vos réunions, les transcrit et rédige une note claire pour chacune. Dès l’installation, tout cela se passe sur votre Mac, et vos notes peuvent quitter l’application en Markdown simple quand vous le voulez.
 
 
-Pour l’offre cloud à venir, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
+Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
 
 ## Trois endroits où vit votre travail
 

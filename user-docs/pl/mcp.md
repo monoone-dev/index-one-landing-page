@@ -1,7 +1,7 @@
 ---
 title: Lokalny serwer MCP i aplikacje AI
-description: Pozwól Claude Desktop, Claude Code i innym aplikacjom AI czytać Twoje spotkania przez serwer MCP tylko do odczytu, działający wyłącznie na Twoim Macu.
-keywords: mcp, serwer lokalny, claude desktop, claude code, aplikacje ai, konfiguracja, token bearer, tylko do odczytu, przestrzenie robocze, organizacje, przewodnik dla agenta, pakiet umiejętności, vault skills
+description: Pozwól Claude i innym aplikacjom AI czytać Twoje spotkania: serwer MCP tylko do odczytu na Macu i zdalny dla przestrzeni w chmurze, z osobistym tokenem.
+keywords: mcp, serwer lokalny, zdalny mcp, token mcp, claude desktop, claude code, aplikacje ai, konfiguracja, token bearer, tylko do odczytu, przestrzenie robocze, organizacje, przewodnik dla agenta, pakiet umiejętności, vault skills
 ---
 
 IndexOne może uruchomić na Twoim Macu mały serwer, który pozwala aplikacjom AI, takim jak Claude Desktop i Claude Code, czytać Twoje spotkania i notatki. Korzysta z MCP, czyli Model Context Protocol. Serwer jest tylko do odczytu, nasłuchuje wyłącznie na tym Macu i jest wyłączony, dopóki go nie włączysz.
@@ -11,6 +11,7 @@ IndexOne może uruchomić na Twoim Macu mały serwer, który pozwala aplikacjom 
 - **Tylko lokalnie.** Nasłuchuje pod adresem `127.0.0.1:8765`. Nic na nim nie jest dostępne z internetu, a żądania kierowane do jakiejkolwiek innej nazwy hosta są odrzucane.
 - **Tylko do odczytu.** Aplikacja AI może przeszukiwać i czytać Twoje spotkania, ale nigdy ich zapisywać ani zmieniać.
 - **Chroniony kluczem.** Każde żądanie musi zawierać prywatny klucz z Twojej konfiguracji.
+- **O dalszym losie danych decyduje podłączona aplikacja.** Serwer odpowiada tylko na tym Macu, ale aplikacja AI, która czyta Twoje spotkania, może wysłać przeczytane treści do własnego modelu w chmurze. Podłączaj tylko aplikacje, którym powierzasz te treści.
 - **Szanuje blokady.** Spotkania w zablokowanym folderze pozostają ukryte przed aplikacjami AI, chyba że odblokujesz ten folder w IndexOne, a kopie Personal i Twoich organizacji nie są czytelne, gdy sam IndexOne jest zablokowany. Zobacz [Model blokad](/docs/lock-model/).
 
 Aplikacje AI mogą przeszukiwać spotkania, transkrypcje, notatki i zaimportowane dokumenty, według słów lub według znaczenia; czytać notatkę, transkrypcję i tematy spotkania; wyświetlać otwarte zobowiązania; budować podsumowanie wszystkiego o danej osobie lub projekcie; oraz przeglądać Twoje przestrzenie robocze, foldery notatek, projekty i zadania organizacji.
@@ -56,6 +57,26 @@ Jeśli aplikacja AI korzystała z organizacji przed [3.17](/changelog/#v3.17.0),
 ## Programy uruchamiane przez IndexOne
 
 Zanim IndexOne uruchomi program w Twoim imieniu, na przykład nową ścieżkę do Claude Code ustawioną w Settings › Connectors, prosi Cię o potwierdzenie w oknie, które podaje nazwę programu. Jeśli odmówisz, nic się nie uruchomi.
+
+## Zdalny MCP dla przestrzeni w chmurze
+
+Przestrzenie Personal i organizacji znajdują się w IndexOne w sieci i mają własny serwer MCP tylko do odczytu pod adresem `https://api.index-one.io/mcp`. Działa bez aplikacji na Maca.
+
+1. W IndexOne w sieci otwórz Settings › Connectors i utwórz osobisty token MCP. Wybierz, które organizacje może czytać i kiedy wygasa.
+2. Skopiuj token. Jest pokazywany tylko raz.
+3. Dodaj serwer do swojej aplikacji AI razem z tokenem. Na przykład w Claude Code:
+
+```bash
+claude mcp add --transport http --scope user index-one https://api.index-one.io/mcp --header "Authorization: Bearer <your-token>"
+```
+
+- Czyta spotkania, transkrypcje, notatki, dokumenty, osoby i zobowiązania, które możesz czytać w tych przestrzeniach, i nigdy niczego nie zapisuje.
+- Treści, których nie możesz otworzyć, oraz przestrzenie z wyłączonym przetwarzaniem AI pozostają dla niego niewidoczne.
+- Organizacja jest czytelna tylko wtedy, gdy jej właściciele i administratorzy zezwalają na dostęp przez MCP. W nowej organizacji jest on wyłączony.
+- Usuń lub wygeneruj ponownie token w Settings › Connectors, aby natychmiast odciąć aplikację.
+
+> [!WARNING]
+> Każdy, kto ma token, może czytać treści, na które on pozwala. Zachowaj go dla siebie i nigdy nie wklejaj go do zgłoszenia ani na czat.
 
 ## Naucz swojego agenta IndexOne
 

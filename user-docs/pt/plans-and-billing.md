@@ -18,7 +18,7 @@ Os planos na nuvem abaixo seguem o catálogo **2026-11-15.v1**. Compre um plano 
 | Bot do Google Meet | — | — | Incluído |
 | Gravações de tela na nuvem | — | Incluído | Incluído |
 
-O Team começa em 150 PLN líquidos por mês. Com uma alíquota ilustrativa de IVA de 23%, isso dá 92,25 PLN por assento e 184,50 PLN por dois. O imposto aplicável a você pode ser diferente. O aplicativo deve mostrar os assentos, o imposto e o total final antes de qualquer compra. Não são oferecidos planos anuais, outras moedas nem complementos pagos no lançamento. Gravar a tela em um Mac é gratuito; salvar gravações de tela na nuvem exige Personal ou Team.
+O Team começa em 150 PLN líquidos por mês. Com uma alíquota ilustrativa de IVA de 23%, isso dá 92,25 PLN por assento e 184,50 PLN por dois. O imposto aplicável a você pode ser diferente. O aplicativo deve mostrar os assentos, o imposto e o total final antes de qualquer compra. Não são oferecidos planos anuais, outras moedas nem complementos pagos no lançamento; os preços que o site mostra em EUR ou USD são aproximados, e o pagamento e as faturas são em PLN. Gravar a tela em um Mac é gratuito; salvar gravações de tela na nuvem exige Personal ou Team.
 
 As unidades do Ivy medem um orçamento de processamento, não tokens brutos do modelo nem um número garantido de respostas. O Team divide a cota de cada assento em 2,25 milhões de unidades interativas e 250.000 unidades para um pool de automação compartilhado. O ASR é por assento. Trocar o titular de um assento não zera a cota já gasta. A cota do Free se renova no início de cada mês-calendário em UTC. As cotas do Personal e do Team se renovam no início de cada período de cobrança. GB significa um bilhão de bytes.
 
@@ -32,7 +32,7 @@ As gravações que não cabem na cota rápida restante podem ir para a fila econ
 
 Ao comprar, você aceita os termos, a política de privacidade e o aviso de desistência. Um plano pago aparece como um selo na sua conta. Você pode desistir de uma assinatura Personal em até 14 dias nas configurações de cobrança. A tela Plugins mostra quais plugins o seu plano inclui.
 
-No app do Mac, um cartão na parte de baixo da barra lateral mostra os limites do seu plano em três anéis. Uma conta Free vê ali a cota mensal do Ivy.
+No app do Mac, um cartão na parte de baixo da barra lateral mostra os limites do seu plano em dois anéis: unidades Ivy e armazenamento na nuvem. Uma conta Free vê ali a cota mensal do Ivy.
 
 ## Free todo mês
 
@@ -58,7 +58,7 @@ O áudio na nuvem é mantido por 30 dias por padrão. O Free pode escolher 7, 14
 
 Cancelar preserva os direitos pagos até o fim do período pago. Uma renovação que falha tem 14 dias de carência, conforme o contrato de cobrança. Após um downgrade, exceder o armazenamento restringe o novo crescimento, enquanto a leitura, a exportação e a exclusão continuam disponíveis, com 90 dias de proteção de downgrade. A cobrança não exclui conteúdo automaticamente. O trabalho já aceito e os rascunhos devem ser preservados.
 
-Compras, faturas, forma de pagamento e cancelamento são gerenciados no app web, que abre o Stripe Checkout e o portal do cliente do Stripe. O Stripe mostra o preço final com impostos antes de você pagar. Nenhum SLA é prometido. Para o suporte atual, use as [discussões públicas](https://github.com/monoone-dev/index-one-landing-page/discussions) sem publicar conteúdo pessoal de reuniões.
+Compras, faturas, forma de pagamento e cancelamento são gerenciados no app web, que abre o Stripe Checkout e o portal do cliente do Stripe. O Stripe mostra o preço final com impostos antes de você pagar. Nenhum SLA é prometido. Para ajuda com a sua conta ou a cobrança, escreva para [support@index-one.io](mailto:support@index-one.io). Para perguntas gerais, use as [discussões públicas](https://github.com/monoone-dev/index-one-landing-page/discussions) sem publicar conteúdo pessoal de reuniões.
 
 ## Plataformas e privacidade
 

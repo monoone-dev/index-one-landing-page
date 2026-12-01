@@ -7,7 +7,7 @@ keywords: stockage, espace disque, limite de stockage, libérer de l’espace, e
 IndexOne a deux types de stockage. Settings › Storage concerne le disque de ce Mac. Settings › Cloud storage concerne ce que vous conservez dans votre compte IndexOne. Ni l’un ni l’autre ne supprime jamais les notes et les transcriptions ; seuls les fichiers d’enregistrement et les autres fichiers comptent.
 
 
-Pour l’offre cloud à venir, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
+Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
 
 ## Stockage sur ce Mac
 

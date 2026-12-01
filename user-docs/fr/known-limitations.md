@@ -1,10 +1,10 @@
 ---
 title: Limites connues
-description: Ce qu’IndexOne 3.31 ne fait pas ou exige pour fonctionner : Mac et macOS, durée d’enregistrement, mémoire, comptes et confidentialité.
+description: Ce qu’IndexOne ne fait pas ou exige pour fonctionner : Mac et macOS, durée d’enregistrement, mémoire, comptes et confidentialité.
 keywords: limites connues, prérequis, apple silicon, intel, macos, limite d’enregistrement, mémoire, hors ligne, masquage des noms, limites
 ---
 
-Cette page énonce simplement les limites d’IndexOne 3.31 que vous pouvez rencontrer. Chacune est exacte pour l’application telle qu’elle est livrée.
+Cette page énonce simplement les limites d’IndexOne que vous pouvez rencontrer. Chacune est exacte pour l’application telle qu’elle est livrée.
 
 ## Mac et macOS
 
@@ -32,7 +32,7 @@ Cette page énonce simplement les limites d’IndexOne 3.31 que vous pouvez renc
 ## Contrôles de confidentialité
 
 - Le masquage des noms est désactivé tant que vous n’avez pas téléchargé son modèle, et il ne couvre que les noms en polonais et en anglais. Il ne peut pas fonctionner pendant un enregistrement ; voir [Masquage des données et traitement dans le cloud](/docs/redaction/).
-- Les visages, l’écriture manuscrite et tout ce qui est visible dans une image ne peuvent pas être masqués. Les images ne quittent le Mac que si vous activez **Send note images to the AI model**.
+- Les visages, l’écriture manuscrite et tout ce qui est visible dans une image ne peuvent pas être masqués. Les images ne quittent le Mac que si vous activez **Send note images to the AI model**, ou si vous autorisez Claude Code ou Codex à regarder les images d’une vidéo que vous importez. Dans les espaces Personal et d’organisation, Study notes et les questions sur des images envoient les images ou images de vidéo sélectionnées au fournisseur d’IA dans le cloud.
 - Une fois le traitement dans le cloud autorisé, Settings n’a aucun interrupteur pour le retirer. Pour arrêter, choisissez Ivy on this Mac pour chaque espace de travail.
 - Le verrouillage de l’application n’arrête ni l’enregistrement ni les applications connectées. Une application d’IA connectée via le serveur MCP local peut toujours lire les espaces que vous avez autorisés pendant que l’application est verrouillée. Voir [Verrouillage de l’application et Touch ID](/docs/app-lock/).
 - Les verrous et la protection ne sont disponibles que dans On this Mac, pas dans les espaces Personal ou d’organisation.

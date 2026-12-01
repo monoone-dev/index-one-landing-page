@@ -18,7 +18,7 @@ Les forfaits cloud ci-dessous suivent le catalogue **2026-11-15.v1**. Achetez un
 | Bot Google Meet | — | — | Inclus |
 | Enregistrements d’écran dans le cloud | — | Inclus | Inclus |
 
-Team commence à 150 PLN HT par mois. Avec un taux de TVA de 23 % à titre d’exemple, cela fait 92,25 PLN par siège et 184,50 PLN pour deux. La taxe qui s’applique à vous peut différer. L’application doit afficher les sièges, la taxe et le total final avant tout achat. Au lancement, il n’y a ni forfaits annuels, ni autres devises, ni options payantes. L’enregistrement de l’écran sur un Mac est gratuit ; sauvegarder des enregistrements d’écran dans le cloud nécessite Personal ou Team.
+Team commence à 150 PLN HT par mois. Avec un taux de TVA de 23 % à titre d’exemple, cela fait 92,25 PLN par siège et 184,50 PLN pour deux. La taxe qui s’applique à vous peut différer. L’application doit afficher les sièges, la taxe et le total final avant tout achat. Au lancement, il n’y a ni forfaits annuels, ni autres devises, ni options payantes ; les prix que le site affiche en EUR ou en USD sont approximatifs, et le paiement et les factures sont en PLN. L’enregistrement de l’écran sur un Mac est gratuit ; sauvegarder des enregistrements d’écran dans le cloud nécessite Personal ou Team.
 
 Les unités Ivy mesurent un budget de traitement, et non des tokens de modèle bruts ni un nombre garanti de réponses. Team répartit la dotation de chaque siège en 2,25 millions d’unités interactives et 250 000 unités pour une réserve d’automatisation partagée. L’ASR est comptée par siège. Changer l’attribution d’un siège ne réinitialise pas le quota déjà consommé. Le quota Free se renouvelle au début de chaque mois calendaire en UTC. Les quotas Personal et Team se renouvellent au début de chaque période de facturation. Un Go correspond à un milliard d’octets.
 
@@ -32,7 +32,7 @@ Les enregistrements qui ne tiennent pas dans le quota rapide restant peuvent pas
 
 Quand vous achetez, vous acceptez les conditions, la politique de confidentialité et l’information sur le droit de rétractation. Un forfait payant s’affiche sous forme de badge sur votre compte. Vous pouvez vous rétracter d’un abonnement Personal dans un délai de 14 jours dans les réglages de facturation. L’écran Plugins indique quels plugins votre forfait inclut.
 
-Dans l’application Mac, une carte en bas de la barre latérale affiche les limites de votre forfait sous forme de trois anneaux. Un compte Free y voit son quota Ivy mensuel.
+Dans l’application Mac, une carte en bas de la barre latérale affiche les limites de votre forfait sous forme de deux anneaux : les unités Ivy et le stockage cloud. Un compte Free y voit son quota Ivy mensuel.
 
 ## Gratuit chaque mois
 
@@ -58,7 +58,7 @@ L’audio dans le cloud est conservé 30 jours par défaut. Free peut choisir 7,
 
 La résiliation préserve les droits payés jusqu’à la fin de la période payée. Un renouvellement échoué bénéficie d’un délai de grâce de 14 jours selon le contrat de facturation. Après une rétrogradation, un dépassement du stockage limite toute nouvelle croissance, tandis que la lecture, l’export et la suppression restent disponibles, avec 90 jours de protection après la rétrogradation. La facturation ne supprime pas automatiquement de contenu. Les travaux déjà acceptés et les brouillons doivent être préservés.
 
-Les achats, les factures, le moyen de paiement et la résiliation se gèrent dans l’application web, qui ouvre Stripe Checkout et le portail client Stripe. Stripe affiche le prix final avec la taxe avant que vous ne payiez. Aucun SLA n’est promis. Pour obtenir de l’aide actuelle, utilisez les [discussions publiques](https://github.com/monoone-dev/index-one-landing-page/discussions) sans y publier de contenu personnel de réunion.
+Les achats, les factures, le moyen de paiement et la résiliation se gèrent dans l’application web, qui ouvre Stripe Checkout et le portail client Stripe. Stripe affiche le prix final avec la taxe avant que vous ne payiez. Aucun SLA n’est promis. Pour obtenir de l’aide sur votre compte ou la facturation, écrivez à [support@index-one.io](mailto:support@index-one.io). Pour les questions générales, utilisez les [discussions publiques](https://github.com/monoone-dev/index-one-landing-page/discussions) sans y publier de contenu personnel de réunion.
 
 ## Plateformes et confidentialité
 

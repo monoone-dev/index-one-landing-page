@@ -1,10 +1,10 @@
 ---
 title: Limitações conhecidas
-description: O que o IndexOne 3.31 não faz ou exige para funcionar, dos requisitos de Mac e macOS à duração da gravação, memória, contas e controles de privacidade.
+description: O que o IndexOne não faz ou exige para funcionar, dos requisitos de Mac e macOS à duração da gravação, memória, contas e controles de privacidade.
 keywords: limitações conhecidas, requisitos, apple silicon, intel, macos, limite de gravação, memória, offline, mascaramento de nomes, limites
 ---
 
-Esta página lista, de forma direta, as limitações do IndexOne 3.31 que você pode encontrar. Cada uma delas vale para o app como ele é entregue.
+Esta página lista, de forma direta, as limitações do IndexOne que você pode encontrar. Cada uma delas vale para o app como ele é entregue.
 
 ## Mac e macOS
 
@@ -32,7 +32,7 @@ Esta página lista, de forma direta, as limitações do IndexOne 3.31 que você 
 ## Controles de privacidade
 
 - O mascaramento de nomes fica desativado até você baixar o modelo dele, e cobre apenas nomes em polonês e inglês. Ele não pode rodar durante uma gravação. Veja [Redação e processamento na nuvem](/docs/redaction/).
-- Rostos, escrita à mão e qualquer outra coisa visível em uma imagem não podem ser mascarados. As imagens só saem do Mac se você ativar **Send note images to the AI model**.
+- Rostos, escrita à mão e qualquer outra coisa visível em uma imagem não podem ser mascarados. As imagens só saem do Mac se você ativar **Send note images to the AI model** ou permitir que o Claude Code ou o Codex vejam as imagens de um vídeo que você importar. Nos espaços Personal e de organizações, Study notes e as perguntas sobre imagens enviam as imagens ou os quadros de vídeo selecionados ao provedor de IA na nuvem.
 - Depois que o processamento na nuvem é permitido, Settings não tem um interruptor para desfazer isso. Para parar, escolha Ivy on this Mac em cada workspace.
 - O App lock não impede a gravação nem os apps conectados. Um app de IA conectado pelo servidor MCP local ainda pode ler os workspaces que você permitiu enquanto o app está bloqueado. Veja [App lock e Touch ID](/docs/app-lock/).
 - Bloqueios e proteção estão disponíveis somente em On this Mac, não em espaços Personal ou de organizações.

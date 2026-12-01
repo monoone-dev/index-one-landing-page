@@ -7,7 +7,7 @@ keywords: speicher, festplattenplatz, speicherlimit, platz schaffen, aufnahmen r
 IndexOne kennt zwei Arten von Speicher. Settings › Storage betrifft die Festplatte dieses Macs. Settings › Cloud storage betrifft das, was Sie in Ihrem IndexOne-Konto aufbewahren. Notizen und Transkripte werden von keinem von beiden gelöscht. Nur Aufnahmedateien und andere Dateien zählen.
 
 
-Zum kommenden Cloud-Angebot siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
+Zu Cloud-Tarifen und Kontingenten siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
 
 ## Speicher auf diesem Mac
 

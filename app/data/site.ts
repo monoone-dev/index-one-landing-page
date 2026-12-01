@@ -32,6 +32,8 @@ export const site = {
     latestRelease: `${repo}/releases/latest`,
     releases: `${repo}/releases`,
     discussions: `${repo}/discussions`,
+    /** The support address named in the Terms of service. */
+    support: 'mailto:support@index-one.io',
     authors: `${repo}/blob/main/AUTHORS.md`,
     license: `${repo}/blob/main/LICENSE`,
     docs: '/docs/',

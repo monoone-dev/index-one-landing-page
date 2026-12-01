@@ -1,7 +1,7 @@
 ---
 title: Wtyczki
 description: Przeglądaj i instaluj wtyczki IndexOne na ekranie Plugins, wybieraj, gdzie każda z nich działa, i znajdź ustawienia każdej wtyczki w Settings.
-keywords: wtyczki, ekran plugins, instalacja, odinstalowanie, nagrywanie ekranu, języki, bot spotkań, organizacja, administratorzy, personal, on this mac, odkrywaj, zainstalowane
+keywords: wtyczki, ekran plugins, instalacja, odinstalowanie, nagrywanie ekranu, języki, study notes, bot spotkań, organizacja, administratorzy, personal, on this mac, odkrywaj, zainstalowane
 ---
 
 Wtyczki dodają funkcje do IndexOne, dla Ciebie lub dla całej organizacji. Mają własny ekran, otwierany z lewego paska, a każda działa tylko w miejscach, w których ją zainstalujesz.
@@ -39,17 +39,18 @@ Wtyczki dla organizacji mogą instalować lub zmieniać tylko jej właściciele 
 
 ## Dostępne wtyczki
 
-Wszystkie trzy są bezpłatne.
+Są cztery. Instalacja wtyczki jest bezpłatna; tabela podaje, kiedy funkcja wymaga planu.
 
 | Wtyczka | Gdzie | Co robi |
 | --- | --- | --- |
-| Screen recording | Dla Ciebie lub organizacji, na Macu i w sieci | Nagrywa Twój ekran razem ze spotkaniem i dodaje do notatki klatki z nagrania. Dopóki nie jest zainstalowana, elementy sterowania nagrywaniem ekranu są ukryte. Na Macu głos + ekran wymaga macOS 14 lub nowszego. Zobacz [Nagrywanie ekranu](/docs/screen-recording/). |
-| Languages | Dla Ciebie lub organizacji, na Macu i w sieci | Pisze notatki w wybranym przez Ciebie języku, dodaje drugi język, tłumaczy spotkania później i prowadzi glosariusz. Zobacz [Języki](/docs/languages/). |
-| Meeting bot | Tylko organizacje; działa w IndexOne w sieci | Niedostępny w ofercie startowej. Pozycja na liście nie oznacza, że bot spotkań jest gotowy. |
+| Screen recording | Dla Ciebie lub organizacji, na Macu i w sieci | Nagrywa Twój ekran razem ze spotkaniem i dodaje do notatki klatki z nagrania. Dopóki nie jest zainstalowana, elementy sterowania nagrywaniem ekranu są ukryte. Na Macu głos + ekran wymaga macOS 14 lub nowszego i jest bezpłatny; zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team. Zobacz [Nagrywanie ekranu](/docs/screen-recording/). |
+| Languages | Dla Ciebie lub organizacji, na Macu i w sieci | Pisze notatki w wybranym przez Ciebie języku, dodaje drugi język, tłumaczy spotkania później i prowadzi glosariusz. W cenie każdego planu. Zobacz [Języki](/docs/languages/). |
+| Study notes | Dla Ciebie, organizacji lub On this Mac, na Macu i w sieci | Zamienia nagranie lub zaimportowane wideo w notatkę do nauki z rozdziałami, pytaniami powtórkowymi, diagramami i podpisanymi zrzutami ekranu. W cenie każdego planu; w chmurze zużywa Twoje jednostki Ivy. Ma własną sekcję w Settings. |
+| Meeting bot | Tylko organizacje; działa w IndexOne w sieci | Dołącza do rozmowy Google Meet jako uczestnik, aby nagrać ją i przetranskrybować dla organizacji. W cenie Team. |
 
 ## Ustawienia wtyczek zostają w Settings
 
-Własne ustawienia wtyczki są w Settings, a nie na ekranie Plugins. Gdy włączona jest wtyczka z ustawieniami, Settings dostaje grupę **Plugins** z sekcją nazwaną jak wtyczka, na przykład Screen recording lub Languages. Każda sekcja należy do miejsca, w którym pracujesz.
+Własne ustawienia wtyczki są w Settings, a nie na ekranie Plugins. Gdy włączona jest wtyczka z ustawieniami, Settings dostaje grupę **Plugins** z sekcją nazwaną jak wtyczka, na przykład Screen recording, Languages lub Study notes. Każda sekcja należy do miejsca, w którym pracujesz.
 
 Ustawienia wtyczek organizacji to karta w Settings › Organization, którą zarządzają właściciele i administratorzy.
 

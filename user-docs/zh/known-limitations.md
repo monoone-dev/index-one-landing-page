@@ -1,10 +1,10 @@
 ---
 title: 已知限制
-description: IndexOne 3.31 做不到什么、需要什么条件才能工作，包括 Mac 和 macOS 要求、录音时长、内存、账户和隐私控制。
+description: IndexOne 做不到什么、需要什么条件才能工作，包括 Mac 和 macOS 要求、录音时长、内存、账户和隐私控制。
 keywords: 已知限制, 系统要求, apple silicon, intel, macos, 录音限制, 内存, 离线, 姓名遮蔽, 限制
 ---
 
-本页直白地列出你在使用 IndexOne 3.31 时可能遇到的限制。每一条都符合已发布的应用。
+本页直白地列出你在使用 IndexOne 时可能遇到的限制。每一条都符合已发布的应用。
 
 ## Mac 和 macOS
 
@@ -32,7 +32,7 @@ keywords: 已知限制, 系统要求, apple silicon, intel, macos, 录音限制,
 ## 隐私控制
 
 - 姓名遮蔽在你下载其模型之前是关闭的，而且只覆盖波兰语和英语的姓名。它无法在录音期间运行；参见[脱敏与云端处理](/docs/redaction/)。
-- 图像中可见的人脸、手写内容以及其他任何内容都无法被遮蔽。只有当你打开 **Send note images to the AI model** 时，图像才会离开这台 Mac。
+- 图像中可见的人脸、手写内容以及其他任何内容都无法被遮蔽。只有当你打开 **Send note images to the AI model**，或允许 Claude Code 或 Codex 查看你导入的视频中的画面时，图像才会离开这台 Mac。在 Personal 和组织空间中，Study notes 以及询问图片相关问题时，会把所选图片或视频帧发送给云端 AI 提供商。
 - 一旦允许云端处理，Settings 中没有开关可以撤回。要停止，请为每个工作区选择 Ivy on this Mac。
 - App lock 不会阻止录音或已连接的应用。通过本地 MCP 服务器连接的 AI 应用，在应用锁定时仍然可以读取你允许的工作区。参见[应用锁与 Touch ID](/docs/app-lock/)。
 - 锁定和保护仅适用于 On this Mac，不适用于 Personal 或组织空间。

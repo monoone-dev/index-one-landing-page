@@ -1,6 +1,6 @@
 ---
 title: Atajos de teclado
-description: Los atajos de teclado de IndexOne 3.31, desde el único atajo global de la barra de grabación hasta el editor de notas, Ask Ivy y las vistas previas de archivos.
+description: Los atajos de teclado de IndexOne, desde el único atajo global de la barra de grabación hasta el editor de notas, Ask Ivy y las vistas previas de archivos.
 keywords: atajos de teclado, atajo global, barra de grabación, búsqueda rápida, nueva nota, negrita, cursiva, tachado, lista de tareas, título, menú de barra, ask ivy, cmd j, escape, vista previa de archivo
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: A tour of Settings
 description: Every section of IndexOne's Settings in the order the sidebar shows them, with what each one holds and where to read more about it.
-keywords: settings, preferences, appearance, window transparency, surface, audio, transcription, storage, notes, ai models, ivy, connectors, account, privacy, imports, backups, health check, developer, feedback, about
+keywords: settings, preferences, plan and usage, billing and seats, delete account, appearance, window transparency, surface, audio, transcription, storage, notes, ai models, ivy, connectors, account, privacy, imports, backups, health check, developer, feedback, about
 ---
 
 Settings opens over the app, with its sections in a sidebar on the left. A **Search** box at the top of the sidebar finds any setting by name. This page walks through the sections in the order the sidebar shows them.
@@ -28,11 +28,12 @@ IndexOne has one look, called Surface, on the Mac and on the web; the older Stud
 
 ## Plugins
 
-This group appears only when a plugin with settings is on in the place you are working in, such as **Screen recording** or **Languages**. Each plugin's settings are a section here; installing and removing plugins happens on the Plugins screen. See [Plugins](/docs/plugins/).
+This group appears only when a plugin with settings is on in the place you are working in, such as **Screen recording**, **Languages** or **Study notes**. Each plugin's settings are a section here; installing and removing plugins happens on the Plugins screen. See [Plugins](/docs/plugins/).
 
 ## Organization
 
-- **Account**: signed out, this is the sign-in form itself. Signed in, it shows the account you are signed in as, with **Sign out**. It also lists any **Old shared links** from the retired sharing, so you can stop them.
+- **Plan and usage** and **Billing and seats**: your plan, how much of its allowances you have used, and an organization's seats. You buy and change a plan in the web app. See [Plans and billing](/docs/plans-and-billing/).
+- **Account**: signed out, this is the sign-in form itself. Signed in, it shows the account you are signed in as, with **Sign out**. It also lists any **Old shared links** from the retired sharing, so you can stop them. To delete your account, sign in to IndexOne on the web and choose **Delete account** in Settings › Account.
 - **Organization**: appears when an organization is chosen in the space switcher. It has tabs for General (name, AI processing, access), Members, Spaces & access and Storage, plus a tab for each plugin installed in the organization. See [Organizations](/docs/organizations/).
 
 ## Privacy & Data

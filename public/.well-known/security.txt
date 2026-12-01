@@ -1,0 +1,7 @@
+# Report security problems in IndexOne privately. The policy explains what is in scope.
+Contact: https://github.com/monoone-dev/index-one-landing-page/security/advisories/new
+Contact: mailto:support@index-one.io
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, pl
+Canonical: https://index-one.io/.well-known/security.txt
+Policy: https://github.com/monoone-dev/index-one-landing-page/blob/main/SECURITY.md
