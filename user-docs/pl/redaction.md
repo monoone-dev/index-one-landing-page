@@ -7,7 +7,7 @@ keywords: redakcja danych, przetwarzanie w chmurze, zgoda, maskowanie imion i na
 Zanim tekst trafi do AI w chmurze, IndexOne usuwa z niego dane osobowe, a potem wstawia je z powrotem do Twoich notatek. Nic nie trafia do Claude Code ani Codex, dopóki raz nie zezwolisz na przetwarzanie w chmurze, a każde wywołanie jest wymienione w Analytics.
 
 
-O planowanej ofercie chmurowej przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
 
 ## Kiedy działa redakcja
 

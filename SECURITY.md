@@ -16,7 +16,7 @@ Report it privately through GitHub:
 
 Please include:
 
-- the IndexOne version (Settings → About) and macOS version, and whether the Mac is Apple Silicon or Intel;
+- the IndexOne version (Settings → About) and macOS version, or the browser you used on the web;
 - what an attacker can do, and what they need first (local access, a shared screen, a malicious link…);
 - steps to reproduce, ideally with a minimal proof of concept;
 - whether you have told anyone else.
@@ -51,8 +51,9 @@ In scope:
   meeting text reaching a cloud provider without consent or without redaction; the local MCP server
   being reachable from another machine or without its token; key material in logs; signature or
   notarization problems with a published DMG.
-- **Sharing** — the end-to-end encryption of shared notes, share links and Shared Ivy, and the
-  account sign-in; for example, the relay or a third party being able to read shared content.
+- **The IndexOne cloud** — the web app at [app.index-one.io](https://app.index-one.io/), the API at
+  `api.index-one.io` (including the remote MCP server) and the account sign-in; for example, one account
+  reading another account's or organization's content, or reaching a Space it has no access to.
 - **This repository and [index-one.io](https://index-one.io)** — for example, a way to change what
   a visitor downloads.
 
@@ -60,7 +61,7 @@ Out of scope:
 
 - anything that requires an already unlocked, logged-in Mac under the attacker's control;
 - data a user deliberately sends to a cloud provider they enabled;
-- denial of service against the sharing relay, spam and social engineering;
+- denial of service, spam and social engineering;
 - findings from automated scanners without a demonstrated impact.
 
 ## Verifying a download

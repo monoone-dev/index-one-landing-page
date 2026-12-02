@@ -1,7 +1,7 @@
 ---
 title: Importy i eksport
-description: Importuj notatki z Notion, Obsidian, Apple Notes lub Markdown, wczytuj transkrypcje, przenoś foldery do IndexOne w sieci i eksportuj spotkania jako Markdown lub PDF.
-keywords: import, transkrypcja, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, kopia zapasowa, przywracanie, indexone w sieci, indexone.tar, eksport, pdf, migracja
+description: Importuj notatki z Notion, Obsidian, Apple Notes lub Markdown, wczytuj transkrypcje i wideo, przenoś foldery do sieci i eksportuj je jako Markdown lub PDF.
+keywords: import, transkrypcja, wideo, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, kopia zapasowa, przywracanie, indexone w sieci, indexone.tar, eksport, pdf, migracja
 ---
 
 Settings › Imports sprowadza notatki z innych aplikacji i przenosi foldery między Twoim Makiem a IndexOne w sieci. Spotkanie może też opuścić aplikację jako Markdown lub PDF.
@@ -47,6 +47,15 @@ Wybierz folder `index-one.backup` (użyta zostanie najnowsza kopia w środku) al
 - Każda inna kopia przywraca notatki do nowego folderu **Restored from backup**, z notatkami ze spotkań i transkrypcjami w folderze **Meetings** oraz z ponownie dołączonymi obrazami, więc nic, co już masz, nie zostaje nadpisane.
 
 W ten sposób przenosisz też On this Mac na nowego Maca. Zobacz [Instalacja i aktualizacje](/docs/install-and-updates/#moving-to-a-new-mac) i [Kopie zapasowe](/docs/backups/).
+
+## Import wideo
+
+Na Macu i w sieci wideo MP4 lub MOV staje się notatką z transkrypcją, podsumowaniem i zrzutami ekranu z całego nagrania. Wybierz zrzut ekranu, a odtwarzacz przeskoczy do tej chwili.
+
+- **Na Macu** upuść wideo na listę spotkań. W On this Mac IndexOne przetwarza wideo na Twoim Macu. Dla każdego wideo decydujesz, czy Claude Code albo Codex może obejrzeć jego obrazy. IndexOne odczytuje klatki w dwóch przebiegach, pomija napisy wtopione w obraz i umieszcza w notatce do 45 zrzutów ekranu.
+- **W sieci** użyj przycisku importu, upuść plik albo zaimportuj go do otwartej notatki. Wideo trafia do Twojej przestrzeni i jest przetwarzane na serwerach IndexOne. Panel przetwarzania pokazuje import na każdym ekranie, dopóki się nie zakończy.
+
+Gdy wtyczka [Study notes](/docs/plugins/) jest włączona, wideo może też stać się notatką do nauki z rozdziałami, pytaniami powtórkowymi i diagramami.
 
 ## IndexOne w sieci
 

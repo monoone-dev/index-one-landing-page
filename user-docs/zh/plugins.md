@@ -1,7 +1,7 @@
 ---
 title: 插件
 description: 在 Plugins 屏幕中浏览和安装 IndexOne 插件，选择每个插件在哪里生效，并在 Settings 中找到各插件自己的设置。
-keywords: 插件, plugins 屏幕, 安装, 卸载, 屏幕录制, 语言, 会议机器人, 组织, 管理员, personal, on this mac, 发现, 已安装
+keywords: 插件, plugins 屏幕, 安装, 卸载, 屏幕录制, 语言, study notes, 学习笔记, 会议机器人, 组织, 管理员, personal, on this mac, 发现, 已安装
 ---
 
 插件为 IndexOne 增加功能，可以供你个人使用，也可以供整个组织使用。它们有自己的屏幕，从左侧栏打开，而且每个插件只在你安装它的位置生效。
@@ -39,17 +39,18 @@ Ivy 技能列在同一个屏幕上；参见 [Ivy 技能](/docs/ivy-skills/)。
 
 ## 插件列表
 
-这三个插件都是免费的。
+共有四个插件。安装插件是免费的；表中注明了哪些功能需要方案。
 
 | 插件 | 适用范围 | 功能 |
 | --- | --- | --- |
-| Screen recording | 供个人或组织使用，支持 Mac 和网页 | 在开会时录制你的屏幕，并把其中的画面加入笔记。安装之前，屏幕录制的控件是隐藏的。在 Mac 上，语音加屏幕录制需要 macOS 14 或更高版本。参见[屏幕录制](/docs/screen-recording/)。 |
-| Languages | 供个人或组织使用，支持 Mac 和网页 | 用你选择的语言撰写笔记，增加第二种语言，之后翻译会议，并维护术语表。参见[语言](/docs/languages/)。 |
-| Meeting bot | 仅限组织；在网页版 IndexOne 上运行 | 首发方案中不提供。列在这里并不代表会议机器人已就绪。 |
+| Screen recording | 供个人或组织使用，支持 Mac 和网页 | 在开会时录制你的屏幕，并把其中的画面加入笔记。安装之前，屏幕录制的控件是隐藏的。在 Mac 上，语音加屏幕录制需要 macOS 14 或更高版本，且免费；把屏幕录制保存到云端需要 Personal 或 Team。参见[屏幕录制](/docs/screen-recording/)。 |
+| Languages | 供个人或组织使用，支持 Mac 和网页 | 用你选择的语言撰写笔记，增加第二种语言，之后翻译会议，并维护术语表。所有方案均包含。参见[语言](/docs/languages/)。 |
+| Study notes | 供个人、组织或 On this Mac 使用，支持 Mac 和网页 | 把录音或导入的视频变成一篇学习笔记，包含章节、复习题、图示和带说明的截图。所有方案均包含；在云端使用时会消耗你的 Ivy 单位。它在 Settings 中有自己的部分。 |
+| Meeting bot | 仅限组织；在网页版 IndexOne 上运行 | 作为参会者加入 Google Meet 通话，为组织录制并转写。Team 方案包含。 |
 
 ## 插件设置保留在 Settings 中
 
-插件自己的设置位于 Settings，而不在 Plugins 屏幕上。当一个带设置的插件开启时，Settings 会多出一个 **Plugins** 组，其中有以该插件命名的部分，例如 Screen recording 或 Languages。每个部分都属于你当前所在的位置。
+插件自己的设置位于 Settings，而不在 Plugins 屏幕上。当一个带设置的插件开启时，Settings 会多出一个 **Plugins** 组，其中有以该插件命名的部分，例如 Screen recording、Languages 或 Study notes。每个部分都属于你当前所在的位置。
 
 组织的插件设置是 Settings › Organization 中的一个标签页，由所有者和管理员管理。
 

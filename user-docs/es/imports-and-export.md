@@ -1,7 +1,7 @@
 ---
 title: Importación y exportación
-description: Trae notas desde Notion, Obsidian, Apple Notes o Markdown, importa transcripciones de reuniones, mueve carpetas con IndexOne en la web y exporta reuniones como Markdown o PDF.
-keywords: importar, transcripción, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, copia de seguridad, restaurar, indexone en la web, indexone.tar, exportar, pdf, migrar
+description: Trae notas de Notion, Obsidian, Apple Notes o Markdown, importa transcripciones y vídeos, mueve carpetas a la web y exporta como Markdown o PDF.
+keywords: importar, transcripción, vídeo, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, copia de seguridad, restaurar, indexone en la web, indexone.tar, exportar, pdf, migrar
 ---
 
 Settings › Imports trae notas desde otras aplicaciones y mueve carpetas entre tu Mac e IndexOne en la web. Una reunión también puede salir de la aplicación como Markdown o PDF.
@@ -47,6 +47,15 @@ Elige la carpeta `index-one.backup` (se usa la copia más reciente que contiene)
 - Cualquier otra copia devuelve las notas a una carpeta nueva llamada **Restored from backup**, con las notas de reunión y las transcripciones en una carpeta **Meetings** y las imágenes de nuevo adjuntas, de modo que no se sobrescribe nada de lo que ya tienes.
 
 Así también se pasa On this Mac a un Mac nuevo; consulta [Instalación y actualizaciones](/docs/install-and-updates/#moving-to-a-new-mac) y [Copias de seguridad](/docs/backups/).
+
+## Importar un vídeo
+
+En el Mac y en la web, un vídeo MP4 o MOV se convierte en una nota con transcripción, resumen y capturas de pantalla tomadas a lo largo del vídeo. Selecciona una captura para llevar el reproductor a ese momento.
+
+- **En el Mac**, suelta el vídeo sobre la lista de reuniones. En On this Mac, IndexOne procesa el vídeo en tu Mac. Para cada vídeo eliges si Claude Code o Codex pueden ver sus imágenes. IndexOne lee los fotogramas en dos pasadas, ignora los subtítulos incrustados en la imagen y coloca hasta 45 capturas de pantalla en la nota.
+- **En la web**, usa el botón de importar, suelta el archivo o impórtalo en una nota abierta. El vídeo se sube a tu espacio y se procesa en los servidores de IndexOne. Un panel de procesamiento muestra la importación en todas las pantallas hasta que termina.
+
+Con el plugin [Study notes](/docs/plugins/) activado, un vídeo también puede convertirse en una nota de estudio con capítulos, preguntas de repaso y diagramas.
 
 ## IndexOne en la web
 

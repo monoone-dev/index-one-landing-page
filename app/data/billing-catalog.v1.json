@@ -11,14 +11,6 @@
   "trashRetentionDays": 30,
   "downgradeProtectionDays": 90,
   "billingDeletesContent": false,
-  "trial": {
-    "asrMs": 3600000,
-    "ivyUnits": 100000,
-    "validityDays": 30,
-    "maxRecordingMs": 1800000,
-    "explicitActivation": true,
-    "oncePerVerifiedAccount": true
-  },
   "offers": [
     {
       "id": "free",

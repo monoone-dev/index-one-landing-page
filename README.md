@@ -55,7 +55,7 @@ IndexOne's public home. The app's source code is not public and is not here.
 4. **Ask Ivy** — mid-meeting without stopping the recording, or months later across every meeting,
    note and document. Every answer lists its sources.
 
-Also included: Workspaces (one tree for recordings, notes, tasks and boards), composable dashboards,
+Also included: Workspaces (one tree for recordings, notes, tasks and projects), projects you compose,
 offline imports from Notion, Obsidian and Apple Notes, a Markdown editor with Ivy actions, documents
 (PDF, Office, web pages, images) indexed next to your meetings, and optional cloud spaces in your
 IndexOne account that open in any browser at [app.index-one.io](https://app.index-one.io/). Cloud

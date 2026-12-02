@@ -4,10 +4,10 @@ description: Qué guarda IndexOne en tu Mac, los tres mensajes pequeños que env
 keywords: privacidad, flujo de datos, red, comprobación de actualizaciones, estadísticas de uso, telemetría, iniciar sesión, nube, sin conexión, qué sale de este mac
 ---
 
-IndexOne está pensado para funcionar primero en tu Mac. Esta página enumera cada tipo de tráfico de red de IndexOne 3.31: lo que nunca sale, los tres mensajes pequeños que se envían por defecto y todo lo que sale solo después de que tú lo elijas.
+IndexOne está pensado para funcionar primero en tu Mac. Esta página enumera cada tipo de tráfico de red de IndexOne: lo que nunca sale, los tres mensajes pequeños que se envían por defecto y todo lo que sale solo después de que tú lo elijas.
 
 
-Para la futura oferta en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar en la nube se guarda y se procesa en servidores que el operador puede leer, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar en la nube se guarda y se procesa en servidores que el operador puede leer, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
 
 ## Se queda en este Mac
 
@@ -46,10 +46,11 @@ Todo lo que sigue ocurre solo después de que lo actives, inicies sesión o puls
 | --- | --- | --- |
 | Iniciar sesión | Tus datos de acceso, o un inicio de sesión con Apple, Google o GitHub | El servidor de IndexOne |
 | Guardar en Personal o en un espacio de organización | La reunión o la nota, con su grabación, transcripción, nota y archivos | Tu cuenta de IndexOne |
-| Ivy on the web | Grabaciones y preguntas, para la transcripción, la nota y las respuestas | Los servidores de IndexOne |
+| Ivy on the web | Grabaciones y preguntas, para la transcripción, la nota y las respuestas; para Study notes y las preguntas sobre imágenes, también las imágenes o fotogramas de vídeo seleccionados | Los servidores de IndexOne y su proveedor de modelos de IA |
 | Claude Code o Codex | Transcripciones, notas y preguntas, con los datos personales eliminados antes | Anthropic (Claude Code) u OpenAI (Codex), a través del programa de tu Mac |
 | Local AI server en otra máquina | Texto de reuniones, con los datos personales eliminados antes | Solo la dirección que escribiste y confirmaste |
 | Imágenes de las notas | Hasta cuatro imágenes por pregunta, o hasta 36 fotogramas de una grabación de pantalla por nota | Claude Code |
+| Imágenes de un vídeo importado | Fotogramas del vídeo, leídos para colocar hasta 45 capturas de pantalla en la nota, solo si lo permites para ese vídeo | Claude Code o Codex |
 | Conectores | Tu consulta de búsqueda, con los datos personales eliminados antes | Brave, Jira, Slack, Notion o ClickUp |
 | Plugins y skills de Ivy | Tu solicitud de explorarlos, instalarlos o activarlos | Tu cuenta de IndexOne |
 | Comentarios | Tu informe, y la captura de pantalla, las imágenes y los detalles técnicos que dejes adjuntos | El servidor de IndexOne |
@@ -63,13 +64,13 @@ Personal y cada organización a la que perteneces también guardan una copia cif
 
 ### Dónde funcionan los espacios en la nube
 
-Alojamos los servidores y la base de datos de IndexOne en la Unión Europea (AWS, Suecia). En el modo de Ivy en la nube por defecto, el texto necesario para una tarea va a Anthropic, que puede procesarlo fuera del EEE. Consulta la [Política de privacidad](https://app.index-one.io/legal/en/privacy-policy.html) para más detalles.
+Alojamos los servidores y la base de datos de IndexOne en la Unión Europea (AWS, Suecia). En el modo de Ivy en la nube por defecto, el texto necesario para una tarea va a Anthropic, que puede procesarlo fuera del EEE. Para Study notes y para las preguntas sobre imágenes, también se envían allí las imágenes o fotogramas de vídeo seleccionados. Consulta la [Política de privacidad](https://app.index-one.io/legal/en/privacy-policy.html) para más detalles.
 
 ### IA en la nube
 
-Cada workspace tiene un único ajuste de IA en Settings › AI Models › AI in this workspace. **Ivy on this Mac** y un Local AI server en este Mac mantienen todo aquí. Estas opciones envían texto fuera del Mac:
+Cada workspace tiene un único ajuste de IA en Settings › AI Models › AI in this workspace. **Ivy on this Mac** y un Local AI server en este Mac mantienen todo aquí. Estas opciones envían contenido fuera del Mac:
 
-- **Ivy on the web** (Personal y organizaciones): las grabaciones van a los servidores de IndexOne, que generan la transcripción, la nota y las respuestas.
+- **Ivy on the web** (Personal y organizaciones): las grabaciones van a los servidores de IndexOne, que generan la transcripción, la nota y las respuestas. Para Study notes y las preguntas sobre imágenes, las imágenes o fotogramas de vídeo seleccionados también van al proveedor de modelos de IA.
 - **Claude Code** y **Codex**: las grabaciones se transcriben en este Mac. La transcripción, las notas y las preguntas van a Anthropic u OpenAI a través del programa `claude` o `codex` de tu Mac. Antes se eliminan los correos electrónicos, los números de tarjeta y de cuenta bancaria y los números de teléfono, y también los nombres si activas el enmascaramiento de nombres.
 
 Claude Code y Codex permanecen desactivados hasta que permites el procesamiento en la nube una vez, en Settings › Privacy & Security › Cloud processing. Preguntar a Ivy on the web requiere el mismo permiso. Consulta [Redacción y procesamiento en la nube](/docs/redaction/) para saber qué se elimina y cómo ver lo que se envió.

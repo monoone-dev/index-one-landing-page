@@ -4,7 +4,7 @@ description: Enregistrez votre écran avec une réunion, choisissez un écran, u
 keywords: enregistrement d'écran, screen recording, plugin, voix et écran, sélecteur de source, masquer indexone, onglet recording, lecteur, enregistrer la vidéo, écrans dans les notes d'ia, images, résolution, fréquence d'images, macos 14
 ---
 
-Le plugin gratuit Screen recording enregistre votre écran en même temps que votre voix. La vidéo se lit en synchronisation avec la transcription, et quelques images clés peuvent être ajoutées à la note. Tant que vous n'avez pas installé le plugin, les commandes d'enregistrement d'écran sont masquées.
+Le plugin gratuit Screen recording enregistre votre écran en même temps que votre voix. La vidéo se lit en synchronisation avec la transcription, et quelques images clés peuvent être ajoutées à la note. Tant que vous n'avez pas installé le plugin, les commandes d'enregistrement d'écran sont masquées. L'enregistrement de l'écran sur un Mac est gratuit ; sauvegarder des enregistrements d'écran dans le cloud nécessite Personal ou Team.
 
 ## L'installer
 

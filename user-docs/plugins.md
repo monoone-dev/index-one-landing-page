@@ -1,7 +1,7 @@
 ---
 title: Plugins
 description: Browse and install IndexOne plugins from the Plugins screen, choose where each one works, and find each plugin's own settings in Settings.
-keywords: plugins, plugins screen, install, uninstall, screen recording, languages, meeting bot, organization, admins, personal, on this mac, discover, installed
+keywords: plugins, plugins screen, install, uninstall, screen recording, languages, study notes, meeting bot, organization, admins, personal, on this mac, discover, installed
 ---
 
 Plugins add features to IndexOne, for you or for a whole organization. They have their own screen, open from the left rail, and each one works only in the places you install it.
@@ -39,17 +39,18 @@ Only an organization's owners and admins can install or change plugins for that 
 
 ## The plugins
 
-All three are free.
+There are four. Installing a plugin is free; the table says when a feature needs a plan.
 
 | Plugin | Where | What it does |
 | --- | --- | --- |
-| Screen recording | For you or an organization, on the Mac and the web | Records your screen with a meeting and adds frames from it to the note. Until it is installed, the screen recording controls are hidden. On the Mac, voice + screen needs macOS 14 or later. See [Screen recording](/docs/screen-recording/). |
-| Languages | For you or an organization, on the Mac and the web | Writes notes in the language you choose, adds a second language, translates meetings later and keeps a glossary. See [Languages](/docs/languages/). |
-| Meeting bot | Organizations only; runs on IndexOne on the web | Not available in the launch offer. A listing is not confirmation of a ready meeting bot. |
+| Screen recording | For you or an organization, on the Mac and the web | Records your screen with a meeting and adds frames from it to the note. Until it is installed, the screen recording controls are hidden. On the Mac, voice + screen needs macOS 14 or later and is free; saving screen recordings to the cloud needs Personal or Team. See [Screen recording](/docs/screen-recording/). |
+| Languages | For you or an organization, on the Mac and the web | Writes notes in the language you choose, adds a second language, translates meetings later and keeps a glossary. Included in every plan. See [Languages](/docs/languages/). |
+| Study notes | For you, an organization or On this Mac, on the Mac and the web | Turns a recording or an imported video into a study note with chapters, review questions, diagrams and captioned screenshots. Included in every plan; in the cloud it uses your Ivy units. It has its own section in Settings. |
+| Meeting bot | Organizations only; runs on IndexOne on the web | Joins a Google Meet call as a participant to record and transcribe it for the organization. Included in Team. |
 
 ## Plugin settings stay in Settings
 
-A plugin's own settings are in Settings, not on the Plugins screen. When a plugin with settings is on, Settings gets a **Plugins** group with a section named after it, such as Screen recording or Languages. Each section belongs to the place you are working in.
+A plugin's own settings are in Settings, not on the Plugins screen. When a plugin with settings is on, Settings gets a **Plugins** group with a section named after it, such as Screen recording, Languages or Study notes. Each section belongs to the place you are working in.
 
 An organization's plugin settings are a tab in Settings › Organization, which owners and admins manage.
 

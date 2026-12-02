@@ -18,7 +18,7 @@ Die folgenden Cloud-Tarife entsprechen dem Katalog **2026-11-15.v1**. Tarif kauf
 | Google-Meet-Bot | — | — | Enthalten |
 | Bildschirmaufnahmen in der Cloud | — | Enthalten | Enthalten |
 
-Team beginnt bei 150 PLN netto pro Monat. Bei einem beispielhaften Mehrwertsteuersatz von 23 % sind das 92,25 PLN pro Platz und 184,50 PLN für zwei. Die für Sie geltende Steuer kann abweichen. Die Anwendung muss vor jedem Kauf Plätze, Steuer und den Endbetrag anzeigen. Zum Start werden keine Jahrestarife, keine anderen Währungen und keine kostenpflichtigen Zusatzoptionen angeboten. Die Bildschirmaufnahme auf einem Mac ist kostenlos. Zum Speichern von Bildschirmaufnahmen in der Cloud brauchen Sie Personal oder Team.
+Team beginnt bei 150 PLN netto pro Monat. Bei einem beispielhaften Mehrwertsteuersatz von 23 % sind das 92,25 PLN pro Platz und 184,50 PLN für zwei. Die für Sie geltende Steuer kann abweichen. Die Anwendung muss vor jedem Kauf Plätze, Steuer und den Endbetrag anzeigen. Zum Start werden keine Jahrestarife, keine anderen Währungen und keine kostenpflichtigen Zusatzoptionen angeboten; Preise, die die Website in EUR oder USD zeigt, sind Näherungswerte, und Bezahlung und Rechnungen laufen in PLN. Die Bildschirmaufnahme auf einem Mac ist kostenlos. Zum Speichern von Bildschirmaufnahmen in der Cloud brauchen Sie Personal oder Team.
 
 Ivy-Einheiten messen ein Verarbeitungsbudget, keine rohen Modell-Tokens und keine garantierte Zahl von Antworten. Team teilt das Kontingent jedes Platzes in 2,25 Millionen interaktive Einheiten und 250.000 Einheiten für einen gemeinsamen Automatisierungspool. ASR gilt pro Platz. Das Wechseln eines Platzes setzt das verbrauchte Kontingent nicht zurück. Das Free-Kontingent erneuert sich zu Beginn jedes Kalendermonats in UTC. Personal- und Team-Kontingente erneuern sich zu Beginn jedes Abrechnungszeitraums. GB bedeutet eine Milliarde Byte.
 
@@ -32,7 +32,7 @@ Aufnahmen, die nicht in das verbleibende Kontingent des schnellen Modus passen, 
 
 Beim Kauf akzeptieren Sie die Bedingungen, die Datenschutzerklärung und die Widerrufsbelehrung. Ein bezahlter Tarif erscheint als Abzeichen an Ihrem Konto. Von einem Personal-Abo können Sie innerhalb von 14 Tagen in den Abrechnungseinstellungen zurücktreten. Der Bildschirm Plugins zeigt, welche Plugins Ihr Tarif enthält.
 
-In der Mac-App zeigt eine Karte unten in der Seitenleiste Ihre Tariflimits als drei Ringe. Ein Free-Konto sieht dort sein monatliches Ivy-Kontingent.
+In der Mac-App zeigt eine Karte unten in der Seitenleiste Ihre Tariflimits als zwei Ringe: Ivy-Einheiten und Cloud-Speicher. Ein Free-Konto sieht dort sein monatliches Ivy-Kontingent.
 
 ## Jeden Monat kostenlos
 
@@ -58,7 +58,7 @@ Cloud-Audio wird standardmäßig 30 Tage aufbewahrt. Free kann 7, 14 oder 30 Tag
 
 Eine Kündigung erhält die bezahlten Rechte bis zum Ende des bezahlten Zeitraums. Eine fehlgeschlagene Verlängerung hat nach dem Abrechnungsvertrag eine Nachfrist von 14 Tagen. Überschreitet der Speicher nach einem Wechsel in einen niedrigeren Tarif das Limit, wird weiteres Wachstum eingeschränkt, während Lesen, Export und Löschen verfügbar bleiben, mit 90 Tagen Schutz nach dem Wechsel. Die Abrechnung löscht Inhalte nicht automatisch. Bereits angenommene Arbeiten und Entwürfe müssen erhalten bleiben.
 
-Käufe, Rechnungen, die Zahlungsmethode und die Kündigung verwalten Sie in der Web-App, die Stripe Checkout und das Stripe-Kundenportal öffnet. Stripe zeigt vor der Zahlung den Endpreis inklusive Steuer. Ein SLA wird nicht zugesagt. Für aktuellen Support nutzen Sie die [öffentlichen Diskussionen](https://github.com/monoone-dev/index-one-landing-page/discussions), ohne persönliche Meeting-Inhalte zu posten.
+Käufe, Rechnungen, die Zahlungsmethode und die Kündigung verwalten Sie in der Web-App, die Stripe Checkout und das Stripe-Kundenportal öffnet. Stripe zeigt vor der Zahlung den Endpreis inklusive Steuer. Ein SLA wird nicht zugesagt. Für Hilfe zu Ihrem Konto oder zur Abrechnung schreiben Sie an [support@index-one.io](mailto:support@index-one.io). Für allgemeine Fragen nutzen Sie die [öffentlichen Diskussionen](https://github.com/monoone-dev/index-one-landing-page/discussions), ohne persönliche Meeting-Inhalte zu posten.
 
 ## Plattformen und Datenschutz
 

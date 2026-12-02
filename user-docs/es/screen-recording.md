@@ -4,7 +4,7 @@ description: Graba tu pantalla con una reunión, elige una pantalla, ventana o a
 keywords: grabación de pantalla, plugin, voz y pantalla, selector de fuente, ocultar indexone, pestaña recording, reproductor, guardar vídeo, pantallas en notas de ia, fotogramas, resolución, velocidad de fotogramas, macos 14
 ---
 
-El plugin gratuito Screen recording graba tu pantalla junto con tu voz. El vídeo se reproduce sincronizado con la transcripción, y algunos fotogramas clave pueden pasar a la nota. Hasta que instales el plugin, los controles de grabación de pantalla permanecen ocultos.
+El plugin gratuito Screen recording graba tu pantalla junto con tu voz. El vídeo se reproduce sincronizado con la transcripción, y algunos fotogramas clave pueden pasar a la nota. Hasta que instales el plugin, los controles de grabación de pantalla permanecen ocultos. Grabar la pantalla en un Mac es gratis; guardar las grabaciones de pantalla en la nube requiere Personal o Team.
 
 ## Instalarlo
 

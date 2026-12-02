@@ -44,7 +44,6 @@ const content: SiteContent = {
     features: 'Funkcje',
     privacy: 'Prywatność',
     pricing: 'Cennik',
-    compare: 'Porównanie',
     faq: 'FAQ',
     docs: 'Dokumentacja',
     github: 'GitHub',
@@ -54,13 +53,7 @@ const content: SiteContent = {
   },
   theme: {
     label: 'Motyw',
-    skinsGroup: 'Motyw',
     modesGroup: 'Tryb',
-    skins: {
-      studio: { label: 'Studio', description: 'Błękit na mgle, miękki gradient' },
-      paper: { label: 'Paper', description: 'Ciepły pergamin, stworzony do czytania' },
-      minimalist: { label: 'Minimalist', description: 'Czysty shadcn/ui, neutralny' },
-    },
     modes: { light: 'Jasny', dark: 'Ciemny', system: 'Systemowy' },
   },
   hero: {
@@ -173,7 +166,7 @@ const content: SiteContent = {
       },
       'markdown': {
         title: 'Eksport do Markdown i lokalny serwer MCP',
-        body: 'Wyeksportuj dowolną notatkę do Markdown albo zrób kopię biblioteki jako zwykłe pliki .md, a serwer MCP tylko do odczytu na 127.0.0.1 pozwala Claude i innym agentom przeszukiwać Twoje notatki. Ty wybierasz, które przestrzenie może czytać; organizacje są wyłączone, dopóki ich nie włączysz.',
+        body: 'Wyeksportuj dowolną notatkę do Markdown albo zrób kopię biblioteki jako zwykłe pliki .md, a serwer MCP tylko do odczytu na 127.0.0.1 pozwala Claude i innym agentom przeszukiwać Twoje notatki. Ty wybierasz, które przestrzenie może czytać; organizacje są wyłączone, dopóki ich nie włączysz. Przestrzenie w chmurze też mają zdalny serwer MCP tylko do odczytu, dostępny z osobistym tokenem, który możesz unieważnić.',
         link: 'Markdown i MCP',
       },
     },
@@ -182,7 +175,7 @@ const content: SiteContent = {
   privacy: {
     hosting: {
       title: 'Serwery i baza danych',
-      body: 'Serwery i bazę danych IndexOne utrzymujemy w Unii Europejskiej (AWS, Szwecja). W domyślnym trybie Ivy w chmurze tekst potrzebny do wykonania zadania trafia do Anthropic, który może przetwarzać go poza EOG. Szczegóły znajdziesz w polityce prywatności.',
+      body: 'Serwery i bazę danych IndexOne utrzymujemy w Unii Europejskiej (AWS, Szwecja). W domyślnym trybie Ivy w chmurze tekst potrzebny do wykonania zadania trafia do Anthropic, który może przetwarzać go poza EOG. W przypadku Study notes i pytań o obrazy trafiają tam też wybrane obrazy lub klatki wideo. Szczegóły znajdziesz w polityce prywatności.',
       policyLink: 'Polityka prywatności',
     },
     lifecycle: {
@@ -281,11 +274,12 @@ const content: SiteContent = {
       'imports': {
         eyebrow: 'Importy',
         title: 'Przenieś swoje dotychczasowe notatki',
-        body: 'Settings → Imports wczytuje <b>eksport z Notion</b>, <b>sejf Obsidian</b>, <b>Apple Notes</b>, folder <b>plików Markdown</b> albo <b>kopię zapasową IndexOne</b>. Całkowicie offline — bez konta, bez klucza, bez połączenia z siecią. Import tych notatek zaczyna się od próby na sucho, więc widzisz, co zostanie zapisane, zanim cokolwiek się zapisze.<br><br>Na Macu możesz też wczytać obsługiwany plik transkryptu z Teams, Zooma lub Google Meet jako nowe spotkanie. Import może zachować czasy i etykiety mówców zapisane w pliku. Gdy plik nie zawiera czasów, aplikacja je szacuje. Po imporcie aplikacja próbuje wygenerować notatkę. Użycie AI w chmurze wymaga internetu. Formaty: VTT, SRT, TXT i obsługiwane eksporty DOCX.',
+        body: 'Settings → Imports wczytuje <b>eksport z Notion</b>, <b>sejf Obsidian</b>, <b>Apple Notes</b>, folder <b>plików Markdown</b> albo <b>kopię zapasową IndexOne</b>. Całkowicie offline — bez konta, bez klucza, bez połączenia z siecią. Import tych notatek zaczyna się od próby na sucho, więc widzisz, co zostanie zapisane, zanim cokolwiek się zapisze.<br><br>Na Macu możesz też wczytać obsługiwany plik transkryptu z Teams, Zooma lub Google Meet jako nowe spotkanie. Import może zachować czasy i etykiety mówców zapisane w pliku. Gdy plik nie zawiera czasów, aplikacja je szacuje. Po imporcie aplikacja próbuje wygenerować notatkę. Użycie AI w chmurze wymaga internetu. Formaty: VTT, SRT, TXT i obsługiwane eksporty DOCX.<br><br>Na Macu i w przeglądarce możesz też zaimportować <b>wideo MP4 lub MOV</b>: powstaje z niego notatka z transkrypcją, podsumowaniem i zrzutami ekranu z całego nagrania. Wybierz zrzut ekranu, a odtwarzacz przeskoczy do tej chwili.',
         points: [
           'Pięć źródeł: eksport z Notion, sejf Obsidian, Apple Notes, folder plików Markdown, kopia zapasowa IndexOne',
           'Najpierw próba na sucho — nic nie jest zapisywane, dopóki nie dasz znaku',
           'Zaimportowane notatki trafiają do osobnego, nazwanego folderu, a Ivy czyta je jak wszystko inne',
+          'Wideo staje się notatką z maksymalnie 45 zrzutami ekranu; na Macu dla każdego wideo decydujesz, czy Claude Code albo Codex może obejrzeć jego obrazy',
         ],
         alt: 'Settings → Imports: Notion, Obsidian, Apple Notes, pliki Markdown i kopia zapasowa IndexOne, z informacją, że wszystko dzieje się na tym Macu i nic nie jest wysyłane',
       },
@@ -356,6 +350,7 @@ const content: SiteContent = {
         points: [
           'Zaszyfrowana baza SQLite jest jedynym źródłem prawdy',
           'Lokalny serwer MCP tylko do odczytu dla Claude Desktop i Claude Code',
+          'Zdalny serwer MCP tylko do odczytu dla przestrzeni w chmurze, z osobistym tokenem z Settings › Connectors w aplikacji web',
           'Eksport każdej notatki do Markdown i kopia całej biblioteki w zwykłym Markdown',
         ],
         alt: 'Uporządkowana notatka — podsumowanie, decyzje, zadania i cytaty — obok nagrań i notatek, do których linkuje',
@@ -369,6 +364,7 @@ const content: SiteContent = {
           'Oparte na Twoich spotkaniach i notatkach, a nie na domysłach modelu',
           'Wklejaj zrzuty ekranu do notatek; zostają lokalnie i podlegają blokadzie Workspace',
           'Ivy skills z ekranu Plugins kierują notatkami i odpowiedziami Ivy w chmurze — wybierasz je w oknie Ivy, w notatce lub na pasku nagrywania',
+          'Plugin Study notes zamienia nagranie lub wideo w notatkę do nauki z rozdziałami, pytaniami powtórkowymi i diagramami',
         ],
         alt: 'Edytor notatek z zaznaczonym tekstem i otwartym menu poleceń Ivy, z akcjami Refine, Shorten, Change tone i innymi',
       },
@@ -398,7 +394,7 @@ const content: SiteContent = {
     web: "Otwórz web",
     status: "Plany chmurowe są w sprzedaży. Zaloguj się w aplikacji web, aby kupić plan lub zarządzać subskrypcją. Lokalne funkcje Mac pozostają dostępne.",
     trialTitle: "Free co miesiąc",
-    trial: "Każde darmowe konto dostaje co miesiąc kalendarzowy (UTC) 200 000 jednostek Ivy i przydział transkrypcji w chmurze, bez karty. Lokalne funkcje Mac nie mają limitu planu.",
+    trial: "Każde darmowe konto dostaje co miesiąc kalendarzowy (UTC) 200 000 jednostek Ivy i 2 godziny transkrypcji w chmurze, bez karty. Lokalne funkcje Mac nie mają limitu planu.",
     meterTitle: "Transkrypcja w chmurze w płatnych planach",
     meter: "Plany Personal i Team obejmują transkrypcję w chmurze. Przy intensywnym użyciu kolejne nagrania mogą trafić do wolniejszej kolejki. Obowiązują limity i zasady uczciwego korzystania opisane w regulaminie. Transkrypcja wykonywana lokalnie na Macu nie podlega limitom planu.",
     fairUse: "Plany Personal i Team obejmują transkrypcję w chmurze. Przy intensywnym użyciu kolejne nagrania mogą trafić do wolniejszej kolejki. Obowiązują limity i zasady uczciwego korzystania opisane w regulaminie. Transkrypcja wykonywana lokalnie na Macu nie podlega limitom planu.",
@@ -418,8 +414,12 @@ const content: SiteContent = {
     basics: "Notatki i synchronizacja w przeglądarce",
     ivy: "Jednostki Ivy w chmurze / mies.",
     asr: "Transkrypcja w chmurze",
-    asrPaid: "W cenie · obowiązują limity",
-    asrBasic: "Miesięczny przydział",
+    asrBasic: "{hours} / mies.",
+    asrPaid: "{hours} w trybie szybkim, potem kolejka ekonomiczna (uczciwe korzystanie)",
+    hours: { one: "{count} godzina", few: "{count} godziny", many: "{count} godzin", other: "{count} godziny" },
+    days: { one: "{count} dzień", few: "{count} dni", many: "{count} dni", other: "{count} dnia" },
+    screen: "Nagrania ekranu w chmurze",
+    retention: "Przechowywanie audio w chmurze",
     storage: "Miejsce w chmurze",
     gb: "GB",
     meetBot: "Bot Google Meet",
@@ -435,6 +435,7 @@ const content: SiteContent = {
     recommended: "Polecany",
     currencyLabel: "Waluta",
     note: "Personal zawiera VAT. Team od {seats} miejsc: łącznie {total} netto miesięcznie. Podatki i końcową cenę zobaczysz w aplikacji web przed zakupem.",
+    billing: "Płatność w PLN ({personal} Personal, {team} netto za miejsce w Team); ceny w EUR i USD są przybliżone.",
     compareLink: "Porównaj wszystkie szczegóły",
     peek: { benefit: "Więcej transkrypcji w chmurze", link: "Zobacz plan Personal" },
     plans: {
@@ -445,6 +446,7 @@ const content: SiteContent = {
         points: [
           "Lokalne narzędzia na Macu",
           "Notatki w chmurze i synchronizacja",
+          "{asr} transkrypcji w chmurze miesięcznie",
           "{ivy} jednostek Ivy miesięcznie",
           "{storage} GB w chmurze",
         ],
@@ -457,9 +459,10 @@ const content: SiteContent = {
         period: "miesięcznie, z VAT",
         points: [
           "Wszystko z Free",
-          "Więcej transkrypcji w chmurze",
+          "{asr} szybkiej transkrypcji w chmurze, potem kolejka ekonomiczna (uczciwe korzystanie)",
           "{ivy} jednostek Ivy miesięcznie",
           "{storage} GB w chmurze",
+          "Nagrania ekranu w chmurze",
         ],
         cta: "Wybierz Personal",
         trust: "Anuluj w dowolnej chwili",
@@ -470,61 +473,14 @@ const content: SiteContent = {
         period: "netto za miejsce miesięcznie, od {seats} miejsc",
         points: [
           "Wspólne notatki i przestrzeń zespołu",
-          "Transkrypcja w chmurze dla każdego miejsca",
+          "{asr} szybkiej transkrypcji na miejsce, potem kolejka ekonomiczna (uczciwe korzystanie)",
           "{ivy} jednostek Ivy na miejsce miesięcznie",
           "{storage} GB w chmurze na miejsce",
+          "Nagrania ekranu w chmurze",
           "Bot Google Meet",
         ],
         cta: "Wybierz Team",
         trust: "Zarządzaj planem w aplikacji web",
-      },
-    },
-  },
-  compare: {
-    eyebrow: 'Konkurencja',
-    title: 'Jak IndexOne wypada na tle innych.',
-    lead: 'Obsidian, Notion, Evernote, Bear i Amie są dobre w tym, co robią. IndexOne powstał z myślą o tym, co dzieje się na spotkaniu — żeby je nagrać, przetranskrybować na Twoim Macu i móc o nie zapytać — a sejf Obsidian zaimportuje jednym krokiem.',
-    capability: 'Funkcja',
-    caption: 'IndexOne w porównaniu z innymi aplikacjami do notatek',
-    labels: { yes: 'Tak', partial: 'Częściowo', no: 'Nie', unknown: 'Brak danych' },
-    notStated: 'Nie podano',
-    footnote: 'Na podstawie publicznych stron z cennikami i funkcjami poszczególnych producentów, sprawdzonych w październiku 2026. Plany i funkcje się zmieniają — przed decyzją sprawdź stronę producenta. Nazwy produktów są znakami towarowymi ich właścicieli; IndexOne nie jest z nimi powiązany.',
-    rows: {
-      'capture': {
-        criterion: 'Nagrywa obie strony rozmowy',
-        cells: ['Mikrofon i dźwięk systemowy, jako dwa strumienie (przechwytywanie dźwięku systemowego włączone, uprawnienie w macOS udzielone)', 'Tylko mikrofon (podstawowy rejestrator audio)', 'Aplikacja desktopowa; w przeglądarce tylko mikrofon', 'Desktopowy rejestrator spotkań', 'Brak nagrywania', 'Desktop, bez bota'],
-      },
-      'local-transcription': {
-        criterion: 'Transkrypcja na Twoim urządzeniu',
-        cells: ['Whisper na urządzeniu w przestrzeni «Na tym Macu»', 'Brak wbudowanej transkrypcji', 'Chmura', 'Chmura', 'Brak transkrypcji', 'Chmura'],
-      },
-      'local-ai': {
-        criterion: 'AI, które może działać w całości na Twoim urządzeniu',
-        cells: ['Ivy na tym Macu lub własny lokalny serwer AI', 'Brak wbudowanego AI; wtyczki społeczności', 'Tylko chmura', 'Tylko chmura', 'Brak wbudowanego AI', 'Tylko chmura'],
-      },
-      'ask-all': {
-        criterion: 'Pytania o wszystkie wcześniejsze spotkania i notatki',
-        cells: ['Odpowiedzi podają źródła', 'Tylko wtyczki społeczności', 'Plan Business; podaje źródła', 'AI Assistant dla notatek; AI spotkań dla pojedynczego nagrania', '', 'Czat o wcześniejszych nagraniach w Pro; cytowania nie podano'],
-      },
-      'local-data': {
-        criterion: 'Dane domyślnie zostają na Twoim urządzeniu',
-        cells: ['W przestrzeni «Na tym Macu»; przestrzenie w chmurze są w sieci', 'Pliki lokalne', 'Chmura Notion', 'Chmura Evernote', 'Lokalna baza danych; synchronizacja iCloud w Pro', 'Chmura Amie'],
-      },
-      'markdown': {
-        criterion: 'Notatki jako zwykłe pliki Markdown na własność',
-        cells: ['Eksport i kopia w Markdown; źródłem jest zaszyfrowana baza danych', '', 'Tylko eksport do Markdown', 'Eksport do ENEX, HTML lub PDF', 'Baza danych; eksport do Markdown', ''],
-      },
-      'encryption': {
-        criterion: 'Szyfrowanie pod Twoją kontrolą',
-        cells: ['Zaszyfrowana baza danych, blokady folderów Touch ID, zaszyfrowana lokalna kopia każdej przestrzeni z sieci', 'Szyfrowanie end-to-end w płatnym Sync', 'Szyfrowane na serwerach Notion; nie end-to-end', 'Hasło tylko dla zaznaczonego tekstu', 'Pojedyncze notatki, w Pro', ''],
-      },
-      'platforms': {
-        criterion: 'Platformy',
-        cells: ['macOS, web; wkrótce aplikacja na iPhone', 'macOS, Windows, Linux, iOS, Android', 'macOS, Windows, web, iOS, Android', 'macOS, Windows, web, iOS, Android', 'macOS, iOS, iPadOS, web (beta)', 'macOS, Windows, iOS'],
-      },
-      'price': {
-        criterion: 'Cena',
-        cells: ['Free · Personal 49 PLN · Team 75 PLN', 'Za darmo; Sync od $4/mies. przy płatności rocznej', 'Za darmo; AI i notatki ze spotkań wymagają planu Business, $20/mies. przy płatności rocznej', 'Za darmo do 50 notatek; Starter $99/rok', 'Za darmo; Pro $29.99/rok', 'Za darmo z 25 kredytami na notatki; Pro od €20/mies. przy płatności rocznej'],
       },
     },
   },
@@ -539,7 +495,7 @@ const content: SiteContent = {
       },
       {
         question: 'Czy moje nagrania trafiają do chmury?',
-        answer: 'Nie w przestrzeni «Na tym Macu»: tam transkrypcja odbywa się na Twoim Macu przez Whisper. Wyjść może tylko tekst: po redakcji do Claude Code albo Codex, gdy wyrazisz zgodę, albo po usunięciu e-maili, numerów kart i telefonów do lokalnego serwera AI w Twojej sieci, gdy potwierdzisz jego adres. Przestrzenie Personal i organizacji są w IndexOne w sieci, więc ich nagrania też są tam przechowywane.',
+        answer: 'Nie w przestrzeni «Na tym Macu»: tam transkrypcja odbywa się na Twoim Macu przez Whisper, a dźwięk zostaje na Macu. Wyjść może tekst: po redakcji do Claude Code albo Codex, gdy wyrazisz zgodę, albo po usunięciu e-maili, numerów kart i telefonów do lokalnego serwera AI w Twojej sieci, gdy potwierdzisz jego adres. Obrazy i klatki wideo wychodzą tylko za Twoją zgodą: obrazy z notatek mogą trafić do Claude Code, a obrazy z importowanego wideo do Claude Code albo Codex. Przestrzenie Personal i organizacji są w IndexOne w sieci, więc ich nagrania też są tam przechowywane; w przypadku Study notes i pytań o obrazy Ivy on the web wysyła też wybrane obrazy lub klatki wideo do dostawcy swojego modelu AI.',
       },
       {
         question: 'Czym jest Ivy?',
@@ -568,6 +524,10 @@ const content: SiteContent = {
       {
         question: 'Czy jest aplikacja na iPhone albo Windows?',
         answer: 'Aplikacja na iPhone wkrótce trafi do App Store. Na Windows, Linuksie albo Macu z procesorem Intel otwórz IndexOne w przeglądarce pod adresem app.index-one.io; nagrania z przeglądarki są transkrybowane w chmurze i liczą się do Twojego planu.',
+      },
+      {
+        question: 'Jak usunąć konto?',
+        answer: 'Zaloguj się do IndexOne w przeglądarce, otwórz Settings › Account i wybierz Delete account. Spowoduje to trwałe usunięcie konta IndexOne i przestrzeni Personal z całą zawartością. To, co trzymasz w przestrzeni «Na tym Macu», zostaje na Macu. Jeśli nie możesz się zalogować, napisz na adres wsparcia podany na dole tej strony.',
       },
       {
         question: 'Czy IndexOne jest open source?',
@@ -646,6 +606,7 @@ const content: SiteContent = {
     dpa: 'Umowa powierzenia (DPA)',
     meetingBot: 'Bot Meet: informacja dla uczestników',
     contact: 'Kontakt',
+    community: 'Pytania i odpowiedzi',
   },
 }
 

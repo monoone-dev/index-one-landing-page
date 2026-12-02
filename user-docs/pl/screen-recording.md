@@ -4,7 +4,7 @@ description: Nagrywaj ekran razem ze spotkaniem, wybierz ekran, okno lub aplikac
 keywords: nagrywanie ekranu, wtyczka, głos i ekran, wybór źródła, ukryj indexone, karta recording, odtwarzacz, zapisz wideo, ekrany w notatkach ai, klatki, rozdzielczość, liczba klatek, macos 14
 ---
 
-Bezpłatna wtyczka Screen recording nagrywa ekran razem z Twoim głosem. Wideo odtwarza się zsynchronizowane z transkrypcją, a kilka kluczowych klatek może trafić do notatki. Dopóki nie zainstalujesz wtyczki, elementy sterowania nagrywaniem ekranu są ukryte.
+Bezpłatna wtyczka Screen recording nagrywa ekran razem z Twoim głosem. Wideo odtwarza się zsynchronizowane z transkrypcją, a kilka kluczowych klatek może trafić do notatki. Dopóki nie zainstalujesz wtyczki, elementy sterowania nagrywaniem ekranu są ukryte. Nagrywanie ekranu na Macu jest bezpłatne, a zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team.
 
 ## Zainstaluj ją
 

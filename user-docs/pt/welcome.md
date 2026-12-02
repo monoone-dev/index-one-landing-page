@@ -7,7 +7,7 @@ keywords: boas-vindas, visão geral, primeiros passos, local-first, on this mac,
 O IndexOne grava suas reuniões, transcreve e escreve uma nota limpa de cada uma. De fábrica, tudo isso acontece no seu Mac, e suas notas podem sair do app como Markdown simples sempre que você quiser.
 
 
-Para a futura oferta na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
+Para os planos e as cotas na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
 
 ## Três lugares onde seu trabalho fica
 

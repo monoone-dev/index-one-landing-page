@@ -18,7 +18,7 @@ Los planes en la nube que se describen a continuación siguen el catálogo **202
 | Bot de Google Meet | — | — | Incluido |
 | Grabaciones de pantalla en la nube | — | Incluido | Incluido |
 
-Team empieza en 150 PLN netos al mes. Con un tipo de IVA ilustrativo del 23 %, son 92,25 PLN por puesto y 184,50 PLN por dos. Tus impuestos aplicables pueden ser distintos. La aplicación debe mostrar los puestos, los impuestos y el total final antes de cualquier compra. En el lanzamiento no se ofrecen planes anuales, otras monedas ni complementos de pago. Grabar la pantalla en un Mac es gratis; guardar las grabaciones de pantalla en la nube requiere Personal o Team.
+Team empieza en 150 PLN netos al mes. Con un tipo de IVA ilustrativo del 23 %, son 92,25 PLN por puesto y 184,50 PLN por dos. Tus impuestos aplicables pueden ser distintos. La aplicación debe mostrar los puestos, los impuestos y el total final antes de cualquier compra. En el lanzamiento no se ofrecen planes anuales, otras monedas ni complementos de pago; los precios que muestra el sitio web en EUR o USD son aproximados, y el pago y las facturas son en PLN. Grabar la pantalla en un Mac es gratis; guardar las grabaciones de pantalla en la nube requiere Personal o Team.
 
 Las unidades de Ivy miden un presupuesto de procesamiento, no tokens brutos del modelo ni un número garantizado de respuestas. Team divide la asignación de cada puesto en 2,25 millones de unidades interactivas y 250 000 unidades para un fondo compartido de automatizaciones. El ASR es por puesto. Rotar un puesto no restablece la cuota ya consumida. La cuota de Free se renueva al comienzo de cada mes natural en UTC. Las cuotas de Personal y Team se renuevan al comienzo de cada periodo de facturación. GB significa mil millones de bytes.
 
@@ -32,7 +32,7 @@ Las grabaciones que no caben en la cuota rápida restante pueden pasar a la cola
 
 Al comprar, aceptas los términos, la política de privacidad y el aviso de desistimiento. Un plan de pago aparece como una insignia en tu cuenta. Puedes desistir de una suscripción Personal en un plazo de 14 días en los ajustes de facturación. La pantalla Plugins muestra qué plugins incluye tu plan.
 
-En la aplicación para Mac, una tarjeta en la parte inferior de la barra lateral muestra los límites de tu plan como tres anillos. Una cuenta Free ve allí su cuota mensual de Ivy.
+En la aplicación para Mac, una tarjeta en la parte inferior de la barra lateral muestra los límites de tu plan como dos anillos: unidades Ivy y almacenamiento en la nube. Una cuenta Free ve allí su cuota mensual de Ivy.
 
 ## Gratis cada mes
 
@@ -58,7 +58,7 @@ El audio en la nube se conserva 30 días de forma predeterminada. Free puede ele
 
 Cancelar conserva los derechos de pago hasta que termine el periodo pagado. Una renovación fallida tiene un periodo de gracia de 14 días según el contrato de facturación. Tras una rebaja de plan, superar el almacenamiento restringe el nuevo crecimiento, mientras que la lectura, la exportación y la eliminación siguen disponibles, con 90 días de protección por rebaja. La facturación no elimina contenido automáticamente. El trabajo ya aceptado y los borradores existentes deben conservarse.
 
-Las compras, las facturas, el método de pago y la cancelación se gestionan en la aplicación web, que abre Stripe Checkout y el portal de clientes de Stripe. Stripe muestra el precio final con impuestos antes de que pagues. No se promete ningún SLA. Para el soporte actual, usa las [discusiones públicas](https://github.com/monoone-dev/index-one-landing-page/discussions) sin publicar contenido personal de reuniones.
+Las compras, las facturas, el método de pago y la cancelación se gestionan en la aplicación web, que abre Stripe Checkout y el portal de clientes de Stripe. Stripe muestra el precio final con impuestos antes de que pagues. No se promete ningún SLA. Para obtener ayuda con tu cuenta o la facturación, escribe a [support@index-one.io](mailto:support@index-one.io). Para preguntas generales, usa las [discusiones públicas](https://github.com/monoone-dev/index-one-landing-page/discussions) sin publicar contenido personal de reuniones.
 
 ## Plataformas y privacidad
 

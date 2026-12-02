@@ -7,7 +7,7 @@ keywords: oscuramento, elaborazione nel cloud, consenso, mascheramento dei nomi,
 Prima che il testo vada a un'IA nel cloud, IndexOne ne rimuove i dati personali e poi li rimette nelle tue note. Nulla va a Claude Code o a Codex finché non consenti una volta l'elaborazione nel cloud, e ogni chiamata è elencata in Analytics.
 
 
-Per la futura offerta cloud, vedi [Piani e fatturazione](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei dati tramite schemi non è un'anonimizzazione completa.
+Per i piani e le quote cloud, vedi [Piani e fatturazione](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei dati tramite schemi non è un'anonimizzazione completa.
 
 ## Quando si applica l'oscuramento
 

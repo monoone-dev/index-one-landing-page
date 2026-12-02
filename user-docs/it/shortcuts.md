@@ -1,6 +1,6 @@
 ---
 title: Scorciatoie da tastiera
-description: Le scorciatoie da tastiera di IndexOne 3.31, dall'unica scorciatoia globale per la barra del registratore all'editor di note, Ask Ivy e le anteprime dei file.
+description: Le scorciatoie da tastiera di IndexOne, dall'unica scorciatoia globale per la barra del registratore all'editor di note, Ask Ivy e le anteprime dei file.
 keywords: scorciatoie da tastiera, scorciatoia globale, barra del registratore, ricerca rapida, nuova nota, grassetto, corsivo, barrato, lista di controllo, titolo, menu barra, ask ivy, cmd j, esc, anteprima file
 ---
 

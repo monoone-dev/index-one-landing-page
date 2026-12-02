@@ -7,7 +7,7 @@ keywords: armazenamento, espaço em disco, limite de armazenamento, liberar espa
 O IndexOne tem dois tipos de armazenamento. Settings › Storage trata do disco deste Mac. Settings › Cloud storage trata do que você guarda na sua conta IndexOne. Notas e transcrições nunca são excluídas por nenhum dos dois; só contam os arquivos de gravação e outros arquivos.
 
 
-Para a futura oferta na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
+Para os planos e as cotas na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
 
 ## Armazenamento neste Mac
 

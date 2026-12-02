@@ -1,6 +1,6 @@
 ---
 title: Atalhos de teclado
-description: Os atalhos de teclado do IndexOne 3.31, do único atalho global da barra do gravador ao editor de notas, ao Ask Ivy e às pré-visualizações de arquivos.
+description: Os atalhos de teclado do IndexOne, do único atalho global da barra do gravador ao editor de notas, ao Ask Ivy e às pré-visualizações de arquivos.
 keywords: atalhos de teclado, atalho global, barra do gravador, busca rápida, nova nota, negrito, itálico, tachado, lista de tarefas, título, menu de barra, ask ivy, cmd j, escape, pré-visualização de arquivo
 ---
 

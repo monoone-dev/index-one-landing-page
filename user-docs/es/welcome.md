@@ -7,7 +7,7 @@ keywords: bienvenida, resumen, primeros pasos, local primero, on this mac, perso
 IndexOne graba tus reuniones, las transcribe y escribe una nota limpia de cada una. De fábrica, todo esto ocurre en tu Mac, y tus notas pueden salir de la aplicación como Markdown sin formato cuando quieras.
 
 
-Para la futura oferta en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
 
 ## Tres lugares donde vive tu trabajo
 

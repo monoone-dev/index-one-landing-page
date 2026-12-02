@@ -18,13 +18,13 @@ Poniższe plany chmurowe odpowiadają katalogowi **2026-11-15.v1**. Plan kupisz 
 | Bot do Google Meet | — | — | W cenie |
 | Nagrania ekranu w chmurze | — | W cenie | W cenie |
 
-Team zaczyna się od 150 PLN netto miesięcznie. Przy przykładowej stawce VAT 23% daje to 92,25 PLN za miejsce i 184,50 PLN za dwa. Podatek, który Cię dotyczy, może być inny. Aplikacja musi pokazać miejsca, podatek i ostateczną kwotę przed każdym zakupem. Na starcie nie oferujemy planów rocznych, innych walut ani płatnych dodatków. Nagrywanie ekranu na Macu jest bezpłatne, a zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team.
+Team zaczyna się od 150 PLN netto miesięcznie. Przy przykładowej stawce VAT 23% daje to 92,25 PLN za miejsce i 184,50 PLN za dwa. Podatek, który Cię dotyczy, może być inny. Aplikacja musi pokazać miejsca, podatek i ostateczną kwotę przed każdym zakupem. Na starcie nie oferujemy planów rocznych, innych walut ani płatnych dodatków; ceny w EUR lub USD na stronie są przybliżone, a płatność i faktury są w PLN. Nagrywanie ekranu na Macu jest bezpłatne, a zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team.
 
 Jednostki Ivy mierzą budżet przetwarzania, a nie surowe tokeny modelu ani gwarantowaną liczbę odpowiedzi. Team dzieli przydział każdego miejsca na 2,25 mln jednostek interaktywnych i 250 000 jednostek do wspólnej puli automatyzacji. ASR jest liczony na miejsce. Zmiana osoby na miejscu nie zeruje zużytego limitu. Limit Free odnawia się na początku każdego miesiąca kalendarzowego w UTC. Limity Personal i Team odnawiają się na początku każdego okresu rozliczeniowego. GB oznacza miliard bajtów.
 
 ## Transkrypcja w chmurze w planach płatnych
 
-Personal i Team obejmują transkrypcję w chmurze. Przy intensywnym użyciu nowe nagrania mogą trafiać do wolniejszej kolejki. Limity i zasady uczciwego użytkowania opisuje [Regulamin](https://app.index-one.io/legal/en/terms.html). Transkrypcja na urządzeniu, na Twoim Macu, nie podlega limitom planu.
+Personal i Team obejmują transkrypcję w chmurze. Przy intensywnym użyciu nowe nagrania mogą trafiać do wolniejszej kolejki. Limity i zasady uczciwego użytkowania opisuje [Regulamin](https://app.index-one.io/legal/regulamin.html). Transkrypcja na urządzeniu, na Twoim Macu, nie podlega limitom planu.
 
 Nagrania, które nie mieszczą się w pozostałym limicie trybu szybkiego, mogą trafić do wolniejszej kolejki ekonomicznej. Gdy nagranie nie mieści się w pozostałym limicie trybu ekonomicznego, usługa nie przyjmie go do transkrypcji. Możesz wysłać je ponownie po odnowieniu limitu. Regulamin określa, jak liczone jest użycie i jak duży jest każdy limit.
 
@@ -32,7 +32,7 @@ Nagrania, które nie mieszczą się w pozostałym limicie trybu szybkiego, mogą
 
 Kupując, akceptujesz regulamin, politykę prywatności i pouczenie o odstąpieniu od umowy. Płatny plan jest widoczny jako plakietka na Twoim koncie. Od subskrypcji Personal możesz odstąpić w ciągu 14 dni w ustawieniach rozliczeń. Ekran Plugins pokazuje, które wtyczki obejmuje Twój plan.
 
-W aplikacji na Maca karta na dole paska bocznego pokazuje limity Twojego planu jako trzy pierścienie. Konto Free widzi tam swój miesięczny limit Ivy.
+W aplikacji na Maca karta na dole paska bocznego pokazuje limity Twojego planu jako dwa pierścienie: jednostki Ivy i pamięć w chmurze. Konto Free widzi tam swój miesięczny limit Ivy.
 
 ## Free w każdym miesiącu
 
@@ -58,7 +58,7 @@ Dźwięk w chmurze jest domyślnie przechowywany przez 30 dni. Free może wybra�
 
 Rezygnacja zachowuje płatne prawa do końca opłaconego okresu. Nieudane odnowienie ma 14-dniowy okres karencji zgodnie z umową rozliczeniową. Po obniżeniu planu przekroczenie pamięci ogranicza dodawanie nowych treści, a odczyt, eksport i usuwanie pozostają dostępne, z 90-dniową ochroną po obniżeniu planu. Rozliczenia nie usuwają zawartości automatycznie. Przyjęta już praca i wersje robocze muszą zostać zachowane.
 
-Zakupami, fakturami, metodą płatności i rezygnacją zarządza się w aplikacji internetowej, która otwiera Stripe Checkout i portal klienta Stripe. Stripe pokazuje ostateczną cenę z podatkiem, zanim zapłacisz. Nie obiecujemy SLA. Aktualne wsparcie znajdziesz w [publicznych dyskusjach](https://github.com/monoone-dev/index-one-landing-page/discussions), bez publikowania osobistej treści spotkań.
+Zakupami, fakturami, metodą płatności i rezygnacją zarządza się w aplikacji internetowej, która otwiera Stripe Checkout i portal klienta Stripe. Stripe pokazuje ostateczną cenę z podatkiem, zanim zapłacisz. Nie obiecujemy SLA. W sprawie konta lub rozliczeń napisz na [support@index-one.io](mailto:support@index-one.io). Z ogólnymi pytaniami skorzystaj z [publicznych dyskusji](https://github.com/monoone-dev/index-one-landing-page/discussions), bez publikowania osobistej treści spotkań.
 
 ## Platformy i prywatność
 

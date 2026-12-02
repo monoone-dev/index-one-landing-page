@@ -18,7 +18,7 @@ The cloud plans below follow catalog **2026-11-15.v1**. Buy a plan and manage yo
 | Google Meet bot | — | — | Included |
 | Screen recordings in the cloud | — | Included | Included |
 
-Team starts at 150 PLN net per month. At an illustrative 23% VAT rate, this is 92.25 PLN per seat and 184.50 PLN for two. Your applicable tax can differ. The application must show seats, tax and the final total before any purchase. No annual plans, other currencies or paid add-ons are offered at launch. Recording the screen on a Mac is free; saving screen recordings to the cloud needs Personal or Team.
+Team starts at 150 PLN net per month. At an illustrative 23% VAT rate, this is 92.25 PLN per seat and 184.50 PLN for two. Your applicable tax can differ. The application must show seats, tax and the final total before any purchase. No annual plans, other currencies or paid add-ons are offered at launch; prices the website shows in EUR or USD are approximate, and checkout and invoices are in PLN. Recording the screen on a Mac is free; saving screen recordings to the cloud needs Personal or Team.
 
 Ivy units measure a processing budget, not raw model tokens or a guaranteed number of answers. Team splits each seat's grant into 2.25 million interactive units and 250,000 units for a shared automation pool. ASR is per seat. Rotating a seat does not reset its spent allowance. The Free allowance renews at the start of each calendar month in UTC. Personal and Team allowances renew at the start of each billing period. GB means one billion bytes.
 
@@ -32,7 +32,7 @@ Recordings that do not fit in the remaining fast allowance may go into the slowe
 
 When you buy, you accept the terms, the privacy policy and the withdrawal notice. A paid plan shows as a badge on your account. You can withdraw from a Personal subscription within 14 days in the billing settings. The Plugins screen shows which plugins your plan includes.
 
-In the Mac app, a card at the bottom of the sidebar shows your plan limits as three rings. A Free account sees its monthly Ivy allowance there.
+In the Mac app, a card at the bottom of the sidebar shows your plan limits as two rings: Ivy units and cloud storage. A Free account sees its monthly Ivy allowance there.
 
 ## Free every month
 
@@ -58,7 +58,7 @@ Cloud audio defaults to 30 days. Free may choose 7, 14 or 30 days; paid plans al
 
 Canceling preserves paid rights until the paid period ends. A failed renewal has a 14-day grace period under the billing contract. After downgrade, exceeding storage restricts new growth while reading, export and deletion remain available, with 90 days of downgrade protection. Billing does not automatically delete content. Existing accepted work and drafts must be preserved.
 
-Purchases, invoices, the payment method and cancellation are managed in the web app, which opens Stripe Checkout and the Stripe customer portal. Stripe shows the final price with tax before you pay. No SLA is promised. For current support, use [public discussions](https://github.com/monoone-dev/index-one-landing-page/discussions) without posting personal meeting content.
+Purchases, invoices, the payment method and cancellation are managed in the web app, which opens Stripe Checkout and the Stripe customer portal. Stripe shows the final price with tax before you pay. No SLA is promised. For help with your account or billing, write to [support@index-one.io](mailto:support@index-one.io). For general questions, use the [public discussions](https://github.com/monoone-dev/index-one-landing-page/discussions) without posting personal meeting content.
 
 ## Platforms and privacy
 

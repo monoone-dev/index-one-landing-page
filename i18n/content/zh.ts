@@ -44,7 +44,6 @@ const content: SiteContent = {
     features: '功能',
     privacy: '隐私',
     pricing: '价格',
-    compare: '对比',
     faq: '常见问题',
     docs: '文档',
     github: 'GitHub',
@@ -54,13 +53,7 @@ const content: SiteContent = {
   },
   theme: {
     label: '主题',
-    skinsGroup: '主题',
     modesGroup: '模式',
-    skins: {
-      studio: { label: 'Studio', description: '雾中天蓝，柔和渐变' },
-      paper: { label: 'Paper', description: '温暖羊皮纸，专为阅读而设计' },
-      minimalist: { label: 'Minimalist', description: '纯正 shadcn/ui 风格，素雅中性' },
-    },
     modes: { light: '浅色', dark: '深色', system: '跟随系统' },
   },
   hero: {
@@ -173,7 +166,7 @@ const content: SiteContent = {
       },
       'markdown': {
         title: 'Markdown 导出，外加本地 MCP 服务器',
-        body: '任意笔记都可导出为 Markdown，也可将整个资料库备份为纯 .md 文件；运行在 127.0.0.1 上的只读 MCP 服务器，让 Claude 和其他智能体也能查询你的笔记。由你决定它能读取哪些空间；组织默认关闭，直到你开启。',
+        body: '任意笔记都可导出为 Markdown，也可将整个资料库备份为纯 .md 文件；运行在 127.0.0.1 上的只读 MCP 服务器，让 Claude 和其他智能体也能查询你的笔记。由你决定它能读取哪些空间；组织默认关闭，直到你开启。你的云端空间也有一个只读的远程 MCP 服务器，通过可随时撤销的个人令牌访问。',
         link: 'Markdown 与 MCP',
       },
     },
@@ -182,7 +175,7 @@ const content: SiteContent = {
   privacy: {
     hosting: {
       title: '服务器与数据库',
-      body: 'IndexOne 的服务器和数据库位于欧盟（AWS，瑞典）。在云端 Ivy 的默认模式下，完成任务所需的文本会发送给 Anthropic，后者可能在欧洲经济区（EEA）之外处理这些文本。详情见隐私政策。',
+      body: 'IndexOne 的服务器和数据库位于欧盟（AWS，瑞典）。在云端 Ivy 的默认模式下，完成任务所需的文本会发送给 Anthropic，后者可能在欧洲经济区（EEA）之外处理这些文本。使用 Study notes 以及询问图片相关问题时，所选图片或视频帧也会发送给 Anthropic。详情见隐私政策。',
       policyLink: '隐私政策（英文）',
     },
     lifecycle: {
@@ -281,11 +274,12 @@ const content: SiteContent = {
       'imports': {
         eyebrow: '导入',
         title: '带上你已有的笔记',
-        body: '在 Settings → Imports（设置 → 导入）中，可导入 <b>Notion 导出文件</b>、<b>Obsidian 知识库</b>、<b>Apple Notes</b>、<b>Markdown 文件</b>文件夹或 <b>IndexOne 备份</b>。全程离线——无需账号，无需密钥，不发起任何网络请求。导入这些笔记时会先进行一次试运行，让你在写入任何内容之前就看到它将写入什么。<br><br>在 Mac 上，你还可以把受支持的 Teams、Zoom 或 Google Meet 转写文件载入为一场新会议。导入时可以保留文件中已有的时间和发言人标签。如果文件没有时间，应用会估算。随后应用会尝试生成笔记。使用云端 AI 需要联网。格式：VTT、SRT、TXT 以及受支持的 DOCX 导出文件。',
+        body: '在 Settings → Imports（设置 → 导入）中，可导入 <b>Notion 导出文件</b>、<b>Obsidian 知识库</b>、<b>Apple Notes</b>、<b>Markdown 文件</b>文件夹或 <b>IndexOne 备份</b>。全程离线——无需账号，无需密钥，不发起任何网络请求。导入这些笔记时会先进行一次试运行，让你在写入任何内容之前就看到它将写入什么。<br><br>在 Mac 上，你还可以把受支持的 Teams、Zoom 或 Google Meet 转写文件载入为一场新会议。导入时可以保留文件中已有的时间和发言人标签。如果文件没有时间，应用会估算。随后应用会尝试生成笔记。使用云端 AI 需要联网。格式：VTT、SRT、TXT 以及受支持的 DOCX 导出文件。<br><br>在 Mac 和网页版上，你还可以导入 <b>MP4 或 MOV 视频</b>：它会变成一篇笔记，包含转写、摘要以及在视频各处截取的截图。选择一张截图，播放器就会跳到那个时刻。',
         points: [
           '五种来源：Notion 导出文件、Obsidian 知识库、Apple Notes、Markdown 文件夹、IndexOne 备份',
           '先试运行——在你确认之前，不会写入任何内容',
           '导入的笔记会放进各自命名的文件夹，Ivy 会像读取其他内容一样读取它们',
+          '一段视频会变成一篇笔记，最多含 45 张截图；在 Mac 上，你可以为每段视频分别决定是否允许 Claude Code 或 Codex 查看其中的画面',
         ],
         alt: 'Settings → Imports：Notion、Obsidian、Apple Notes、Markdown 文件和 IndexOne 备份，并注明一切都在这台 Mac 上完成，不会上传任何内容',
       },
@@ -356,6 +350,7 @@ const content: SiteContent = {
         points: [
           '加密的 SQLite 数据库是唯一的数据来源',
           '为 Claude Desktop 和 Claude Code 提供只读的本地 MCP 服务器',
+          '为你的云端空间提供只读的远程 MCP 服务器，使用网页版 Settings › Connectors 中的个人令牌',
           '任意笔记均可导出为 Markdown，整个资料库也可备份为纯 Markdown',
         ],
         alt: '一份结构化笔记——摘要、决策、待办事项和原话引用——旁边是它所链接的录音和笔记',
@@ -369,6 +364,7 @@ const content: SiteContent = {
           '依据你自己的会议和笔记，而不是模型的猜测',
           '可将截图粘贴进笔记；截图保存在本地，并遵循所在 Workspace 的锁定状态',
           'Plugins 页面中的 Ivy skills 可引导云端 Ivy 生成的笔记和回答——在 Ivy 窗口、笔记或录音栏中选择',
+          'Study notes 插件可将录音或视频变成一篇学习笔记，包含章节、复习题和图示',
         ],
         alt: '笔记编辑器中选中了一段文字，Ivy 命令菜单已打开，显示 Refine、Shorten、Change tone 等操作',
       },
@@ -398,7 +394,7 @@ const content: SiteContent = {
     web: "打开网页版",
     status: "云端方案现已开售。登录网页版即可购买方案或管理订阅。Mac 本地功能仍可使用。",
     trialTitle: "每月免费",
-    trial: "每个免费账户每个日历月（UTC）可获得 200,000 Ivy 单位和一定的云端转写额度，无需绑卡。Mac 本地功能没有方案限制。",
+    trial: "每个免费账户每个日历月（UTC）可获得 200,000 Ivy 单位和 2 小时云端转写，无需绑卡。Mac 本地功能没有方案限制。",
     meterTitle: "付费方案的云端转写",
     meter: "Personal 和 Team 包含云端转写。使用量很大时，之后的录音可能进入较慢的队列。额度限制和合理使用规则详见服务条款。在你的 Mac 上本地完成的转写不受方案额度限制。",
     fairUse: "Personal 和 Team 包含云端转写。使用量很大时，之后的录音可能进入较慢的队列。额度限制和合理使用规则详见服务条款。在你的 Mac 上本地完成的转写不受方案额度限制。",
@@ -418,8 +414,12 @@ const content: SiteContent = {
     basics: "浏览器中的云端笔记与同步",
     ivy: "云端 Ivy 单位 / 月",
     asr: "云端转写",
-    asrPaid: "包含 · 有额度限制",
-    asrBasic: "每月额度",
+    asrBasic: "每月 {hours}",
+    asrPaid: "{hours} 快速转写，之后进入经济队列（合理使用）",
+    hours: { other: "{count} 小时" },
+    days: { other: "{count} 天" },
+    screen: "云端屏幕录制",
+    retention: "云端音频保留期",
     storage: "云端存储",
     gb: "GB",
     meetBot: "Google Meet 机器人",
@@ -435,6 +435,7 @@ const content: SiteContent = {
     recommended: "推荐",
     currencyLabel: "货币",
     note: "Personal 已含增值税。Team 至少 {seats} 个席位：每月合计 {total}（不含税）。购买前，网页版会显示税费和最终价格。",
+    billing: "以 PLN 计费（Personal {personal}，Team 每席位 {team} 不含税）；EUR 和 USD 价格为近似值。",
     compareLink: "比较全部方案详情",
     peek: { benefit: "更多云端转写", link: "查看 Personal 方案" },
     plans: {
@@ -445,6 +446,7 @@ const content: SiteContent = {
         points: [
           "Mac 本地工具",
           "云端笔记与同步",
+          "每月 {asr} 云端转写",
           "每月 {ivy} Ivy 单位",
           "{storage} GB 云端存储",
         ],
@@ -457,9 +459,10 @@ const content: SiteContent = {
         period: "每月，含增值税",
         points: [
           "包含 Free 的全部内容",
-          "更多云端转写",
+          "{asr} 快速云端转写，之后进入经济队列（合理使用）",
           "每月 {ivy} Ivy 单位",
           "{storage} GB 云端存储",
+          "云端屏幕录制",
         ],
         cta: "选择 Personal",
         trust: "随时取消",
@@ -470,61 +473,14 @@ const content: SiteContent = {
         period: "每席位每月（不含税），至少 {seats} 个席位",
         points: [
           "共享笔记与团队工作区",
-          "每个席位均含云端转写",
+          "每席位 {asr} 快速转写，之后进入经济队列（合理使用）",
           "每席位每月 {ivy} Ivy 单位",
           "每席位 {storage} GB 云端存储",
+          "云端屏幕录制",
           "Google Meet 机器人",
         ],
         cta: "选择 Team",
         trust: "在网页版管理方案",
-      },
-    },
-  },
-  compare: {
-    eyebrow: '竞品对比',
-    title: 'IndexOne 与其他产品的对比。',
-    lead: 'Obsidian、Notion、Evernote、Bear 和 Amie 在各自的领域都很出色。IndexOne 则专为会议中发生的一切而打造——录制会议、在你的 Mac 上转写，并就会议内容提问——还能一步导入你的 Obsidian 知识库。',
-    capability: '功能',
-    caption: 'IndexOne 与其他笔记应用的对比',
-    labels: { yes: '支持', partial: '部分支持', no: '不支持', unknown: '未知' },
-    notStated: '未说明',
-    footnote: '依据各厂商公开的价格与功能页面，核对于 2026 年 10 月。套餐和功能可能变化——做决定前请查看厂商官网。产品名称均为其各自所有者的商标；IndexOne 与它们并无关联。',
-    rows: {
-      'capture': {
-        criterion: '录制通话双方',
-        cells: ['麦克风与系统音频，分作两路音轨（需开启系统音频采集并授予 macOS 权限）', '仅麦克风（核心插件“录音机”）', '桌面应用；浏览器中仅支持麦克风', '桌面端会议录制', '不支持录音', '桌面端，无需机器人入会'],
-      },
-      'local-transcription': {
-        criterion: '在设备上转写',
-        cells: ['“在这台 Mac 上”空间中使用设备端 Whisper', '无内置转写', '云端', '云端', '不支持转写', '云端'],
-      },
-      'local-ai': {
-        criterion: 'AI 可完全在设备上运行',
-        cells: ['这台 Mac 上的 Ivy 或你自己的本地 AI 服务器', '无内置 AI；依赖社区插件', '仅限云端', '仅限云端', '无内置 AI', '仅限云端'],
-      },
-      'ask-all': {
-        criterion: '跨所有历史会议和笔记提问',
-        cells: ['回答附带出处', '仅限社区插件', 'Business 套餐；附带出处', 'AI Assistant 可跨笔记使用；会议 AI 仅针对单次录音', '', 'Pro 版可与历史录音对话；未说明是否附带引用'],
-      },
-      'local-data': {
-        criterion: '数据默认留在设备上',
-        cells: ['在“在这台 Mac 上”空间中如此；云端空间位于网页端', '本地文件', 'Notion 云端', 'Evernote 云端', '本地数据库；Pro 版可通过 iCloud 同步', 'Amie 云端'],
-      },
-      'markdown': {
-        criterion: '笔记为归你所有的纯 Markdown 文件',
-        cells: ['Markdown 导出与备份；以加密数据库为数据源', '', '仅支持导出 Markdown', '导出为 ENEX、HTML 或 PDF', '数据库存储；支持导出 Markdown', ''],
-      },
-      'encryption': {
-        criterion: '由你掌控的加密',
-        cells: ['加密数据库、Touch ID 文件夹锁，以及每个网页空间的加密本地副本', '付费 Sync 服务提供端到端加密', '在 Notion 服务器上加密；非端到端', '仅可用密码短语加密选定文本', 'Pro 版可加密单条笔记', ''],
-      },
-      'platforms': {
-        criterion: '平台',
-        cells: ['macOS、网页版；iPhone 应用即将推出', 'macOS、Windows、Linux、iOS、Android', 'macOS、Windows、网页版、iOS、Android', 'macOS、Windows、网页版、iOS、Android', 'macOS、iOS、iPadOS、网页版（测试版）', 'macOS、Windows、iOS'],
-      },
-      'price': {
-        criterion: '价格',
-        cells: ['Free · Personal 49 PLN · Team 75 PLN', '免费；Sync 按年付费 $4/月起', '免费；AI 与会议笔记需 Business 套餐，按年付费 $20/月', '免费版最多 50 条笔记；Starter 版 $99/年', '免费；Pro 版 $29.99/年', '免费版含 25 次笔记额度；Pro 版按年付费 €20/月起'],
       },
     },
   },
@@ -539,7 +495,7 @@ const content: SiteContent = {
       },
       {
         question: '我的音频会上传到云端吗？',
-        answer: '在“在这台 Mac 上”空间中不会：转写通过 Whisper 在你的 Mac 上进行。只有文本可能外发：经过脱敏、在你同意后发送给 Claude Code 或 Codex；或在移除邮箱地址、银行卡号和电话号码、经你确认地址后，发送给你网络中的本地 AI 服务器。Personal 空间和组织空间位于网页版 IndexOne，因此它们的录音也存储在那里。',
+        answer: '在“在这台 Mac 上”空间中不会：转写通过 Whisper 在你的 Mac 上进行，音频始终留在 Mac 上。文本可能外发：经过脱敏、在你同意后发送给 Claude Code 或 Codex；或在移除邮箱地址、银行卡号和电话号码、经你确认地址后，发送给你网络中的本地 AI 服务器。图片和视频帧只有在你允许时才会外发：笔记中的图片可以发送给 Claude Code，你导入的视频中的画面可以发送给 Claude Code 或 Codex。Personal 空间和组织空间位于网页版 IndexOne，因此它们的录音也存储在那里；使用 Study notes 以及询问图片相关问题时，网页版 Ivy 还会把所选图片或视频帧发送给其 AI 模型提供商。',
       },
       {
         question: 'Ivy 是什么？',
@@ -568,6 +524,10 @@ const content: SiteContent = {
       {
         question: 'iPhone 或 Windows 上有应用吗？',
         answer: 'iPhone 应用即将登陆 App Store。在 Windows、Linux 或 Intel Mac 上，请在浏览器中打开 app.index-one.io 使用 IndexOne；在那里录制的内容会在云端转写，并计入你的方案用量。',
+      },
+      {
+        question: '如何删除我的账户？',
+        answer: '在网页版登录 IndexOne，打开 Settings › Account，选择 Delete account。这会永久删除你的 IndexOne 账户以及 Personal 空间及其中的全部内容。保存在“在这台 Mac 上”空间中的内容会留在你的 Mac 上。如果无法登录，请写信给本页底部的支持邮箱。',
       },
       {
         question: 'IndexOne 开源吗？',
@@ -646,6 +606,7 @@ const content: SiteContent = {
     dpa: '数据处理协议（EN）',
     meetingBot: '会议机器人：参会者须知',
     contact: '联系我们',
+    community: '问答',
   },
 }
 

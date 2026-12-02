@@ -1,7 +1,7 @@
 ---
 title: Um tour pelas Settings
 description: Cada seção das Settings do IndexOne na ordem em que a barra lateral as mostra, com o que cada uma contém e onde ler mais sobre ela.
-keywords: settings, ajustes, preferências, aparência, transparência da janela, surface, áudio, transcrição, armazenamento, notas, ai models, ivy, connectors, conta, privacidade, imports, backups, health check, developer, feedback, about
+keywords: settings, ajustes, preferências, plan and usage, billing and seats, plano e uso, cobrança e assentos, delete account, excluir conta, aparência, transparência da janela, surface, áudio, transcrição, armazenamento, notas, ai models, ivy, connectors, conta, privacidade, imports, backups, health check, developer, feedback, about
 ---
 
 Settings abre sobre o app, com as seções em uma barra lateral à esquerda. Uma caixa **Search** no alto da barra lateral encontra qualquer configuração pelo nome. Esta página percorre as seções na ordem em que a barra lateral as mostra.
@@ -28,11 +28,12 @@ O IndexOne tem um só visual, chamado Surface, no Mac e na web; os visuais antig
 
 ## Plugins
 
-Este grupo só aparece quando um plugin com configurações está ativado no lugar em que você está trabalhando, como **Screen recording** ou **Languages**. As configurações de cada plugin são uma seção aqui; instalar e remover plugins acontece na tela Plugins. Veja [Plugins](/docs/plugins/).
+Este grupo só aparece quando um plugin com configurações está ativado no lugar em que você está trabalhando, como **Screen recording**, **Languages** ou **Study notes**. As configurações de cada plugin são uma seção aqui; instalar e remover plugins acontece na tela Plugins. Veja [Plugins](/docs/plugins/).
 
 ## Organization
 
-- **Account**: sem login, é o próprio formulário de entrada. Com login, mostra a conta em que você entrou, com **Sign out**. Também lista os **Old shared links** do compartilhamento descontinuado, para você encerrá-los.
+- **Plan and usage** e **Billing and seats**: o seu plano, quanto das cotas dele você já usou e os assentos de uma organização. Você compra e muda de plano no app web. Veja [Planos e cobrança](/docs/plans-and-billing/).
+- **Account**: sem login, é o próprio formulário de entrada. Com login, mostra a conta em que você entrou, com **Sign out**. Também lista os **Old shared links** do compartilhamento descontinuado, para você encerrá-los. Para excluir sua conta, entre no IndexOne na web e escolha **Delete account** em Settings › Account.
 - **Organization**: aparece quando uma organização é escolhida no seletor de espaços. Tem abas para General (nome, AI processing, acesso), Members, Spaces & access e Storage, além de uma aba para cada plugin instalado na organização. Veja [Organizações](/docs/organizations/).
 
 ## Privacy & Data

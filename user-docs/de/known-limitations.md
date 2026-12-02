@@ -1,10 +1,10 @@
 ---
 title: Bekannte Einschränkungen
-description: Was IndexOne 3.31 nicht kann oder voraussetzt, von Mac- und macOS-Anforderungen über Aufnahmedauer, Speicher und Konten bis zu Datenschutzfunktionen.
+description: Was IndexOne nicht kann oder voraussetzt, von Mac- und macOS-Anforderungen über Aufnahmedauer, Speicher und Konten bis zu Datenschutzfunktionen.
 keywords: bekannte einschränkungen, anforderungen, apple silicon, intel, macos, aufnahmelimit, arbeitsspeicher, offline, namensmaskierung, grenzen
 ---
 
-Diese Seite nennt die Einschränkungen von IndexOne 3.31, auf die Sie stoßen können, und zwar ohne Umschweife. Jede davon trifft auf die ausgelieferte App zu.
+Diese Seite nennt die Einschränkungen von IndexOne, auf die Sie stoßen können, und zwar ohne Umschweife. Jede davon trifft auf die ausgelieferte App zu.
 
 ## Mac und macOS
 
@@ -32,7 +32,7 @@ Diese Seite nennt die Einschränkungen von IndexOne 3.31, auf die Sie stoßen k�
 ## Datenschutzfunktionen
 
 - Die Namensmaskierung ist aus, bis Sie ihr Modell herunterladen, und sie erfasst nur Namen auf Polnisch und Englisch. Während einer Aufnahme kann sie nicht laufen. Siehe [Schwärzung und Cloud-Verarbeitung](/docs/redaction/).
-- Gesichter, Handschrift und alles andere, was in einem Bild sichtbar ist, lässt sich nicht maskieren. Bilder verlassen den Mac nur, wenn Sie **Send note images to the AI model** einschalten.
+- Gesichter, Handschrift und alles andere, was in einem Bild sichtbar ist, lässt sich nicht maskieren. Bilder verlassen den Mac nur, wenn Sie **Send note images to the AI model** einschalten oder Claude Code oder Codex erlauben, die Bilder eines importierten Videos anzusehen. In Personal- und Organisationsbereichen senden Study notes und Fragen zu Bildern ausgewählte Bilder oder Videoframes an den Cloud-KI-Anbieter.
 - Sobald die Cloud-Verarbeitung erlaubt ist, gibt es in den Einstellungen keinen Schalter, um sie zurückzunehmen. Um sie zu beenden, wählen Sie für jeden Workspace Ivy on this Mac.
 - Die App-Sperre stoppt weder die Aufnahme noch verbundene Apps. Eine KI-App, die über den lokalen MCP-Server verbunden ist, kann die freigegebenen Workspaces weiterhin lesen, während die App gesperrt ist. Siehe [App-Sperre und Touch ID](/docs/app-lock/).
 - Sperren und Schutz gibt es nur in On this Mac, nicht in Personal oder Organisations-Spaces.

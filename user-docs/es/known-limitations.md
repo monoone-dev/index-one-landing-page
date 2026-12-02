@@ -1,10 +1,10 @@
 ---
 title: Limitaciones conocidas
-description: Lo que IndexOne 3.31 no hace o necesita para funcionar: requisitos de Mac y macOS, duración de las grabaciones, memoria, cuentas y controles de privacidad.
+description: Lo que IndexOne no hace o necesita para funcionar: requisitos de Mac y macOS, duración de las grabaciones, memoria, cuentas y controles de privacidad.
 keywords: limitaciones conocidas, requisitos, apple silicon, intel, macos, límite de grabación, memoria, sin conexión, enmascaramiento de nombres, límites
 ---
 
-Esta página enumera, sin rodeos, los límites de IndexOne 3.31 con los que puedes encontrarte. Todos son ciertos en la aplicación tal como se distribuye.
+Esta página enumera, sin rodeos, los límites de IndexOne con los que puedes encontrarte. Todos son ciertos en la aplicación tal como se distribuye.
 
 ## Mac y macOS
 
@@ -32,7 +32,7 @@ Esta página enumera, sin rodeos, los límites de IndexOne 3.31 con los que pued
 ## Controles de privacidad
 
 - El enmascaramiento de nombres está desactivado hasta que descargas su modelo, y solo cubre nombres en polaco e inglés. No puede ejecutarse durante una grabación; consulta [Censura de datos y procesamiento en la nube](/docs/redaction/).
-- Los rostros, la escritura a mano y cualquier otra cosa visible en una imagen no se pueden enmascarar. Las imágenes solo salen del Mac si activas **Send note images to the AI model**.
+- Los rostros, la escritura a mano y cualquier otra cosa visible en una imagen no se pueden enmascarar. Las imágenes solo salen del Mac si activas **Send note images to the AI model** o si permites que Claude Code o Codex vean las imágenes de un vídeo que importes. En los espacios Personal y de organización, Study notes y las preguntas sobre imágenes envían las imágenes o fotogramas de vídeo seleccionados al proveedor de IA en la nube.
 - Una vez permitido el procesamiento en la nube, Settings no tiene ningún interruptor para revocarlo. Para detenerlo, elige Ivy on this Mac en cada espacio de trabajo.
 - El bloqueo de la aplicación no detiene la grabación ni las aplicaciones conectadas. Una aplicación de IA conectada mediante el servidor MCP local puede seguir leyendo los espacios de trabajo que permitiste mientras la aplicación está bloqueada. Consulta [Bloqueo de la aplicación y Touch ID](/docs/app-lock/).
 - Los bloqueos y la protección solo están disponibles en On this Mac, no en Personal ni en los espacios de organización.

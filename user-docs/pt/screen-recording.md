@@ -4,7 +4,7 @@ description: Grave a tela junto com a reunião, escolha uma tela, janela ou app,
 keywords: gravação de tela, plugin, voz e tela, seletor de fonte, ocultar indexone, aba recording, player, salvar vídeo, telas nas notas de ia, quadros, resolução, taxa de quadros, macos 14
 ---
 
-O plugin gratuito Screen recording grava a sua tela junto com a sua voz. O vídeo toca em sincronia com a transcrição, e alguns quadros importantes podem ir para a nota. Até você instalar o plugin, os controles de gravação de tela ficam ocultos.
+O plugin gratuito Screen recording grava a sua tela junto com a sua voz. O vídeo toca em sincronia com a transcrição, e alguns quadros importantes podem ir para a nota. Até você instalar o plugin, os controles de gravação de tela ficam ocultos. Gravar a sua tela em um Mac é gratuito; salvar gravações de tela na nuvem exige Personal ou Team.
 
 ## Instalar
 

@@ -34,6 +34,23 @@ function priceOf(id: PlanId, code: string) {
 const currency = (code: string) => new Intl.NumberFormat(locale.value, { style: 'currency', currency: code, maximumFractionDigits: 0 })
 const quantity = (n: number) => new Intl.NumberFormat(locale.value).format(n)
 const gigabytes = (bytes: number) => quantity(bytes / 1e9)
+// Plural forms by Intl.PluralRules, as changelog.vue picks them; `n` chooses the form, `shown` is printed.
+function plural(forms: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }, n: number, shown: string = quantity(n)) {
+  return fill(forms[new Intl.PluralRules(locale.value).select(n)] ?? forms.other, { count: shown })
+}
+const hours = (ms: number) => plural(c.value.offer.hours, ms / 3_600_000)
+function days(list: number[]) {
+  const shown = new Intl.ListFormat(locale.value, { type: 'disjunction' }).format(list.map(quantity))
+  return plural(c.value.offer.days, list.at(-1) ?? 0, shown)
+}
+
+// Checkout and invoices are in the catalog's own currency (PLN); the other currencies are approximate.
+const billedIn = offerOf('personal').price.currency
+const approximate = computed(() => visitorCurrency.value !== billedIn)
+const billing = computed(() => fill(c.value.pricing.billing, {
+  personal: currency(billedIn).format(priceOf('personal', billedIn) / 100),
+  team: currency(billedIn).format(priceOf('team', billedIn) / 100),
+}))
 
 const trustIcons: Record<PlanId, string> = {
   free: 'i-lucide-credit-card',
@@ -44,11 +61,12 @@ const trustIcons: Record<PlanId, string> = {
 const cards = computed(() => plans.map((plan) => {
   const offer = offerOf(plan.id)
   const copy = c.value.pricing.plans[plan.id]
-  const values = { ivy: quantity(offer.limits.ivyUnits), storage: gigabytes(offer.limits.storageBytes), seats: offer.minSeats }
+  const values = { ivy: quantity(offer.limits.ivyUnits), storage: gigabytes(offer.limits.storageBytes), asr: hours(offer.limits.asrMs), seats: offer.minSeats }
   return {
     ...plan,
     copy,
     featured: plan.id === 'personal',
+    approximate: approximate.value && offer.price.amountMinor > 0,
     // Split so the number can be the hero and the currency sits beside it, in every locale's order.
     price: currency(visitorCurrency.value).formatToParts(priceOf(plan.id, visitorCurrency.value) / 100),
     period: fill(copy.period, values),
@@ -73,9 +91,11 @@ const rows = computed(() => {
   return [
     { label: o.local, values: catalog.offers.map(() => o.included) },
     { label: o.basics, values: catalog.offers.map(() => o.included) },
-    { label: o.asr, values: catalog.offers.map(x => x.id === 'free' ? o.asrBasic : o.asrPaid) },
+    { label: o.asr, values: catalog.offers.map(x => `${fill(x.id === 'free' ? o.asrBasic : o.asrPaid, { hours: hours(x.limits.asrMs) })}${x.payerKind === 'workspace' ? ` · ${o.seat}` : ''}`) },
     { label: o.ivy, values: catalog.offers.map(x => `${quantity(x.limits.ivyUnits)}${x.payerKind === 'workspace' ? ` · ${o.seat}` : ''}`) },
     { label: o.storage, values: catalog.offers.map(x => `${gigabytes(x.limits.storageBytes)} ${o.gb}${x.payerKind === 'workspace' ? ` · ${o.seat}` : ''}`) },
+    { label: o.screen, values: catalog.offers.map(x => x.id === 'free' ? o.notIncluded : o.included) },
+    { label: o.retention, values: catalog.offers.map(x => days(x.audioRetentionDays)) },
     { label: o.meetBot, values: catalog.offers.map(x => x.meetBotAvailable ? o.included : o.notIncluded) },
   ]
 })
@@ -89,7 +109,7 @@ const rows = computed(() => {
       <p class="peek">
         <span class="peek__row">
           <span class="peek__plan"><UIcon name="i-lucide-sparkles" />{{ peek.copy.name }}</span>
-          <span class="peek__price"><b>{{ peek.price.map(part => part.value).join('') }}</b> {{ peek.period }}</span>
+          <span class="peek__price"><b><template v-if="peek.approximate">≈&nbsp;</template>{{ peek.price.map(part => part.value).join('') }}</b> {{ peek.period }}</span>
         </span>
         <span class="peek__row">
           <span class="peek__benefit"><UIcon name="i-lucide-check" />{{ c.pricing.peek.benefit }}</span>
@@ -117,6 +137,7 @@ const rows = computed(() => {
           <p class="plan__for">{{ plan.copy.audience }}</p>
           <p class="plan__price">
             <span class="plan__amount">
+              <span v-if="plan.approximate" class="plan__approx">≈</span>
               <span v-for="(part, i) in plan.price" :key="i" :class="part.type === 'currency' ? 'plan__currency' : 'plan__number'">{{ part.value }}</span>
             </span>
             <span class="plan__period">{{ plan.period }}</span>
@@ -147,6 +168,7 @@ const rows = computed(() => {
         {{ c.offer.fairUse }}
         <a :href="legal.terms" target="_blank" rel="noopener" class="pricing__more">{{ c.offer.fairUseLink }}<UIcon name="i-lucide-arrow-up-right" /></a>
       </p>
+      <p class="pricing__note">{{ billing }}</p>
       <p class="pricing__note">
         {{ note }}
         <NuxtLink v-if="compact" :to="to('/pricing#comparison')" class="pricing__more">{{ c.pricing.compareLink }}<UIcon name="i-lucide-arrow-right" /></NuxtLink>
@@ -386,6 +408,13 @@ const rows = computed(() => {
     @include below(sm) {
       font-size: 46px;
     }
+  }
+
+  &__approx {
+    padding-inline-end: 6px;
+    color: var(--text-muted);
+    font-size: 30px;
+    font-weight: 500;
   }
 
   &__currency {

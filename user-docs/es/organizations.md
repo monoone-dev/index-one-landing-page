@@ -7,7 +7,7 @@ keywords: organizaciones, personal, cuenta, iniciar sesión, invitar, roles, esp
 Personal y las organizaciones son los lugares que viven en tu cuenta de IndexOne. Personal es solo para ti; una organización se comparte con un equipo. Ambos son los mismos que ves en IndexOne en la web, y ambos se abren en tu Mac con las mismas pantallas que On this Mac.
 
 
-Para la futura oferta en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
 
 ## Iniciar sesión
 

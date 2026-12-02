@@ -1,8 +1,8 @@
 {
   "$comment": "The docs' table of contents, in reading order. `version` and `released` name the IndexOne release every page was checked against; bump them only after checking the pages against that release. `updated` is the day the pages were last revised.",
-  "version": "3.31.2",
-  "released": "2026-11-28",
-  "updated": "2026-11-28",
+  "version": "3.35.1",
+  "released": "2026-12-01",
+  "updated": "2026-12-01",
   "groups": [
     {
       "title": "Getting started",

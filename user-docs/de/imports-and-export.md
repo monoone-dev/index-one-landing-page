@@ -1,7 +1,7 @@
 ---
 title: Import und Export
-description: Notizen aus Notion, Obsidian, Apple Notes oder Markdown übernehmen, Transkripte importieren, Ordner mit IndexOne im Web austauschen, als Markdown oder PDF exportieren.
-keywords: import, transkript, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, backup, wiederherstellen, indexone im web, indexone.tar, export, pdf, umziehen
+description: Notizen aus Notion, Obsidian, Apple Notes oder Markdown holen, Transkripte und Videos importieren, Ordner ins Web bringen, Markdown oder PDF exportieren.
+keywords: import, transkript, video, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, backup, wiederherstellen, indexone im web, indexone.tar, export, pdf, umziehen
 ---
 
 Settings › Imports übernimmt Notizen aus anderen Apps und tauscht Ordner zwischen Ihrem Mac und IndexOne im Web aus. Ein Meeting kann die App außerdem als Markdown oder PDF verlassen.
@@ -47,6 +47,15 @@ Wählen Sie den Ordner `index-one.backup` (das neueste Backup darin wird verwend
 - Jedes andere Backup bringt die Notizen in einen neuen Ordner **Restored from backup** zurück, mit Meeting-Notizen und Transkripten in einem Ordner **Meetings** und neu angehängten Bildern. So wird nichts überschrieben, was Sie bereits haben.
 
 So ziehen Sie auch mit On this Mac auf einen neuen Mac um. Siehe [Installation und Updates](/docs/install-and-updates/#moving-to-a-new-mac) und [Backups](/docs/backups/).
+
+## Ein Video importieren
+
+Auf dem Mac und im Web wird ein MP4- oder MOV-Video zu einer Notiz mit Transkript, Zusammenfassung und Screenshots aus dem ganzen Video. Wählen Sie einen Screenshot, und der Player springt zu diesem Moment.
+
+- **Auf dem Mac** ziehen Sie das Video auf die Liste der Meetings. In On this Mac verarbeitet IndexOne das Video auf Ihrem Mac. Für jedes Video legen Sie fest, ob Claude Code oder Codex seine Bilder ansehen darf. IndexOne liest die Einzelbilder in zwei Durchgängen, ignoriert ins Bild eingebrannte Untertitel und platziert bis zu 45 Screenshots in der Notiz.
+- **Im Web** nutzen Sie die Import-Schaltfläche, ziehen die Datei hinein oder importieren sie in eine geöffnete Notiz. Das Video wird in Ihren Bereich hochgeladen und auf den Servern von IndexOne verarbeitet. Eine Verarbeitungsleiste zeigt den Import auf jedem Bildschirm, bis er fertig ist.
+
+Mit eingeschaltetem Plugin [Study notes](/docs/plugins/) kann aus einem Video auch eine Lernnotiz mit Kapiteln, Wiederholungsfragen und Diagrammen werden.
 
 ## IndexOne im Web
 
