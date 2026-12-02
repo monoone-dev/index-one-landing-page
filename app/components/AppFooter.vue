@@ -19,14 +19,17 @@ const links = computed(() => [
 ])
 
 const docs = useLegalDocs()
+const supportAddress = site.links.support.replace('mailto:', '')
 
-const legalLinks = computed(() => [
+const legalLinks = computed<{ label: string, aria?: string, to: string | ReturnType<typeof to>, external?: boolean }[]>(() => [
   { label: c.value.footer.terms, to: docs.value.terms, external: true },
   { label: c.value.footer.privacyPolicy, to: docs.value.privacy, external: true },
   { label: c.value.footer.withdrawal, to: docs.value.withdrawal, external: true },
   { label: c.value.footer.dpa, to: docs.value.dpa, external: true },
   { label: c.value.footer.meetingBot, to: to('/meeting-bot') },
-  { label: c.value.footer.contact, to: `${site.links.discussions}/categories/q-a`, external: true },
+  // The address itself is the link text, so it can be read and copied; the accessible name adds what it is for.
+  { label: supportAddress, aria: `${c.value.footer.contact}: ${supportAddress}`, to: site.links.support, external: true },
+  { label: c.value.footer.community, to: `${site.links.discussions}/categories/q-a`, external: true },
 ])
 
 const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, authors: site.links.authors, license: site.links.license }))
@@ -45,7 +48,7 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
         </nav>
       </div>
       <nav class="foot__docs" :aria-label="c.footer.legalNav">
-        <NuxtLink v-for="link in legalLinks" :key="link.label" :to="link.to" :external="link.external">
+        <NuxtLink v-for="link in legalLinks" :key="link.label" :to="link.to" :external="link.external" :aria-label="link.aria">
           {{ link.label }}
         </NuxtLink>
       </nav>

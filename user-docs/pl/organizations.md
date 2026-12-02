@@ -7,7 +7,7 @@ keywords: organizacje, personal, konto, logowanie, zaproszenie, role, przestrzen
 Personal i organizacje to miejsca, które żyją na Twoim koncie IndexOne. Personal jest tylko dla Ciebie, a organizacja jest współdzielona z zespołem. Są to te same miejsca, które widzisz w IndexOne w sieci, i oba otwierają się na Twoim Macu na tych samych ekranach co On this Mac.
 
 
-O planowanej ofercie chmurowej przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
 
 ## Logowanie
 

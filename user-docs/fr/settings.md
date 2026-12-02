@@ -1,7 +1,7 @@
 ---
 title: Tour des réglages
 description: Toutes les sections des réglages d’IndexOne, dans l’ordre de la barre latérale, avec ce que chacune contient et où en savoir plus.
-keywords: réglages, préférences, apparence, transparence de la fenêtre, surface, audio, transcription, stockage, notes, modèles d’ia, ivy, connecteurs, compte, confidentialité, imports, sauvegardes, health check, développeur, feedback, à propos
+keywords: réglages, préférences, plan and usage, billing and seats, supprimer le compte, apparence, transparence de la fenêtre, surface, audio, transcription, stockage, notes, modèles d’ia, ivy, connecteurs, compte, confidentialité, imports, sauvegardes, health check, développeur, feedback, à propos
 ---
 
 Settings s’ouvre au-dessus de l’application, avec ses sections dans une barre latérale à gauche. Une zone **Search** en haut de la barre latérale retrouve n’importe quel réglage par son nom. Cette page parcourt les sections dans l’ordre de la barre latérale.
@@ -28,11 +28,12 @@ IndexOne a une seule apparence, appelée Surface, sur le Mac et sur le web ; les
 
 ## Plugins
 
-Ce groupe n’apparaît que si un plugin ayant des réglages est activé à l’endroit où vous travaillez, comme **Screen recording** ou **Languages**. Les réglages de chaque plugin forment une section ici ; l’installation et la suppression des plugins se font sur l’écran Plugins. Voir [Plugins](/docs/plugins/).
+Ce groupe n’apparaît que si un plugin ayant des réglages est activé à l’endroit où vous travaillez, comme **Screen recording**, **Languages** ou **Study notes**. Les réglages de chaque plugin forment une section ici ; l’installation et la suppression des plugins se font sur l’écran Plugins. Voir [Plugins](/docs/plugins/).
 
 ## Organization
 
-- **Account** : si vous êtes déconnecté, c’est le formulaire de connexion lui-même. Une fois connecté, il affiche le compte avec lequel vous êtes connecté, avec **Sign out**. Il liste aussi les **Old shared links** issus du partage supprimé, pour que vous puissiez les arrêter.
+- **Plan and usage** et **Billing and seats** : votre forfait, la part de ses quotas que vous avez utilisée, et les sièges d’une organisation. L’achat et le changement de forfait se font dans l’application web. Voir [Forfaits et facturation](/docs/plans-and-billing/).
+- **Account** : si vous êtes déconnecté, c’est le formulaire de connexion lui-même. Une fois connecté, il affiche le compte avec lequel vous êtes connecté, avec **Sign out**. Il liste aussi les **Old shared links** issus du partage supprimé, pour que vous puissiez les arrêter. Pour supprimer votre compte, connectez-vous à IndexOne sur le web et choisissez **Delete account** dans Settings › Account.
 - **Organization** : apparaît quand une organisation est choisie dans le sélecteur d’espaces. Il contient les onglets General (nom, AI processing, accès), Members, Spaces & access et Storage, ainsi qu’un onglet pour chaque plugin installé dans l’organisation. Voir [Organisations](/docs/organizations/).
 
 ## Privacy & Data

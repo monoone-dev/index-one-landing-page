@@ -1,7 +1,7 @@
 ---
 title: Importação e exportação
-description: Traga notas do Notion, Obsidian, Apple Notes ou Markdown, importe transcrições de reuniões, mova pastas de e para o IndexOne na web e exporte reuniões em Markdown ou PDF.
-keywords: importar, transcrição, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, backup, restaurar, indexone na web, indexone.tar, exportar, pdf, migrar
+description: Traga notas do Notion, Obsidian, Apple Notes ou Markdown, importe transcrições e vídeos, mova pastas para a web e exporte em Markdown ou PDF.
+keywords: importar, transcrição, vídeo, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, backup, restaurar, indexone na web, indexone.tar, exportar, pdf, migrar
 ---
 
 Settings › Imports traz notas de outros apps e move pastas entre o seu Mac e o IndexOne na web. Uma reunião também pode sair do app em Markdown ou PDF.
@@ -47,6 +47,15 @@ Escolha a pasta `index-one.backup` (o backup mais recente dentro dela é usado) 
 - Qualquer outro backup traz as notas de volta em uma nova pasta **Restored from backup**, com notas e transcrições de reuniões em uma pasta **Meetings** e as imagens anexadas de novo, de modo que nada do que você já tem é sobrescrito.
 
 É também assim que você move On this Mac para um novo Mac. Veja [Instalar e atualizar](/docs/install-and-updates/#moving-to-a-new-mac) e [Backups](/docs/backups/).
+
+## Importar um vídeo
+
+No Mac e na web, um vídeo MP4 ou MOV vira uma nota com transcrição, resumo e capturas de tela tiradas ao longo do vídeo. Selecione uma captura para levar o player àquele momento.
+
+- **No Mac**, solte o vídeo na lista de reuniões. Em On this Mac, o IndexOne processa o vídeo no seu Mac. Para cada vídeo, você escolhe se o Claude Code ou o Codex podem ver as imagens dele. O IndexOne lê os quadros em duas passagens, ignora as legendas gravadas na imagem e coloca até 45 capturas de tela na nota.
+- **Na web**, use o botão de importar, solte o arquivo ou importe-o em uma nota aberta. O vídeo é enviado para o seu espaço e processado nos servidores do IndexOne. Um painel de processamento mostra a importação em todas as telas até terminar.
+
+Com o plugin [Study notes](/docs/plugins/) ativado, um vídeo também pode virar uma nota de estudo com capítulos, perguntas de revisão e diagramas.
 
 ## IndexOne na web
 

@@ -1,7 +1,7 @@
 ---
 title: インポートとエクスポート
-description: Notion、Obsidian、Apple Notes、Markdownからノートを取り込み、会議の文字起こしをインポートし、Web版IndexOneとフォルダをやり取りし、MarkdownやPDFで書き出せます。
-keywords: インポート, 文字起こし, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, バックアップ, 復元, web版indexone, indexone.tar, エクスポート, pdf, 移行
+description: Notion、Obsidian、Apple Notes、Markdownからノートを取り込み、文字起こしや動画をインポートし、Webとフォルダをやり取りし、MarkdownやPDFで書き出せます。
+keywords: インポート, 文字起こし, 動画, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, バックアップ, 復元, web版indexone, indexone.tar, エクスポート, pdf, 移行
 ---
 
 Settings › Imports では、ほかのアプリからノートを取り込んだり、MacとWeb版IndexOneの間でフォルダを移したりできます。会議は、MarkdownまたはPDFとしてアプリの外に書き出すこともできます。
@@ -47,6 +47,15 @@ IndexOneは、タイムスタンプと話者付きの新しい会議を開き、
 - それ以外のバックアップは、ノートを新しい **Restored from backup** フォルダに戻します。会議ノートと文字起こしは **Meetings** フォルダに入り、画像は再び添付されます。すでにあるものが上書きされることはありません。
 
 On this Mac を新しいMacに移すときにも、この方法を使います。[インストールとアップデート](/docs/install-and-updates/#moving-to-a-new-mac)と[バックアップ](/docs/backups/)をご覧ください。
+
+## 動画をインポートする
+
+MacとWebでは、MP4またはMOVの動画が、文字起こし、要約、動画全体から撮ったスクリーンショットを含むノートになります。スクリーンショットを選ぶと、プレーヤーがその場面に移動します。
+
+- **Macでは**、動画を会議の一覧にドロップします。On this Mac では、IndexOneは動画をMac上で処理します。Claude CodeやCodexに映像を見せるかどうかは、動画ごとに選びます。IndexOneはフレームを2回に分けて読み取り、映像に焼き込まれた字幕は無視して、最大45枚のスクリーンショットをノートに配置します。
+- **Webでは**、インポートボタンを使うか、ファイルをドロップするか、開いているノートに取り込みます。動画はあなたのスペースにアップロードされ、IndexOneのサーバーで処理されます。処理が終わるまで、どの画面にも処理状況のドックが表示されます。
+
+[Study notes](/docs/plugins/) プラグインをオンにすると、動画を、章、復習用の質問、図を含む学習ノートにすることもできます。
 
 ## Web版IndexOne
 

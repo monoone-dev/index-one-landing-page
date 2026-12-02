@@ -7,7 +7,7 @@ keywords: masquage, redaction, traitement dans le cloud, consentement, masquage 
 Avant qu'un texte parte vers une IA dans le cloud, IndexOne en retire les informations personnelles, puis les remet ensuite dans vos notes. Rien ne part vers Claude Code ou Codex tant que vous n'avez pas autorisé une fois le traitement dans le cloud, et chaque appel est listé dans Analytics.
 
 
-Pour la prochaine offre cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l'opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n'est pas une anonymisation complète.
+Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l'opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n'est pas une anonymisation complète.
 
 ## Quand le masquage s'applique
 

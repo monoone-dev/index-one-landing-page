@@ -1,6 +1,6 @@
 ---
 title: 键盘快捷键
-description: IndexOne 3.31 中的键盘快捷键，从录音栏的唯一全局快捷键，到笔记编辑器、Ask Ivy 和文件预览。
+description: IndexOne 中的键盘快捷键，从录音栏的唯一全局快捷键，到笔记编辑器、Ask Ivy 和文件预览。
 keywords: 键盘快捷键, 全局快捷键, 录音栏, 快速搜索, 新建笔记, 粗体, 斜体, 删除线, 清单, 标题, 斜杠菜单, ask ivy, cmd j, escape, 文件预览
 ---
 

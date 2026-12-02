@@ -1,7 +1,7 @@
 ---
 title: Przewodnik po Settings
 description: Każda sekcja Settings w IndexOne w kolejności, w jakiej pokazuje je pasek boczny, z informacją, co zawiera i gdzie przeczytać więcej.
-keywords: ustawienia, preferencje, wygląd, przezroczystość okna, surface, dźwięk, transkrypcja, pamięć, notatki, modele ai, ivy, konektory, konto, prywatność, importy, kopie zapasowe, health check, developer, opinie, o aplikacji
+keywords: ustawienia, preferencje, plan i użycie, rozliczenia i miejsca, usuwanie konta, wygląd, przezroczystość okna, surface, dźwięk, transkrypcja, pamięć, notatki, modele ai, ivy, konektory, konto, prywatność, importy, kopie zapasowe, health check, developer, opinie, o aplikacji
 ---
 
 Settings otwiera się nad aplikacją, a jego sekcje są na pasku bocznym po lewej. Pole **Search** na górze paska bocznego znajduje każde ustawienie po nazwie. Ta strona omawia sekcje w kolejności, w jakiej pokazuje je pasek boczny.
@@ -28,11 +28,12 @@ IndexOne ma jeden wygląd, nazwany Surface, na Macu i w sieci. Starsze wyglądy 
 
 ## Plugins
 
-Ta grupa pojawia się tylko wtedy, gdy w miejscu, w którym pracujesz, włączona jest wtyczka z ustawieniami, na przykład **Screen recording** lub **Languages**. Ustawienia każdej wtyczki to tu osobna sekcja. Instalowanie i usuwanie wtyczek odbywa się na ekranie Plugins. Zobacz [Wtyczki](/docs/plugins/).
+Ta grupa pojawia się tylko wtedy, gdy w miejscu, w którym pracujesz, włączona jest wtyczka z ustawieniami, na przykład **Screen recording**, **Languages** lub **Study notes**. Ustawienia każdej wtyczki to tu osobna sekcja. Instalowanie i usuwanie wtyczek odbywa się na ekranie Plugins. Zobacz [Wtyczki](/docs/plugins/).
 
 ## Organization
 
-- **Account**: gdy nie jesteś zalogowany, to sam formularz logowania. Po zalogowaniu pokazuje konto, na które jesteś zalogowany, z przyciskiem **Sign out**. Wymienia też wszystkie **Old shared links** z wycofanego udostępniania, abyś mógł je zatrzymać.
+- **Plan and usage** i **Billing and seats**: Twój plan, jaka część jego limitów została zużyta, oraz miejsca organizacji. Plan kupujesz i zmieniasz w aplikacji internetowej. Zobacz [Plany i rozliczenia](/docs/plans-and-billing/).
+- **Account**: bez zalogowania to sam formularz logowania. Po zalogowaniu pokazuje konto, z którego korzystasz, z przyciskiem **Sign out**. Wymienia też wszystkie **Old shared links** z wycofanego udostępniania, aby można było je zatrzymać. Aby usunąć konto, zaloguj się do IndexOne w sieci i wybierz **Delete account** w Settings › Account.
 - **Organization**: pojawia się, gdy w przełączniku przestrzeni wybrana jest organizacja. Ma karty General (nazwa, AI processing, dostęp), Members, Spaces & access i Storage, a także kartę dla każdej wtyczki zainstalowanej w organizacji. Zobacz [Organizacje](/docs/organizations/).
 
 ## Privacy & Data

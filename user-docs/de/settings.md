@@ -1,7 +1,7 @@
 ---
 title: Rundgang durch Settings
 description: Jeder Bereich der IndexOne-Settings in der Reihenfolge der Seitenleiste, mit dem, was er enthält, und Hinweisen, wo Sie mehr dazu lesen.
-keywords: settings, einstellungen, darstellung, fenstertransparenz, surface, audio, transkription, speicher, notizen, ki-modelle, ivy, konnektoren, konto, datenschutz, import, backups, health check, entwickler, feedback, info
+keywords: settings, einstellungen, plan and usage, billing and seats, tarif und nutzung, abrechnung und plätze, konto löschen, delete account, darstellung, fenstertransparenz, surface, audio, transkription, speicher, notizen, ki-modelle, ivy, konnektoren, konto, datenschutz, import, backups, health check, entwickler, feedback, info
 ---
 
 Settings öffnet sich über der App, mit den Bereichen in einer Seitenleiste links. Ein Feld **Search** oben in der Seitenleiste findet jede Einstellung nach ihrem Namen. Diese Seite führt Sie durch die Bereiche in der Reihenfolge der Seitenleiste.
@@ -28,11 +28,12 @@ IndexOne hat auf dem Mac und im Web ein einziges Erscheinungsbild namens Surface
 
 ## Plugins
 
-Diese Gruppe erscheint nur, wenn an dem Ort, an dem Sie arbeiten, ein Plugin mit Einstellungen aktiv ist, etwa **Screen recording** oder **Languages**. Die Einstellungen jedes Plugins sind hier ein Abschnitt. Plugins installieren und entfernen Sie auf dem Bildschirm Plugins. Siehe [Plugins](/docs/plugins/).
+Diese Gruppe erscheint nur, wenn an dem Ort, an dem Sie arbeiten, ein Plugin mit Einstellungen aktiv ist, etwa **Screen recording**, **Languages** oder **Study notes**. Die Einstellungen jedes Plugins sind hier ein Abschnitt. Plugins installieren und entfernen Sie auf dem Bildschirm Plugins. Siehe [Plugins](/docs/plugins/).
 
 ## Organization
 
-- **Account**: Ohne Anmeldung ist das das Anmeldeformular selbst. Angemeldet zeigt es das Konto, mit dem Sie angemeldet sind, mit **Sign out**. Außerdem listet es alle **Old shared links** aus dem eingestellten Teilen auf, damit Sie sie beenden können.
+- **Plan and usage** und **Billing and seats**: Ihr Tarif, wie viel seiner Kontingente Sie verbraucht haben, und die Plätze einer Organisation. Einen Tarif kaufen und ändern Sie in der Web-App. Siehe [Tarife und Abrechnung](/docs/plans-and-billing/).
+- **Account**: Ohne Anmeldung ist das das Anmeldeformular selbst. Angemeldet zeigt es das Konto, mit dem Sie angemeldet sind, mit **Sign out**. Außerdem listet es alle **Old shared links** aus dem eingestellten Teilen auf, damit Sie sie beenden können. Um Ihr Konto zu löschen, melden Sie sich bei IndexOne im Web an und wählen Sie in Settings › Account **Delete account**.
 - **Organization**: erscheint, wenn im Space-Umschalter eine Organisation gewählt ist. Es hat Tabs für General (Name, AI processing, Zugriff), Members, Spaces & access und Storage sowie einen Tab für jedes in der Organisation installierte Plugin. Siehe [Organisationen](/docs/organizations/).
 
 ## Privacy & Data

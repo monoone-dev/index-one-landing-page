@@ -7,7 +7,7 @@ keywords: organisations, personal, compte, connexion, invitation, rôles, espace
 Personal et les organisations sont les emplacements qui vivent dans votre compte IndexOne. Personal est réservé à vous seul ; une organisation est partagée avec une équipe. Ce sont les mêmes que ceux que vous voyez dans IndexOne sur le web, et tous deux s’ouvrent sur votre Mac avec les mêmes écrans que On this Mac.
 
 
-Pour l’offre cloud à venir, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
+Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
 
 ## Se connecter
 

@@ -7,7 +7,7 @@ keywords: benvenuto, panoramica, per iniziare, local-first, on this mac, persona
 IndexOne registra le tue riunioni, le trascrive e scrive da ciascuna una nota pulita. Appena installato, tutto questo avviene sul tuo Mac, e le tue note possono uscire dall'app come semplice Markdown ogni volta che vuoi.
 
 
-Per la futura offerta cloud, vedi [Plans and billing](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei modelli di testo non è un'anonimizzazione completa.
+Per i piani e le quote cloud, vedi [Plans and billing](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei modelli di testo non è un'anonimizzazione completa.
 
 ## Tre luoghi in cui vive il tuo lavoro
 

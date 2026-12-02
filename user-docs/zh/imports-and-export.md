@@ -1,7 +1,7 @@
 ---
 title: 导入与导出
-description: 从 Notion、Obsidian、Apple Notes 或 Markdown 导入笔记，导入会议转录，在 IndexOne 与网页版之间移动文件夹，并把会议导出为 Markdown 或 PDF。
-keywords: 导入, 转录, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, 备份, 恢复, 网页版 indexone, indexone.tar, 导出, pdf, 迁移
+description: 从 Notion、Obsidian、Apple Notes 或 Markdown 导入笔记，导入转录和视频，把文件夹移到网页版，并导出为 Markdown 或 PDF。
+keywords: 导入, 转录, 视频, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, 备份, 恢复, 网页版 indexone, indexone.tar, 导出, pdf, 迁移
 ---
 
 Settings › Imports 可以从其他应用导入笔记，也可以在你的 Mac 与网页版 IndexOne 之间移动文件夹。会议还可以导出为 Markdown 或 PDF。
@@ -47,6 +47,15 @@ IndexOne 会打开新会议，带有时间戳和发言人，然后写出笔记�
 - 其他备份会把笔记恢复到一个新的 **Restored from backup** 文件夹中，会议笔记和转录放在 **Meetings** 文件夹里，图片会重新附上，因此你已有的内容不会被覆盖。
 
 把 On this Mac 迁移到新 Mac 也是这样操作；参见[安装与更新](/docs/install-and-updates/#moving-to-a-new-mac)和[备份](/docs/backups/)。
+
+## 导入视频
+
+在 Mac 和网页版上，MP4 或 MOV 视频都可以变成一篇笔记，包含转录、摘要以及在视频各处截取的截图。选择一张截图，播放器就会跳到那个时刻。
+
+- **在 Mac 上**，把视频拖到会议列表中。在 On this Mac 中，IndexOne 会在你的 Mac 上处理视频。你可以为每段视频分别决定是否允许 Claude Code 或 Codex 查看其中的画面。IndexOne 会分两轮读取视频帧，忽略画面中内嵌的字幕，并在笔记中放置最多 45 张截图。
+- **在网页版上**，使用导入按钮、拖入文件，或导入到已打开的笔记中。视频会上传到你的空间，并在 IndexOne 的服务器上处理。处理面板会在每个界面上显示导入进度，直到完成。
+
+开启 [Study notes](/docs/plugins/) 插件后，视频还可以变成一篇学习笔记，包含章节、复习题和图示。
 
 ## 网页版 IndexOne
 

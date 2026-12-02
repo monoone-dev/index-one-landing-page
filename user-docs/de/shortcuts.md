@@ -1,6 +1,6 @@
 ---
 title: Tastenkürzel
-description: Die Tastenkürzel in IndexOne 3.31, vom einen globalen Kürzel für die Aufnahmeleiste bis zum Notiz-Editor, Ask Ivy und Dateivorschauen.
+description: Die Tastenkürzel in IndexOne, vom einen globalen Kürzel für die Aufnahmeleiste bis zum Notiz-Editor, Ask Ivy und Dateivorschauen.
 keywords: tastenkürzel, globales kürzel, aufnahmeleiste, schnellsuche, neue notiz, fett, kursiv, durchgestrichen, checkliste, überschrift, slash-menü, ask ivy, cmd j, escape, dateivorschau
 ---
 

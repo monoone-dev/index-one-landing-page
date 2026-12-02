@@ -1,6 +1,6 @@
 ---
 title: Raccourcis clavier
-description: Les raccourcis clavier d’IndexOne 3.31, du seul raccourci global de la barre d’enregistrement à l’éditeur de notes, Ask Ivy et les aperçus de fichiers.
+description: Les raccourcis clavier d’IndexOne, du seul raccourci global de la barre d’enregistrement à l’éditeur de notes, Ask Ivy et les aperçus de fichiers.
 keywords: raccourcis clavier, raccourci global, barre d’enregistrement, recherche rapide, nouvelle note, gras, italique, barré, liste de tâches, titre, menu slash, ask ivy, cmd j, échap, aperçu de fichier
 ---
 

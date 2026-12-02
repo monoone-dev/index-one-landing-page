@@ -4,7 +4,7 @@ description: Registra lo schermo insieme a una riunione, scegli schermo, finestr
 keywords: registrazione dello schermo, plugin, voce e schermo, selettore della fonte, nascondi indexone, scheda registrazione, lettore, salva il video, schermate nelle note ia, fotogrammi, risoluzione, frequenza fotogrammi, macos 14
 ---
 
-Il plugin gratuito Screen recording registra lo schermo insieme alla tua voce. Il video si riproduce in sincrono con la trascrizione e alcuni fotogrammi chiave possono finire nella nota. Finché non installi il plugin, i controlli per la registrazione dello schermo restano nascosti.
+Il plugin gratuito Screen recording registra lo schermo insieme alla tua voce. Il video si riproduce in sincrono con la trascrizione e alcuni fotogrammi chiave possono finire nella nota. Finché non installi il plugin, i controlli per la registrazione dello schermo restano nascosti. Registrare lo schermo su un Mac è gratuito; salvare le registrazioni dello schermo nel cloud richiede Personal o Team.
 
 ## Installarlo
 

@@ -1,10 +1,10 @@
 ---
 title: Known limitations
-description: What IndexOne 3.31 does not do or needs before it works, from Mac and macOS requirements to recording length, memory, accounts and privacy controls.
+description: What IndexOne does not do or needs before it works, from Mac and macOS requirements to recording length, memory, accounts and privacy controls.
 keywords: known limitations, requirements, apple silicon, intel, macos, recording limit, memory, offline, name masking, limits
 ---
 
-This page lists the limits of IndexOne 3.31 that you may run into, stated plainly. Each one is true of the shipped app.
+This page lists the limits of IndexOne that you may run into, stated plainly. Each one is true of the shipped app.
 
 ## Mac and macOS
 
@@ -32,7 +32,7 @@ This page lists the limits of IndexOne 3.31 that you may run into, stated plainl
 ## Privacy controls
 
 - Name masking is off until you download its model, and it covers names in Polish and English only. It cannot run during a recording; see [Redaction and cloud processing](/docs/redaction/).
-- Faces, handwriting and anything else visible in an image cannot be masked. Images leave the Mac only if you turn on **Send note images to the AI model**.
+- Faces, handwriting and anything else visible in an image cannot be masked. Images leave the Mac only if you turn on **Send note images to the AI model**, or allow Claude Code or Codex to look at the pictures of a video you import. In Personal and organization spaces, Study notes and questions about images send selected images or video frames to the cloud AI provider.
 - Once cloud processing is allowed, Settings has no switch to take it back. To stop, choose Ivy on this Mac for each workspace.
 - App lock does not stop recording or connected apps. An AI app connected through the local MCP server can still read the workspaces you allowed while the app is locked. See [App lock and Touch ID](/docs/app-lock/).
 - Locks and protection are available in On this Mac only, not in Personal or organization spaces.

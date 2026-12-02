@@ -4,10 +4,10 @@ description: IndexOne 在你的 Mac 上保存什么、默认发送哪三条小�
 keywords: 隐私, 数据流, 网络, 更新检查, 使用统计, 遥测, 登录, 云端, 离线, 离开这台 mac
 ---
 
-IndexOne 以在你的 Mac 上运行为先。本页列出 IndexOne 3.31 中的每一种网络流量：哪些内容绝不会离开、默认发送的三条小消息，以及只有在你选择之后才会发出的所有内容。
+IndexOne 以在你的 Mac 上运行为先。本页列出 IndexOne 中的每一种网络流量：哪些内容绝不会离开、默认发送的三条小消息，以及只有在你选择之后才会发出的所有内容。
 
 
-关于即将推出的云服务，请参见 [套餐与计费](/docs/plans-and-billing/)。标准云端内容存放和处理在运营方可读取的服务器上，不是端到端加密。Mac 本地的锁不会改变这一边界。模式遮盖不等于完全匿名化。
+关于云端方案和额度，请参见 [套餐与计费](/docs/plans-and-billing/)。标准云端内容存放和处理在运营方可读取的服务器上，不是端到端加密。Mac 本地的锁不会改变这一边界。模式遮盖不等于完全匿名化。
 
 ## 留在这台 Mac 上
 
@@ -46,10 +46,11 @@ IndexOne 以在你的 Mac 上运行为先。本页列出 IndexOne 3.31 中的每
 | --- | --- | --- |
 | 登录 | 你的登录信息，或通过 Apple、Google、GitHub 登录 | IndexOne 的服务器 |
 | 保存到 Personal 或组织空间 | 会议或笔记，连同录音、转写文本、笔记和文件 | 你的 IndexOne 账户 |
-| Ivy on the web | 录音和问题，用于生成转写文本、笔记和回答 | IndexOne 的服务器 |
+| Ivy on the web | 录音和问题，用于生成转写文本、笔记和回答；使用 Study notes 以及询问图片相关问题时，还包括所选图片或视频帧 | IndexOne 的服务器，及其 AI 模型提供商 |
 | Claude Code 或 Codex | 转写文本、笔记和问题，已先去除个人信息 | Anthropic（Claude Code）或 OpenAI（Codex），通过你 Mac 上的程序发送 |
 | 另一台机器上的 Local AI server | 会议文本，已先去除个人信息 | 仅发往你输入并确认的地址 |
 | 笔记图片 | 每个问题最多四张图片，或每条笔记最多 36 帧屏幕录制画面 | Claude Code |
+| 导入视频中的画面 | 视频的帧，用于在笔记中放置最多 45 张截图，仅在你为该视频允许时发送 | Claude Code 或 Codex |
 | 连接器 | 你的搜索查询，已先去除个人信息 | Brave、Jira、Slack、Notion 或 ClickUp |
 | 插件和 Ivy 技能 | 你浏览、安装或开启它们的请求 | 你的 IndexOne 账户 |
 | 反馈 | 你的报告，以及你保留在其中的截图、图片和技术信息 | IndexOne 的服务器 |
@@ -63,13 +64,13 @@ Personal 和你加入的每个组织，也会在这台 Mac 上保留一份加密
 
 ### 云空间运行在哪里
 
-我们的 IndexOne 服务器和数据库托管在欧盟（AWS，瑞典）。在默认的云端 Ivy 模式下，完成任务所需的文本会发送给 Anthropic，Anthropic 可能在欧洲经济区之外处理这些文本。详情请参见 [隐私政策](https://app.index-one.io/legal/en/privacy-policy.html)。
+我们的 IndexOne 服务器和数据库托管在欧盟（AWS，瑞典）。在默认的云端 Ivy 模式下，完成任务所需的文本会发送给 Anthropic，Anthropic 可能在欧洲经济区之外处理这些文本。使用 Study notes 以及询问图片相关问题时，所选图片或视频帧也会发送给 Anthropic。详情请参见 [隐私政策](https://app.index-one.io/legal/en/privacy-policy.html)。
 
 ### 云端 AI
 
-每个 Workspace 在 Settings › AI Models › AI in this workspace 中有一项 AI 设置。**Ivy on this Mac** 和这台 Mac 上的 Local AI server，会让一切都留在本机。以下选择会把文本发出这台 Mac：
+每个 Workspace 在 Settings › AI Models › AI in this workspace 中有一项 AI 设置。**Ivy on this Mac** 和这台 Mac 上的 Local AI server，会让一切都留在本机。以下选择会把内容发出这台 Mac：
 
-- **Ivy on the web**（Personal 和组织）：录音发送到 IndexOne 的服务器，由它生成转写文本、笔记和回答。
+- **Ivy on the web**（Personal 和组织）：录音发送到 IndexOne 的服务器，由它生成转写文本、笔记和回答。使用 Study notes 以及询问图片相关问题时，所选图片或视频帧也会发送给 AI 模型提供商。
 - **Claude Code** 和 **Codex**：录音在这台 Mac 上转写。转写文本、笔记和问题，通过你 Mac 上的 `claude` 或 `codex` 程序发送给 Anthropic 或 OpenAI。邮箱、银行卡号和银行账号、电话号码会先被去除；如果开启了姓名遮盖，姓名也会被去除。
 
 在你于 Settings › Privacy & Security › Cloud processing 中允许一次云端处理之前，Claude Code 和 Codex 一直处于关闭状态。向 Ivy on the web 提问也需要同一项许可。哪些内容会被去除，以及如何查看发送了什么，请参见 [遮盖与云端处理](/docs/redaction/)。

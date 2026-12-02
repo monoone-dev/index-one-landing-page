@@ -1,4 +1,4 @@
-import type { ComparisonRowId, DifferentiatorId, FeatureId, PillarId, PlanId, PrivacyCardId, ProviderId, ShowcaseTabId } from '~~/i18n/content/types'
+import type { DifferentiatorId, FeatureId, PillarId, PlanId, PrivacyCardId, ProviderId, ShowcaseTabId } from '~~/i18n/content/types'
 import { site } from './site'
 
 export interface Screenshot {
@@ -7,8 +7,6 @@ export interface Screenshot {
   width: number
   height: number
 }
-
-export type Support = 'yes' | 'partial' | 'no' | 'unknown' | 'info'
 
 const shot = (name: string, width: number, height: number): Screenshot => ({ src: `/assets/screens/${name}.webp`, light: `/assets/screens/${name}-light.webp`, width, height })
 
@@ -74,22 +72,6 @@ export const plans: { id: PlanId, available: boolean, href: string }[] = [
   { id: 'free', available: true, href: site.links.download },
   { id: 'personal', available: true, href: site.links.web },
   { id: 'team', available: true, href: site.links.web },
-]
-
-export const competitors = ['IndexOne', 'Obsidian', 'Notion', 'Evernote', 'Bear', 'Amie'] as const
-
-export const comparisonCheckedOn = '2026-10'
-
-export const comparison: { id: ComparisonRowId, values: [Support, Support, Support, Support, Support, Support] }[] = [
-  { id: 'capture', values: ['yes', 'partial', 'yes', 'yes', 'no', 'yes'] },
-  { id: 'local-transcription', values: ['yes', 'no', 'no', 'no', 'no', 'no'] },
-  { id: 'local-ai', values: ['yes', 'no', 'no', 'no', 'no', 'no'] },
-  { id: 'ask-all', values: ['yes', 'no', 'yes', 'partial', 'no', 'partial'] },
-  { id: 'local-data', values: ['partial', 'yes', 'no', 'no', 'yes', 'no'] },
-  { id: 'markdown', values: ['yes', 'yes', 'no', 'no', 'no', 'unknown'] },
-  { id: 'encryption', values: ['yes', 'partial', 'no', 'partial', 'partial', 'unknown'] },
-  { id: 'platforms', values: ['info', 'info', 'info', 'info', 'info', 'info'] },
-  { id: 'price', values: ['info', 'info', 'info', 'info', 'info', 'info'] },
 ]
 
 export const showcaseTabs: { id: ShowcaseTabId, icon: string, feature: FeatureId }[] = [

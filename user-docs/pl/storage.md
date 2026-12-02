@@ -7,7 +7,7 @@ keywords: pamięć, miejsce na dysku, limit pamięci, zwolnienie miejsca, nagran
 IndexOne ma dwa rodzaje pamięci. Settings › Storage dotyczy dysku tego Maca. Settings › Cloud storage dotyczy tego, co przechowujesz na koncie IndexOne. Żaden z nich nigdy nie usuwa notatek ani transkrypcji. Liczą się tylko pliki nagrań i inne pliki.
 
 
-O planowanej ofercie chmurowej przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
 
 ## Pamięć na tym Macu
 

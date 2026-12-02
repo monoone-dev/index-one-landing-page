@@ -44,7 +44,6 @@ const content: SiteContent = {
     features: '機能',
     privacy: 'プライバシー',
     pricing: '料金',
-    compare: '比較',
     faq: 'よくある質問',
     docs: 'ドキュメント',
     github: 'GitHub',
@@ -54,13 +53,7 @@ const content: SiteContent = {
   },
   theme: {
     label: 'テーマ',
-    skinsGroup: 'テーマ',
     modesGroup: 'モード',
-    skins: {
-      studio: { label: 'Studio', description: '霞に溶ける空色、やわらかなグラデーション' },
-      paper: { label: 'Paper', description: '温かみのある羊皮紙、読むためのデザイン' },
-      minimalist: { label: 'Minimalist', description: '純粋なshadcn/ui、ニュートラル' },
-    },
     modes: { light: 'ライト', dark: 'ダーク', system: 'システム' },
   },
   hero: {
@@ -173,7 +166,7 @@ const content: SiteContent = {
       },
       'markdown': {
         title: 'MarkdownエクスポートとローカルMCPサーバー',
-        body: 'どのノートもMarkdownとしてエクスポートでき、ライブラリ全体をプレーンな.mdファイルとしてバックアップすることもできます。127.0.0.1で動く読み取り専用のMCPサーバーを通じて、Claudeなどのエージェントがノートを参照できます。どのスペースを読めるかはあなたが選びます。組織はオンにするまでオフのままです。',
+        body: 'どのノートもMarkdownとしてエクスポートでき、ライブラリ全体をプレーンな.mdファイルとしてバックアップすることもできます。127.0.0.1で動く読み取り専用のMCPサーバーを通じて、Claudeなどのエージェントがノートを参照できます。どのスペースを読めるかはあなたが選びます。組織はオンにするまでオフのままです。クラウドのスペースにも読み取り専用のリモートMCPサーバーがあり、取り消せる個人用トークンで接続します。',
         link: 'MarkdownとMCP',
       },
     },
@@ -182,7 +175,7 @@ const content: SiteContent = {
   privacy: {
     hosting: {
       title: 'サーバーとデータベース',
-      body: 'IndexOneのサーバーとデータベースは、欧州連合内（AWS、スウェーデン）で運用しています。クラウドのIvyを標準モードで使う場合、タスクに必要なテキストはAnthropicに送られ、Anthropicは欧州経済領域（EEA）の外で処理することがあります。詳しくはプライバシーポリシーをご覧ください。',
+      body: 'IndexOneのサーバーとデータベースは、欧州連合内（AWS、スウェーデン）で運用しています。クラウドのIvyを標準モードで使う場合、タスクに必要なテキストはAnthropicに送られ、Anthropicは欧州経済領域（EEA）の外で処理することがあります。Study notesと画像に関する質問では、選んだ画像や動画のフレームもAnthropicに送られます。詳しくはプライバシーポリシーをご覧ください。',
       policyLink: 'プライバシーポリシー（英語）',
     },
     lifecycle: {
@@ -281,11 +274,12 @@ const content: SiteContent = {
       'imports': {
         eyebrow: 'インポート',
         title: '今あるノートをそのまま持ち込む',
-        body: 'Settings → Imports（設定 → インポート）から、<b>Notionのエクスポート</b>、<b>Obsidianの保管庫</b>、<b>Apple Notes</b>、<b>Markdownファイル</b>のフォルダー、<b>IndexOneのバックアップ</b>を取り込めます。すべてオフラインで完結し、アカウントもキーもネットワーク通信も不要です。これらのノートの取り込みは最初にドライランを行うため、実際に書き込む前に何が書き込まれるかを確認できます。<br><br>Macでは、対応するTeams、Zoom、Google Meetの文字起こしファイルを新しい会議として取り込むこともできます。ファイルにある時刻と話者ラベルは、取り込み時に保持できます。時刻がない場合はアプリが推定します。その後、アプリはノートの生成を試みます。クラウドのAIにはインターネット接続が必要です。形式：VTT、SRT、TXT、対応するDOCXの書き出しファイル。',
+        body: 'Settings → Imports（設定 → インポート）から、<b>Notionのエクスポート</b>、<b>Obsidianの保管庫</b>、<b>Apple Notes</b>、<b>Markdownファイル</b>のフォルダー、<b>IndexOneのバックアップ</b>を取り込めます。すべてオフラインで完結し、アカウントもキーもネットワーク通信も不要です。これらのノートの取り込みは最初にドライランを行うため、実際に書き込む前に何が書き込まれるかを確認できます。<br><br>Macでは、対応するTeams、Zoom、Google Meetの文字起こしファイルを新しい会議として取り込むこともできます。ファイルにある時刻と話者ラベルは、取り込み時に保持できます。時刻がない場合はアプリが推定します。その後、アプリはノートの生成を試みます。クラウドのAIにはインターネット接続が必要です。形式：VTT、SRT、TXT、対応するDOCXの書き出しファイル。<br><br>MacとWebでは、<b>MP4またはMOVの動画</b>も取り込めます。動画は、文字起こし、要約、動画全体から撮ったスクリーンショットを含むノートになります。スクリーンショットを選ぶと、プレーヤーがその場面に移動します。',
         points: [
           '5つのソース：Notionのエクスポート、Obsidianの保管庫、Apple Notes、Markdownファイルのフォルダー、IndexOneのバックアップ',
           'まずはドライラン。あなたが指示するまで何も書き込まれません',
           'インポートしたノートは専用の名前付きフォルダーに入り、Ivyは他の内容と同じように読み取ります',
+          '動画は最大45枚のスクリーンショットを含むノートになります。Macでは、Claude CodeやCodexに映像を見せるかどうかを動画ごとに選べます',
         ],
         alt: 'Settings → Imports：Notion、Obsidian、Apple Notes、Markdownファイル、IndexOneのバックアップと、すべてこのMac上で行われ何もアップロードされないという説明',
       },
@@ -356,6 +350,7 @@ const content: SiteContent = {
         points: [
           '暗号化されたSQLiteデータベースが唯一の信頼できる情報源',
           'Claude DesktopとClaude Code向けの、読み取り専用ローカルMCPサーバー',
+          'クラウドのスペース向けの読み取り専用リモートMCPサーバー。Webアプリの Settings › Connectors で作る個人用トークンで接続',
           'どのノートもMarkdownでエクスポートでき、ライブラリ全体をプレーンなMarkdownでバックアップ',
         ],
         alt: '要約、決定事項、アクションアイテム、引用を含む構造化されたノートと、そのリンク先の録音やノート',
@@ -369,6 +364,7 @@ const content: SiteContent = {
           'モデルの推測ではなく、あなた自身の会議やノートに基づく結果',
           'スクリーンショットをノートに貼り付け可能。ローカルに保存され、Workspaceのロックにも従います',
           'PluginsのIvy skillsが、クラウドのIvyによるノートと回答を導きます。Ivyウィンドウ、ノート、録音バーから選べます',
+          'Study notesプラグインは、録音や動画を、章、復習用の質問、図を含む学習ノートにします',
         ],
         alt: 'テキストを選択し、Refine、Shorten、Change toneなどのアクションを表示したIvyコマンドメニューを開いたノートエディター',
       },
@@ -398,7 +394,7 @@ const content: SiteContent = {
     web: "Web アプリを開く",
     status: "クラウドプランを販売中です。プランの購入やサブスクリプションの管理はWebアプリにサインインして行えます。Macのローカル機能は引き続き利用できます。",
     trialTitle: "毎月無料",
-    trial: "無料アカウントには、毎暦月（UTC）200,000 Ivy 単位とクラウド文字起こしの枠がカード不要で付与されます。Macのローカル機能にはプランの上限がありません。",
+    trial: "無料アカウントには、毎暦月（UTC）200,000 Ivy 単位と2時間のクラウド文字起こしがカード不要で付与されます。Macのローカル機能にはプランの上限がありません。",
     meterTitle: "有料プランのクラウド文字起こし",
     meter: "PersonalとTeamにはクラウド文字起こしが含まれます。大量に使う場合、以降の録音は低速のキューに回ることがあります。上限とフェアユースのルールは利用規約に定められています。Mac上で行う文字起こしは、プランの利用枠の対象外です。",
     fairUse: "PersonalとTeamにはクラウド文字起こしが含まれます。大量に使う場合、以降の録音は低速のキューに回ることがあります。上限とフェアユースのルールは利用規約に定められています。Mac上で行う文字起こしは、プランの利用枠の対象外です。",
@@ -418,8 +414,12 @@ const content: SiteContent = {
     basics: "ブラウザーでのクラウドノートと同期",
     ivy: "クラウド Ivy 単位 / 月",
     asr: "クラウド文字起こし",
-    asrPaid: "含まれます · 上限あり",
-    asrBasic: "毎月の枠",
+    asrBasic: "月{hours}",
+    asrPaid: "高速で{hours}、その後はエコノミーのキュー（フェアユース）",
+    hours: { other: "{count}時間" },
+    days: { other: "{count}日" },
+    screen: "クラウドの画面録画",
+    retention: "クラウド音声の保存期間",
     storage: "クラウド容量",
     gb: "GB",
     meetBot: "Google Meetボット",
@@ -435,6 +435,7 @@ const content: SiteContent = {
     recommended: "おすすめ",
     currencyLabel: "通貨",
     note: "Personalは税込です。Teamは{seats}席から、合計で月額{total}（税抜）です。税金と最終価格は購入前にWebアプリに表示されます。",
+    billing: "PLNで請求され（Personal {personal}、Team 1席あたり税抜{team}）、EURとUSDの価格は目安です。",
     compareLink: "すべての詳細を比較",
     peek: { benefit: "クラウド文字起こしの枠を拡大", link: "Personal プランを見る" },
     plans: {
@@ -445,6 +446,7 @@ const content: SiteContent = {
         points: [
           "Macのローカルツール",
           "クラウドのノートと同期",
+          "毎月{asr}のクラウド文字起こし",
           "毎月{ivy} Ivyユニット",
           "クラウドストレージ{storage} GB",
         ],
@@ -457,9 +459,10 @@ const content: SiteContent = {
         period: "月額（税込）",
         points: [
           "Freeのすべて",
-          "クラウド文字起こしの枠を拡大",
+          "高速なクラウド文字起こし{asr}、その後はエコノミーのキュー（フェアユース）",
           "毎月{ivy} Ivyユニット",
           "クラウドストレージ{storage} GB",
+          "クラウドの画面録画",
         ],
         cta: "Personalを選ぶ",
         trust: "いつでも解約できます",
@@ -470,61 +473,14 @@ const content: SiteContent = {
         period: "1席あたり月額（税抜）、{seats}席から",
         points: [
           "共有ノートとチームのワークスペース",
-          "各席にクラウド文字起こし",
+          "1席あたり高速な文字起こし{asr}、その後はエコノミーのキュー（フェアユース）",
           "1席あたり毎月{ivy} Ivyユニット",
           "1席あたりクラウドストレージ{storage} GB",
+          "クラウドの画面録画",
           "Google Meetボット",
         ],
         cta: "Teamを選ぶ",
         trust: "プランはWebアプリで管理",
-      },
-    },
-  },
-  compare: {
-    eyebrow: '他社との比較',
-    title: 'IndexOneと他のアプリの比較。',
-    lead: 'Obsidian、Notion、Evernote、Bear、Amieは、それぞれの分野で優れたアプリです。IndexOneは、会議で起きることのために作られています。録音し、Mac上で文字起こしし、その内容について質問する。さらにObsidianの保管庫をワンステップでインポートできます。',
-    capability: '機能',
-    caption: 'IndexOneと他のノートアプリの比較',
-    labels: { yes: 'あり', partial: '一部', no: 'なし', unknown: '不明' },
-    notStated: '記載なし',
-    footnote: '各社が公開している料金ページと機能ページに基づき、2026年10月に確認した内容です。プランや機能は変更される場合があるため、判断の前に各社のサイトをご確認ください。製品名は各社の商標であり、IndexOneはそれらの企業と提携していません。',
-    rows: {
-      'capture': {
-        criterion: '通話の双方を録音',
-        cells: ['マイクとシステム音声を2つのストリームで（システム音声の取り込みをオン、macOSの許可あり）', 'マイクのみ（コアの音声レコーダー）', 'デスクトップアプリ。ブラウザーではマイクのみ', 'デスクトップの会議レコーダー', '録音なし', 'デスクトップ、ボットなし'],
-      },
-      'local-transcription': {
-        criterion: 'デバイス上での文字起こし',
-        cells: ['「このMac上」のスペースではデバイス上のWhisper', '文字起こし機能は内蔵なし', 'クラウド', 'クラウド', '文字起こしなし', 'クラウド'],
-      },
-      'local-ai': {
-        criterion: '完全にデバイス上で動かせるAI',
-        cells: ['このMacの Ivy、または自分のローカルAIサーバー', 'AIは内蔵なし。コミュニティプラグイン', 'クラウドのみ', 'クラウドのみ', 'AIは内蔵なし', 'クラウドのみ'],
-      },
-      'ask-all': {
-        criterion: '過去のすべての会議とノートを横断して質問',
-        cells: ['回答に出典を明示', 'コミュニティプラグインのみ', 'Businessプラン。出典を明示', 'ノート横断のAI Assistant。会議AIは録音ごと', '', 'Proで過去の録音とチャット。引用は記載なし'],
-      },
-      'local-data': {
-        criterion: 'データは初期設定でデバイス上に保存',
-        cells: ['「このMac上」のスペースではデバイス上に。クラウドスペースはWeb上', 'ローカルファイル', 'Notionのクラウド', 'Evernoteのクラウド', 'ローカルデータベース。ProでiCloud同期', 'Amieのクラウド'],
-      },
-      'markdown': {
-        criterion: 'ノートを自分のものとしてプレーンなMarkdownファイルで所有',
-        cells: ['Markdownエクスポートとバックアップ。暗号化データベースが情報源', '', 'Markdownエクスポートのみ', 'ENEX、HTML、PDFでエクスポート', 'データベース。Markdownエクスポート', ''],
-      },
-      'encryption': {
-        criterion: '自分で管理できる暗号化',
-        cells: ['暗号化データベース、Touch IDのフォルダーロック、各Webスペースの暗号化されたローカルコピー', '有料のSyncでエンドツーエンド暗号化', 'Notionのサーバー上で暗号化。エンドツーエンドではない', '選択したテキストのみパスフレーズ', 'Proで個別のノートのみ', ''],
-      },
-      'platforms': {
-        criterion: '対応プラットフォーム',
-        cells: ['macOS、Web。iPhoneアプリは近日公開', 'macOS、Windows、Linux、iOS、Android', 'macOS、Windows、Web、iOS、Android', 'macOS、Windows、Web、iOS、Android', 'macOS、iOS、iPadOS、Web（ベータ）', 'macOS、Windows、iOS'],
-      },
-      'price': {
-        criterion: '料金',
-        cells: ['Free · Personal 49 PLN · Team 75 PLN', '無料。Syncは年払いで月額$4から', '無料。AIと会議メモにはBusinessが必要（年払いで月額$20）', '50ノートまで無料。Starterは年額$99', '無料。Proは年額$29.99', '25ノートクレジット付きで無料。Proは年払いで月額€20から'],
       },
     },
   },
@@ -539,7 +495,7 @@ const content: SiteContent = {
       },
       {
         question: '音声はクラウドに送られますか？',
-        answer: '「このMac上」のスペースでは出ません。そこでは文字起こしはWhisperでMac上で行われます。外に出る可能性があるのはテキストだけです。墨消ししたうえで、同意後にClaude CodeかCodexへ。またはメールアドレス、カード番号、電話番号を取り除いたうえで、アドレスを確認した後にネットワーク上のローカルAIサーバーへ。PersonalスペースとWeb組織スペースはWeb版IndexOne上にあるため、その録音もWeb上に保存されます。',
+        answer: '「このMac上」のスペースでは出ません。そこでは文字起こしはWhisperでMac上で行われ、音声はMacの中にとどまります。テキストは外に出ることがあります。墨消ししたうえで、同意後にClaude CodeかCodexへ。またはメールアドレス、カード番号、電話番号を取り除いたうえで、アドレスを確認した後にネットワーク上のローカルAIサーバーへ。画像と動画のフレームは、許可した場合にだけ外に出ます。ノートの画像はClaude Codeへ、取り込んだ動画の映像はClaude CodeかCodexへ送られます。PersonalスペースとWeb組織スペースはWeb版IndexOne上にあるため、その録音もWeb上に保存されます。Study notesと画像に関する質問では、Web版のIvyが選んだ画像や動画のフレームもAIモデルの提供元に送ります。',
       },
       {
         question: 'Ivyとは何ですか？',
@@ -568,6 +524,10 @@ const content: SiteContent = {
       {
         question: 'iPhoneやWindows向けのアプリはありますか？',
         answer: 'iPhoneアプリはApp Storeで近日公開予定です。Windows、Linux、Intel Macでは、ブラウザーでapp.index-one.ioを開いてIndexOneを使えます。そこで録音したものはクラウドで文字起こしされ、プランの利用分に含まれます。',
+      },
+      {
+        question: 'アカウントを削除するには？',
+        answer: 'Web版IndexOneにサインインし、Settings › Account を開いて Delete account を選びます。IndexOneアカウントと、Personalスペースとその中身がすべて完全に削除されます。「このMac上」のスペースに保存している内容はMacに残ります。サインインできない場合は、このページ下部のサポートのアドレスに連絡してください。',
       },
       {
         question: 'IndexOneはオープンソースですか？',
@@ -646,6 +606,7 @@ const content: SiteContent = {
     dpa: 'データ処理契約（EN）',
     meetingBot: '会議ボット：参加者へのお知らせ',
     contact: 'お問い合わせ',
+    community: '質問と回答',
   },
 }
 

@@ -7,7 +7,7 @@ keywords: willkommen, überblick, erste schritte, local-first, on this mac, pers
 IndexOne nimmt Ihre Meetings auf, transkribiert sie und schreibt aus jedem eine saubere Notiz. Ohne weitere Einrichtung geschieht das alles auf Ihrem Mac, und Ihre Notizen können die App jederzeit als einfaches Markdown verlassen.
 
 
-Zum kommenden Cloud-Angebot siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
+Zu Cloud-Tarifen und Kontingenten siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
 
 ## Drei Orte, an denen Ihre Arbeit liegt
 

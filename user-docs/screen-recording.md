@@ -4,7 +4,7 @@ description: Record your screen with a meeting, pick a screen, window or app, pl
 keywords: screen recording, plugin, voice and screen, source picker, hide indexone, recording tab, player, save video, screens in ai notes, frames, resolution, frame rate, macos 14
 ---
 
-The free Screen recording plugin records your screen together with your voice. The video plays back in sync with the transcript, and a few key frames can go into the note. Until you install the plugin, the screen recording controls are hidden.
+The free Screen recording plugin records your screen together with your voice. The video plays back in sync with the transcript, and a few key frames can go into the note. Until you install the plugin, the screen recording controls are hidden. Recording your screen on a Mac is free; saving screen recordings to the cloud needs Personal or Team.
 
 ## Install it
 

@@ -44,7 +44,6 @@ const content: SiteContent = {
     features: 'Features',
     privacy: 'Privacy',
     pricing: 'Pricing',
-    compare: 'Compare',
     faq: 'FAQ',
     docs: 'Docs',
     github: 'GitHub',
@@ -54,13 +53,7 @@ const content: SiteContent = {
   },
   theme: {
     label: 'Theme',
-    skinsGroup: 'Theme',
     modesGroup: 'Mode',
-    skins: {
-      studio: { label: 'Studio', description: 'Sky on mist, soft gradient' },
-      paper: { label: 'Paper', description: 'Warm parchment, built for reading' },
-      minimalist: { label: 'Minimalist', description: 'Pure shadcn/ui, neutral' },
-    },
     modes: { light: 'Light', dark: 'Dark', system: 'System' },
   },
   hero: {
@@ -173,7 +166,7 @@ const content: SiteContent = {
       },
       'markdown': {
         title: 'Markdown export and a local MCP server',
-        body: 'Export any note as Markdown or back up your library as plain .md files, and a read-only MCP server on 127.0.0.1 lets Claude and other agents query your notes. You choose which workspaces it can read; organizations are off until you turn them on.',
+        body: 'Export any note as Markdown or back up your library as plain .md files, and a read-only MCP server on 127.0.0.1 lets Claude and other agents query your notes. You choose which workspaces it can read; organizations are off until you turn them on. Your cloud spaces have a read-only remote MCP server too, reached with a personal token you can revoke.',
         link: 'Markdown and MCP',
       },
     },
@@ -182,7 +175,7 @@ const content: SiteContent = {
   privacy: {
     hosting: {
       title: 'Servers and database',
-      body: 'We host IndexOne’s servers and database in the European Union (AWS, Sweden). In the default cloud Ivy mode, the text needed for a task goes to Anthropic, which may process it outside the EEA. See the Privacy Policy for details.',
+      body: 'We host IndexOne’s servers and database in the European Union (AWS, Sweden). In the default cloud Ivy mode, the text needed for a task goes to Anthropic, which may process it outside the EEA. For Study notes and for questions about images, selected images or video frames go there too. See the Privacy Policy for details.',
       policyLink: 'Privacy Policy',
     },
     lifecycle: {
@@ -281,11 +274,12 @@ const content: SiteContent = {
       'imports': {
         eyebrow: 'Imports',
         title: 'Bring your existing notes',
-        body: 'Settings → Imports pulls in a <b>Notion export</b>, an <b>Obsidian vault</b>, <b>Apple Notes</b>, a folder of <b>Markdown files</b>, or an <b>IndexOne backup</b>. Entirely offline — no account, no key, no network call. Importing these notes starts with a dry run, so you see what it would write before it writes anything.<br><br>On Mac, import a supported transcript file from Teams, Zoom or Google Meet as a new meeting. Import can keep times and speaker labels that are present in the file. If the file has no times, the app estimates them. The app then tries to generate a note. Cloud AI requires an internet connection. Formats: VTT, SRT, TXT and supported DOCX exports.',
+        body: 'Settings → Imports pulls in a <b>Notion export</b>, an <b>Obsidian vault</b>, <b>Apple Notes</b>, a folder of <b>Markdown files</b>, or an <b>IndexOne backup</b>. Entirely offline — no account, no key, no network call. Importing these notes starts with a dry run, so you see what it would write before it writes anything.<br><br>On Mac, import a supported transcript file from Teams, Zoom or Google Meet as a new meeting. Import can keep times and speaker labels that are present in the file. If the file has no times, the app estimates them. The app then tries to generate a note. Cloud AI requires an internet connection. Formats: VTT, SRT, TXT and supported DOCX exports.<br><br>On Mac and on the web, import an <b>MP4 or MOV video</b>: it becomes a note with a transcript, a summary and screenshots taken through the video. Select a screenshot to jump the player to that moment.',
         points: [
           'Five sources: a Notion export, an Obsidian vault, Apple Notes, a folder of Markdown files, an IndexOne backup',
           'Dry run first — nothing is written until you say so',
           'Imported notes land in their own named folder, and Ivy reads them like everything else',
+          'A video becomes a note with up to 45 screenshots; on Mac you choose for each video whether Claude Code or Codex may look at its pictures',
         ],
         alt: 'Settings → Imports: Notion, Obsidian, Apple Notes, Markdown files and IndexOne backup, with the note that everything happens on this Mac and nothing is uploaded',
       },
@@ -356,6 +350,7 @@ const content: SiteContent = {
         points: [
           'An encrypted SQLite database is the single source of truth',
           'A read-only local MCP server for Claude Desktop and Claude Code',
+          'A read-only remote MCP server for your cloud spaces, with a personal token from Settings › Connectors in the web app',
           'Markdown export of any note, and a plain-Markdown backup of your whole library',
         ],
         alt: 'A structured note — summary, decisions, action items and quotes — beside the recordings and notes it links to',
@@ -369,6 +364,7 @@ const content: SiteContent = {
           'Grounded in your own meetings and notes, not the model\'s guesses',
           'Paste screenshots into notes; they stay local and follow the Workspace\'s lock',
           'Ivy skills from the Plugins screen guide notes and answers written by Ivy in the cloud — pick them in the Ivy window, a note or the recording bar',
+          'The Study notes plugin turns a recording or a video into a study note with chapters, review questions and diagrams',
         ],
         alt: 'The note editor with a text selection and the Ivy command menu open, showing Refine, Shorten, Change tone and more actions',
       },
@@ -398,7 +394,7 @@ const content: SiteContent = {
     web: "Open web app",
     status: "Cloud plans are on sale. Sign in to the web app to buy a plan or manage your subscription. Local Mac features remain available.",
     trialTitle: "Free every month",
-    trial: "Every free account gets 200,000 Ivy units and a cloud transcription allowance each calendar month (UTC), without a card. Local Mac features have no plan limit.",
+    trial: "Every free account gets 200,000 Ivy units and 2 hours of cloud transcription each calendar month (UTC), without a card. Local Mac features have no plan limit.",
     meterTitle: "Cloud transcription on paid plans",
     meter: "Personal and Team include cloud transcription. With heavy use, new recordings may go into a slower queue. Limits and fair-use rules are set out in the Terms of Service. On-device transcription on your Mac is not subject to plan quotas.",
     fairUse: "Personal and Team include cloud transcription. With heavy use, new recordings may go into a slower queue. Limits and fair-use rules are set out in the Terms of Service. On-device transcription on your Mac is not subject to plan quotas.",
@@ -418,8 +414,12 @@ const content: SiteContent = {
     basics: "Cloud notes and sync in the browser",
     ivy: "Cloud Ivy units / month",
     asr: "Cloud transcription",
-    asrPaid: "Included · limits apply",
-    asrBasic: "Monthly allowance",
+    asrBasic: "{hours} / month",
+    asrPaid: "{hours} fast, then economy queue (fair use)",
+    hours: { one: "{count} hour", other: "{count} hours" },
+    days: { one: "{count} day", other: "{count} days" },
+    screen: "Cloud screen recordings",
+    retention: "Cloud audio retention",
     storage: "Cloud storage",
     gb: "GB",
     meetBot: "Google Meet bot",
@@ -435,6 +435,7 @@ const content: SiteContent = {
     recommended: "Recommended",
     currencyLabel: "Currency",
     note: "Personal includes VAT. Team starts at {seats} seats: {total} net per month in total. Taxes and the final price are shown in the web app before you buy.",
+    billing: "Billed in PLN ({personal} Personal, {team} net per seat Team); EUR and USD prices are approximate.",
     compareLink: "Compare every plan detail",
     peek: { benefit: "More cloud transcription", link: "See the Personal plan" },
     plans: {
@@ -445,6 +446,7 @@ const content: SiteContent = {
         points: [
           "Local Mac tools",
           "Cloud notes and sync",
+          "{asr} of cloud transcription per month",
           "{ivy} Ivy units per month",
           "{storage} GB cloud storage",
         ],
@@ -457,9 +459,10 @@ const content: SiteContent = {
         period: "per month, VAT included",
         points: [
           "Everything in Free",
-          "More cloud transcription",
+          "{asr} of fast cloud transcription, then an economy queue (fair use)",
           "{ivy} Ivy units per month",
           "{storage} GB cloud storage",
+          "Cloud screen recordings",
         ],
         cta: "Choose Personal",
         trust: "Cancel anytime",
@@ -470,61 +473,14 @@ const content: SiteContent = {
         period: "net per seat per month, from {seats} seats",
         points: [
           "Shared notes and workspace",
-          "Cloud transcription for every seat",
+          "{asr} of fast transcription per seat, then an economy queue (fair use)",
           "{ivy} Ivy units per seat per month",
           "{storage} GB cloud storage per seat",
+          "Cloud screen recordings",
           "Google Meet bot",
         ],
         cta: "Choose Team",
         trust: "Manage your plan in the web app",
-      },
-    },
-  },
-  compare: {
-    eyebrow: 'Competition',
-    title: 'How IndexOne compares.',
-    lead: 'Obsidian, Notion, Evernote, Bear and Amie are good at what they do. IndexOne is built for what happens in a meeting — recording it, transcribing it on your Mac and asking about it — and it imports your Obsidian vault in one step.',
-    capability: 'Capability',
-    caption: 'IndexOne compared with other note apps',
-    labels: { yes: 'Yes', partial: 'Partly', no: 'No', unknown: 'Unknown' },
-    notStated: 'Not stated',
-    footnote: 'Based on each vendor\'s public pricing and feature pages, checked in October 2026. Plans and features change — check the vendor\'s site before you decide. Product names are trademarks of their owners; IndexOne is not affiliated with them.',
-    rows: {
-      'capture': {
-        criterion: 'Records both sides of a call',
-        cells: ['Mic and system audio, as two streams (system audio capture on, macOS permission granted)', 'Microphone only (core Audio recorder)', 'Desktop app; mic only in the browser', 'Desktop meeting recorder', 'No recording', 'Desktop, without a bot'],
-      },
-      'local-transcription': {
-        criterion: 'Transcription on your device',
-        cells: ['On-device Whisper in the On this Mac space', 'No built-in transcription', 'Cloud', 'Cloud', 'No transcription', 'Cloud'],
-      },
-      'local-ai': {
-        criterion: 'AI that can run fully on your device',
-        cells: ['Ivy on this Mac, or your own local AI server', 'No built-in AI; community plugins', 'Cloud only', 'Cloud only', 'No built-in AI', 'Cloud only'],
-      },
-      'ask-all': {
-        criterion: 'Ask across every past meeting and note',
-        cells: ['Answers cite their sources', 'Community plugins only', 'Business plan; cites sources', 'AI Assistant across notes; meeting AI per recording', '', 'Past-recording chat on Pro; citations not stated'],
-      },
-      'local-data': {
-        criterion: 'Data stays on your device by default',
-        cells: ['In the On this Mac space; cloud spaces live on the web', 'Local files', 'Notion\'s cloud', 'Evernote\'s cloud', 'Local database; iCloud sync with Pro', 'Amie\'s cloud'],
-      },
-      'markdown': {
-        criterion: 'Notes as plain Markdown files you own',
-        cells: ['Markdown export and backup; encrypted database is the source', '', 'Markdown export only', 'ENEX, HTML or PDF export', 'Database; Markdown export', ''],
-      },
-      'encryption': {
-        criterion: 'Encryption you control',
-        cells: ['Encrypted database, Touch ID folder locks, an encrypted local copy of every web space', 'End-to-end encryption for the paid Sync', 'Encrypted on Notion\'s servers; not end-to-end', 'Passphrase for selected text only', 'Single notes, with Pro', ''],
-      },
-      'platforms': {
-        criterion: 'Platforms',
-        cells: ['macOS, web; iPhone app coming soon', 'macOS, Windows, Linux, iOS, Android', 'macOS, Windows, web, iOS, Android', 'macOS, Windows, web, iOS, Android', 'macOS, iOS, iPadOS, web (beta)', 'macOS, Windows, iOS'],
-      },
-      'price': {
-        criterion: 'Price',
-        cells: ['Free · Personal 49 PLN · Team 75 PLN', 'Free; Sync from $4/month billed yearly', 'Free; AI and meeting notes need Business, $20/month billed yearly', 'Free up to 50 notes; Starter $99/year', 'Free; Pro $29.99/year', 'Free with 25 note credits; Pro from €20/month billed yearly'],
       },
     },
   },
@@ -539,7 +495,7 @@ const content: SiteContent = {
       },
       {
         question: 'Does my audio go to the cloud?',
-        answer: 'Not in the On this Mac space: there, transcription runs on your Mac with Whisper. Only text can leave: redacted, to Claude Code or Codex once you consent, or with emails, card and phone numbers removed, to a local AI server elsewhere on your network once you confirm its address. Personal and organization spaces live on IndexOne on the web, so their recordings are stored there.',
+        answer: 'Not in the On this Mac space: there, transcription runs on your Mac with Whisper, and your audio stays on the Mac. Text can leave: redacted, to Claude Code or Codex once you consent, or with emails, card and phone numbers removed, to a local AI server elsewhere on your network once you confirm its address. Images and video frames leave only if you allow it: note images can go to Claude Code, and the pictures of a video you import to Claude Code or Codex. Personal and organization spaces live on IndexOne on the web, so their recordings are stored there; for Study notes and questions about images, Ivy on the web also sends selected images or video frames to its AI model provider.',
       },
       {
         question: 'What is Ivy?',
@@ -568,6 +524,10 @@ const content: SiteContent = {
       {
         question: 'Is there an app for iPhone or Windows?',
         answer: 'An iPhone app is coming to the App Store. On Windows, Linux or an Intel Mac, open IndexOne in the browser at app.index-one.io; recordings made there are transcribed in the cloud and count towards your plan.',
+      },
+      {
+        question: 'How do I delete my account?',
+        answer: 'Sign in to IndexOne on the web, open Settings › Account and choose Delete account. It permanently deletes your IndexOne account and your Personal space with everything in it. What you keep in the On this Mac space stays on your Mac. If you cannot sign in, write to the support address at the bottom of this page.',
       },
       {
         question: 'Is IndexOne open source?',
@@ -646,6 +606,7 @@ const content: SiteContent = {
     dpa: 'Data processing agreement',
     meetingBot: 'Meeting bot: information for participants',
     contact: 'Contact',
+    community: 'Questions and answers',
   },
 }
 

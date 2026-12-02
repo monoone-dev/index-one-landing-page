@@ -7,7 +7,7 @@ keywords: redacción, procesamiento en la nube, consentimiento, enmascaramiento 
 Antes de que un texto vaya a una IA en la nube, IndexOne le quita los datos personales y después los vuelve a poner en tus notas. No se envía nada a Claude Code ni a Codex hasta que permites el procesamiento en la nube una vez, y cada llamada queda registrada en Analytics.
 
 
-Para la futura oferta en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar en la nube se guarda y se procesa en servidores que el operador puede leer, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar en la nube se guarda y se procesa en servidores que el operador puede leer, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
 
 ## Cuándo se aplica la redacción
 

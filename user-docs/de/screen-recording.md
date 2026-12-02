@@ -4,7 +4,7 @@ description: Nehmen Sie Ihren Bildschirm zusammen mit einem Meeting auf, wählen
 keywords: Bildschirmaufnahme, Plugin, Stimme und Bildschirm, Quellenauswahl, IndexOne ausblenden, Tab Recording, Player, Video speichern, Bildschirme in KI-Notizen, Einzelbilder, Auflösung, Bildrate, macOS 14, screen recording
 ---
 
-Das kostenlose Plugin Screen recording nimmt Ihren Bildschirm zusammen mit Ihrer Stimme auf. Das Video wird synchron zum Transkript abgespielt, und einige Schlüsselbilder können in die Notiz kommen. Bis Sie das Plugin installieren, sind die Bedienelemente für die Bildschirmaufnahme ausgeblendet.
+Das kostenlose Plugin Screen recording nimmt Ihren Bildschirm zusammen mit Ihrer Stimme auf. Das Video wird synchron zum Transkript abgespielt, und einige Schlüsselbilder können in die Notiz kommen. Bis Sie das Plugin installieren, sind die Bedienelemente für die Bildschirmaufnahme ausgeblendet. Die Bildschirmaufnahme auf einem Mac ist kostenlos; zum Speichern von Bildschirmaufnahmen in der Cloud brauchen Sie Personal oder Team.
 
 ## Installieren
 

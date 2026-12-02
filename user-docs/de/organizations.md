@@ -7,7 +7,7 @@ keywords: organisationen, personal, konto, anmelden, einladen, rollen, spaces, o
 Personal und Organisationen sind die Orte, die in Ihrem IndexOne-Konto liegen. Personal ist nur für Sie, eine Organisation teilen Sie mit einem Team. Beide sind dieselben, die Sie auch in IndexOne im Web sehen, und beide öffnen sich auf Ihrem Mac mit denselben Bildschirmen wie On this Mac.
 
 
-Zum kommenden Cloud-Angebot siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
+Zu Cloud-Tarifen und Kontingenten siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
 
 ## Anmelden
 

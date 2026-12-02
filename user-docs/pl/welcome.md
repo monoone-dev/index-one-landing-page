@@ -7,7 +7,7 @@ keywords: witaj, przegląd, pierwsze kroki, local-first, on this mac, personal, 
 IndexOne nagrywa Twoje spotkania, transkrybuje je i pisze z każdego czystą notatkę. Domyślnie wszystko to dzieje się na Twoim Macu, a Twoje notatki mogą opuścić aplikację jako zwykły Markdown, kiedy tylko zechcesz.
 
 
-O planowanej ofercie chmurowej przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
 
 ## Trzy miejsca, w których żyje Twoja praca
 

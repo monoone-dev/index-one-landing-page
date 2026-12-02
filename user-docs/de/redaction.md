@@ -7,7 +7,7 @@ keywords: Schwärzung, Redaktion, Cloud-Verarbeitung, Einwilligung, Namensmaskie
 Bevor Text an eine Cloud-KI geht, entfernt IndexOne persönliche Angaben daraus und setzt sie danach in Ihren Notizen wieder ein. Nichts geht an Claude Code oder Codex, bevor Sie die Cloud-Verarbeitung einmal erlauben, und jeder Aufruf wird in Analytics aufgelistet.
 
 
-Zum kommenden Cloud-Angebot siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern diese Grenze nicht. Musterbasierte Maskierung ist keine vollständige Anonymisierung.
+Zu Cloud-Tarifen und Kontingenten siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern diese Grenze nicht. Musterbasierte Maskierung ist keine vollständige Anonymisierung.
 
 ## Wann die Schwärzung greift
 

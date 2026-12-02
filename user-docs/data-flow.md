@@ -4,10 +4,10 @@ description: What IndexOne keeps on your Mac, the three small messages it sends 
 keywords: privacy, data flow, network, update check, usage statistics, telemetry, sign in, cloud, offline, what leaves this mac
 ---
 
-IndexOne is built to work on your Mac first. This page lists every kind of network traffic in IndexOne 3.31: what never leaves, the three small messages sent by default, and everything that leaves only after you choose it.
+IndexOne is built to work on your Mac first. This page lists every kind of network traffic in IndexOne: what never leaves, the three small messages sent by default, and everything that leaves only after you choose it.
 
 
-For the forthcoming cloud offer, see [Plans and billing](/docs/plans-and-billing/). Standard cloud content is stored and processed on servers readable by the operator, not end-to-end encrypted. Local Mac locks do not change that boundary. Pattern masking is not complete anonymization.
+For cloud plans and allowances, see [Plans and billing](/docs/plans-and-billing/). Standard cloud content is stored and processed on servers readable by the operator, not end-to-end encrypted. Local Mac locks do not change that boundary. Pattern masking is not complete anonymization.
 
 ## Stays on this Mac
 
@@ -46,10 +46,11 @@ Everything below happens only after you turn it on, sign in or press a button.
 | --- | --- | --- |
 | Signing in | Your sign-in details, or a sign-in with Apple, Google or GitHub | IndexOne's server |
 | Saving to Personal or an organization space | The meeting or note, with its recording, transcript, note and files | Your IndexOne account |
-| Ivy on the web | Recordings and questions, for the transcript, note and answers | IndexOne's servers |
+| Ivy on the web | Recordings and questions, for the transcript, note and answers; for Study notes and questions about images, also selected images or video frames | IndexOne's servers, and its AI model provider |
 | Claude Code or Codex | Transcripts, notes and questions, with personal details removed first | Anthropic (Claude Code) or OpenAI (Codex), through the program on your Mac |
 | Local AI server on another machine | Meeting text, with personal details removed first | Only the address you entered and confirmed |
 | Note images | Up to four images per question, or up to 36 frames of a screen recording per note | Claude Code |
+| Pictures of an imported video | Frames of the video, read to place up to 45 screenshots in the note, only if you allow it for that video | Claude Code or Codex |
 | Connectors | Your search query, with personal details removed first | Brave, Jira, Slack, Notion or ClickUp |
 | Plugins and Ivy skills | Your request to browse, install or turn them on | Your IndexOne account |
 | Feedback | Your report, and the screenshot, images and technical details you leave attached | IndexOne's server |
@@ -63,13 +64,13 @@ Personal and every organization you belong to also keep an encrypted copy on thi
 
 ### Where cloud spaces run
 
-We host IndexOne's servers and database in the European Union (AWS, Sweden). In the default cloud Ivy mode, the text needed for a task goes to Anthropic, which may process it outside the EEA. See the [Privacy Policy](https://app.index-one.io/legal/en/privacy-policy.html) for details.
+We host IndexOne's servers and database in the European Union (AWS, Sweden). In the default cloud Ivy mode, the text needed for a task goes to Anthropic, which may process it outside the EEA. For Study notes and for questions about images, selected images or video frames go there too. See the [Privacy Policy](https://app.index-one.io/legal/en/privacy-policy.html) for details.
 
 ### Cloud AI
 
-Each workspace has one AI setting in Settings › AI Models › AI in this workspace. **Ivy on this Mac**, and a Local AI server on this Mac, keep everything here. These choices send text off the Mac:
+Each workspace has one AI setting in Settings › AI Models › AI in this workspace. **Ivy on this Mac**, and a Local AI server on this Mac, keep everything here. These choices send content off the Mac:
 
-- **Ivy on the web** (Personal and organizations): recordings go to IndexOne's servers, which make the transcript, the note and the answers.
+- **Ivy on the web** (Personal and organizations): recordings go to IndexOne's servers, which make the transcript, the note and the answers. For Study notes and questions about images, selected images or video frames go to the AI model provider too.
 - **Claude Code** and **Codex**: recordings are transcribed on this Mac. The transcript, notes and questions go to Anthropic or OpenAI through the `claude` or `codex` program on your Mac. Emails, card and bank account numbers and phone numbers are removed first, and names too if you turn on name masking.
 
 Claude Code and Codex stay off until you allow cloud processing once, in Settings › Privacy & Security › Cloud processing. Asking Ivy on the web needs the same permission. See [Redaction and cloud processing](/docs/redaction/) for what is removed and how to see what was sent.

@@ -1,10 +1,10 @@
 ---
 title: Znane ograniczenia
-description: Czego IndexOne 3.31 nie robi lub czego potrzebuje, zanim zadziała: wymagania dla Maca i macOS, długość nagrania, pamięć, konta i kontrola prywatności.
+description: Czego IndexOne nie robi lub czego potrzebuje, zanim zadziała: wymagania dla Maca i macOS, długość nagrania, pamięć, konta i kontrola prywatności.
 keywords: znane ograniczenia, wymagania, apple silicon, intel, macos, limit nagrania, pamięć, offline, maskowanie nazw, limity
 ---
 
-Ta strona wymienia ograniczenia IndexOne 3.31, na które możesz trafić, opisane wprost. Każde z nich jest prawdziwe dla dostarczonej aplikacji.
+Ta strona wymienia ograniczenia IndexOne, na które możesz trafić, opisane wprost. Każde z nich jest prawdziwe dla dostarczonej aplikacji.
 
 ## Mac i macOS
 
@@ -32,7 +32,7 @@ Ta strona wymienia ograniczenia IndexOne 3.31, na które możesz trafić, opisan
 ## Kontrola prywatności
 
 - Maskowanie nazw jest wyłączone, dopóki nie pobierzesz jego modelu, i obejmuje nazwy tylko po polsku i angielsku. Nie może działać podczas nagrywania. Zobacz [Redakcja danych i przetwarzanie w chmurze](/docs/redaction/).
-- Twarzy, pisma odręcznego ani niczego innego widocznego na obrazie nie da się zamaskować. Obrazy opuszczają Maca tylko wtedy, gdy włączysz **Send note images to the AI model**.
+- Twarzy, pisma odręcznego ani niczego innego widocznego na obrazie nie da się zamaskować. Obrazy opuszczają Maca tylko wtedy, gdy włączysz **Send note images to the AI model** albo pozwolisz Claude Code lub Codex obejrzeć obrazy importowanego wideo. W przestrzeniach Personal i organizacji Study notes i pytania o obrazy wysyłają wybrane obrazy lub klatki wideo do dostawcy AI w chmurze.
 - Gdy przetwarzanie w chmurze zostanie dozwolone, w ustawieniach nie ma przełącznika, który by to cofał. Aby przestać, wybierz Ivy on this Mac dla każdej przestrzeni.
 - Blokada aplikacji nie zatrzymuje nagrywania ani podłączonych aplikacji. Aplikacja AI podłączona przez lokalny serwer MCP może nadal czytać przestrzenie, na które zezwoliłeś, gdy aplikacja jest zablokowana. Zobacz [Blokada aplikacji i Touch ID](/docs/app-lock/).
 - Blokady i ochrona są dostępne tylko w On this Mac, nie w przestrzeniach Personal ani organizacji.
