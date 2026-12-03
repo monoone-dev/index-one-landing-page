@@ -54,6 +54,7 @@ Tout ce qui suit n'arrive qu'après que vous l'avez activé, que vous vous êtes
 | Connecteurs | Votre requête de recherche, après suppression des informations personnelles | Brave, Jira, Slack, Notion ou ClickUp |
 | Plugins et skills d'Ivy | Votre demande de parcourir, d'installer ou d'activer | Votre compte IndexOne |
 | Feedback | Votre rapport, ainsi que la capture d'écran, les images et les détails techniques que vous laissez joints | Le serveur d'IndexOne |
+| Rapports d'erreurs | Seulement si vous l'acceptez : le type d'erreur, l'endroit dans le code, la version de l'app et du système, le modèle d'écran et un numéro de rapport aléatoire. Ni réunions, ni notes, ni texte de l'erreur, ni compte, ni e-mail. À désactiver dans Settings › Privacy & Security | Le serveur d'IndexOne |
 | Téléchargements de modèles | Une demande de téléchargement. Aucun contenu de réunion | Hugging Face |
 
 ### Espaces personnels et d'organisation

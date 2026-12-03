@@ -54,6 +54,7 @@ Everything below happens only after you turn it on, sign in or press a button.
 | Connectors | Your search query, with personal details removed first | Brave, Jira, Slack, Notion or ClickUp |
 | Plugins and Ivy skills | Your request to browse, install or turn them on | Your IndexOne account |
 | Feedback | Your report, and the screenshot, images and technical details you leave attached | IndexOne's server |
+| Error reports | Only if you agree: the error type, the place in the code, the app and system version, the screen template and a random report number. No meetings, notes, error text, account or email. Turn it off in Settings › Privacy & Security | IndexOne's server |
 | Model downloads | A download request. No meeting content | Hugging Face |
 
 ### Personal and organization spaces

@@ -54,6 +54,7 @@ Wszystko poniżej dzieje się dopiero wtedy, gdy to włączysz, zalogujesz się 
 | Konektory | Twoje zapytanie wyszukiwania, z wcześniej usuniętymi danymi osobowymi | Brave, Jira, Slack, Notion lub ClickUp |
 | Wtyczki i umiejętności Ivy | Twoja prośba o przeglądanie, instalację lub włączenie | Twoje konto IndexOne |
 | Opinie | Twoje zgłoszenie oraz zrzut ekranu, obrazy i szczegóły techniczne, które zostawisz załączone | Serwer IndexOne |
+| Raporty błędów | Tylko jeśli się zgodzisz: typ błędu, miejsce w kodzie, wersja aplikacji i systemu, szablon ekranu i losowy numer raportu. Bez spotkań, notatek, tekstu błędu, konta ani e-maila. Wyłączysz to w Settings › Privacy & Security | Serwer IndexOne |
 | Pobieranie modeli | Żądanie pobrania. Bez treści spotkań | Hugging Face |
 
 ### Przestrzenie osobiste i organizacji
