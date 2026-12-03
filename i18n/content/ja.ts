@@ -64,7 +64,7 @@ const content: SiteContent = {
     download: 'Mac版を無料でダウンロード',
     signup: '無料アカウントを作成',
     note: 'Apple Silicon（M1以降） · macOS 13.4以降 · 署名・公証済み · Macではアカウント不要',
-    videoLabel: 'ブラウザーで使うIndexOneの47秒ツアー：横でメモを取りながら会議を録音する様子、Ivyが書いた要約・決定事項・アクションアイテム付きのノート、誰が何を話したかがわかる文字起こし、正確な一節の検索、Ivyへの質問と出典付きの回答、チーム全体で共有するSpace、そしてチームメンバーの招待',
+    videoLabel: 'Mac、ブラウザー、iPhoneで使うIndexOneの製品ツアー',
     play: 'ツアーを見る',
   },
   home: {

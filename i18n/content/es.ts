@@ -64,7 +64,7 @@ const content: SiteContent = {
     download: 'Descargar para Mac — gratis',
     signup: 'Crear una cuenta gratuita',
     note: 'Apple Silicon (M1 o posterior) · macOS 13.4+ · firmada y notarizada · sin necesidad de cuenta en el Mac',
-    videoLabel: 'Un recorrido de 47 segundos por IndexOne en el navegador: una reunión grabándose mientras se escriben notas al lado, la nota que redacta Ivy con resumen, decisiones y tareas, la transcripción con quién dijo qué, la búsqueda de un fragmento exacto, una pregunta a Ivy respondida con fuentes, un Space compartido con todo el equipo y la invitación a una persona más del equipo',
+    videoLabel: 'Recorrido por IndexOne en Mac, en el navegador y en iPhone',
     play: 'Ver el recorrido',
   },
   home: {

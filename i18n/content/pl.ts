@@ -64,7 +64,7 @@ const content: SiteContent = {
     download: 'Pobierz na Maca za darmo',
     signup: 'Załóż darmowe konto',
     note: 'Apple Silicon (M1 lub nowszy) · macOS 13.4+ · podpisany i notaryzowany · na Macu bez zakładania konta',
-    videoLabel: '47-sekundowa prezentacja IndexOne w przeglądarce: nagrywane spotkanie i notatki pisane obok, notatka od Ivy ze streszczeniem, decyzjami i zadaniami, transkrypcja pokazująca, kto co powiedział, wyszukiwanie dokładnego fragmentu, pytanie do Ivy i odpowiedź ze źródłami, Space udostępniony całemu zespołowi oraz zaproszenie nowej osoby do zespołu',
+    videoLabel: 'Prezentacja IndexOne na Macu, w przeglądarce i na iPhonie',
     play: 'Obejrzyj prezentację',
   },
   home: {

@@ -64,7 +64,7 @@ const content: SiteContent = {
     download: '免费下载 Mac 版',
     signup: '免费创建账户',
     note: 'Apple Silicon（M1 及更新机型）· macOS 13.4+ · 已签名并通过公证 · 在 Mac 上使用无需账户',
-    videoLabel: 'IndexOne 浏览器版 47 秒导览：一边录制会议一边在旁记笔记；Ivy 写出的笔记，含摘要、决定和待办事项；标明谁说了什么的转写；搜索确切段落；向 Ivy 提问并获得附带出处的回答；与整个团队共享的 Space；以及邀请新的团队成员',
+    videoLabel: 'IndexOne 产品导览，涵盖 Mac、浏览器和 iPhone',
     play: '观看导览',
   },
   home: {

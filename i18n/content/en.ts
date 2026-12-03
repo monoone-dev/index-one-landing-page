@@ -64,7 +64,7 @@ const content: SiteContent = {
     download: 'Download for Mac — free',
     signup: 'Create a free account',
     note: 'Apple Silicon (M1 or later) · macOS 13.4+ · signed and notarized · no account needed on the Mac',
-    videoLabel: 'A 47-second tour of IndexOne in the browser: a meeting recorded while notes are typed beside it, the note Ivy writes with a summary, decisions and action items, the transcript showing who said what, a search for an exact passage, a question to Ivy answered with sources, a Space shared with the whole team, and a teammate being invited',
+    videoLabel: 'IndexOne product tour on Mac, in the browser and on iPhone',
     play: 'Watch the tour',
   },
   home: {
