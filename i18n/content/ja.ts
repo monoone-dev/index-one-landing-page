@@ -58,9 +58,9 @@ const content: SiteContent = {
   },
   hero: {
     githubAria: 'GitHub上のIndexOne',
-    titleStrong: 'すべての会議を記憶。',
-    titleSoft: 'ノートは録音で確かめられる。',
-    subHtml: '<b>ボットなし</b>で録音し、<b>Mac上で</b>文字起こしします。相手の声を録音するには、システム音声の取り込みをオンにして、macOSの許可を与えてください。Macでは無料です。「このMac上」のスペースでは、録音は最長4時間です。',
+    titleStrong: '信頼できる',
+    titleSoft: '会議ノートを。',
+    subHtml: 'Macではボット不要で録音でき、必要なときだけボットも使えます。ノートの一文ごとに音声へ戻れます。',
     download: 'Mac版を無料でダウンロード',
     signup: '無料アカウントを作成',
     note: 'Apple Silicon（M1以降） · macOS 13.4以降 · 署名・公証済み · Macではアカウント不要',
@@ -69,60 +69,119 @@ const content: SiteContent = {
     controls: { play: '再生', pause: '一時停止', mute: 'ミュート', unmute: 'ミュート解除', fullscreen: '全画面', exitFullscreen: '全画面を終了', seek: 'シーク', replay: 'もう一度再生' },
   },
   home: {
-    announce: { badge: '新着', text: 'IndexOne {version} をリリースしました。変更点を見る' },
-    pillars: {
-      eyebrow: 'IndexOne を選ぶ理由',
-      title: '会議は記憶され、主導権はあなたの Mac に。',
-      lead: 'IndexOne がすべての通話で行う三つのこと、そしてそれぞれがどこで動くのか。',
+    announce: { text: 'IndexOne {version} の新機能' },
+    chapters: {
+      aria: 'チャプター',
+      items: { hero: '概要', highlights: 'ハイライト', mac: 'Mac', iphone: 'iPhone', privacy: 'プライバシー' },
+    },
+    highlights: {
+      title: 'IndexOneならではの特長。',
+      play: 'ハイライトを再生',
+      pause: 'ハイライトを一時停止',
+      previous: '前のハイライト',
+      next: '次のハイライト',
+      slide: '{total}件中{n}件目のハイライト',
       items: {
-        capture: {
-          title: 'Macで通話を録音',
-          body: 'あなたのマイクを録音し、システム音声の取り込みをオンにしてmacOSの許可を与えると、Zoom、Teams、Google Meetなどのアプリの相手の声も録音します。Apple Silicon搭載Mac（macOS 13.4以降）が必要です。音声モデルをダウンロードすると、「このMac上」のスペースでインターネットなしで録音と文字起こしができます。',
-          link: '録音と文字起こし',
+        'no-bot': {
+          title: 'ボットは必要なときだけ。',
+          body: 'Macでは会議に参加せずローカルで録音します。リモート収録が必要なときは、任意のミーティングボットを送れます。',
         },
-        ivy: {
-          title: 'Ivy に、今でも後でも',
-          body: '録音を止めずに会議中に質問したり、数か月分の通話をまとめて質問したりできます。どの回答も出典の会議を示します。',
-          link: 'Ivy のしくみ',
+        'live': {
+          title: '会議中も、Ivyがその場に。',
+          body: '録音を止めずに、通話中に質問できます。どの回答も出典の会議を示します。',
         },
-        privacy: {
-          title: 'Touch ID で封印',
-          body: '暗号化されたノートと文字起こしに加え、任意のワークスペースやフォルダに AES-256 のロック。Touch ID で開きます。ロックされたフォルダは検索、グラフ、MCP から見えません。',
-          link: 'プライバシーのしくみ',
+        'receipts': {
+          title: '根拠付きのノート。',
+          body: 'ノートの下の根拠リンクを選ぶと、IndexOneが文字起こしの該当と思われる部分を強調表示します。',
+        },
+        'touch-id': {
+          title: 'Touch IDで封印。',
+          body: 'WorkspaceやフォルダーをAES-256-GCMでロックできます。ロック中は、検索、グラフ、MCPから見えません。',
+        },
+        'devices': {
+          title: 'Mac、Web、iPhone。',
+          body: 'Macで録音し、クラウドのスペースはどのブラウザーでも開けます。iPhoneアプリはApp Storeで公開予定です。',
         },
       },
-      mock: {
-        question: 'リリース日について何を決めましたか？',
-        answer: 'QA の承認後、リリースは 3 月 3 日に変更です。',
-        sources: '出典 2 件',
-        folders: ['役員会', '採用', '1on1'],
+    },
+    mac: {
+      eyebrow: 'Macで',
+      title: '通話から答えまで、ひとつのウインドウで。',
+      lead: 'スクロールを続けると、ひとつの会議がMac版IndexOneでどう扱われるかをたどれます。',
+      phases: {
+        record: {
+          title: '通話の双方を録音。',
+          body: 'システム音声を許可すると、あなたのマイクと相手側の声を2つのストリームとして取り込み、Mac上でMe / Othersの文字起こしにまとめます。',
+          alt: 'MeとOthersに分かれた、IndexOneの会議の文字起こし',
+        },
+        ask: {
+          title: '根拠付きでIvyに質問。',
+          body: '通話中でも、数か月後でも質問できます。どの回答も出典の会議を示し、それぞれの出典を開けます。',
+          alt: '録音中に質問に答えるIvyと、その出典',
+        },
+        keep: {
+          title: 'Markdownで残し、Touch IDで封印。',
+          body: '根拠リンクは録音を指し示し、どのノートもMarkdownとしてエクスポートできます。ロックしたフォルダーはTouch IDかMacのパスワードでのみ開けます。',
+          alt: '録音を指し示す根拠リンク付きのIndexOneのノート',
+        },
+      },
+      me: 'Me',
+      others: 'Others',
+      question: 'リリース日について何を決めましたか？',
+      answer: 'QA の承認後、リリースは 3 月 3 日に変更です。',
+      sources: '出典 2 件',
+      locked: 'Touch IDでロック中',
+    },
+    iphone: {
+      title: '会議を、iPhoneでも。',
+      body: 'iPhoneで録音するか、「ファイル」アプリから録音を取り込めます。停止するとクラウドで文字起こしされます。iPhoneアプリはApp Storeで公開予定です。',
+      videoLabel: 'iPhoneで使うIndexOneの49秒ツアー：最近のノートと録音が並ぶホーム画面、録音の一覧、決定事項とアクションアイテム付きのIvyのノート、話者ごとに分かれた文字起こし、iPhoneでの会議の録音、そして「ファイル」アプリからの音声ファイルの取り込み',
+      play: 'iPhoneツアーを再生',
+      pause: 'iPhoneツアーを一時停止',
+      states: {
+        record: { title: 'iPhoneで録音。', body: '録音は停止するまでiPhoneに保存されます。' },
+        note: { title: 'Ivyのノートが完成。', body: '要約、決定事項、アクションアイテムをIvyがまとめます。' },
+        transcript: { title: 'すべての発言を話者ごとに。', body: '文字起こし全文をそのままiPhoneで開けます。' },
+      },
+      screen: {
+        recording: '録音中',
+        meeting: 'Q2ロードマップ計画',
+        decisions: '決定事項',
+        decisionItems: ['リリースは3月3日に変更。', 'モバイルの範囲はオンボーディングに絞る。'],
+        actions: 'アクションアイテム',
+        actionItems: ['ロードマップ資料を共有する', 'リリースチェックリストを仕上げる'],
+        transcript: '文字起こし',
+        lines: ['今日、リリース日を確定できますか？', 'はい、QAの承認が出たら。', 'では3月3日で決まりですね。'],
+      },
+      sync: {
+        title: 'Mac、Web、iPhoneでひとつのライブラリ。',
+        body: 'iPhoneの録音はクラウドのスペースに届き、Macやブラウザーで録った会議と並びます。',
+        web: 'Webアプリ',
       },
     },
-    stats: {
-      aria: '数字で見る IndexOne',
-      labels: [
-        '対応する音声ソース',
-        '録音と文字起こしに必要なアカウント',
-        '任意のフォルダに使える Touch ID ロック',
-        'ノートエディタの Ivy アクション',
-        'どの会議からもワンクリックで作れるドキュメント',
-        'インポート元、すべてオフライン',
-      ],
-    },
-    showcase: {
-      eyebrow: 'アプリで見る',
-      title: '通話から答えまで、ひとつのアプリで。',
-      lead: '会議を録音し、質問し、Markdown としてエクスポート。ステップを選んで確認できます。',
-      tabsLabel: '製品ツアー',
-      tabs: { record: '録音', ask: '質問', export: '保存' },
-      iphone: {
-        eyebrow: 'iPhone',
-        title: '会議を、iPhoneでも。',
-        body: 'iPhoneで会議を録音することも、「ファイル」アプリから録音を取り込むこともできます。録音は停止するまでiPhoneに保存され、停止するとあなたのスペースにアップロードされてクラウドで文字起こしされます。Ivyのノートと文字起こし全文は、そのままiPhoneで開けます。iPhoneアプリはApp Storeで公開予定です。',
-        videoLabel: 'iPhoneで使うIndexOneの49秒ツアー：最近のノートと録音が並ぶホーム画面、録音の一覧、決定事項とアクションアイテム付きのIvyのノート、話者ごとに分かれた文字起こし、iPhoneでの会議の録音、そして「ファイル」アプリからの音声ファイルの取り込み',
+    privacy: {
+      title: '設計からプライベート。',
+      lead: 'スペースごとに置き場所があります。このMac上か、選んだときはクラウドに。',
+      local: {
+        title: 'このMac上',
+        points: [
+          'モデルをダウンロードした後は、このMacでの文字起こしとIvyをネットワークなしで動かせます。',
+          'ノート、文字起こし、検索インデックスは暗号化して保存されます。',
+          'ロックしたフォルダーはTouch IDかMacのパスワードでのみ開けます。',
+        ],
       },
+      cloud: {
+        title: 'クラウド',
+        badge: 'オプション',
+        points: [
+          'Personalスペースと組織スペースは、どのブラウザーでもiPhoneでも開けます。',
+          'IndexOneのサーバーは欧州連合内（AWS、スウェーデン）で運用しています。',
+          'クラウドのIvyは、タスクに必要なテキストをAnthropicに送ります。Anthropicは欧州経済領域（EEA）の外で処理することがあります。',
+        ],
+      },
+      note: 'Claude CodeとCodexは、一度同意するまでオフのままです。送信する前に、メールアドレス、カード番号のような数字、電話番号を取り除きます。',
+      more: 'プライバシーモデルを読む',
     },
-    security: { more: 'プライバシーモデルを読む' },
     news: {
       eyebrow: '新着情報',
       title: '最近のリリース。',
@@ -130,10 +189,6 @@ const content: SiteContent = {
       read: 'ノートを読む',
       all: 'すべてのリリース',
     },
-  },
-  trust: {
-    aria: 'ひと目でわかるポイント',
-    items: ['Macではボット不要', 'デバイス上で文字起こし', 'Touch IDのフォルダーロック', 'MacとWeb · iPhoneアプリは近日公開'],
   },
   unique: {
     eyebrow: '機能',

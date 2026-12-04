@@ -174,10 +174,18 @@ onBeforeUnmount(() => {
       @loadedmetadata="duration = ($event.target as HTMLVideoElement).duration"
       @volumechange="muted = ($event.target as HTMLVideoElement).muted"
     />
-    <picture v-if="!started">
-      <source :media="WIDE" :srcset="`${WIDE_TOUR}.webp`" width="1600" height="900">
+    <div v-if="!started" class="hero-video__poster-wrap">
+      <ThemeImage
+        class="hero-video__poster-desktop"
+        dark="/assets/screens/mac-record-hd.webp"
+        light="/assets/docs/hero-record-light.webp"
+        :width="3200"
+        :height="1800"
+        alt=""
+        priority
+      />
       <img
-        class="hero-video__poster"
+        class="hero-video__poster hero-video__poster-mobile"
         :src="`${tour}.webp`"
         width="1080"
         height="1920"
@@ -185,7 +193,7 @@ onBeforeUnmount(() => {
         fetchpriority="high"
         decoding="async"
       >
-    </picture>
+    </div>
     <button v-if="!started" class="hero-video__start" type="button" aria-controls="hero-video" @click="play">
       <span class="hero-video__start-pill">
         <span class="hero-video__disc"><UIcon name="i-lucide-play" /></span>
@@ -247,9 +255,10 @@ onBeforeUnmount(() => {
   aspect-ratio: 9 / 16;
   margin-inline: auto;
   overflow: hidden;
-  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
   background: var(--surface-solid);
-  box-shadow: 0 0 0 var(--gap) var(--glass-frame), var(--pop);
+  box-shadow: 0 28px 72px -20px rgb(0 0 0 / 0.58);
 
   @media (min-width: 821px) {
     width: 100%;
@@ -282,30 +291,63 @@ onBeforeUnmount(() => {
     cursor: pointer;
   }
 
+  &__poster-wrap {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__poster-desktop {
+    display: none;
+    width: 100%;
+    height: 100%;
+
+    :deep(img) {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top left;
+    }
+
+    @media (min-width: 821px) {
+      display: block;
+    }
+  }
+
+  &__poster-mobile {
+    @media (min-width: 821px) {
+      display: none;
+    }
+  }
+
   &__poster { object-fit: cover; }
 
-  // ── Start: a glass pill over a soft vignette ─────────────────────────────────
+  // ── Start: unobtrusive watch pill docked cleanly near the bottom so the UI toolbar stays clear ─
   &__start {
     position: absolute;
     inset: 0;
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
     width: 100%;
+    padding-bottom: 24px;
     border: 0;
     cursor: pointer;
     font: inherit;
-    background: radial-gradient(120% 90% at 50% 50%, rgb(10 14 30 / 0.04), rgb(10 14 30 / 0.22));
+    background: linear-gradient(180deg, transparent 58%, rgb(8 10 14 / 0.38) 100%);
+    transition: background-color 0.2s ease;
 
     &:hover .hero-video__start-pill {
-      transform: translateY(-2px) scale(1.02);
-      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 0 0 1px rgb(16 24 40 / 0.08), 0 22px 50px -16px rgb(16 24 40 / 0.45);
+      transform: translateY(-2px);
+      box-shadow: 0 18px 42px -12px rgb(0 0 0 / 0.55);
     }
 
     &:focus-visible {
       outline: none;
 
       .hero-video__start-pill {
-        box-shadow: 0 0 0 3px var(--accent), 0 22px 50px -16px rgb(16 24 40 / 0.45);
+        box-shadow: 0 0 0 3px var(--accent), 0 18px 42px -12px rgb(0 0 0 / 0.55);
       }
     }
   }
@@ -313,31 +355,31 @@ onBeforeUnmount(() => {
   &__start-pill {
     display: inline-flex;
     align-items: center;
-    gap: 14px;
-    padding: 8px 24px 8px 8px;
+    gap: 10px;
+    padding: 6px 20px 6px 6px;
+    border: 1px solid rgb(255 255 255 / 0.16);
     border-radius: var(--round-pill);
-    color: #18181b;
-    font-size: 16px;
+    color: #f4f4f5;
+    font-size: 14.5px;
     font-weight: 600;
     letter-spacing: -0.01em;
-    background: linear-gradient(135deg, rgb(255 255 255 / 0.86), rgb(255 255 255 / 0.64));
-    -webkit-backdrop-filter: blur(18px) saturate(1.4);
-    backdrop-filter: blur(18px) saturate(1.4);
-    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 0 0 1px rgb(16 24 40 / 0.08), 0 16px 40px -16px rgb(16 24 40 / 0.4);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background: rgb(16 18 24 / 0.86);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 12px 32px -10px rgb(0 0 0 / 0.5);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
   }
 
   &__disc {
     display: grid;
     place-items: center;
-    width: 48px;
-    height: 48px;
-    padding-left: 3px;
+    width: 36px;
+    height: 36px;
+    padding-left: 2px;
     border-radius: var(--round-pill);
     color: #fff;
-    background: linear-gradient(135deg, #0862f6, #7a55e6);
-    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), 0 8px 18px -8px rgb(8 98 246 / 0.7);
-    font-size: 20px;
+    background: var(--accent);
+    font-size: 16px;
   }
 
   // ── Controls: one floating glass bar ─────────────────────────────────────────
@@ -394,10 +436,9 @@ onBeforeUnmount(() => {
       width: 40px;
       height: 40px;
       color: #fff;
-      background: linear-gradient(135deg, #0862f6, #7a55e6);
-      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), 0 6px 14px -6px rgb(8 98 246 / 0.6);
+      background: var(--accent);
 
-      &:hover { background: linear-gradient(135deg, #1a6ef7, #8763ea); }
+      &:hover { background: var(--accent-hover); }
     }
   }
 
@@ -430,13 +471,13 @@ onBeforeUnmount(() => {
     &::-webkit-slider-runnable-track {
       height: var(--track);
       border-radius: 99px;
-      background: linear-gradient(90deg, #0862f6, #7a55e6) 0 / var(--p) 100% no-repeat, rgb(24 24 27 / 0.12);
+      background: var(--accent) 0 / var(--p) 100% no-repeat, rgb(24 24 27 / 0.12);
     }
 
     &::-moz-range-track {
       height: var(--track);
       border-radius: 99px;
-      background: linear-gradient(90deg, #0862f6, #7a55e6) 0 / var(--p) 100% no-repeat, rgb(24 24 27 / 0.12);
+      background: var(--accent) 0 / var(--p) 100% no-repeat, rgb(24 24 27 / 0.12);
     }
 
     &::-webkit-slider-thumb {

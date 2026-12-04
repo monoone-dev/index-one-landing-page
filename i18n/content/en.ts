@@ -58,9 +58,9 @@ const content: SiteContent = {
   },
   hero: {
     githubAria: 'IndexOne on GitHub',
-    titleStrong: 'Every meeting remembered.',
-    titleSoft: 'Notes you can check against the recording.',
-    subHtml: 'Record <b>without a bot</b> and transcribe <b>on your Mac</b>. To record other participants, enable system audio capture and grant macOS permission. Free on Mac. In the On this Mac space, recordings can last up to four hours.',
+    titleStrong: 'Meeting notes',
+    titleSoft: 'you can actually trust.',
+    subHtml: 'Record on your Mac — no bot required, optional bot ready. Every line links back to the audio.',
     download: 'Download for Mac — free',
     signup: 'Create a free account',
     note: 'Apple Silicon (M1 or later) · macOS 13.4+ · signed and notarized · no account needed on the Mac',
@@ -69,60 +69,119 @@ const content: SiteContent = {
     controls: { play: 'Play', pause: 'Pause', mute: 'Mute', unmute: 'Unmute', fullscreen: 'Full screen', exitFullscreen: 'Exit full screen', seek: 'Seek', replay: 'Replay' },
   },
   home: {
-    announce: { badge: 'New', text: 'IndexOne {version} is out — see what changed' },
-    pillars: {
-      eyebrow: 'Why IndexOne',
-      title: 'Your meetings, remembered. Your Mac, in charge.',
-      lead: 'Three things IndexOne does with every call, and where each of them runs.',
+    announce: { text: 'What’s new in IndexOne {version}' },
+    chapters: {
+      aria: 'Chapters',
+      items: { hero: 'Overview', highlights: 'Highlights', mac: 'Mac', iphone: 'iPhone', privacy: 'Privacy' },
+    },
+    highlights: {
+      title: 'What sets IndexOne apart.',
+      play: 'Play the highlights',
+      pause: 'Pause the highlights',
+      previous: 'Previous highlight',
+      next: 'Next highlight',
+      slide: 'Highlight {n} of {total}',
       items: {
-        capture: {
-          title: 'Record calls on your Mac',
-          body: 'It records your mic and, with system audio capture on and macOS permission granted, the other people on Zoom, Teams, Google Meet and other apps. Requires a Mac with Apple Silicon (macOS 13.4+). After downloading the speech models, you can record and transcribe offline in the On this Mac space.',
-          link: 'Capture and transcription',
+        'no-bot': {
+          title: 'Bot only when you want one.',
+          body: 'On Mac, IndexOne records without joining the call. Need remote capture? Send the optional meeting bot instead.',
         },
-        ivy: {
-          title: 'Ask Ivy, live or later',
-          body: 'Ask mid-meeting without stopping the recording, or across months of calls. Every answer cites the meetings it came from.',
-          link: 'How Ivy works',
+        'live': {
+          title: 'Ivy, live in the meeting.',
+          body: 'Ask a question mid-call without stopping the recording. Every answer cites the meetings it came from.',
         },
-        privacy: {
-          title: 'Sealed with Touch ID',
-          body: 'Encrypted notes and transcripts, plus AES-256 locks for any Workspace or folder, opened with Touch ID. A locked folder is invisible to search, the graph and MCP.',
-          link: 'How privacy works',
+        'receipts': {
+          title: 'Notes with receipts.',
+          body: 'Select a receipt under the note and IndexOne highlights the likely passage in the transcript.',
+        },
+        'touch-id': {
+          title: 'Sealed with Touch ID.',
+          body: 'Lock a Workspace or folder with AES-256-GCM. While it is locked, search, the graph and MCP cannot see it.',
+        },
+        'devices': {
+          title: 'Mac, web and iPhone.',
+          body: 'Record on the Mac and open your cloud spaces in any browser. The iPhone app is coming to the App Store.',
         },
       },
-      mock: {
-        question: 'What did we decide about the launch date?',
-        answer: 'Launch moves to 3 March, once QA signs off.',
-        sources: '2 sources',
-        folders: ['Board', 'Hiring', '1:1s'],
+    },
+    mac: {
+      eyebrow: 'On the Mac',
+      title: 'From the call to the answer, in one window.',
+      lead: 'Keep scrolling to follow one meeting through IndexOne for Mac.',
+      phases: {
+        record: {
+          title: 'Record both sides of the call.',
+          body: 'Once you allow system audio, your mic and the voices of the others become two streams, merged into a Me and Others transcript on your Mac.',
+          alt: 'An IndexOne transcript of a meeting, split into Me and Others',
+        },
+        ask: {
+          title: 'Ask Ivy, with proof.',
+          body: 'Ask during the call or months later. Every answer cites the meetings it came from, and you can open each source.',
+          alt: 'Ivy answering a question during a recording, with its sources',
+        },
+        keep: {
+          title: 'Keep it in Markdown. Seal it with Touch ID.',
+          body: 'Receipts point back to the recording, any note exports as Markdown, and a locked folder opens only with Touch ID or your Mac password.',
+          alt: 'An IndexOne note with receipts that point back to the recording',
+        },
+      },
+      me: 'Me',
+      others: 'Others',
+      question: 'What did we decide about the launch date?',
+      answer: 'Launch moves to 3 March, once QA signs off.',
+      sources: '2 sources',
+      locked: 'Locked with Touch ID',
+    },
+    iphone: {
+      title: 'Your meetings, on your iPhone too.',
+      body: 'Record on the phone or bring a recording in from Files; when you stop, it is transcribed in the cloud. The iPhone app is coming to the App Store.',
+      videoLabel: 'A 49-second tour of IndexOne on iPhone: the home screen with recent notes and recordings, the list of recordings, Ivy\'s note with decisions and action items, the transcript split by speaker, a meeting recorded on the phone, and an audio file imported from Files',
+      play: 'Play the iPhone tour',
+      pause: 'Pause the iPhone tour',
+      states: {
+        record: { title: 'Record on the phone.', body: 'The recording stays on the phone until you stop it.' },
+        note: { title: 'Ivy\'s note, ready.', body: 'A summary, the decisions and the action items, written by Ivy.' },
+        transcript: { title: 'Every word, by speaker.', body: 'The full transcript opens right on the phone.' },
+      },
+      screen: {
+        recording: 'Recording',
+        meeting: 'Q2 roadmap planning',
+        decisions: 'Decisions',
+        decisionItems: ['Launch moves to 3 March.', 'Mobile scope is trimmed to onboarding.'],
+        actions: 'Action items',
+        actionItems: ['Circulate the roadmap deck', 'Finish the release checklist'],
+        transcript: 'Transcript',
+        lines: ['Can we lock the launch date today?', 'Yes, once QA signs off.', 'Then 3 March it is.'],
+      },
+      sync: {
+        title: 'One library on the Mac, the web and iPhone.',
+        body: 'Recordings from the phone land in your cloud space, next to the meetings from your Mac and the browser.',
+        web: 'Web app',
       },
     },
-    stats: {
-      aria: 'IndexOne in numbers',
-      labels: [
-        'supported audio sources',
-        'accounts needed to record and transcribe',
-        'Touch ID locks for any folder',
-        'Ivy actions in the note editor',
-        'one-click artifacts from any meeting',
-        'import sources, entirely offline',
-      ],
-    },
-    showcase: {
-      eyebrow: 'See it in the app',
-      title: 'From the call to the answer, in one app.',
-      lead: 'Record the meeting, ask about it, export it as Markdown. Pick a step to see it.',
-      tabsLabel: 'Product tour',
-      tabs: { record: 'Record', ask: 'Ask', export: 'Keep' },
-      iphone: {
-        eyebrow: 'iPhone',
-        title: 'Your meetings, on your iPhone too.',
-        body: 'Record a meeting on the phone, or bring a recording in from Files. It stays on the phone until you stop, then it is uploaded to your space and transcribed in the cloud. Ivy\'s note and the full transcript open right there. The iPhone app is coming to the App Store.',
-        videoLabel: 'A 49-second tour of IndexOne on iPhone: the home screen with recent notes and recordings, the list of recordings, Ivy\'s note with decisions and action items, the transcript split by speaker, a meeting recorded on the phone, and an audio file imported from Files',
+    privacy: {
+      title: 'Private by architecture.',
+      lead: 'Each space has its place: on this Mac, or in the cloud when you choose it.',
+      local: {
+        title: 'On this Mac',
+        points: [
+          'Transcription and Ivy on this Mac can run with no network once the models are downloaded.',
+          'Notes, transcripts and the search index are stored encrypted.',
+          'Locked folders open only with Touch ID or your Mac password.',
+        ],
       },
+      cloud: {
+        title: 'In the cloud',
+        badge: 'Optional',
+        points: [
+          'Personal and organization spaces open in any browser and on iPhone.',
+          'IndexOne’s servers run in the EU (AWS, Sweden).',
+          'Cloud Ivy sends the text a task needs to Anthropic, which may process it outside the EEA.',
+        ],
+      },
+      note: 'Claude Code and Codex stay off until you consent once, and emails, card-like numbers and phone numbers are removed before anything goes to them.',
+      more: 'Read the privacy model',
     },
-    security: { more: 'Read the privacy model' },
     news: {
       eyebrow: 'What\'s new',
       title: 'Shipped lately.',
@@ -130,10 +189,6 @@ const content: SiteContent = {
       read: 'Read the notes',
       all: 'All releases',
     },
-  },
-  trust: {
-    aria: 'At a glance',
-    items: ['No bot on the Mac', 'On-device transcription', 'Touch ID folder locks', 'Mac and web · iPhone app coming soon'],
   },
   unique: {
     eyebrow: 'Features',

@@ -68,7 +68,8 @@ body {
   background: var(--sky-base);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  // clip, not hidden: hidden would make body a scroll container and break `position: sticky`.
+  overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 
   &::before {
@@ -199,6 +200,50 @@ code {
   }
 }
 
+// Scroll scenes (the home page acts, `useScrollScene`). A `.scene` is a tall track; its
+// `.scene__sticky` child stays pinned while the track scrolls past and the scene reads `--p` (0..1).
+// Outside the cinema query (phones, short windows, reduced motion) both are plain blocks, so every act
+// reads as a static stack with all its content and actions.
+.scene {
+  position: relative;
+  z-index: 1;
+}
+
+.scene__sticky {
+  position: relative;
+}
+
+@media (min-width: 821px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+  .scene {
+    height: var(--scene-track, 300vh);
+  }
+
+  .scene__sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    overflow: clip;
+  }
+}
+
+// The frame around a scrubbed frame sequence (`FrameCanvas`) and its static stills: a clean card on
+// the sequence's own light surface, a hairline edge and a soft shadow that fit both themes.
+.story-frame {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--round-xl);
+  background: var(--story-frame-surface);
+  box-shadow: 0 0 0 1px var(--story-frame-edge), var(--story-frame-shadow);
+
+  > img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -237,5 +282,27 @@ code {
   * {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+// Touch targets. On phones and touch screens the small controls the home page shares with other
+// pages (the currency switch and the plan buttons, the menu button in the header, the copy button
+// next to the Homebrew command, every Nuxt UI button in the page body, `data-slot='base'`) grow to a
+// full 44 px target; on a desktop pointer they keep their size.
+@media (max-width: 820px), (pointer: coarse) {
+  .currency-switch button.currency-switch__btn,
+  .nav button.nav__menu-mobile,
+  .cta__brew button,
+  main a[data-slot='base'],
+  main button[data-slot='base'] {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+  }
+
+  // The header and the copy button are already flex buttons; the currency switch needs centring.
+  .currency-switch button.currency-switch__btn {
+    display: inline-flex;
+    align-items: center;
   }
 }
