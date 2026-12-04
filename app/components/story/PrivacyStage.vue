@@ -82,6 +82,10 @@ useScrollScene(track, { beats: [0.3, 0.62] })
     margin: 0 auto 44px;
     text-align: center;
 
+    @include below(sm) {
+      margin-bottom: 28px;
+    }
+
     h2 {
       margin: 0 0 12px;
       font-size: clamp(28px, 4.4vw, 52px);
@@ -90,7 +94,7 @@ useScrollScene(track, { beats: [0.3, 0.62] })
 
     p {
       color: var(--text-secondary);
-      font-size: clamp(16px, 1.8vw, 18px);
+      font-size: clamp(15px, 1.8vw, 18px);
     }
   }
 
@@ -186,8 +190,9 @@ useScrollScene(track, { beats: [0.3, 0.62] })
     gap: 8px;
 
     @include below(md) {
-      flex-direction: row;
-      height: 56px;
+      flex-direction: column;
+      height: 64px;
+      gap: 0;
     }
   }
 
@@ -197,9 +202,9 @@ useScrollScene(track, { beats: [0.3, 0.62] })
     border-left: 2px dashed var(--border-strong);
 
     @include below(md) {
-      flex: none;
+      flex: 1;
       width: 0;
-      height: 14px;
+      min-height: 10px;
     }
   }
 
@@ -222,14 +227,29 @@ useScrollScene(track, { beats: [0.3, 0.62] })
     gap: 16px 28px;
     margin-top: 28px;
 
+    @include below(sm) {
+      margin-top: 22px;
+      gap: 14px;
+    }
+
     p {
       flex: 1 1 420px;
       color: var(--text-secondary);
       font-size: 15px;
+
+      @include below(sm) {
+        flex: 1 1 100%;
+        font-size: 14.5px;
+      }
     }
 
     :deep(a) {
       min-height: 44px;
+
+      @include below(xs) {
+        width: 100%;
+        justify-content: center;
+      }
     }
   }
 

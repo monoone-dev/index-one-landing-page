@@ -2,8 +2,8 @@
 const c = useContent()
 const { locale } = useI18n()
 const tour = computed(() => `/assets/indexone-tour-${locale.value === 'pl' ? 'pl' : 'en'}`)
-// Wider screens get the 16:9 cut (English for every language); phones keep the vertical tour.
-const WIDE = '(min-width: 821px)'
+// Tablets and wider screens get the 16:9 cut; phones keep the vertical tour once started.
+const WIDE = '(min-width: 641px)'
 const WIDE_TOUR = '/assets/indexone-tour-wide'
 const root = useTemplateRef<HTMLDivElement>('root')
 const player = useTemplateRef<HTMLVideoElement>('player')
@@ -184,15 +184,6 @@ onBeforeUnmount(() => {
         alt=""
         priority
       />
-      <img
-        class="hero-video__poster hero-video__poster-mobile"
-        :src="`${tour}.webp`"
-        width="1080"
-        height="1920"
-        alt=""
-        fetchpriority="high"
-        decoding="async"
-      >
     </div>
     <button v-if="!started" class="hero-video__start" type="button" aria-controls="hero-video" @click="play">
       <span class="hero-video__start-pill">
@@ -251,8 +242,8 @@ onBeforeUnmount(() => {
 <style lang="scss" scoped>
 .hero-video {
   position: relative;
-  width: min(100%, 24rem, calc(75svh * 9 / 16));
-  aspect-ratio: 9 / 16;
+  width: 100%;
+  aspect-ratio: 16 / 9;
   margin-inline: auto;
   overflow: hidden;
   border: 1px solid var(--border-strong);
@@ -260,9 +251,12 @@ onBeforeUnmount(() => {
   background: var(--surface-solid);
   box-shadow: 0 28px 72px -20px rgb(0 0 0 / 0.58);
 
-  @media (min-width: 821px) {
-    width: 100%;
-    aspect-ratio: 16 / 9;
+  // On phones, switch smoothly to the native 9:16 portrait player only after pressing Play.
+  @media (max-width: 640px) {
+    &.is-started {
+      width: min(100%, 24rem, calc(75svh * 9 / 16));
+      aspect-ratio: 9 / 16;
+    }
   }
 
   &.is-idle {
@@ -299,7 +293,7 @@ onBeforeUnmount(() => {
   }
 
   &__poster-desktop {
-    display: none;
+    display: block;
     width: 100%;
     height: 100%;
 
@@ -309,19 +303,7 @@ onBeforeUnmount(() => {
       object-fit: cover;
       object-position: top left;
     }
-
-    @media (min-width: 821px) {
-      display: block;
-    }
   }
-
-  &__poster-mobile {
-    @media (min-width: 821px) {
-      display: none;
-    }
-  }
-
-  &__poster { object-fit: cover; }
 
   // ── Start: unobtrusive watch pill docked cleanly near the bottom so the UI toolbar stays clear ─
   &__start {
@@ -337,6 +319,11 @@ onBeforeUnmount(() => {
     font: inherit;
     background: linear-gradient(180deg, transparent 58%, rgb(8 10 14 / 0.38) 100%);
     transition: background-color 0.2s ease;
+
+    @media (max-width: 640px) {
+      padding-bottom: 12px;
+      background: linear-gradient(180deg, transparent 42%, rgb(8 10 14 / 0.42) 100%);
+    }
 
     &:hover .hero-video__start-pill {
       transform: translateY(-2px);
@@ -368,6 +355,12 @@ onBeforeUnmount(() => {
     backdrop-filter: blur(14px);
     box-shadow: 0 12px 32px -10px rgb(0 0 0 / 0.5);
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+
+    @media (max-width: 640px) {
+      gap: 8px;
+      padding: 5px 15px 5px 5px;
+      font-size: 13.5px;
+    }
   }
 
   &__disc {
@@ -380,6 +373,12 @@ onBeforeUnmount(() => {
     color: #fff;
     background: var(--accent);
     font-size: 16px;
+
+    @media (max-width: 640px) {
+      width: 32px;
+      height: 32px;
+      font-size: 14px;
+    }
   }
 
   // ── Controls: one floating glass bar ─────────────────────────────────────────

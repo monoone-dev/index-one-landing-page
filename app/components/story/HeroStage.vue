@@ -85,10 +85,16 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
     max-width: 18em;
     margin: 0 0 18px;
     color: var(--text-primary);
-    font-size: clamp(36px, 5vw, 66px);
+    font-size: clamp(29px, 5vw, 66px);
     font-weight: 700;
     line-height: 1.05;
     letter-spacing: -0.038em;
+
+    @include below(sm) {
+      margin-bottom: 14px;
+      font-size: clamp(28px, 7.6vw, 40px);
+      line-height: 1.08;
+    }
   }
 
   &__title-break {
@@ -99,8 +105,13 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
     max-width: 38em;
     margin: 0 0 28px;
     color: var(--text-secondary);
-    font-size: clamp(16px, 1.6vw, 19px);
+    font-size: clamp(15.5px, 1.6vw, 19px);
     line-height: 1.48;
+
+    @include below(sm) {
+      margin-bottom: 22px;
+      font-size: 15.5px;
+    }
   }
 
   &__actions {
@@ -108,6 +119,14 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
+
+    @media (max-width: 520px) {
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      max-width: 340px;
+      gap: 10px;
+    }
   }
 
   &__cta {
@@ -152,8 +171,12 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
     max-width: 1180px;
     margin-top: 44px;
 
+    @include below(md) {
+      margin-top: 32px;
+    }
+
     @include below(sm) {
-      margin-top: 30px;
+      margin-top: 26px;
     }
   }
 
@@ -164,20 +187,16 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
     overflow: hidden;
     border: 1px solid var(--border);
     border-radius: 26px;
-    background:
-      radial-gradient(62% 76% at 14% 18%, rgb(72 118 110 / 0.44) 0%, transparent 66%),
-      radial-gradient(56% 72% at 86% 16%, rgb(156 116 82 / 0.32) 0%, transparent 64%),
-      radial-gradient(50% 60% at 50% 0%, rgb(176 92 72 / 0.22) 0%, transparent 56%),
-      linear-gradient(165deg, #1b2428 0%, #141920 54%, #10141a 100%);
-    box-shadow: 0 28px 80px -28px rgb(0 0 0 / 0.55);
+    background: var(--hero-canvas-bg);
+    box-shadow: var(--hero-canvas-shadow);
 
     @include below(md) {
-      padding: 24px 24px 0;
+      padding: 20px 20px 0;
       border-radius: 20px;
     }
 
     @include below(sm) {
-      padding: 14px 12px 0;
+      padding: 12px 12px 0;
       border-radius: 16px;
     }
   }
@@ -185,13 +204,11 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
   &__window {
     position: relative;
     overflow: hidden;
-    border: 1px solid rgb(255 255 255 / 0.12);
+    border: 1px solid var(--hero-window-border);
     border-bottom: 0;
     border-radius: 14px 14px 0 0;
     background: var(--surface-solid);
-    box-shadow:
-      0 -1px 0 rgb(255 255 255 / 0.14),
-      0 24px 64px -12px rgb(0 0 0 / 0.65);
+    box-shadow: var(--hero-window-shadow);
 
     :deep(.hero-video) {
       border: 0;
@@ -300,19 +317,4 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
   }
 }
 
-:global(html.light) .hero__canvas {
-  background:
-    radial-gradient(58% 72% at 14% 22%, rgb(118 164 148 / 0.56) 0%, transparent 66%),
-    radial-gradient(54% 68% at 86% 24%, rgb(198 166 132 / 0.48) 0%, transparent 64%),
-    radial-gradient(46% 52% at 50% 0%, rgb(206 118 92 / 0.3) 0%, transparent 56%),
-    linear-gradient(165deg, #d8e2df 0%, #e4e8e6 52%, #dde3e0 100%);
-  box-shadow: 0 24px 64px -28px rgb(16 24 40 / 0.18);
-}
-
-:global(html.light) .hero__window {
-  border-color: rgb(24 24 27 / 0.1);
-  box-shadow:
-    0 -1px 0 rgb(255 255 255 / 0.8),
-    0 24px 56px -18px rgb(16 24 40 / 0.24);
-}
 </style>

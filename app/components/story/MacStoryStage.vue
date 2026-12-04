@@ -114,6 +114,10 @@ function show(i: number) {
     margin: 0 auto 44px;
     text-align: center;
 
+    @include below(sm) {
+      margin-bottom: 28px;
+    }
+
     h2 {
       margin: 0 0 10px;
       font-size: clamp(28px, 4vw, 48px);
@@ -122,7 +126,7 @@ function show(i: number) {
 
     p {
       color: var(--text-secondary);
-      font-size: clamp(15.5px, 1.6vw, 17.5px);
+      font-size: clamp(15px, 1.6vw, 17.5px);
     }
   }
 
@@ -139,6 +143,10 @@ function show(i: number) {
     margin: 0 auto;
     padding: 0;
     list-style: none;
+
+    @include below(sm) {
+      gap: 20px;
+    }
   }
 
   &__step {
@@ -148,20 +156,44 @@ function show(i: number) {
     gap: 14px 14px;
     align-items: start;
 
+    @include below(sm) {
+      grid-template-columns: 40px minmax(0, 1fr);
+      gap: 10px 12px;
+      align-items: center;
+      padding: 18px 18px 0;
+      overflow: hidden;
+      border-radius: var(--round-xl);
+      background: var(--surface-raised);
+      box-shadow: var(--island-shadow);
+    }
+
     h3 {
       margin: 0 0 6px;
-      font-size: clamp(19px, 2vw, 21px);
+      font-size: clamp(18px, 2vw, 21px);
       line-height: 1.25;
+
+      @include below(sm) {
+        margin: 0;
+      }
     }
 
     p {
       color: var(--text-secondary);
       font-size: 15px;
+
+      @include below(sm) {
+        grid-column: 1 / -1;
+        line-height: 1.5;
+      }
     }
   }
 
   &__text {
     min-width: 0;
+
+    @include below(sm) {
+      display: contents;
+    }
   }
 
   &__switch {
@@ -189,6 +221,12 @@ function show(i: number) {
     background: var(--fill-1);
     color: var(--text-primary);
     font-size: 19px;
+
+    @include below(sm) {
+      width: 40px;
+      height: 40px;
+      font-size: 18px;
+    }
   }
 
   &__bar {
@@ -203,6 +241,14 @@ function show(i: number) {
     border-radius: var(--round-lg);
     background: var(--surface-raised);
     box-shadow: var(--pop);
+
+    @include below(sm) {
+      margin: 6px -18px 0;
+      border-inline: 0;
+      border-bottom: 0;
+      border-radius: var(--round-md) var(--round-md) 0 0;
+      box-shadow: none;
+    }
   }
 
   &__device {
