@@ -77,6 +77,14 @@
   --story-frame-surface: #f4f7fb;
   --story-frame-edge: rgb(28 40 72 / 0.1);
   --story-frame-shadow: 0 32px 72px -32px rgb(28 40 72 / 0.38), 0 2px 8px rgb(28 40 72 / 0.06);
+  --hero-canvas-bg:
+    radial-gradient(58% 72% at 14% 22%, rgb(118 164 148 / 0.56) 0%, transparent 66%),
+    radial-gradient(54% 68% at 86% 24%, rgb(198 166 132 / 0.48) 0%, transparent 64%),
+    radial-gradient(46% 52% at 50% 0%, rgb(206 118 92 / 0.3) 0%, transparent 56%),
+    linear-gradient(165deg, #d8e2df 0%, #e4e8e6 52%, #dde3e0 100%);
+  --hero-canvas-shadow: 0 24px 64px -28px rgb(16 24 40 / 0.18);
+  --hero-window-border: rgb(24 24 27 / 0.1);
+  --hero-window-shadow: 0 -1px 0 rgb(255 255 255 / 0.8), 0 24px 56px -18px rgb(16 24 40 / 0.24);
 }
 
 @mixin surface-dark {
@@ -139,6 +147,14 @@
   --story-frame-surface: #f4f7fb;
   --story-frame-edge: rgb(255 255 255 / 0.12);
   --story-frame-shadow: 0 28px 64px -28px rgb(0 0 0 / 0.72);
+  --hero-canvas-bg:
+    radial-gradient(62% 76% at 14% 18%, rgb(72 118 110 / 0.44) 0%, transparent 66%),
+    radial-gradient(56% 72% at 86% 16%, rgb(156 116 82 / 0.32) 0%, transparent 64%),
+    radial-gradient(50% 60% at 50% 0%, rgb(176 92 72 / 0.22) 0%, transparent 56%),
+    linear-gradient(165deg, #1b2428 0%, #141920 54%, #10141a 100%);
+  --hero-canvas-shadow: 0 28px 80px -28px rgb(0 0 0 / 0.55);
+  --hero-window-border: rgb(255 255 255 / 0.12);
+  --hero-window-shadow: 0 -1px 0 rgb(255 255 255 / 0.14), 0 24px 64px -12px rgb(0 0 0 / 0.65);
 }
 
 @mixin nuxt-ui-bridge {

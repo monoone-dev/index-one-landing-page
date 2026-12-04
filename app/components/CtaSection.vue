@@ -32,8 +32,10 @@ async function copyBrew() {
         </div>
         <p class="cta__brew">
           <span>{{ c.cta.brew }}</span>
-          <code>{{ site.brew }}</code>
-          <UButton size="xs" color="neutral" variant="ghost" :icon="copied ? 'i-lucide-check' : 'i-lucide-copy'" :aria-label="c.cta.brewCopy" @click="copyBrew" />
+          <span class="cta__brew-cmd">
+            <code>{{ site.brew }}</code>
+            <UButton size="xs" color="neutral" variant="ghost" :icon="copied ? 'i-lucide-check' : 'i-lucide-copy'" :aria-label="c.cta.brewCopy" @click="copyBrew" />
+          </span>
         </p>
         <p class="cta__legacy" v-html="legacy" />
       </div>
@@ -42,15 +44,21 @@ async function copyBrew() {
 </template>
 
 <style lang="scss" scoped>
+@use '~/assets/scss/mixins' as *;
+
 .cta {
   text-align: center;
 
   &__card {
     padding: 64px 32px;
 
+    @include below(sm) {
+      padding: 36px 20px;
+    }
+
     h2 {
       margin-bottom: 16px;
-      font-size: clamp(28px, 4vw, 44px);
+      font-size: clamp(26px, 4vw, 44px);
       line-height: 1.08;
     }
 
@@ -58,7 +66,11 @@ async function copyBrew() {
       max-width: 30em;
       margin: 0 auto 30px;
       color: var(--text-secondary);
-      font-size: clamp(16px, 2vw, 18px);
+      font-size: clamp(15.5px, 2vw, 18px);
+
+      @include below(sm) {
+        margin-bottom: 24px;
+      }
     }
   }
 
@@ -67,6 +79,19 @@ async function copyBrew() {
     flex-wrap: wrap;
     justify-content: center;
     gap: 14px;
+
+    @media (max-width: 520px) {
+      flex-direction: column;
+      align-items: stretch;
+      max-width: 320px;
+      margin-inline: auto;
+      gap: 10px;
+
+      :deep(a) {
+        width: 100%;
+        justify-content: center;
+      }
+    }
   }
 
   &__compare {
@@ -89,13 +114,24 @@ async function copyBrew() {
     color: var(--text-muted);
     font-size: 14px;
 
-    code {
-      padding: 2px 8px;
-      border-radius: 6px;
+    &-cmd {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      max-width: 100%;
+      padding: 2px 4px 2px 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
       background: var(--surface-sunken);
-      font-size: 13px;
+    }
+
+    code {
+      padding: 4px 2px;
+      background: transparent;
+      font-size: 12.5px;
       user-select: all;
       overflow-wrap: anywhere;
+      text-align: left;
     }
   }
 

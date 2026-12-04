@@ -3,7 +3,10 @@ import { iphoneStates, iphoneTour } from '~/data/shared'
 
 const c = useContent()
 const track = useTemplateRef<HTMLElement>('track')
+const mobileRail = useTemplateRef<HTMLElement>('mobileRail')
 const { progress, cinema } = useScrollScene(track, { beats: [0.38, 0.62] })
+const mobileActive = ref(0)
+let mobileObserver: IntersectionObserver | undefined
 
 const beatStops = [0.26, 0.5, 0.74] as const
 
@@ -52,8 +55,13 @@ function showStep(index: number) {
     scrollSceneTo(track.value, beatStops[index] ?? beatStops[0])
     return
   }
-  const target = track.value?.querySelector<HTMLElement>(`.phone__mobile-item[data-index="${index}"]`)
-  target?.scrollIntoView({ block: 'center' })
+  mobileActive.value = index
+  const rail = mobileRail.value
+  const target = rail?.querySelector<HTMLElement>(`.phone__mobile-item[data-index="${index}"]`)
+  if (!rail || !target) return
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  const left = target.offsetLeft - (rail.clientWidth - target.clientWidth) / 2
+  rail.scrollTo({ left, behavior: reduce ? 'auto' : 'smooth' })
 }
 
 const video = useTemplateRef<HTMLVideoElement>('video')
@@ -99,7 +107,25 @@ function toggle() {
   else void play()
 }
 
-onBeforeUnmount(stop)
+onMounted(() => {
+  const rail = mobileRail.value
+  if (!rail || !('IntersectionObserver' in window)) return
+  mobileObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        mobileActive.value = Number((entry.target as HTMLElement).dataset.index)
+      }
+    }
+  }, { root: rail, threshold: 0.6 })
+  for (const item of rail.querySelectorAll<HTMLElement>('.phone__mobile-item')) {
+    mobileObserver.observe(item)
+  }
+})
+
+onBeforeUnmount(() => {
+  mobileObserver?.disconnect()
+  stop()
+})
 </script>
 
 <template>
@@ -194,25 +220,50 @@ onBeforeUnmount(stop)
           </div>
         </div>
 
-        <!-- Clean vertical showcase for phones, short viewports and reduced motion -->
-        <ol class="phone__mobile">
-          <li v-for="(item, i) in steps" :key="item.id" class="phone__mobile-item" :data-index="i">
-            <h3>{{ item.text().title }}</h3>
-            <p>{{ item.text().body }}</p>
-            <div class="phone__mobile-device">
-              <div class="phone__mobile-bezel">
-                <img
-                  :src="item.src"
-                  :width="item.width"
-                  :height="item.height"
-                  :alt="item.text().title"
-                  loading="lazy"
-                  decoding="async"
-                >
+        <!-- Swipeable horizontal showcase for phones, short viewports and reduced motion -->
+        <div class="phone__mobile-wrap">
+          <ol ref="mobileRail" class="phone__mobile" :aria-label="c.home.iphone.title">
+            <li
+              v-for="(item, i) in steps"
+              :key="item.id"
+              class="phone__mobile-item"
+              :class="{ 'is-active': mobileActive === i }"
+              :data-index="i"
+            >
+              <div class="phone__mobile-copy">
+                <h3>{{ item.text().title }}</h3>
+                <p>{{ item.text().body }}</p>
               </div>
-            </div>
-          </li>
-        </ol>
+              <div class="phone__mobile-device">
+                <div class="phone__mobile-bezel">
+                  <img
+                    :src="item.src"
+                    :width="item.width"
+                    :height="item.height"
+                    :alt="item.text().title"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+              </div>
+            </li>
+          </ol>
+
+          <ol class="phone__mobile-dots" :aria-label="c.home.iphone.title">
+            <li v-for="(item, i) in steps" :key="item.id">
+              <button
+                type="button"
+                class="phone__mobile-dot"
+                :class="{ 'is-active': mobileActive === i }"
+                :aria-label="item.text().title"
+                :aria-current="mobileActive === i ? 'step' : undefined"
+                @click="showStep(i)"
+              >
+                <span />
+              </button>
+            </li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
@@ -277,57 +328,137 @@ onBeforeUnmount(stop)
     display: none;
   }
 
+  &__mobile-wrap {
+    margin-top: 28px;
+    margin-inline: calc(var(--pad) * -1);
+  }
+
   &__mobile {
-    display: grid;
-    gap: 48px;
-    margin: 40px 0 0;
-    padding: 0;
+    --phone-slide-w: min(304px, calc(100vw - 56px));
+
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 4px calc((100% - var(--phone-slide-w)) / 2) 20px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
     list-style: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (min-width: 641px) {
+      --phone-slide-w: 320px;
+      gap: 28px;
+    }
   }
 
   &__mobile-item {
-    display: grid;
-    justify-items: center;
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: var(--phone-slide-w);
     text-align: center;
+    scroll-snap-align: center;
+    opacity: 0.62;
+    transition: opacity 0.3s var(--ease);
+
+    &.is-active {
+      opacity: 1;
+    }
+  }
+
+  &__mobile-copy {
+    min-height: 76px;
+    margin-bottom: 16px;
 
     h3 {
       margin: 0 0 6px;
       color: var(--studio-ink);
-      font-size: 20px;
+      font-size: 18px;
       font-weight: 600;
       line-height: 1.25;
     }
 
     p {
-      max-width: 34em;
+      max-width: 30em;
       color: var(--studio-muted);
-      font-size: 15.5px;
-      line-height: 1.5;
+      font-size: 14.5px;
+      line-height: 1.45;
     }
   }
 
   &__mobile-device {
-    width: min(296px, 82vw);
-    margin-top: 20px;
+    width: min(244px, 66vw);
+    margin-top: auto;
     padding: 3px;
-    border-radius: 47px;
+    border-radius: 42px;
     background: linear-gradient(145deg, #dcd8d2 0%, #9b9791 38%, #e2ded8 66%, #88847e 100%);
     box-shadow:
-      0 26px 56px -18px rgb(28 40 72 / 0.28),
+      0 22px 48px -16px rgb(28 40 72 / 0.26),
       0 4px 12px rgb(28 40 72 / 0.1);
   }
 
   &__mobile-bezel {
-    padding: 7px;
-    border-radius: 44px;
+    padding: 6px;
+    border-radius: 39px;
     background: #111114;
 
     img {
       display: block;
       width: 100%;
       height: auto;
-      border-radius: 37px;
+      border-radius: 33px;
       background: #f6f7fb;
+    }
+  }
+
+  &__mobile-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    width: fit-content;
+    margin: 4px auto 0;
+    padding: 0 8px;
+    border: 1px solid rgb(29 29 31 / 0.1);
+    border-radius: var(--round-pill);
+    background: rgb(255 255 255 / 0.78);
+    list-style: none;
+  }
+
+  &__mobile-dot {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+
+    span {
+      display: block;
+      width: 8px;
+      height: 8px;
+      border-radius: var(--round-pill);
+      background: rgb(29 29 31 / 0.22);
+      transition: width 0.28s var(--ease), background-color 0.2s ease;
+    }
+
+    &.is-active span {
+      width: 28px;
+      background: var(--studio-ink);
+    }
+
+    &:focus-visible {
+      outline: 2px solid #0071e3;
+      outline-offset: -4px;
+      border-radius: var(--round-pill);
     }
   }
 
@@ -437,7 +568,7 @@ onBeforeUnmount(stop)
       font-size: clamp(15px, 1.4vw, 17px);
     }
 
-    &__mobile {
+    &__mobile-wrap {
       display: none;
     }
 

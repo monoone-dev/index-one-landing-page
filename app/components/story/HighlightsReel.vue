@@ -250,14 +250,22 @@ onBeforeUnmount(() => {
   }
 
   @include below(md) {
-    --slide-w: calc(100vw - 48px);
+    --slide-w: min(640px, calc(100vw - 56px));
+  }
+
+  @include below(sm) {
+    --slide-w: calc(100vw - 36px);
   }
 
   &__head {
     margin-bottom: 40px;
 
+    @include below(sm) {
+      margin-bottom: 24px;
+    }
+
     h2 {
-      font-size: clamp(30px, 4.6vw, 56px);
+      font-size: clamp(28px, 4.6vw, 56px);
       line-height: 1.05;
     }
   }
@@ -268,6 +276,11 @@ onBeforeUnmount(() => {
     align-items: center;
     gap: 12px;
     margin-top: 28px;
+
+    @include below(sm) {
+      margin-top: 18px;
+      gap: 10px;
+    }
   }
 }
 
@@ -281,11 +294,16 @@ onBeforeUnmount(() => {
     display: flex;
     gap: 24px;
     width: max-content;
-    padding: 12px calc((100vw - var(--slide-w)) / 2) 24px;
+    padding: 12px calc((100% - var(--slide-w)) / 2) 24px;
     will-change: transform;
 
     @include below(md) {
       gap: 14px;
+    }
+
+    @include below(sm) {
+      gap: 12px;
+      padding: 8px calc((100% - var(--slide-w)) / 2) 16px;
     }
   }
 
@@ -326,9 +344,9 @@ onBeforeUnmount(() => {
 
     @include below(md) {
       grid-template-columns: 1fr;
-      gap: 22px;
+      gap: 18px;
       min-height: 0;
-      padding: 24px 22px 0;
+      padding: 22px 20px 0;
       overflow: hidden;
       align-items: start;
       transform: none;
@@ -340,13 +358,22 @@ onBeforeUnmount(() => {
 
     h3 {
       margin: 16px 0 12px;
-      font-size: clamp(24px, 2.8vw, 34px);
-      line-height: 1.1;
+      font-size: clamp(22px, 2.8vw, 34px);
+      line-height: 1.12;
+
+      @include below(md) {
+        margin: 14px 0 8px;
+      }
     }
 
     p {
       color: var(--text-secondary);
       font-size: 16.5px;
+
+      @include below(md) {
+        font-size: 15px;
+        line-height: 1.5;
+      }
     }
   }
 
@@ -370,6 +397,13 @@ onBeforeUnmount(() => {
     background: var(--fill-2);
     color: var(--text-primary);
     transition: background-color 0.15s ease;
+
+    @include below(md) {
+      position: absolute;
+      top: 0;
+      right: 0;
+      margin-top: 0;
+    }
 
     &:hover {
       background: var(--accent-soft);
@@ -447,6 +481,14 @@ onBeforeUnmount(() => {
 
     &.is-active {
       width: 60px;
+    }
+
+    @include below(xs) {
+      width: 36px;
+
+      &.is-active {
+        width: 50px;
+      }
     }
   }
 
