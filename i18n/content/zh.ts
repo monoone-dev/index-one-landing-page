@@ -58,9 +58,9 @@ const content: SiteContent = {
   },
   hero: {
     githubAria: 'GitHub 上的 IndexOne',
-    titleStrong: '每场会议都记得。',
-    titleSoft: '笔记可对照录音核实。',
-    subHtml: '<b>无需机器人</b>即可录音，并<b>在你的 Mac 上</b>转写。如需录下其他参与者，请开启系统音频采集并授予 macOS 权限。Mac 上免费。在“在这台 Mac 上”空间中，单次录音最长 4 小时。',
+    titleStrong: '真正值得信赖的',
+    titleSoft: '会议笔记。',
+    subHtml: '在 Mac 上无需机器人即可录音，也可按需派出机器人。笔记中的每句话都能回到原始录音。',
     download: '免费下载 Mac 版',
     signup: '免费创建账户',
     note: 'Apple Silicon（M1 及更新机型）· macOS 13.4+ · 已签名并通过公证 · 在 Mac 上使用无需账户',
@@ -69,60 +69,119 @@ const content: SiteContent = {
     controls: { play: '播放', pause: '暂停', mute: '静音', unmute: '取消静音', fullscreen: '全屏', exitFullscreen: '退出全屏', seek: '跳转', replay: '重新播放' },
   },
   home: {
-    announce: { badge: '新版本', text: 'IndexOne {version} 已发布，看看有哪些变化' },
-    pillars: {
-      eyebrow: '为什么选择 IndexOne',
-      title: '会议被记住，主动权在你的 Mac。',
-      lead: 'IndexOne 对每次通话做的三件事，以及每件事在哪里运行。',
+    announce: { text: 'IndexOne {version} 更新内容' },
+    chapters: {
+      aria: '章节',
+      items: { hero: '概览', highlights: '亮点', mac: 'Mac', iphone: 'iPhone', privacy: '隐私' },
+    },
+    highlights: {
+      title: 'IndexOne 的与众不同之处。',
+      play: '播放亮点',
+      pause: '暂停亮点',
+      previous: '上一个亮点',
+      next: '下一个亮点',
+      slide: '第 {n} 个亮点，共 {total} 个',
       items: {
-        capture: {
-          title: '在 Mac 上录制通话',
-          body: '录制你的麦克风；开启系统音频采集并授予 macOS 权限后，还会录下 Zoom、Teams、Google Meet 及其他应用中对方的声音。需要搭载 Apple 芯片的 Mac（macOS 13.4+）。下载语音模型后，你可以在“在这台 Mac 上”空间中离线录音和转写。',
-          link: '录制与转写',
+        'no-bot': {
+          title: '机器人只在你需要时加入。',
+          body: '在 Mac 上，IndexOne 无需加入通话即可录音。需要远程录制时，也可以按需派出可选的会议机器人。',
         },
-        ivy: {
-          title: '随时询问 Ivy',
-          body: '在会议中提问而不中断录制，或跨越数月的通话提问。每个回答都会注明来源会议。',
-          link: 'Ivy 如何工作',
+        'live': {
+          title: 'Ivy，就在会议现场。',
+          body: '通话中随时提问，录音不中断。每个回答都会注明来源会议。',
         },
-        privacy: {
-          title: '用 Touch ID 封存',
-          body: '加密的笔记和文字稿，外加可用于任何工作区或文件夹的 AES-256 锁，通过 Touch ID 打开。锁定的文件夹对搜索、图谱和 MCP 不可见。',
-          link: '隐私如何运作',
+        'receipts': {
+          title: '笔记附有凭证。',
+          body: '选择笔记下方的一条凭证，IndexOne 会在转写文本中高亮可能的片段。',
+        },
+        'touch-id': {
+          title: '用 Touch ID 封存。',
+          body: '用 AES-256-GCM 锁定一个 Workspace 或文件夹。锁定期间，搜索、图谱和 MCP 都看不到它。',
+        },
+        'devices': {
+          title: 'Mac、网页版和 iPhone。',
+          body: '在 Mac 上录音，在任何浏览器中打开你的云端空间。iPhone 应用将登陆 App Store。',
         },
       },
-      mock: {
-        question: '关于发布日期我们是怎么决定的？',
-        answer: '发布推迟到 3 月 3 日，待 QA 通过后进行。',
-        sources: '2 个来源',
-        folders: ['董事会', '招聘', '1:1'],
+    },
+    mac: {
+      eyebrow: '在 Mac 上',
+      title: '从通话到答案，一个窗口搞定。',
+      lead: '继续向下滚动，跟随一场会议走完 IndexOne Mac 版的全程。',
+      phases: {
+        record: {
+          title: '录下通话双方。',
+          body: '允许系统音频后，你的麦克风和其他参与者的声音分作两路音轨，在你的 Mac 上合并为 Me / Others 文字稿。',
+          alt: 'IndexOne 中一场会议的文字稿，分为 Me 和 Others',
+        },
+        ask: {
+          title: '询问 Ivy，答案有据可查。',
+          body: '在通话中提问，或几个月后再问。每个回答都会注明来源会议，每个来源都可以打开。',
+          alt: 'Ivy 在录音期间回答问题，并附上来源',
+        },
+        keep: {
+          title: '保存为 Markdown，用 Touch ID 封存。',
+          body: '凭证指回录音，任意笔记都可导出为 Markdown，锁定的文件夹只能通过 Touch ID 或你的 Mac 密码打开。',
+          alt: '一篇 IndexOne 笔记，其中的凭证指回录音',
+        },
+      },
+      me: 'Me',
+      others: 'Others',
+      question: '关于发布日期我们是怎么决定的？',
+      answer: '发布推迟到 3 月 3 日，待 QA 通过后进行。',
+      sources: '2 个来源',
+      locked: '已用 Touch ID 锁定',
+    },
+    iphone: {
+      title: '你的会议，iPhone 上也有。',
+      body: '用 iPhone 录制会议，或从“文件”应用导入录音；停止后即在云端转写。iPhone 应用将登陆 App Store。',
+      videoLabel: 'IndexOne iPhone 版 49 秒导览：显示最近笔记和录音的主屏幕、录音列表、含决定和待办事项的 Ivy 笔记、按发言人分开的转写、用手机录制会议，以及从“文件”应用导入音频文件',
+      play: '播放 iPhone 导览',
+      pause: '暂停 iPhone 导览',
+      states: {
+        record: { title: '在手机上录音。', body: '停止之前，录音一直保存在手机上。' },
+        note: { title: 'Ivy 的笔记，已就绪。', body: '摘要、决定和待办事项，由 Ivy 撰写。' },
+        transcript: { title: '每句话，按发言人区分。', body: '完整转写可直接在手机上打开。' },
+      },
+      screen: {
+        recording: '录音中',
+        meeting: 'Q2 路线图规划',
+        decisions: '决定',
+        decisionItems: ['发布推迟到 3 月 3 日。', '移动端范围缩减为新用户引导。'],
+        actions: '待办事项',
+        actionItems: ['分发路线图演示文稿', '完成发布检查清单'],
+        transcript: '转写',
+        lines: ['今天能定下发布日期吗？', '可以，等 QA 通过就行。', '那就定在 3 月 3 日。'],
+      },
+      sync: {
+        title: 'Mac、网页版和 iPhone，共用一个资料库。',
+        body: '手机上的录音会进入你的云端空间，与来自 Mac 和浏览器的会议放在一起。',
+        web: '网页版',
       },
     },
-    stats: {
-      aria: 'IndexOne 数据一览',
-      labels: [
-        '支持的音频来源',
-        '录制和转写所需的账户',
-        '可用于任何文件夹的 Touch ID 锁',
-        '笔记编辑器中的 Ivy 操作',
-        '每次会议一键生成的文档',
-        '导入来源，完全离线',
-      ],
-    },
-    showcase: {
-      eyebrow: '在应用中查看',
-      title: '从通话到答案，一个应用搞定。',
-      lead: '录制会议、就会议提问、导出为 Markdown。选择一个步骤查看。',
-      tabsLabel: '产品导览',
-      tabs: { record: '录制', ask: '提问', export: '保存' },
-      iphone: {
-        eyebrow: 'iPhone',
-        title: '你的会议，iPhone 上也有。',
-        body: '用 iPhone 录制会议，或从“文件”应用导入录音。停止之前录音保存在手机上，停止后上传到你的空间并在云端转写。Ivy 的笔记和完整转写可直接在手机上打开。iPhone 应用将登陆 App Store。',
-        videoLabel: 'IndexOne iPhone 版 49 秒导览：显示最近笔记和录音的主屏幕、录音列表、含决定和待办事项的 Ivy 笔记、按发言人分开的转写、用手机录制会议，以及从“文件”应用导入音频文件',
+    privacy: {
+      title: '隐私源于架构。',
+      lead: '每个空间各有其位：在这台 Mac 上，或在你选择的云端。',
+      local: {
+        title: '在这台 Mac 上',
+        points: [
+          '下载模型后，这台 Mac 上的转写和 Ivy 可以完全不联网运行。',
+          '笔记、文字稿和搜索索引均加密存储。',
+          '锁定的文件夹只能通过 Touch ID 或你的 Mac 密码打开。',
+        ],
       },
+      cloud: {
+        title: '在云端',
+        badge: '可选',
+        points: [
+          'Personal 空间和组织空间可在任何浏览器和 iPhone 上打开。',
+          'IndexOne 的服务器位于欧盟（AWS，瑞典）。',
+          '云端 Ivy 会把完成任务所需的文本发送给 Anthropic，后者可能在欧洲经济区（EEA）之外处理这些文本。',
+        ],
+      },
+      note: '在你首次同意之前，Claude Code 和 Codex 始终保持关闭；发送任何内容之前，会先清除邮箱地址、类似银行卡号的数字和电话号码。',
+      more: '阅读隐私模型',
     },
-    security: { more: '阅读隐私模型' },
     news: {
       eyebrow: '最新动态',
       title: '最近发布。',
@@ -130,10 +189,6 @@ const content: SiteContent = {
       read: '阅读说明',
       all: '全部版本',
     },
-  },
-  trust: {
-    aria: '一览',
-    items: ['Mac 上无需机器人', '设备端转写', 'Touch ID 文件夹锁', 'Mac 与网页版 · iPhone 应用即将推出'],
   },
   unique: {
     eyebrow: '功能',

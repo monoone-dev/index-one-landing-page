@@ -58,9 +58,9 @@ const content: SiteContent = {
   },
   hero: {
     githubAria: 'IndexOne na GitHubie',
-    titleStrong: 'Każde spotkanie zapamiętane.',
-    titleSoft: 'Notatki, które sprawdzisz w nagraniu.',
-    subHtml: 'Nagrywaj <b>bez bota</b> i transkrybuj <b>na Macu</b>. Aby nagrać rozmówców, włącz dźwięk systemowy i zezwól na jego przechwytywanie w macOS. Za darmo na Macu. W przestrzeni «Na tym Macu» nagranie może trwać do 4 godzin.',
+    titleStrong: 'Notatki ze spotkań,',
+    titleSoft: 'którym możesz zaufać.',
+    subHtml: 'Nagrywaj na Macu bez bota lub z opcjonalnym botem. Każde zdanie w notatce prowadzi do nagrania.',
     download: 'Pobierz na Maca za darmo',
     signup: 'Załóż darmowe konto',
     note: 'Apple Silicon (M1 lub nowszy) · macOS 13.4+ · podpisany i notaryzowany · na Macu bez zakładania konta',
@@ -69,60 +69,119 @@ const content: SiteContent = {
     controls: { play: 'Odtwórz', pause: 'Wstrzymaj', mute: 'Wycisz', unmute: 'Włącz dźwięk', fullscreen: 'Pełny ekran', exitFullscreen: 'Zamknij pełny ekran', seek: 'Przewiń', replay: 'Odtwórz ponownie' },
   },
   home: {
-    announce: { badge: 'Nowość', text: 'Wyszło IndexOne {version} — zobacz, co się zmieniło' },
-    pillars: {
-      eyebrow: 'Dlaczego IndexOne',
-      title: 'Twoje spotkania zapamiętane. Twój Mac decyduje.',
-      lead: 'Trzy rzeczy, które IndexOne robi z każdą rozmową — i gdzie każda z nich się dzieje.',
+    announce: { text: 'Co nowego w IndexOne {version}' },
+    chapters: {
+      aria: 'Rozdziały',
+      items: { hero: 'Przegląd', highlights: 'Wyróżniki', mac: 'Mac', iphone: 'iPhone', privacy: 'Prywatność' },
+    },
+    highlights: {
+      title: 'Czym wyróżnia się IndexOne.',
+      play: 'Odtwórz wyróżniki',
+      pause: 'Wstrzymaj wyróżniki',
+      previous: 'Poprzedni wyróżnik',
+      next: 'Następny wyróżnik',
+      slide: 'Wyróżnik {n} z {total}',
       items: {
-        capture: {
-          title: 'Nagrywanie rozmów na Macu',
-          body: 'Nagrywa Twój mikrofon, a przy włączonym przechwytywaniu dźwięku systemowego i udzielonym uprawnieniu w macOS także rozmówców z Zooma, Teams, Google Meet i innych aplikacji. Wymaga Maca z Apple Silicon (macOS 13.4+). Po pobraniu modeli mowy możesz nagrywać i transkrybować na Macu bez internetu w przestrzeni «Na tym Macu».',
-          link: 'Nagrywanie i transkrypcja',
+        'no-bot': {
+          title: 'Bot tylko wtedy, gdy go chcesz.',
+          body: 'Na Macu IndexOne nagrywa bez dołączania do rozmowy. Gdy wolisz nagrać spotkanie zdalnie, możesz wysłać opcjonalnego bota.',
         },
-        ivy: {
-          title: 'Zapytaj Ivy — teraz albo później',
-          body: 'Pytaj w trakcie spotkania bez zatrzymywania nagrania albo w poprzek miesięcy rozmów. Każda odpowiedź wskazuje spotkania, z których pochodzi.',
-          link: 'Jak działa Ivy',
+        'live': {
+          title: 'Ivy na żywo, w trakcie spotkania.',
+          body: 'Zadaj pytanie w trakcie rozmowy bez zatrzymywania nagrania. Każda odpowiedź wskazuje spotkania, z których pochodzi.',
         },
-        privacy: {
-          title: 'Zapieczętowane Touch ID',
-          body: 'Zaszyfrowane notatki i transkrypcje oraz blokady AES-256 dla dowolnej przestrzeni roboczej lub folderu, otwierane Touch ID. Zablokowany folder jest niewidoczny dla wyszukiwania, grafu i MCP.',
-          link: 'Jak działa prywatność',
+        'receipts': {
+          title: 'Notatki z dowodami.',
+          body: 'Wybierz dowód pod notatką, a IndexOne podświetli prawdopodobny fragment transkrypcji.',
+        },
+        'touch-id': {
+          title: 'Zapieczętowane Touch ID.',
+          body: 'Zablokuj Workspace lub folder szyfrem AES-256-GCM. Gdy jest zablokowany, wyszukiwanie, graf i MCP go nie widzą.',
+        },
+        'devices': {
+          title: 'Mac, przeglądarka i iPhone.',
+          body: 'Nagrywaj na Macu i otwieraj swoje przestrzenie w chmurze w dowolnej przeglądarce. Aplikacja na iPhone trafi do App Store.',
         },
       },
-      mock: {
-        question: 'Co ustaliliśmy w sprawie daty premiery?',
-        answer: 'Premiera przesuwa się na 3 marca, po akceptacji QA.',
-        sources: '2 źródła',
-        folders: ['Zarząd', 'Rekrutacja', '1:1'],
+    },
+    mac: {
+      eyebrow: 'Na Macu',
+      title: 'Od rozmowy do odpowiedzi — w jednym oknie.',
+      lead: 'Przewijaj dalej, by prześledzić jedno spotkanie w IndexOne na Maca.',
+      phases: {
+        record: {
+          title: 'Nagraj obie strony rozmowy.',
+          body: 'Gdy zezwolisz na dźwięk systemowy, Twój mikrofon i głosy rozmówców to dwa strumienie, które na Twoim Macu łączą się w transkrypcję Me / Others.',
+          alt: 'Transkrypcja spotkania w IndexOne, podzielona na Me i Others',
+        },
+        ask: {
+          title: 'Zapytaj Ivy — ze źródłami.',
+          body: 'Pytaj w trakcie rozmowy albo po miesiącach. Każda odpowiedź wskazuje spotkania, z których pochodzi, a każde źródło możesz otworzyć.',
+          alt: 'Ivy odpowiada na pytanie w trakcie nagrywania i podaje źródła',
+        },
+        keep: {
+          title: 'Zachowaj w Markdown. Zapieczętuj Touch ID.',
+          body: 'Dowody prowadzą do nagrania, każdą notatkę wyeksportujesz do Markdown, a zablokowany folder otworzysz tylko Touch ID lub hasłem Maca.',
+          alt: 'Notatka IndexOne z dowodami, które prowadzą do nagrania',
+        },
+      },
+      me: 'Me',
+      others: 'Others',
+      question: 'Co ustaliliśmy w sprawie daty premiery?',
+      answer: 'Premiera przesuwa się na 3 marca, po akceptacji QA.',
+      sources: '2 źródła',
+      locked: 'Zablokowane Touch ID',
+    },
+    iphone: {
+      title: 'Twoje spotkania także na iPhonie.',
+      body: 'Nagraj spotkanie telefonem albo dodaj nagranie z aplikacji Pliki; po zatrzymaniu zostanie transkrybowane w chmurze. Aplikacja na iPhone trafi do App Store.',
+      videoLabel: '49-sekundowa prezentacja IndexOne na iPhonie: ekran główny z ostatnimi notatkami i nagraniami, lista nagrań, notatka od Ivy z decyzjami i zadaniami, transkrypcja z podziałem na mówców, spotkanie nagrywane telefonem oraz plik audio dodany z aplikacji Pliki',
+      play: 'Odtwórz prezentację na iPhonie',
+      pause: 'Wstrzymaj prezentację na iPhonie',
+      states: {
+        record: { title: 'Nagrywaj telefonem.', body: 'Nagranie zostaje na telefonie, dopóki go nie zatrzymasz.' },
+        note: { title: 'Notatka od Ivy gotowa.', body: 'Podsumowanie, decyzje i zadania, napisane przez Ivy.' },
+        transcript: { title: 'Każde słowo, z podziałem na mówców.', body: 'Pełna transkrypcja otwiera się od razu w telefonie.' },
+      },
+      screen: {
+        recording: 'Nagrywanie',
+        meeting: 'Planowanie roadmapy na Q2',
+        decisions: 'Decyzje',
+        decisionItems: ['Premiera przesuwa się na 3 marca.', 'Zakres mobilny ograniczamy do onboardingu.'],
+        actions: 'Zadania',
+        actionItems: ['Rozesłać prezentację roadmapy', 'Dokończyć checklistę wydania'],
+        transcript: 'Transkrypcja',
+        lines: ['Możemy dziś ustalić datę premiery?', 'Tak, po akceptacji QA.', 'Czyli 3 marca.'],
+      },
+      sync: {
+        title: 'Jedna biblioteka: Mac, przeglądarka i iPhone.',
+        body: 'Nagrania z telefonu trafiają do Twojej przestrzeni w chmurze, obok spotkań z Maca i z przeglądarki.',
+        web: 'Aplikacja webowa',
       },
     },
-    stats: {
-      aria: 'IndexOne w liczbach',
-      labels: [
-        'obsługiwane źródła dźwięku',
-        'kont potrzebnych do nagrywania i transkrypcji',
-        'blokady Touch ID dla dowolnego folderu',
-        'akcji Ivy w edytorze notatek',
-        'gotowych dokumentów z każdego spotkania jednym kliknięciem',
-        'źródeł importu, w pełni offline',
-      ],
-    },
-    showcase: {
-      eyebrow: 'Zobacz w aplikacji',
-      title: 'Od rozmowy do odpowiedzi — w jednej aplikacji.',
-      lead: 'Nagraj spotkanie, zapytaj o nie, wyeksportuj je do Markdown. Wybierz krok, aby go zobaczyć.',
-      tabsLabel: 'Przegląd produktu',
-      tabs: { record: 'Nagraj', ask: 'Zapytaj', export: 'Zachowaj' },
-      iphone: {
-        eyebrow: 'iPhone',
-        title: 'Twoje spotkania także na iPhonie.',
-        body: 'Nagraj spotkanie telefonem albo dodaj nagranie z aplikacji Pliki. Nagranie zostaje na telefonie, dopóki go nie zatrzymasz, potem trafia do Twojej przestrzeni i jest transkrybowane w chmurze. Notatka od Ivy i pełna transkrypcja otwierają się w telefonie. Aplikacja na iPhone trafi do App Store.',
-        videoLabel: '49-sekundowa prezentacja IndexOne na iPhonie: ekran główny z ostatnimi notatkami i nagraniami, lista nagrań, notatka od Ivy z decyzjami i zadaniami, transkrypcja z podziałem na mówców, spotkanie nagrywane telefonem oraz plik audio dodany z aplikacji Pliki',
+    privacy: {
+      title: 'Prywatność wbudowana w architekturę.',
+      lead: 'Każda przestrzeń ma swoje miejsce: na tym Macu albo w chmurze, jeśli ją wybierzesz.',
+      local: {
+        title: 'Na tym Macu',
+        points: [
+          'Transkrypcja i Ivy na tym Macu mogą działać bez sieci, gdy modele są już pobrane.',
+          'Notatki, transkrypcje i indeks wyszukiwania są przechowywane w postaci zaszyfrowanej.',
+          'Zablokowane foldery otworzysz tylko Touch ID lub hasłem Maca.',
+        ],
       },
+      cloud: {
+        title: 'W chmurze',
+        badge: 'Opcjonalnie',
+        points: [
+          'Przestrzenie osobiste i organizacji otworzysz w każdej przeglądarce i na iPhonie.',
+          'Serwery IndexOne działają w UE (AWS, Szwecja).',
+          'Ivy w chmurze wysyła tekst potrzebny do zadania do Anthropic, który może przetwarzać go poza EOG.',
+        ],
+      },
+      note: 'Claude Code i Codex pozostają wyłączone, dopóki raz nie wyrazisz zgody, a adresy e-mail, numery przypominające karty i numery telefonów są usuwane, zanim cokolwiek do nich trafi.',
+      more: 'Poznaj model prywatności',
     },
-    security: { more: 'Poznaj model prywatności' },
     news: {
       eyebrow: 'Co nowego',
       title: 'Ostatnio wydane.',
@@ -130,10 +189,6 @@ const content: SiteContent = {
       read: 'Czytaj informacje',
       all: 'Wszystkie wydania',
     },
-  },
-  trust: {
-    aria: 'W skrócie',
-    items: ['Na Macu bez bota', 'Transkrypcja na urządzeniu', 'Blokady folderów Touch ID', 'Mac i przeglądarka · wkrótce iPhone'],
   },
   unique: {
     eyebrow: 'Funkcje',

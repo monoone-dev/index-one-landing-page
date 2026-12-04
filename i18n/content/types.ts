@@ -29,9 +29,14 @@ export type ProviderId = 'on-device' | 'ivy-web' | 'claude-code' | 'codex' | 'lo
 export type PlanId = 'free' | 'personal' | 'team'
 export type OfferBenefitId = 'local' | 'sync' | 'grow'
 
-export type PillarId = 'capture' | 'ivy' | 'privacy'
+/** The five acts of the home page, in scroll order. */
+export type ChapterId = 'hero' | 'highlights' | 'mac' | 'iphone' | 'privacy'
 
-export type ShowcaseTabId = 'record' | 'ask' | 'export'
+export type HighlightId = 'no-bot' | 'live' | 'receipts' | 'touch-id' | 'devices'
+
+export type MacPhaseId = 'record' | 'ask' | 'keep'
+
+export type IphoneStateId = 'record' | 'note' | 'transcript'
 
 export type MeetingBotCardId = 'bot' | 'controller' | 'processor' | 'recorded' | 'purpose' | 'storage'
 
@@ -85,36 +90,63 @@ export interface SiteContent {
     controls: { play: string, pause: string, mute: string, unmute: string, fullscreen: string, exitFullscreen: string, seek: string, replay: string }
   }
   home: {
-    /** The announcement pill above the hero, with a {version} placeholder. */
-    announce: { badge: string, text: string }
-    pillars: {
+    /** The plain release link under the hero video, with a {version} placeholder. */
+    announce: { text: string }
+    /** The chapter rail beside the five acts. */
+    chapters: { aria: string, items: Record<ChapterId, string> }
+    /** Act 2: the horizontal highlights reel; `slide` has {n} and {total}. */
+    highlights: {
+      title: string
+      play: string
+      pause: string
+      previous: string
+      next: string
+      slide: string
+      items: Record<HighlightId, Card>
+    }
+    /** Act 3: the pinned Mac window and its three phases. */
+    mac: {
       eyebrow: string
       title: string
       lead: string
-      items: Record<PillarId, Card & { link: string }>
-      mock: {
-        question: string
-        answer: string
-        sources: string
-        folders: [string, string, string]
+      phases: Record<MacPhaseId, Card & { alt: string }>
+      me: string
+      others: string
+      question: string
+      answer: string
+      sources: string
+      locked: string
+    }
+    /** Act 4: the pinned iPhone, the states inside its screen and the sync with Mac and web. */
+    iphone: {
+      title: string
+      body: string
+      videoLabel: string
+      play: string
+      pause: string
+      states: Record<IphoneStateId, Card>
+      screen: {
+        recording: string
+        meeting: string
+        decisions: string
+        decisionItems: [string, string]
+        actions: string
+        actionItems: [string, string]
+        transcript: string
+        lines: [string, string, string]
       }
+      sync: { title: string, body: string, web: string }
     }
-    /** Labels for the facts band; the values live in app/data/shared.ts. */
-    stats: { aria: string, labels: [string, string, string, string, string, string] }
-    showcase: {
-      eyebrow: string
+    /** Act 5: on this Mac versus the optional cloud. */
+    privacy: {
       title: string
       lead: string
-      tabsLabel: string
-      tabs: Record<ShowcaseTabId, string>
-      iphone: { eyebrow: string, title: string, body: string, videoLabel: string }
+      local: { title: string, points: [string, string, string] }
+      cloud: { title: string, badge: string, points: [string, string, string] }
+      note: string
+      more: string
     }
-    security: { more: string }
     news: { eyebrow: string, title: string, lead: string, read: string, all: string }
-  }
-  trust: {
-    aria: string
-    items: [string, string, string, string]
   }
   unique: {
     eyebrow: string

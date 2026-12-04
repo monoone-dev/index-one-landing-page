@@ -58,9 +58,9 @@ const content: SiteContent = {
   },
   hero: {
     githubAria: 'IndexOne auf GitHub',
-    titleStrong: 'Jedes Meeting im Gedächtnis.',
-    titleSoft: 'Notizen, an der Aufnahme prüfbar.',
-    subHtml: 'Nimm <b>ohne Bot</b> auf und transkribiere <b>auf deinem Mac</b>. Um die anderen Teilnehmenden aufzunehmen, aktiviere die Systemaudio-Erfassung und erteile die macOS-Berechtigung. Kostenlos auf dem Mac. Im Bereich „Auf diesem Mac“ kann eine Aufnahme bis zu vier Stunden dauern.',
+    titleStrong: 'Meeting-Notizen,',
+    titleSoft: 'denen du vertrauen kannst.',
+    subHtml: 'Nimm auf deinem Mac ohne Bot auf — oder mit optionalem Bot. Jede Zeile führt zurück zur Aufnahme.',
     download: 'Für Mac laden – kostenlos',
     signup: 'Kostenloses Konto erstellen',
     note: 'Apple Silicon (M1 oder neuer) · macOS 13.4+ · signiert und notarisiert · auf dem Mac kein Konto nötig',
@@ -69,60 +69,119 @@ const content: SiteContent = {
     controls: { play: 'Abspielen', pause: 'Pausieren', mute: 'Stumm', unmute: 'Ton an', fullscreen: 'Vollbild', exitFullscreen: 'Vollbild beenden', seek: 'Spulen', replay: 'Erneut abspielen' },
   },
   home: {
-    announce: { badge: 'Neu', text: 'IndexOne {version} ist da — sieh dir die Änderungen an' },
-    pillars: {
-      eyebrow: 'Warum IndexOne',
-      title: 'Deine Meetings, festgehalten. Dein Mac hat die Kontrolle.',
-      lead: 'Drei Dinge, die IndexOne mit jedem Anruf macht, und wo jedes davon läuft.',
+    announce: { text: 'Das ist neu in IndexOne {version}' },
+    chapters: {
+      aria: 'Kapitel',
+      items: { hero: 'Überblick', highlights: 'Highlights', mac: 'Mac', iphone: 'iPhone', privacy: 'Datenschutz' },
+    },
+    highlights: {
+      title: 'Was IndexOne besonders macht.',
+      play: 'Highlights abspielen',
+      pause: 'Highlights pausieren',
+      previous: 'Vorheriges Highlight',
+      next: 'Nächstes Highlight',
+      slide: 'Highlight {n} von {total}',
       items: {
-        capture: {
-          title: 'Calls auf dem Mac aufnehmen',
-          body: 'Nimmt dein Mikrofon auf und bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung auch die anderen in Zoom, Teams, Google Meet und anderen Apps. Erfordert einen Mac mit Apple Silicon (macOS 13.4+). Nach dem Laden der Sprachmodelle kannst du im Bereich „Auf diesem Mac“ ohne Internet aufnehmen und transkribieren.',
-          link: 'Aufnahme und Transkription',
+        'no-bot': {
+          title: 'Bot nur, wenn du ihn willst.',
+          body: 'Auf dem Mac nimmt IndexOne auf, ohne dem Call beizutreten. Für Remote-Aufnahmen kannst du optional einen Meeting-Bot senden.',
         },
-        ivy: {
-          title: 'Frag Ivy, live oder später',
-          body: 'Frag mitten im Meeting, ohne die Aufnahme zu stoppen, oder über Monate von Anrufen hinweg. Jede Antwort nennt die Meetings, aus denen sie stammt.',
-          link: 'So funktioniert Ivy',
+        'live': {
+          title: 'Ivy, live im Meeting.',
+          body: 'Stell mitten im Call eine Frage, ohne die Aufnahme zu stoppen. Jede Antwort nennt die Meetings, aus denen sie stammt.',
         },
-        privacy: {
-          title: 'Versiegelt mit Touch ID',
-          body: 'Verschlüsselte Notizen und Transkripte und AES-256-Sperren für jeden Workspace und jeden Ordner, geöffnet per Touch ID. Ein gesperrter Ordner ist für Suche, Graph und MCP unsichtbar.',
-          link: 'So funktioniert Datenschutz',
+        'receipts': {
+          title: 'Notizen mit Belegen.',
+          body: 'Wähle einen Beleg unter der Notiz, und IndexOne markiert die wahrscheinliche Stelle im Transkript.',
+        },
+        'touch-id': {
+          title: 'Versiegelt mit Touch ID.',
+          body: 'Sperr einen Workspace oder Ordner mit AES-256-GCM. Solange er gesperrt ist, sehen Suche, Graph und MCP ihn nicht.',
+        },
+        'devices': {
+          title: 'Mac, Web und iPhone.',
+          body: 'Nimm auf dem Mac auf und öffne deine Cloud-Bereiche in jedem Browser. Die iPhone-App kommt in den App Store.',
         },
       },
-      mock: {
-        question: 'Was haben wir zum Starttermin entschieden?',
-        answer: 'Der Start verschiebt sich auf den 3. März, nach der Freigabe durch QA.',
-        sources: '2 Quellen',
-        folders: ['Vorstand', 'Recruiting', '1:1s'],
+    },
+    mac: {
+      eyebrow: 'Auf dem Mac',
+      title: 'Vom Call zur Antwort, in einem Fenster.',
+      lead: 'Scroll weiter und begleite ein Meeting durch IndexOne für Mac.',
+      phases: {
+        record: {
+          title: 'Beide Seiten des Calls aufnehmen.',
+          body: 'Sobald du Systemaudio erlaubst, werden dein Mikrofon und die Stimmen der anderen zwei Spuren, die auf deinem Mac zu einem Me / Others-Transkript zusammenlaufen.',
+          alt: 'Ein IndexOne-Transkript eines Meetings, aufgeteilt in Me und Others',
+        },
+        ask: {
+          title: 'Frag Ivy, mit Quellen.',
+          body: 'Frag während des Calls oder Monate später. Jede Antwort nennt die Meetings, aus denen sie stammt, und jede Quelle kannst du öffnen.',
+          alt: 'Ivy beantwortet während einer Aufnahme eine Frage, mit Quellen',
+        },
+        keep: {
+          title: 'In Markdown. Mit Touch ID versiegelt.',
+          body: 'Belege führen zurück zur Aufnahme, jede Notiz lässt sich als Markdown exportieren, und ein gesperrter Ordner öffnet sich nur per Touch ID oder mit deinem Mac-Passwort.',
+          alt: 'Eine IndexOne-Notiz mit Belegen, die zur Aufnahme zurückführen',
+        },
+      },
+      me: 'Me',
+      others: 'Others',
+      question: 'Was haben wir zum Starttermin entschieden?',
+      answer: 'Der Start verschiebt sich auf den 3. März, nach der Freigabe durch QA.',
+      sources: '2 Quellen',
+      locked: 'Mit Touch ID gesperrt',
+    },
+    iphone: {
+      title: 'Deine Meetings, auch auf dem iPhone.',
+      body: 'Nimm mit dem iPhone auf oder hol eine Aufnahme aus der Dateien-App; nach dem Stoppen wird sie in der Cloud transkribiert. Die iPhone-App kommt in den App Store.',
+      videoLabel: 'Eine 49-Sekunden-Tour durch IndexOne auf dem iPhone: der Startbildschirm mit den letzten Notizen und Aufnahmen, die Liste der Aufnahmen, Ivys Notiz mit Entscheidungen und Aufgaben, das Transkript nach Sprechern getrennt, ein Meeting, das mit dem iPhone aufgenommen wird, und eine Audiodatei aus der Dateien-App',
+      play: 'iPhone-Tour abspielen',
+      pause: 'iPhone-Tour pausieren',
+      states: {
+        record: { title: 'Auf dem iPhone aufnehmen.', body: 'Die Aufnahme bleibt auf dem Telefon, bis du sie stoppst.' },
+        note: { title: 'Ivys Notiz ist fertig.', body: 'Eine Zusammenfassung, die Entscheidungen und die Aufgaben, geschrieben von Ivy.' },
+        transcript: { title: 'Jedes Wort, nach Sprechern.', body: 'Das vollständige Transkript öffnet sich direkt auf dem iPhone.' },
+      },
+      screen: {
+        recording: 'Aufnahme',
+        meeting: 'Roadmap-Planung Q2',
+        decisions: 'Entscheidungen',
+        decisionItems: ['Der Start verschiebt sich auf den 3. März.', 'Der Mobile-Umfang wird auf das Onboarding reduziert.'],
+        actions: 'Aufgaben',
+        actionItems: ['Roadmap-Präsentation verteilen', 'Release-Checkliste fertigstellen'],
+        transcript: 'Transkript',
+        lines: ['Können wir den Starttermin heute festlegen?', 'Ja, nach der Freigabe durch QA.', 'Dann also der 3. März.'],
+      },
+      sync: {
+        title: 'Eine Bibliothek auf Mac, Web und iPhone.',
+        body: 'Aufnahmen vom iPhone landen in deinem Cloud-Bereich, neben den Meetings von deinem Mac und aus dem Browser.',
+        web: 'Web-App',
       },
     },
-    stats: {
-      aria: 'IndexOne in Zahlen',
-      labels: [
-        'unterstützte Audioquellen',
-        'Konten nötig zum Aufnehmen und Transkribieren',
-        'Touch-ID-Sperren für jeden Ordner',
-        'Ivy-Aktionen im Notizeditor',
-        'Ein-Klick-Dokumente aus jedem Meeting',
-        'Importquellen, komplett offline',
-      ],
-    },
-    showcase: {
-      eyebrow: 'In der App ansehen',
-      title: 'Vom Anruf zur Antwort, in einer App.',
-      lead: 'Nimm das Meeting auf, frag danach, exportiere es als Markdown. Wähle einen Schritt, um ihn zu sehen.',
-      tabsLabel: 'Produkttour',
-      tabs: { record: 'Aufnehmen', ask: 'Fragen', export: 'Behalten' },
-      iphone: {
-        eyebrow: 'iPhone',
-        title: 'Deine Meetings, auch auf dem iPhone.',
-        body: 'Nimm ein Meeting mit dem iPhone auf oder hol eine Aufnahme aus der Dateien-App. Sie bleibt auf dem Telefon, bis du stoppst; dann wird sie in deinen Space hochgeladen und in der Cloud transkribiert. Ivys Notiz und das vollständige Transkript öffnest du direkt auf dem iPhone. Die iPhone-App kommt in den App Store.',
-        videoLabel: 'Eine 49-Sekunden-Tour durch IndexOne auf dem iPhone: der Startbildschirm mit den letzten Notizen und Aufnahmen, die Liste der Aufnahmen, Ivys Notiz mit Entscheidungen und Aufgaben, das Transkript nach Sprechern getrennt, ein Meeting, das mit dem iPhone aufgenommen wird, und eine Audiodatei aus der Dateien-App',
+    privacy: {
+      title: 'Datenschutz durch Architektur.',
+      lead: 'Jeder Bereich hat seinen Ort: auf diesem Mac oder in der Cloud, wenn du sie wählst.',
+      local: {
+        title: 'Auf diesem Mac',
+        points: [
+          'Transkription und Ivy auf diesem Mac können ohne Netzwerk laufen, sobald die Modelle heruntergeladen sind.',
+          'Notizen, Transkripte und der Suchindex werden verschlüsselt gespeichert.',
+          'Gesperrte Ordner öffnen sich nur per Touch ID oder mit deinem Mac-Passwort.',
+        ],
       },
+      cloud: {
+        title: 'In der Cloud',
+        badge: 'Optional',
+        points: [
+          'Persönliche Bereiche und Organisationsbereiche öffnen sich in jedem Browser und auf dem iPhone.',
+          'Die Server von IndexOne laufen in der EU (AWS, Schweden).',
+          'Ivy in der Cloud sendet den für eine Aufgabe nötigen Text an Anthropic, das ihn außerhalb des EWR verarbeiten kann.',
+        ],
+      },
+      note: 'Claude Code und Codex bleiben aus, bis du einmal zustimmst, und E-Mail-Adressen, kartenähnliche Nummern und Telefonnummern werden entfernt, bevor etwas an sie geht.',
+      more: 'Zum Datenschutzmodell',
     },
-    security: { more: 'Zum Datenschutzmodell' },
     news: {
       eyebrow: 'Neuigkeiten',
       title: 'Zuletzt erschienen.',
@@ -130,10 +189,6 @@ const content: SiteContent = {
       read: 'Hinweise lesen',
       all: 'Alle Versionen',
     },
-  },
-  trust: {
-    aria: 'Auf einen Blick',
-    items: ['Auf dem Mac ohne Bot', 'Transkription auf dem Gerät', 'Ordnersperren per Touch ID', 'Mac und Web · iPhone-App folgt bald'],
   },
   unique: {
     eyebrow: 'Funktionen',

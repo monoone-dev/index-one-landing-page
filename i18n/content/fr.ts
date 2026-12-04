@@ -58,9 +58,9 @@ const content: SiteContent = {
   },
   hero: {
     githubAria: 'IndexOne sur GitHub',
-    titleStrong: 'Chaque réunion en mémoire.',
-    titleSoft: 'Des notes vérifiables sur l’enregistrement.',
-    subHtml: 'Enregistrez <b>sans bot</b> et transcrivez <b>sur votre Mac</b>. Pour enregistrer vos interlocuteurs, activez la capture du son système et accordez l’autorisation macOS. Gratuit sur Mac. Dans l’espace « Sur ce Mac », un enregistrement peut durer jusqu’à quatre heures.',
+    titleStrong: 'Des notes de réunion',
+    titleSoft: 'auxquelles vous pouvez vous fier.',
+    subHtml: 'Enregistrez sur votre Mac sans bot ou avec le bot optionnel. Chaque ligne renvoie à l’audio.',
     download: 'Télécharger pour Mac — gratuit',
     signup: 'Créer un compte gratuit',
     note: 'Apple Silicon (M1 ou plus récent) · macOS 13.4+ · signée et notariée · aucun compte nécessaire sur Mac',
@@ -69,60 +69,119 @@ const content: SiteContent = {
     controls: { play: 'Lire', pause: 'Pause', mute: 'Couper le son', unmute: 'Activer le son', fullscreen: 'Plein écran', exitFullscreen: 'Quitter le plein écran', seek: 'Avancer', replay: 'Revoir' },
   },
   home: {
-    announce: { badge: 'Nouveau', text: 'IndexOne {version} est disponible : découvrez ce qui change' },
-    pillars: {
-      eyebrow: 'Pourquoi IndexOne',
-      title: 'Vos réunions, mémorisées. Votre Mac, aux commandes.',
-      lead: 'Trois choses qu\'IndexOne fait de chaque appel, et où chacune s\'exécute.',
+    announce: { text: 'Les nouveautés d’IndexOne {version}' },
+    chapters: {
+      aria: 'Chapitres',
+      items: { hero: 'Aperçu', highlights: 'Points forts', mac: 'Mac', iphone: 'iPhone', privacy: 'Confidentialité' },
+    },
+    highlights: {
+      title: 'Ce qui distingue IndexOne.',
+      play: 'Lire les points forts',
+      pause: 'Mettre en pause les points forts',
+      previous: 'Point fort précédent',
+      next: 'Point fort suivant',
+      slide: 'Point fort {n} sur {total}',
       items: {
-        capture: {
-          title: 'Enregistrez vos appels sur Mac',
-          body: 'Enregistre votre micro et, avec la capture du son système activée et l’autorisation macOS accordée, aussi vos interlocuteurs sur Zoom, Teams, Google Meet et d’autres apps. Nécessite un Mac avec Apple Silicon (macOS 13.4+). Après le téléchargement des modèles vocaux, vous pouvez enregistrer et transcrire sans internet dans l’espace « Sur ce Mac ».',
-          link: 'Capture et transcription',
+        'no-bot': {
+          title: 'Un bot uniquement si vous le voulez.',
+          body: 'Sur Mac, IndexOne enregistre sans rejoindre l’appel. Besoin d’une capture à distance ? Envoyez le bot optionnel.',
         },
-        ivy: {
-          title: 'Demandez à Ivy, en direct ou plus tard',
-          body: 'Posez une question en pleine réunion sans arrêter l\'enregistrement, ou sur des mois d\'appels. Chaque réponse cite les réunions dont elle vient.',
-          link: 'Comment fonctionne Ivy',
+        'live': {
+          title: 'Ivy, en direct dans la réunion.',
+          body: 'Posez une question en plein appel sans arrêter l’enregistrement. Chaque réponse cite les réunions dont elle vient.',
         },
-        privacy: {
-          title: 'Scellé par Touch ID',
-          body: 'Des notes et transcriptions chiffrées, plus des verrous AES-256 pour n\'importe quel Workspace ou dossier, ouverts par Touch ID. Un dossier verrouillé est invisible pour la recherche, le graphe et MCP.',
-          link: 'Comment fonctionne la confidentialité',
+        'receipts': {
+          title: 'Des notes avec preuves.',
+          body: 'Sélectionnez une preuve sous la note et IndexOne surligne le passage probable dans la transcription.',
+        },
+        'touch-id': {
+          title: 'Scellé par Touch ID.',
+          body: 'Verrouillez un Workspace ou un dossier en AES-256-GCM. Tant qu’il est verrouillé, la recherche, le graphe et MCP ne le voient pas.',
+        },
+        'devices': {
+          title: 'Mac, web et iPhone.',
+          body: 'Enregistrez sur Mac et ouvrez vos espaces cloud dans n’importe quel navigateur. L’app iPhone arrive sur l’App Store.',
         },
       },
-      mock: {
-        question: 'Qu\'avons-nous décidé pour la date de lancement ?',
-        answer: 'Le lancement passe au 3 mars, après validation par la QA.',
-        sources: '2 sources',
-        folders: ['Direction', 'Recrutement', '1:1'],
+    },
+    mac: {
+      eyebrow: 'Sur Mac',
+      title: 'De l’appel à la réponse, en une fenêtre.',
+      lead: 'Faites défiler pour suivre une réunion dans IndexOne pour Mac.',
+      phases: {
+        record: {
+          title: 'Enregistrez les deux côtés de l’appel.',
+          body: 'Une fois le son système autorisé, votre micro et les voix de vos interlocuteurs forment deux flux, fusionnés en une transcription Me / Others sur votre Mac.',
+          alt: 'Une transcription de réunion dans IndexOne, séparée en Me et Others',
+        },
+        ask: {
+          title: 'Demandez à Ivy, preuves à l’appui.',
+          body: 'Posez votre question pendant l’appel ou des mois plus tard. Chaque réponse cite les réunions dont elle vient, et vous pouvez ouvrir chaque source.',
+          alt: 'Ivy répond à une question pendant un enregistrement, avec ses sources',
+        },
+        keep: {
+          title: 'Exportez en Markdown. Scellez par Touch ID.',
+          body: 'Les preuves renvoient à l’enregistrement, toute note s’exporte en Markdown, et un dossier verrouillé ne s’ouvre qu’avec Touch ID ou le mot de passe de votre Mac.',
+          alt: 'Une note IndexOne avec des preuves qui renvoient à l’enregistrement',
+        },
+      },
+      me: 'Me',
+      others: 'Others',
+      question: 'Qu\'avons-nous décidé pour la date de lancement ?',
+      answer: 'Le lancement passe au 3 mars, après validation par la QA.',
+      sources: '2 sources',
+      locked: 'Verrouillé par Touch ID',
+    },
+    iphone: {
+      title: 'Vos réunions, aussi sur iPhone.',
+      body: 'Enregistrez avec le téléphone ou importez un enregistrement depuis l’app Fichiers ; une fois arrêté, il est transcrit dans le cloud. Une app iPhone arrive sur l’App Store.',
+      videoLabel: 'Une visite de 49 secondes d’IndexOne sur iPhone : l’écran d’accueil avec les notes et enregistrements récents, la liste des enregistrements, la note d’Ivy avec décisions et actions, la transcription séparée par intervenant, une réunion enregistrée avec le téléphone et un fichier audio importé depuis Fichiers',
+      play: 'Lire la visite iPhone',
+      pause: 'Mettre en pause la visite iPhone',
+      states: {
+        record: { title: 'Enregistrez avec le téléphone.', body: 'L’enregistrement reste sur le téléphone jusqu’à ce que vous l’arrêtiez.' },
+        note: { title: 'La note d’Ivy, prête.', body: 'Un résumé, les décisions et les actions, rédigés par Ivy.' },
+        transcript: { title: 'Chaque mot, par intervenant.', body: 'La transcription complète s’ouvre directement sur le téléphone.' },
+      },
+      screen: {
+        recording: 'Enregistrement',
+        meeting: 'Feuille de route du T2',
+        decisions: 'Décisions',
+        decisionItems: ['Le lancement passe au 3 mars.', 'Le mobile se limite à l’onboarding.'],
+        actions: 'Actions',
+        actionItems: ['Diffuser la feuille de route', 'Finir la checklist de version'],
+        transcript: 'Transcription',
+        lines: ['On fixe la date de lancement aujourd’hui ?', 'Oui, après validation par la QA.', 'Alors ce sera le 3 mars.'],
+      },
+      sync: {
+        title: 'Une bibliothèque sur Mac, le web et iPhone.',
+        body: 'Les enregistrements du téléphone arrivent dans votre espace cloud, à côté des réunions de votre Mac et du navigateur.',
+        web: 'App web',
       },
     },
-    stats: {
-      aria: 'IndexOne en chiffres',
-      labels: [
-        'sources audio prises en charge',
-        'compte nécessaire pour enregistrer et transcrire',
-        'verrous Touch ID pour n\'importe quel dossier',
-        'actions Ivy dans l\'éditeur de notes',
-        'documents en un clic depuis chaque réunion',
-        'sources d\'import, entièrement hors ligne',
-      ],
-    },
-    showcase: {
-      eyebrow: 'Voir dans l\'app',
-      title: 'De l\'appel à la réponse, dans une seule app.',
-      lead: 'Enregistrez la réunion, interrogez-la, exportez-la en Markdown. Choisissez une étape pour la voir.',
-      tabsLabel: 'Visite du produit',
-      tabs: { record: 'Enregistrer', ask: 'Demander', export: 'Garder' },
-      iphone: {
-        eyebrow: 'iPhone',
-        title: 'Vos réunions, aussi sur iPhone.',
-        body: 'Enregistrez une réunion avec le téléphone ou importez un enregistrement depuis l’app Fichiers. Il reste sur le téléphone jusqu’à ce que vous l’arrêtiez, puis il est envoyé dans votre espace et transcrit dans le cloud. La note d’Ivy et la transcription complète s’ouvrent directement sur le téléphone. Une app iPhone arrive sur l’App Store.',
-        videoLabel: 'Une visite de 49 secondes d’IndexOne sur iPhone : l’écran d’accueil avec les notes et enregistrements récents, la liste des enregistrements, la note d’Ivy avec décisions et actions, la transcription séparée par intervenant, une réunion enregistrée avec le téléphone et un fichier audio importé depuis Fichiers',
+    privacy: {
+      title: 'La confidentialité, par l’architecture.',
+      lead: 'Chaque espace a sa place : sur ce Mac, ou dans le cloud si vous le choisissez.',
+      local: {
+        title: 'Sur ce Mac',
+        points: [
+          'La transcription et Ivy sur ce Mac peuvent fonctionner sans réseau une fois les modèles téléchargés.',
+          'Les notes, transcriptions et l’index de recherche sont stockés chiffrés.',
+          'Les dossiers verrouillés ne s’ouvrent qu’avec Touch ID ou le mot de passe de votre Mac.',
+        ],
       },
+      cloud: {
+        title: 'Dans le cloud',
+        badge: 'Optionnel',
+        points: [
+          'Les espaces personnels et d’organisation s’ouvrent dans n’importe quel navigateur et sur iPhone.',
+          'Les serveurs d’IndexOne sont hébergés dans l’UE (AWS, Suède).',
+          'Ivy dans le cloud envoie le texte nécessaire à une tâche à Anthropic, qui peut le traiter en dehors de l’EEE.',
+        ],
+      },
+      note: 'Claude Code et Codex restent désactivés tant que vous n’avez pas donné votre accord une fois, et les e-mails, les numéros ressemblant à des numéros de carte et les numéros de téléphone sont supprimés avant tout envoi.',
+      more: 'Lire le modèle de confidentialité',
     },
-    security: { more: 'Lire le modèle de confidentialité' },
     news: {
       eyebrow: 'Nouveautés',
       title: 'Sorti récemment.',
@@ -130,10 +189,6 @@ const content: SiteContent = {
       read: 'Lire les notes',
       all: 'Toutes les versions',
     },
-  },
-  trust: {
-    aria: 'En un coup d’œil',
-    items: ['Aucun bot sur Mac', 'Transcription sur l’appareil', 'Verrous Touch ID par dossier', 'Mac et web · app iPhone bientôt disponible'],
   },
   unique: {
     eyebrow: 'Fonctionnalités',

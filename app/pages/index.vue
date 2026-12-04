@@ -24,15 +24,13 @@ usePageSeo({
 </script>
 
 <template>
-  <main id="main">
-    <HeroSection />
-    <TrustStrip />
-    <OfferContext />
-    <PillarsSection />
-    <StatsBand />
-    <ShowcaseTabs />
-    <UniqueSection />
-    <SecurityBand />
+  <main id="main" class="story">
+    <StoryHeroStage />
+    <StoryHighlightsReel />
+    <StoryMacStoryStage />
+    <StoryIphoneStoryStage />
+    <StoryPrivacyStage />
+    <StoryChapterRail />
     <WhatsNew />
     <PricingSection compact />
     <CtaSection />

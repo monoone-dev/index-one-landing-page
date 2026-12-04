@@ -49,6 +49,57 @@ description: Change what the IndexOne website says or shows — page copy in any
 - Short sentences, no marketing superlatives. In-app UI labels ("Settings → Privacy") stay in English.
 - **No third-party requests.** No analytics, no CDN fonts or scripts, no runtime `fetch`, no `data:` URIs.
 
+## Anti-slop rules
+
+Visitors judge a page in about 50 ms, and template "AI" patterns cost trust at once. Check every
+change to the site, in every language, against this list before you write code and again on the
+screenshots before you hand it over. `docs/design/DESIGN.md` ("Zasady anty-slop") has the same list
+with the home page's decisions.
+
+1. **Colour and surfaces.**
+   - No gradient text (`background-clip: text`), least of all purple/indigo/blue.
+   - No blurred radial blobs (`radial-gradient` with `filter: blur()`), neon or coloured glow
+     shadows, or decorative accent stripes on a left edge.
+   - Use flat, high-contrast surfaces (`--surface-raised`), crisp 1px `--border` lines and only the
+     tokens in `_themes.scss`.
+   - Allowed brand primitives: the painted Surface sky (`--sky`) behind the whole page, the official
+     IndexOne and Ivy marks, and `.glass` only on floating controls over moving content (play
+     buttons on video, the reel dock, chapter rail labels), never on static copy.
+2. **Composition.**
+   - Not "pill + centred headline + three equal cards with tinted square icons".
+   - No border-inside-border boxes; group with spacing instead of another outline.
+   - No eyebrow or pill badge above every heading; use one only where the heading does not say it.
+     No decorative `01 / 02 / 03`.
+   - Vary the rhythm: full-width product stages, editorial splits, tables. One primary action and at
+     most three secondary ones per screen zone; badges only for real status ("Optional").
+3. **Real product material.**
+   - Real screenshots, recordings and frame sequences from the app's screenshot harness, never from
+     a real library; verified numbers and specs only.
+   - No stock photos, filler illustrations, raw emoji as icons (🚀 ✨ 💡 ⚡), made-up metrics
+     ("10,000+ happy users"), fake testimonials or charts without real data.
+   - One icon family: Lucide (`i-lucide-*`) with its own stroke weight.
+4. **Typography, motion and states.**
+   - Keep the type scale and spacing tokens; no magic values and no single gradient or italic accent
+     word.
+   - Motion has a purpose: one orchestrated sequence (the `useScrollScene` acts) or a state change,
+     never a fade-and-slide on every block. `prefers-reduced-motion: reduce` gets a static stack with
+     all content.
+   - Every view with data handles empty, loading, error and overflow (long German and Polish words),
+     plus `focus-visible`, `active` and `disabled`; nothing is reachable only on hover.
+5. **Copy.**
+   - Banned in every language: "all-in-one", "elevate", "supercharge", "seamless", "robust",
+     "delve", "cutting-edge", "state-of-the-art", "game-changing", "unlock", "harness", "empower",
+     "streamline", "navigate the landscape".
+   - No throat-clearing openers ("In today's fast-paced world…", "Look no further"), no "It's not
+     just X, it's Y", no fake greetings.
+   - Write specific, checkable claims about what IndexOne does, with concrete nouns and active verbs.
+     Read it aloud; if a competitor could use the headline unchanged, rewrite it.
+6. **References first, audit twice.**
+   - Start from 2–3 real references (screenshots in `docs/design/references/`, named patterns in
+     `DESIGN.md`), not from adjectives like "modern and clean".
+   - Audit against this list before coding and again on light and dark screenshots at 375px and
+     desktop width; remove anything that slipped in.
+
 ## Translations
 
 - English (`en.ts`) is the source and the fallback; `types.ts` makes every other language fail the

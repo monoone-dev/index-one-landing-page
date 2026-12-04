@@ -32,6 +32,15 @@ Rules for every person and every coding agent working here:
   addresses, file paths or meeting content from anyone's machine. Use made-up examples.
 - **No third-party requests from the site.** No analytics, no CDN fonts, no external scripts, no
   runtime `fetch`, no inline `data:` URIs. Fonts, icons and locale messages are bundled.
+- **Anti-slop UI and copy.** No purple/blue gradient headings (`background-clip: text`), no blurred
+  radial glows or neon shadows, no decorative glass on static content, no cookie-cutter grid of three
+  equal cards with tinted icons, no border-inside-border boxes, no eyebrow or pill above every
+  heading. No stock photos, raw emoji as icons, made-up metrics, fake testimonials or charts without
+  real data: show real product captures and one icon family (Lucide). Keep the type scale and
+  spacing tokens, purposeful motion with a `prefers-reduced-motion` fallback, and all four UI states
+  (empty, loading, error, overflow). No AI buzzwords ("all-in-one", "elevate", "supercharge",
+  "seamless", "robust", "delve", "unlock", "empower" and the like) in any language. Start each screen
+  from real references and audit it twice (the `site-content` skill and `docs/design/DESIGN.md`).
 - `docs/use-with-your-agent.md` and `vault-skills/` are copied here from the app's source with each
   release; do not edit them here.
 

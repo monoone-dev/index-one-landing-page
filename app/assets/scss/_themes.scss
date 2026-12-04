@@ -53,17 +53,30 @@
   --shadow-md: 0 2px 6px -1px rgb(16 24 40 / 0.08), 0 1px 2px rgb(16 24 40 / 0.05);
   --island-shadow: 0 0 0 1px var(--border), 0 1px 3px rgb(28 40 72 / 0.06);
   --pop: 0 0 0 1px rgb(24 24 27 / 0.06), 0 16px 40px -12px rgb(16 24 40 / 0.28);
-  --glass: rgb(255 255 255 / 0.6);
-  --glass-frame: rgb(255 255 255 / 0.55);
-  --glass-filter: blur(28px) saturate(1.6);
-  --sky-base: #b9cde3;
-  --sky:
-    radial-gradient(60% 50% at 85% 10%, rgb(255 255 255 / 0.9), transparent 70%),
-    radial-gradient(55% 60% at 100% 70%, rgb(89 116 196 / 0.55), transparent 70%),
-    radial-gradient(45% 45% at 70% 100%, rgb(141 120 214 / 0.45), transparent 70%),
-    radial-gradient(50% 55% at 0% 100%, color-mix(in oklch, var(--accent) 36%, transparent), transparent 72%),
-    radial-gradient(60% 60% at 10% 0%, rgb(158 199 214 / 0.8), transparent 70%),
-    linear-gradient(160deg, #cfe0e8 0%, #b9cde3 55%, #a9b6dc 100%);
+  --glass: rgb(255 255 255 / 0.82);
+  --glass-frame: rgb(255 255 255 / 0.72);
+  --glass-filter: blur(14px);
+  --sky-base: #f4f5f7;
+  --sky: linear-gradient(180deg, #fafbfc 0%, #f1f3f6 100%);
+
+  // Home page scenes: the stage behind a device and the device bezels.
+  --stage-bg: rgb(255 255 255 / 0.42);
+  --stage-text: var(--text-primary);
+  --bezel-mac: #d9dce3;
+  --bezel-mac-edge: #b9bec9;
+  --bezel-chrome: #eef0f4;
+  --bezel-phone: linear-gradient(145deg, #c9c5bf, #8f8b86 38%, #d8d4ce 62%, #7d7974);
+  --bezel-phone-inner: #0b0b0d;
+  --bezel-shadow: 0 40px 80px -28px rgb(16 24 40 / 0.45), 0 0 0 1px rgb(24 24 27 / 0.08);
+  --screen-bg: #f7f7f9;
+  --screen-text: #18181b;
+  --screen-muted: #6b6b73;
+  --screen-card: #ffffff;
+  // The scrubbed frame sequences (Acts 3 and 4) are rendered on a light #f4f7fb stage in both themes;
+  // their frame gets a hairline edge and a soft, wide shadow so it sits on the sky without a hard rim.
+  --story-frame-surface: #f4f7fb;
+  --story-frame-edge: rgb(28 40 72 / 0.1);
+  --story-frame-shadow: 0 32px 72px -32px rgb(28 40 72 / 0.38), 0 2px 8px rgb(28 40 72 / 0.06);
 }
 
 @mixin surface-dark {
@@ -107,16 +120,25 @@
   --shadow-md: 0 2px 6px -1px rgb(0 0 0 / 0.4), 0 1px 2px rgb(0 0 0 / 0.3);
   --island-shadow: 0 0 0 1px rgb(255 255 255 / 0.06), 0 1px 3px rgb(0 0 0 / 0.3);
   --pop: 0 0 0 1px rgb(255 255 255 / 0.08), 0 16px 40px -12px rgb(0 0 0 / 0.7);
-  --glass: rgb(20 20 26 / 0.46);
-  --glass-frame: rgb(255 255 255 / 0.12);
-  --glass-filter: blur(28px);
-  --sky-base: #14172c;
-  --sky:
-    radial-gradient(62% 70% at 4% 0%, color-mix(in oklch, var(--accent) 24%, transparent), transparent 74%),
-    radial-gradient(52% 60% at 92% 0%, rgb(84 104 196 / 0.26), transparent 74%),
-    radial-gradient(50% 62% at 0% 100%, color-mix(in oklch, var(--accent) 15%, transparent), transparent 74%),
-    radial-gradient(50% 55% at 100% 90%, rgb(118 76 190 / 0.22), transparent 74%),
-    linear-gradient(160deg, #12172a 0%, #14172c 55%, #1a172e 100%);
+  --glass: rgb(20 21 26 / 0.82);
+  --glass-frame: rgb(255 255 255 / 0.1);
+  --glass-filter: blur(14px);
+  --sky-base: #0d0e11;
+  --sky: linear-gradient(180deg, #0d0e11 0%, #121318 100%);
+
+  --stage-bg: rgb(20 20 26 / 0.5);
+  --bezel-mac: #2b2c31;
+  --bezel-mac-edge: #43454d;
+  --bezel-chrome: #232328;
+  --bezel-phone: linear-gradient(145deg, #6f6c68, #3e3c3a 38%, #7a7672 62%, #34322f);
+  --bezel-shadow: 0 40px 90px -24px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(255 255 255 / 0.08);
+  --screen-bg: #121215;
+  --screen-text: #f4f4f5;
+  --screen-muted: #a1a1aa;
+  --screen-card: #1d1d22;
+  --story-frame-surface: #f4f7fb;
+  --story-frame-edge: rgb(255 255 255 / 0.12);
+  --story-frame-shadow: 0 28px 64px -28px rgb(0 0 0 / 0.72);
 }
 
 @mixin nuxt-ui-bridge {

@@ -50,9 +50,9 @@ Trzy powierzchnie (klasy globalne w `_base.scss`):
   `border-radius: var(--radius)`, `box-shadow: var(--island-shadow)` (linia 1 px + miękki cień).
   Podstawowy pojemnik na treść.
 - `.framed` — wyróżniona wyspa: dookoła rama ze szkła o grubości `--gap` (8 px) plus `--pop`
-  (duży cień). Używane przez plan Personal, kartę CTA, `SecurityBand`, ramki zrzutów aplikacji.
+  (duży cień). Używane przez plan Personal, kartę CTA, ramki zrzutów aplikacji.
 - `.glass` — półprzezroczyste szkło z `backdrop-filter: blur(28px) saturate(1.6)` i obwódką 1 px.
-  Pasek nawigacji, stopka, pigułki w `TrustStrip`, ogłoszenie w hero, zakładki `ShowcaseTabs`.
+  Pasek nawigacji, stopka, ogłoszenie w hero, dok kropek i Play/Pause galerii wyróżników.
 
 ## Kolory i motywy
 
@@ -80,7 +80,7 @@ Zawsze używaj zmiennych CSS, nie wartości hex. Tabela pokazuje, czemu odpowiad
 | `--accent-text` | `#0756d8` | `#84b8ff` | eyebrow, linki, ikony |
 | `--text-on-accent` | `#ffffff` | `#06142e` | tekst na akcencie |
 | `--accent-soft` / `--accent-ring` | akcent 10% / 34% | to samo, liczone z ciemnego akcentu | kafelki ikon / obwódka hover |
-| `--ivy` | `#7a55e6` | `#9d7bff` | drugi koniec gradientu (tytuł hero, ticker) |
+| `--ivy` | `#7a55e6` | `#9d7bff` | kolor Ivy w ilustracjach i znaku Ivy; nigdy jako gradient tekstu |
 | `--safe-text` / `--safe-soft` | `#13733a` / `#e8f3ec` | `#6ee7a0` / `rgb(74 222 128 / .14)` | „zostaje na Macu”, ptaszki, eyebrow prywatności |
 | `--warn-text` / `--warn-soft` | `#9a4f06` / `#faf0e2` | `#f5b14c` / `rgb(245 177 76 / .14)` | „wychodzi z Maca”, ostrzeżenia w docs |
 | `--live` / `--live-text` | `#ff7a5c` / `#a8401c` | — / `#ff7a5c` | kropka nagrywania w makietach |
@@ -112,7 +112,7 @@ Skala (wartości z kodu):
 
 | Element | Rozmiar | Interlinia / inne |
 | --- | --- | --- |
-| Tytuł hero `h1` | `clamp(38px, 7vw, 80px)` | 1.02, `letter-spacing: -0.04em`, druga część gradientem akcent → ivy, max 15em |
+| Tytuł hero `h1` | `clamp(38px, 7vw, 80px)` | 1.02, `letter-spacing: -0.04em`, druga część w `--text-secondary` (bez gradientu), max 15em |
 | `h1` strony (`.section-head--page`) | `clamp(34px, 5vw, 56px)` | -0.03em |
 | `h2` sekcji (`.section-head`), CTA | `clamp(28px, 4vw, 44px)` | 1.1 (CTA 1.08) |
 | `h3` kart | 18 px | waga 600 |
@@ -140,7 +140,7 @@ Wszystkie `h1`–`h3`: waga 600, `letter-spacing: -0.03em`, `text-wrap: balance`
   filary); oferta ma 16 px, plany 24 px (16 px w jednej kolumnie), cykl życia danych 24 px.
 - Wypełnienie kart: 22–28 px (karta planu 28 / telefon 24, karta prywatności 22, `OfferContext` 8 wokół sceny + 16 tekst); CTA 64/32 px.
 - Promienie: `--radius` = 12 px (wyspy, przyciski strony, pasek nawigacji, zrzuty);
-  `--round-sm/md/lg/xl` = 0.6/0.8/1/1.4 × radius; `--round-pill` = 999 px (pigułki, ogłoszenie);
+  `--round-sm/md/lg/xl` = 0.6/0.8/1/1.4 × radius; `--round-pill` = 999 px (pigułki, kontrolki odtwarzania);
   kafelek ikony 10 px; tag 6 px; kontrolki Nuxt UI 6 px.
 - Breakpointy (`_mixins.scss`, `@include below(...)` = `max-width`): `xs` 460, `sm` 640, `md` 820,
   `lg` 940 px. Plus `coarse-pointer` (większe cele dotyku: 44 px w logo, 12 px wypełnienia linków
@@ -189,16 +189,10 @@ tekstem w `i18n/content/*.ts` (zajmuje się tym inne zadanie).
 | Komponent | Wygląd | Gdzie |
 | --- | --- | --- |
 | `SectionHead` | wyśrodkowany eyebrow + `h1`/`h2` (prop `level`) + lead w `<p>`, `v-reveal`; `tone="safe"` daje zielony eyebrow | prawie każda sekcja |
-| `HeroSection` | ogłoszenie-pigułka (szkło, plakietka `home.announce.badge` na akcencie, wersja z release notes) → `h1` w dwóch częściach → lead → dwa przyciski `xl` (Download primary, „Create a free account” outline neutral, do strony logowania aplikacji web, gdzie każdy zakłada konto e-mailem) → notka z zielonym ptaszkiem → scena 1040 px z poświatą akcentu i `HeroVideo` | `/` |
+| `story/*` | pięć aktów strony głównej: `HeroStage`, `HighlightsReel`, `MacStoryStage`, `IphoneStoryStage`, `PrivacyStage` i `ChapterRail`, plus `FrameCanvas` (scrubbing klatek WebP na `<canvas>`); opis w „Strona główna: pięć aktów” | `/` |
 | `HeroVideo` | wideo 16:9 z plakatem `ThemeImage` (`/assets/promo-poster[-light].webp`) i okrągłym przyciskiem odtwarzania; `preload="none"` | hero |
-| `TrustStrip` | rząd szklanych pigułek 36 px z ikoną akcentu (bot-off, audio-lines, fingerprint, monitor-smartphone): bez bota, transkrypcja na urządzeniu, blokady Touch ID, platformy | pod hero |
-| `PillarsSection` | trzy wyspy z makietą narysowaną w CSS (fale „Me/Others”, czat z Ivy, foldery z zamkiem) i tekstem pod spodem | `/` |
-| `StatsBand` | pełnej szerokości pas w gradiencie akcent → ivy, przewijający się ticker liczb (34 px) z etykietami, wygaszane brzegi | `/` |
-| `ShowcaseTabs` | szklany pasek zakładek (numer 01–03, ikona, etykieta; aktywna = akcent) + panel: tekst z ptaszkami po lewej, zrzut aplikacji po prawej | `/` |
-| `UniqueSection` | siatka 3 × 2 wysp: kafelek ikony (`--accent-soft`) lub `BrandIcon` Ivy, `h3`, tekst, link z strzałką; pod spodem przycisk outline „See every feature” | `/` |
-| `SecurityBand` | jedna duża wyspa `.framed`: po lewej eyebrow safe + `h2` + przycisk do `/privacy`, po prawej trzy karty z ikonami | `/` |
 | `WhatsNew` | nagłówek po lewej (eyebrow, `h2`, lead) z przyciskiem ghost „All releases”; trzy karty-linki do changelogu (rodzaj wydania, data, wersja, streszczenie) | `/` |
-| `OfferContext` | `SectionHead` („Free to start” / „Turn meetings into answers.”) → trzy wyspy z ilustracją SVG nad tekstem (`illustrations/OfferLocal`, `OfferSync`, `OfferGrow`) → rząd CTA: Download free (primary + podpis „For Macs with Apple Silicon”), Open web app (outline), See plans (ghost) | `/` (pod `TrustStrip`), `/features` |
+| `OfferContext` | `SectionHead` („Free to start” / „Turn meetings into answers.”) → trzy wyspy z ilustracją SVG nad tekstem (`illustrations/OfferLocal`, `OfferSync`, `OfferGrow`) → rząd CTA: Download free (primary + podpis „For Macs with Apple Silicon”), Open web app (outline), See plans (ghost) | `/features` |
 | `CtaSection` | wyśrodkowana wyspa `.framed` (64/32 px): `h2`, lead, link „Compare the plans”, Download (primary `xl`) + Create a free account (outline), drobna notka o starych wersjach | koniec każdej strony |
 | `PricingSection` | `SectionHead` → trzy karty planów (Personal wyróżniony) → nota o uczciwym korzystaniu z linkiem do regulaminu → nota o VAT i minimum Team; prop `compact` kończy tu z linkiem do `/pricing#comparison`, pełny wariant dodaje tabelę porównania i wyspę „Plan details” z zastrzeżeniami. Bez liczb godzin transkrypcji: Free „miesięczny przydział”, płatne „w cenie · obowiązują limity” (wartości pul podaje regulamin i strona dokumentacji o planach) | `/` (`compact`), `/pricing` |
 | `FaqSection` | `SectionHead` + `UAccordion` (multiple) w wyspie, kolumna 780 px | `/pricing#faq` |
@@ -232,9 +226,10 @@ końcu). Każda strona: `<main id="main">`, `usePageSeo({ path, meta, schema })`
 `c.meta.<strona>`, sekcje jako komponenty, na końcu `CtaSection`. Nowa trasa musi trafić do
 `pages` w `nuxt.config.ts` (prerender) i do `server/routes/sitemap.xml.ts`.
 
-- **Strona główna `/`** (`app/pages/index.vue`): `HeroSection` → `TrustStrip` → `OfferContext` → `PillarsSection` →
-  `StatsBand` → `ShowcaseTabs` → `UniqueSection` → `SecurityBand` → `WhatsNew` → `PricingSection compact` →
-  `CtaSection`. JSON-LD `SoftwareApplication` z listą funkcji i zrzutami.
+- **Strona główna `/`** (`app/pages/index.vue`): pięć aktów scrollytellingu z `app/components/story/`
+  (`HeroStage` → `HighlightsReel` → `MacStoryStage` → `IphoneStoryStage` → `PrivacyStage`), obok nich
+  `ChapterRail`, potem `WhatsNew` → `PricingSection compact` → `CtaSection`. JSON-LD `SoftwareApplication`
+  z listą funkcji (`unique.items`) i zrzutami. Opis aktów i silnika: „Strona główna: pięć aktów” niżej.
 - **Cennik `/pricing`**: `PricingSection :level="1"` (eyebrow „Pricing”, nagłówek „Start free. Make
   room for more.”; karty → tabela → „Plan details”) → `FaqSection` → `CtaSection`.
   Plany: Free (PLN 0, przycisk Download for macOS), Personal (PLN 49, `.framed`, Buy in the web app),
@@ -261,7 +256,145 @@ końcu). Każda strona: `<main id="main">`, `usePageSeo({ path, meta, schema })`
 Szablon nowej strony (np. `/meeting-bot`) w stylu prywatności: `SectionHead :level="1"` (eyebrow,
 `h1`, lead) w `.section > .wrap`, potem karty `.island` w siatce `repeat(3, minmax(0, 1fr))` →
 1 kolumna na wąskim ekranie (`@include below(sm)` albo `md`), tekst w `--text-secondary`, na końcu
-`CtaSection` lub prosty blok kontaktu. Bez nowych kolorów i fontów; tylko tokeny z tabeli.
+`CtaSection` lub prosty blok kontaktu. Bez nowych kolorów i fontów; tylko tokeny z tabeli. Siatka
+trzech równych kart tylko wtedy, gdy treść naprawdę ma trzy równorzędne części; inaczej układ
+redakcyjny, tabela albo scena z produktem (zob. „Zasady anty-slop”).
+
+### Strona główna: pięć aktów (wdrożone 2026-12-04)
+
+Hybryda „Apple × Surface”: kinowe, przypinane sceny na skórce Surface, bez nowych fontów i paczek npm.
+Treść w `c.home.{chapters,highlights,mac,iphone,privacy}`, dane w `app/data/shared.ts` (`chapters`,
+`highlights`, `macPhases`, `iphoneStates`, `iphoneTour`).
+
+- **Silnik** `app/composables/useScrollScene.ts`: akt to wysoki tor `.scene` (wysokość `--scene-track`)
+  z dzieckiem `.scene__sticky` (`position: sticky`, 100svh). Composable liczy postęp toru 0..1
+  (`IntersectionObserver` włącza pracę, `requestAnimationFrame` najwyżej raz na klatkę, pasywny
+  `scroll`) i zapisuje go jako `--p`, a numer bitu jako `--beat` i `data-beat`. Sceny rysuje CSS
+  (`transform`, `opacity`, `clip-path`). Nic nie przechwytuje kółka, klawiatury ani dotyku.
+- **Tryb kinowy** tylko dla `(min-width: 821px) and (min-height: 600px) and
+  (prefers-reduced-motion: no-preference)` (`CINEMA_QUERY`). Poza nim (telefony, niskie okna,
+  ograniczony ruch) każdy akt jest zwykłym, statycznym stosem z całą treścią i przyciskami.
+  `body` ma `overflow-x: clip` (nie `hidden`), żeby `sticky` działał.
+- **Akt 1 `HeroStage`** (220vh): jedyne `h1`, Pobierz / Załóż konto, `HeroVideo`, pod nim link wydania
+  (wideo 16:9 na desktopie, pionowe EN/PL na telefonie; ostry plakat i przycisk odtwarzania, przy błędzie
+  wraca plakat). Tekst odpływa, rama z filmem wjeżdża od dołu i rośnie do pełnego kadru. Lead ma jedno
+  krótkie zdanie (warunki nagrywania rozmówców są w akcie 3). W spoczynku rama stoi 36 px pod tekstem
+  (zmierzona wysokość tekstu trafia do CSS jako `--copy-bottom`), więc pierwszy ekran pokazuje plakat i
+  przycisk odtwarzania; przycisk siedzi w górnej części ramy i wraca na środek, gdy rama wypełnia kadr.
+  Na telefonie przycisk jest u góry pionowego plakatu, a podpis ma ciemną pigułkę.
+  Czysta typografia (od 2026-12-04): nagłówek ma dwa wiersze w tym samym kroju, pierwszy w
+  `--text-primary`, drugi (`.hero__title-soft`) w `--text-secondary`, bez gradientu tekstu
+  (`background-clip: text`) i bez rozmytej radialnej poświaty pod ramą (dawne `.hero__glow` i token
+  `--stage-glow` usunięte). Link wydania („Co nowego w IndexOne {version}” ze strzałką Lucide) stoi
+  pod plakatem `HeroVideo`, nie nad tytułem: to zwykły link tekstowy w `--text-secondary` z cienkim
+  podkreśleniem `--border-strong` (hover: `--text-primary`), bez ramki, tła, plakietki i
+  `backdrop-filter`; cel dotykowy ma co najmniej 44 px wysokości. Nagłówek otwiera stronę, a pierwszy ekran pokazuje więcej produktu. W trybie
+  kinowym link wisi pod ramą (`position: absolute`, nie zmienia `--lift`), jest odskalowany do
+  naturalnej wielkości i widać go, gdy rama wypełni kadr. Długi tekst się zawija, nie jest ucinany.
+  Przypis pod przyciskami (`.hero__note`) ma `--text-secondary`, nie `--text-muted`, bo na jasnym
+  tle telefonu `--text-muted` dawał za mały kontrast.
+- **Akt 2 `HighlightsReel`** (340vh w trybie kinowym): pozioma galeria pięciu wysp (Bez bota, Ivy na
+  żywo, Dowody, Touch ID, Mac + web + iPhone) z kropkami postępu, strzałkami (od 640 px) i klawiaturą
+  (← → Home End). W trybie kinowym akt jest przypięty, a przewijanie strony przesuwa galerię slajd po
+  slajdzie (krótki postój na każdym, bez `scroll-snap`); kropka, strzałka lub klawisz przewijają stronę
+  do miejsca danego slajdu, a Play/Pause znika. Poza trybem kinowym galeria przesuwa się palcem ze
+  `scroll-snap` i ma Play/Pause; autoodtwarzanie tylko w widoku i bez ograniczonego ruchu. Na telefonie
+  boczne slajdy się nie zmniejszają, więc ich link zachowuje cel 44 px.
+- **Scrubbing klatek na `<canvas>`** (akty 3 i 4, wdrożone 2026-12-04): dwie sekwencje po 72 klatki
+  WebP z `public/assets/story-frames/{mac,iphone}/frame-001.webp … frame-072.webp` (Mac 1280 × 800,
+  iPhone 1080 × 900, jasna scena `#f4f7fb` z poświatą IndexOne; opis faz w `manifest.json` i
+  `app/data/storyFrames.ts`). `story/FrameCanvas.vue` + `app/composables/useFrameScrubber.ts`:
+  - postęp toru 0..1 z `useScrollScene` → indeks `floor(p × 72)`, więc każda 1/3 toru to dokładnie
+    24 klatki jednej fazy (0–23, 24–47, 48–71);
+  - pod canvasem zawsze leży `frame-001.webp` jako zwykły `<img>` renderowany na serwerze (plakat):
+    przed pierwszym rysunkiem, bez JavaScriptu i przy błędzie scena nigdy nie jest pusta ani czarna;
+    gdy nie wczyta się nawet `frame-001.webp`, ten sam `<img>` przechodzi na ostry kadr spoza
+    sekwencji (prop `fallback`): w Akcie 3 jasny zrzut transkrypcji `screens/transcript-light.webp`
+    (1600×1000, te same proporcje), w Akcie 4 `promo-iphone-poster.webp` w całości (`contain`) na
+    jasnej powierzchni ramki; dopiero gdy i on zawiedzie, obraz jest ukryty i zostaje sama powierzchnia;
+  - klatki wczytuje wyłącznie `new Image()` + `decode()` z tej samej domeny (żadnych zapytań
+    sieciowych z kodu ani zewnętrznych adresów): najpierw klatki kluczowe (co 6., plus ostatnia) w
+    `requestIdleCallback`, a gdy akt jest 600 px od widoku (`IntersectionObserver`), cała sekwencja,
+    najbliższe bieżącej klatki najpierw, najwyżej 6 naraz;
+  - rysuje najbliższą już zdekodowaną klatkę, tylko gdy zmienia się jej indeks, najwyżej raz na
+    `requestAnimationFrame`; bufor canvasu = rozmiar CSS × `devicePixelRatio` (maks. 2), liczony z
+    `clientWidth` (transformacje sceny go nie zmieniają) i od razu przerysowywany po zmianie rozmiaru;
+  - `data-state` na `.frame-canvas`: `poster` (wyłączony albo przed pierwszą klatką), `canvas`,
+    `fallback` (żadna klatka się nie wczytała);
+  - poza trybem kinowym (telefony, niskie okna, ograniczony ruch) canvas nie pobiera nic: każda faza
+    ma swój statyczny kadr `frame-012`, `frame-036`, `frame-068` (`loading="lazy"`) pod opisem;
+    kadr, który się nie wczyta (`useBrokenStills`), w Akcie 3 zamienia się na jasny zrzut aplikacji
+    danej fazy (`macPhases[].shot.light`), a w Akcie 4 znika, bo ramka niżej pokazuje plakat;
+  - oprawa `.story-frame` (`_base.scss`): karta `--round-xl` na `--story-frame-surface` z obwódką
+    `--story-frame-edge` i miękkim cieniem `--story-frame-shadow` (w ciemnym motywie biała obwódka
+    16 % i poświata akcentu), wspólna dla canvasu i statycznych kadrów.
+- **Akt 3 `MacStoryStage`** (360vh): po lewej trzy kroki (nagrywanie → pytanie do Ivy ze źródłami →
+  Markdown i blokada Touch ID) z paskiem postępu; tylko bieżący krok pokazuje swój opis, pozostałe sam
+  tytuł. Po prawej ramka `.story-frame` z `FrameCanvas`, która w pierwszych 10 % toru wjeżdża i
+  dorasta do pełnej skali. Tytuł kroku jest przyciskiem (cel ≥ 44 px, w trybie kinowym cała karta,
+  `aria-current="step"`): przewija stronę do klatki 12, 36 lub 68 danej fazy. Statycznie: krok, a pod
+  nim jego kadr (lista do 880 px szerokości).
+- **Akt 4 `IphoneStoryStage`** (340vh): kopia i cztery stany po lewej, ramka z `FrameCanvas` po prawej.
+  Fazy po 1/3 toru: wjazd i zoom iPhone'a (stan „Nagrywaj telefonem”), przewijanie notatki Ivy w
+  ekranie (stany „Notatka od Ivy” i „Każde słowo”), odsłonięcie Maca i aplikacji web (stan „Jedna
+  biblioteka”). Tytuły stanów przewijają do swojej fazy jak w akcie 3. Pod ramką przycisk odtwarza
+  pełny klip `promo-iphone.{webm,mp4}` (`preload="none"`) w ramce, w całości (`object-fit: contain` na
+  tej samej jasnej powierzchni); do startu widać `promo-iphone-poster.webp`, a błąd lub zablokowane
+  `play()` przywraca klatkę sceny i przycisk. Statycznie: kadr fazy pod stanem (do 640 px; na telefonie
+  dwa pierwsze kadry kadrowane do 4:5, żeby telefon był większy), potem ramka z plakatem i przyciskiem.
+- **Nagłówki aktów** (od 2026-12-04): eyebrow ma tylko Akt 3 („Na Macu”), bo jego nagłówek nie
+  nazywa urządzenia. Akty 2, 4 i 5 zaczynają się od `h2`: eyebrow powtarzał nagłówek i etykietę
+  `ChapterRail`.
+- **Akt 5 `PrivacyStage`** (200vh): „Na tym Macu” obok przerywanej wyspy „W chmurze · opcjonalnie”,
+  potem nota o zgodzie i filtrze oraz link do `/privacy`. Twierdzenia jak na `/privacy`, ale prostym
+  językiem: bez nazw technologii (szyfrowanie, serwery w UE, usuwanie danych przed wysłaniem).
+- **`ChapterRail`**: od 1240 px stała szyna pięciu kropek po prawej; bieżący rozdział to pionowa
+  belka, etykiety na hover i focus, linki `#product`, `#highlights`, `#mac`, `#iphone`,
+  `#privacy-model`. Znika poza aktami. Tam, gdzie widać szynę, galeria wyróżników wygasza krawędzie
+  (`mask-image`), więc wystający slajd nie wchodzi pod kropki.
+- Tokeny scen w `_themes.scss` (jasny i ciemny): `--stage-bg`, `--bezel-mac*`,
+  `--bezel-chrome`, `--bezel-phone*`, `--bezel-shadow`, `--screen-*` oraz ramki sekwencji klatek
+  `--story-frame-surface`, `--story-frame-edge`, `--story-frame-shadow`.
+
+## Zasady anty-slop (od 2026-12-04)
+
+Pierwsze wrażenie powstaje w ok. 50 ms; szablonowe „AI-owe” wzorce od razu obniżają wiarygodność.
+Te same zasady są w `AGENTS.md` i w skillu `site-content` (lista kontrolna). Obowiązują każdą stronę
+i każdy język.
+
+1. **Kolor i powierzchnie.** Żadnego gradientowego tekstu (`background-clip: text`), szczególnie
+   fioletowo-niebieskiego; żadnych rozmytych radialnych plam (`radial-gradient` + `filter: blur()`),
+   neonowych cieni-poświat ani dekoracyjnych pasków przy lewej krawędzi. Płaskie, kontrastowe
+   powierzchnie (`--surface-raised`, `--surface`), ramka 1 px `--border`, kolory tylko z tokenów.
+   Wyjątki to udokumentowane prymitywy marki: malowane niebo Surface (`--sky`) jako tło całej strony,
+   oficjalne znaki IndexOne i Ivy oraz szkło (`.glass`) wyłącznie na pływających kontrolkach nad
+   ruchomą treścią (Play/Pause na filmie, dok galerii, etykiety `ChapterRail`), nigdy jako ozdoba
+   statycznego tekstu.
+2. **Kompozycja.** Nie „pigułka + wyśrodkowany nagłówek + trzy równe karty z kolorowymi ikonami”.
+   Bez ramek w ramkach, bez eyebrow czy pigułki nad każdym nagłówkiem, bez dekoracyjnych
+   `01 / 02 / 03`. Zmienny rytm: sceny produktu na całą szerokość, układy redakcyjne, tabele;
+   grupowanie odstępem zamiast obwódki. W jednej strefie ekranu jedna akcja główna i najwyżej trzy
+   poboczne; plakietka tylko dla prawdziwego statusu („Optional”).
+3. **Prawdziwy produkt.** Zrzuty, nagrania i sekwencje klatek z aplikacji (z harnessu zrzutów,
+   nigdy z prawdziwej biblioteki), sprawdzone liczby i specyfikacje. Bez zdjęć stockowych,
+   ilustracji-wypełniaczy, surowych emoji jako ikon, zmyślonych metryk, fałszywych opinii i
+   wykresów bez danych. Ikony z jednej rodziny (Lucide, `i-lucide-*`) o tej samej grubości kreski.
+4. **Typografia, ruch, stany.** Skala typografii i odstępów z tej sekcji i z tokenów, bez „magicznych”
+   wartości i bez jednego wyróżnionego słowa w gradiencie lub kursywie. Ruch tylko celowy: jedna
+   zaplanowana sekwencja (sceny `useScrollScene`) albo przejście stanu, zawsze z
+   `prefers-reduced-motion: reduce` jako statycznym stosem. Każdy widok z danymi ma cztery stany:
+   pusty, ładowanie, błąd, przepełnienie (długie niemieckie i polskie słowa), plus `focus-visible`,
+   `active`, `disabled`; nic dostępnego tylko na hover.
+5. **Tekst.** Zakazane słowa-wytrychy i ich odpowiedniki w tłumaczeniach: „all-in-one”, „elevate”,
+   „supercharge”, „seamless”, „robust”, „delve”, „cutting-edge”, „state-of-the-art”,
+   „game-changing”, „unlock”, „harness”, „empower”, „streamline”; bez wstępów typu „In today's
+   fast-paced world…”, „Look no further”, kontrastów „It's not just X, it's Y” i udawanych
+   powitań. Konkretne, sprawdzalne twierdzenia o tym, co robi IndexOne; test czytania na głos i test
+   zamiany (jeśli konkurent może przejąć nagłówek bez zmian, napisz go od nowa).
+6. **Referencje i audyt.** Każdą nową stronę zaczyna się od 2–3 realnych referencji (zrzuty w
+   `docs/design/references/`, nazwane wzorce z tego dokumentu), nie od przymiotników „nowoczesny i
+   czysty”. Audyt anty-slop dwa razy: przed kodem (brief) i przed oddaniem (zrzuty w jasnym i ciemnym
+   motywie, 375 px i desktop).
 
 ## Zasady treści (z `AGENTS.md`, `CLAUDE.md` = `@AGENTS.md`, skill `site-content`)
 
@@ -439,7 +572,7 @@ Historyczna uwaga nr 6 wyżej opisuje starszy stan; aktualny kod stopki już ma 
   Brak ilustracji nie może ukryć tekstu lub CTA. Wszystkie nazwy CTA niepuste (obecnie Free ma pusty tekst).
 - `section` z unikalnym `aria-labelledby`; h2 na stronie głównej, h1 cennika, nazwy planów o poziom niżej.
   Linki i `UButton`, bez klikalnych całych kart. Tab w kolejności wizualnej, Enter aktywuje link;
-  focus 2 px `--accent`, offset 3 px, nieucięty przez ramę. Cele dotykowe co najmniej 44 px.
+  focus 2 px `--accent`, offset 3 px, nieucięty przez ramę. Cele dotykowe co najmniej 44 px (w `_base.scss` do 820 px i przy dotyku: przełącznik walut, przycisk menu w nagłówku, kopiowanie polecenia Homebrew i każdy przycisk Nuxt UI w `main`, np. przyciski kart planów).
 - Tekst co najmniej 4,5:1, duża cena 3:1; sprawdzić rzeczywiste złożenie tokenów w obu motywach.
   Nie używać `--ivy` jako drobnego tekstu. Brak automatycznej animacji SVG; respektować reduced motion.
 - 1440 px: trzy kolumny korzyści i planów. 768 px: trzy korzyści z tekstem pod ilustracją,
