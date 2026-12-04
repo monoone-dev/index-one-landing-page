@@ -149,7 +149,7 @@ const announce = computed(() => latest ? fill(c.value.home.announce.text, { vers
 
   &__stage {
     position: relative;
-    max-width: 1040px;
+    max-width: 1280px;
     margin-top: 64px;
 
     @include below(sm) {
