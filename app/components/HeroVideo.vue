@@ -2,6 +2,9 @@
 const c = useContent()
 const { locale } = useI18n()
 const tour = computed(() => `/assets/indexone-tour-${locale.value === 'pl' ? 'pl' : 'en'}`)
+// Wider screens get the 16:9 cut (English for every language); phones keep the vertical tour.
+const WIDE = '(min-width: 821px)'
+const WIDE_TOUR = '/assets/indexone-tour-wide'
 const player = useTemplateRef<HTMLVideoElement>('player')
 const started = ref(false)
 let playRequest = 0
@@ -21,7 +24,8 @@ async function play() {
   if (!video || video.hasAttribute('src')) return
   const request = ++playRequest
   const extension = video.canPlayType('video/webm; codecs="vp9, opus"') ? 'webm' : 'mp4'
-  video.src = `${tour.value}.${extension}`
+  const base = window.matchMedia(WIDE).matches ? WIDE_TOUR : tour.value
+  video.src = `${base}.${extension}`
   try {
     await video.play()
     if (request === playRequest) started.value = true
@@ -46,16 +50,18 @@ onBeforeUnmount(reset)
       :controls="started"
       :aria-label="c.hero.videoLabel"
     />
-    <img
-      v-if="!started"
-      class="hero-video__poster"
-      :src="`${tour}.webp`"
-      width="1080"
-      height="1920"
-      alt=""
-      fetchpriority="high"
-      decoding="async"
-    >
+    <picture v-if="!started">
+      <source :media="WIDE" :srcset="`${WIDE_TOUR}.webp`" width="1600" height="900">
+      <img
+        class="hero-video__poster"
+        :src="`${tour}.webp`"
+        width="1080"
+        height="1920"
+        alt=""
+        fetchpriority="high"
+        decoding="async"
+      >
+    </picture>
     <button v-if="!started" class="hero-video__play" type="button" aria-controls="hero-video" @click="play">
       <span class="hero-video__disc"><UIcon name="i-lucide-play" /></span>
       <span>{{ c.hero.play }}</span>
@@ -69,6 +75,11 @@ onBeforeUnmount(reset)
   width: min(100%, 24rem, calc(75svh * 9 / 16));
   aspect-ratio: 9 / 16;
   margin-inline: auto;
+
+  @media (min-width: 821px) {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
   overflow: hidden;
   border-radius: var(--radius);
   background: var(--surface-solid);
