@@ -54,6 +54,7 @@ Tutto ciò che segue avviene solo dopo che lo attivi, fai l'accesso o premi un p
 | Connettori | La tua query di ricerca, con i dati personali rimossi prima | Brave, Jira, Slack, Notion o ClickUp |
 | Plugin e skill di Ivy | La tua richiesta di sfogliarli, installarli o attivarli | Il tuo account IndexOne |
 | Feedback | La tua segnalazione, e lo screenshot, le immagini e i dettagli tecnici che lasci allegati | Server di IndexOne |
+| Segnalazioni di errori | Solo se acconsenti: il tipo di errore, il punto nel codice, la versione dell'app e del sistema, il modello di schermata e un numero di segnalazione casuale. Nessuna riunione, nota, testo dell'errore, account o e-mail. Si disattiva in Settings › Privacy & Security | Il server di IndexOne |
 | Download dei modelli | Una richiesta di download. Nessun contenuto delle riunioni | Hugging Face |
 
 ### Spazi Personal e dell'organizzazione

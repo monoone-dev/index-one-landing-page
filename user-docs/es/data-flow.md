@@ -54,6 +54,7 @@ Todo lo que sigue ocurre solo después de que lo actives, inicies sesión o puls
 | Conectores | Tu consulta de búsqueda, con los datos personales eliminados antes | Brave, Jira, Slack, Notion o ClickUp |
 | Plugins y skills de Ivy | Tu solicitud de explorarlos, instalarlos o activarlos | Tu cuenta de IndexOne |
 | Comentarios | Tu informe, y la captura de pantalla, las imágenes y los detalles técnicos que dejes adjuntos | El servidor de IndexOne |
+| Informes de errores | Solo si lo aceptas: el tipo de error, el lugar en el código, la versión de la app y del sistema, la plantilla de pantalla y un número de informe aleatorio. Sin reuniones, notas, texto del error, cuenta ni correo. Se desactiva en Settings › Privacy & Security | El servidor de IndexOne |
 | Descargas de modelos | Una solicitud de descarga. Sin contenido de reuniones | Hugging Face |
 
 ### Espacios personales y de organización

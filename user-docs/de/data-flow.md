@@ -54,6 +54,7 @@ Alles Folgende geschieht erst, nachdem Sie es einschalten, sich anmelden oder ei
 | Connectors | Ihre Suchanfrage, vorher von persönlichen Angaben bereinigt | Brave, Jira, Slack, Notion oder ClickUp |
 | Plugins und Ivy-Skills | Ihre Anfrage, sie zu durchsuchen, zu installieren oder einzuschalten | Ihr IndexOne-Konto |
 | Feedback | Ihr Bericht sowie der Screenshot, die Bilder und die technischen Angaben, die Sie angehängt lassen | Der Server von IndexOne |
+| Fehlerberichte | Nur wenn Sie zustimmen: der Fehlertyp, die Stelle im Code, die App- und Systemversion, die Bildschirmvorlage und eine zufällige Berichtsnummer. Keine Meetings, Notizen, Fehlertexte, Konto- oder E-Mail-Angaben. Ausschalten unter Settings › Privacy & Security | Der Server von IndexOne |
 | Modell-Downloads | Eine Download-Anfrage. Kein Meeting-Inhalt | Hugging Face |
 
 ### Persönliche und Organisationsbereiche

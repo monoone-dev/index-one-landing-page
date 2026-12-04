@@ -54,6 +54,7 @@ IndexOne 以在你的 Mac 上运行为先。本页列出 IndexOne 中的每一�
 | 连接器 | 你的搜索查询，已先去除个人信息 | Brave、Jira、Slack、Notion 或 ClickUp |
 | 插件和 Ivy 技能 | 你浏览、安装或开启它们的请求 | 你的 IndexOne 账户 |
 | 反馈 | 你的报告，以及你保留在其中的截图、图片和技术信息 | IndexOne 的服务器 |
+| 错误报告 | 仅在你同意时发送：错误类型、代码中的位置、应用和系统版本、屏幕模板以及一个随机报告编号。不含会议、笔记、错误文本、账户或电子邮件。可在 Settings › Privacy & Security 中关闭 | IndexOne 的服务器 |
 | 模型下载 | 一个下载请求。不含会议内容 | Hugging Face |
 
 ### Personal 和组织空间
