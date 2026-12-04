@@ -66,6 +66,7 @@ const content: SiteContent = {
     note: 'Apple Silicon（M1以降） · macOS 13.4以降 · 署名・公証済み · Macではアカウント不要',
     videoLabel: 'Mac、ブラウザー、iPhoneで使うIndexOneの製品ツアー',
     play: 'ツアーを見る',
+    controls: { play: '再生', pause: '一時停止', mute: 'ミュート', unmute: 'ミュート解除', fullscreen: '全画面', exitFullscreen: '全画面を終了', seek: 'シーク', replay: 'もう一度再生' },
   },
   home: {
     announce: { badge: '新着', text: 'IndexOne {version} をリリースしました。変更点を見る' },

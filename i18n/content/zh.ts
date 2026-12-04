@@ -66,6 +66,7 @@ const content: SiteContent = {
     note: 'Apple Silicon（M1 及更新机型）· macOS 13.4+ · 已签名并通过公证 · 在 Mac 上使用无需账户',
     videoLabel: 'IndexOne 产品导览，涵盖 Mac、浏览器和 iPhone',
     play: '观看导览',
+    controls: { play: '播放', pause: '暂停', mute: '静音', unmute: '取消静音', fullscreen: '全屏', exitFullscreen: '退出全屏', seek: '跳转', replay: '重新播放' },
   },
   home: {
     announce: { badge: '新版本', text: 'IndexOne {version} 已发布，看看有哪些变化' },
