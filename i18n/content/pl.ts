@@ -66,6 +66,7 @@ const content: SiteContent = {
     note: 'Apple Silicon (M1 lub nowszy) · macOS 13.4+ · podpisany i notaryzowany · na Macu bez zakładania konta',
     videoLabel: 'Prezentacja IndexOne na Macu, w przeglądarce i na iPhonie',
     play: 'Obejrzyj prezentację',
+    controls: { play: 'Odtwórz', pause: 'Wstrzymaj', mute: 'Wycisz', unmute: 'Włącz dźwięk', fullscreen: 'Pełny ekran', exitFullscreen: 'Zamknij pełny ekran', seek: 'Przewiń', replay: 'Odtwórz ponownie' },
   },
   home: {
     announce: { badge: 'Nowość', text: 'Wyszło IndexOne {version} — zobacz, co się zmieniło' },

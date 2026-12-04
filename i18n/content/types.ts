@@ -81,6 +81,8 @@ export interface SiteContent {
     note: string
     videoLabel: string
     play: string
+    /** Labels of the hero player's own controls (screen readers and tooltips). */
+    controls: { play: string, pause: string, mute: string, unmute: string, fullscreen: string, exitFullscreen: string, seek: string, replay: string }
   }
   home: {
     /** The announcement pill above the hero, with a {version} placeholder. */
