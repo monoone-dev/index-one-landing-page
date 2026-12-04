@@ -1,8 +1,5 @@
-import latest from '#release-latest'
 
 const repo = 'https://github.com/monoone-dev/index-one-landing-page'
-/** The newest release in `release-notes/`, without the leading `v`; its DMG is the download button. */
-const version = latest.tag.slice(1)
 
 export const site = {
   name: 'IndexOne',
@@ -26,8 +23,8 @@ export const site = {
     signup: 'https://app.index-one.io/login',
     /** The web app publishes the legal documents in Polish (binding) and English: `useLegalDocs`. */
     legal: 'https://app.index-one.io/legal/',
-    /** The DMG itself, not the release page with its five files (same URL pattern as the Homebrew cask). */
-    download: `${repo}/releases/download/v${version}/IndexOne-${version}.dmg`,
+    /** The API redirects to the DMG of the newest release, so the button never points at an old version. */
+    download: 'https://api.index-one.io/v1/download/mac',
     /** The release page, for the checksums and the other files. */
     latestRelease: `${repo}/releases/latest`,
     releases: `${repo}/releases`,
