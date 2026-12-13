@@ -2,6 +2,7 @@
 const repo = 'https://github.com/monoone-dev/index-one-landing-page'
 
 export const site = {
+  contactEmail: 'one@monoone.dev',
   name: 'IndexOne',
   assistant: 'Ivy',
   organization: 'MonoOne',

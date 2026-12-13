@@ -661,7 +661,8 @@ const content: SiteContent = {
     withdrawal: '撤回権（EN）',
     dpa: 'データ処理契約（EN）',
     meetingBot: '会議ボット：参加者へのお知らせ',
-    contact: 'お問い合わせ',
+    contact: 'MonoOne へのお問い合わせ',
+    support: 'IndexOne サポート',
     community: '質問と回答',
   },
 }

@@ -661,7 +661,8 @@ const content: SiteContent = {
     withdrawal: '撤回权（EN）',
     dpa: '数据处理协议（EN）',
     meetingBot: '会议机器人：参会者须知',
-    contact: '联系我们',
+    contact: '联系 MonoOne',
+    support: 'IndexOne 支持',
     community: '问答',
   },
 }
