@@ -21,14 +21,12 @@ const links = computed(() => [
 const docs = useLegalDocs()
 const supportAddress = site.links.support.replace('mailto:', '')
 
-const legalLinks = computed<{ label: string, aria?: string, to: string | ReturnType<typeof to>, external?: boolean }[]>(() => [
+const legalLinks = computed<{ label: string, to: string | ReturnType<typeof to>, external?: boolean }[]>(() => [
   { label: c.value.footer.terms, to: docs.value.terms, external: true },
   { label: c.value.footer.privacyPolicy, to: docs.value.privacy, external: true },
   { label: c.value.footer.withdrawal, to: docs.value.withdrawal, external: true },
   { label: c.value.footer.dpa, to: docs.value.dpa, external: true },
   { label: c.value.footer.meetingBot, to: to('/meeting-bot') },
-  // The address itself is the link text, so it can be read and copied; the accessible name adds what it is for.
-  { label: supportAddress, aria: `${c.value.footer.contact}: ${supportAddress}`, to: site.links.support, external: true },
   { label: c.value.footer.community, to: `${site.links.discussions}/categories/q-a`, external: true },
 ])
 
@@ -47,8 +45,24 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
           </NuxtLink>
         </nav>
       </div>
+      <div class="foot__contacts">
+        <div>
+          {{ c.footer.contact }}
+          <a class="foot__mail" :href="`mailto:${site.contactEmail}`">
+            <UIcon name="i-lucide-mail" aria-hidden="true" />
+            {{ site.contactEmail }}
+          </a>
+        </div>
+        <div>
+          {{ c.footer.support }}
+          <a class="foot__mail" :href="site.links.support">
+            <UIcon name="i-lucide-circle-help" aria-hidden="true" />
+            {{ supportAddress }}
+          </a>
+        </div>
+      </div>
       <nav class="foot__docs" :aria-label="c.footer.legalNav">
-        <NuxtLink v-for="link in legalLinks" :key="link.label" :to="link.to" :external="link.external" :aria-label="link.aria">
+        <NuxtLink v-for="link in legalLinks" :key="link.label" :to="link.to" :external="link.external">
           {{ link.label }}
         </NuxtLink>
       </nav>
@@ -101,12 +115,41 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
     }
   }
 
+  &__contacts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 44px;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+
+    div {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+
+    @media (max-width: 720px) {
+      &, div {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      div {
+        gap: 0;
+      }
+    }
+  }
+
   &__docs {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 4px 20px;
-    margin-top: 22px;
+    margin-top: 14px;
     padding-top: 16px;
     border-top: 1px solid var(--border);
 
@@ -123,6 +166,34 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
       @include coarse-pointer {
         padding: 10px 4px;
       }
+    }
+  }
+
+  &__mail {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 550;
+    overflow-wrap: anywhere;
+
+    :deep(svg) {
+      flex-shrink: 0;
+      color: var(--accent-text);
+      font-size: 17px;
+    }
+
+    &:hover,
+    &:active {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
     }
   }
 

@@ -309,6 +309,7 @@ export interface SiteContent {
     meetingBot: string
     /** The support e-mail link. */
     contact: string
+    support: string
     /** The public questions and answers on GitHub Discussions. */
     community: string
   }

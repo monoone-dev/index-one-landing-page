@@ -661,7 +661,8 @@ const content: SiteContent = {
     withdrawal: 'Prawo odstąpienia',
     dpa: 'Umowa powierzenia (DPA)',
     meetingBot: 'Bot Meet: informacja dla uczestników',
-    contact: 'Kontakt',
+    contact: 'Kontakt z MonoOne',
+    support: 'Pomoc IndexOne',
     community: 'Pytania i odpowiedzi',
   },
 }

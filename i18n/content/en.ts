@@ -661,7 +661,8 @@ const content: SiteContent = {
     withdrawal: 'Right of withdrawal',
     dpa: 'Data processing agreement',
     meetingBot: 'Meeting bot: information for participants',
-    contact: 'Contact',
+    contact: 'Contact MonoOne',
+    support: 'IndexOne support',
     community: 'Questions and answers',
   },
 }

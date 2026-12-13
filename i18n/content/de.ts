@@ -661,7 +661,8 @@ const content: SiteContent = {
     withdrawal: 'Widerrufsrecht (EN)',
     dpa: 'Auftragsverarbeitungsvertrag (EN)',
     meetingBot: 'Meeting-Bot: Hinweise für Teilnehmende',
-    contact: 'Kontakt',
+    contact: 'Kontakt zu MonoOne',
+    support: 'IndexOne-Support',
     community: 'Fragen und Antworten',
   },
 }

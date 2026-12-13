@@ -661,7 +661,8 @@ const content: SiteContent = {
     withdrawal: 'Derecho de desistimiento (EN)',
     dpa: 'Acuerdo de tratamiento de datos (EN)',
     meetingBot: 'Bot de reuniones: información para participantes',
-    contact: 'Contacto',
+    contact: 'Contacta con MonoOne',
+    support: 'Soporte de IndexOne',
     community: 'Preguntas y respuestas',
   },
 }
