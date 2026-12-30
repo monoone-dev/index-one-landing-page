@@ -1,29 +1,22 @@
 ---
-title: Lokaler MCP-Server und KI-Apps
-description: Lassen Sie Claude und andere KI-Apps Ihre IndexOne-Meetings lesen: über einen MCP-Server auf Ihrem Mac und einen für Cloud-Bereiche mit persönlichem Token.
-keywords: mcp, lokaler server, remote mcp, mcp-token, claude desktop, claude code, ki-apps, konfiguration, bearer token, schreibgeschützt, workspaces, organisationen, agenten-leitfaden, skill-paket, vault skills
+title: KI-Apps über MCP verbinden
+description: Claude, Codex oder andere KI-Apps Meetings und Notizen lesen lassen, über einen Server auf dem Mac oder ein Token für Cloud-Spaces.
+keywords: mcp, meine agenten, lokaler mcp-server, remote-mcp, claude desktop, claude code, codex, cursor, token, bearer, lesebereich, agentenzugriff
 ---
 
-IndexOne kann auf Ihrem Mac einen kleinen Server betreiben, über den KI-Apps wie Claude Desktop und Claude Code Ihre Meetings und Notizen lesen können. Er nutzt MCP, das Model Context Protocol. Der Server ist schreibgeschützt, lauscht nur auf diesem Mac und ist aus, bis Sie ihn einschalten.
+Claude, Codex, Cursor und andere Apps mit MCP-Unterstützung können Ihre Meetings und Notizen in IndexOne durchsuchen und lesen. Ändern können sie nichts. Nutzen Sie den lokalen Server für das, was auf Ihrem Mac liegt, und ein Token für **Persönlich** und Organisationen in der Cloud.
 
-## Was der Server ist
+## Eine App auf dem Mac verbinden
 
-- **Nur lokal.** Er lauscht auf `127.0.0.1:8765`. Nichts davon ist aus dem Internet erreichbar, und Anfragen an einen anderen Hostnamen werden abgewiesen.
-- **Schreibgeschützt.** Eine KI-App kann Ihre Meetings durchsuchen und lesen, aber nie schreiben oder ändern.
-- **Durch einen Schlüssel geschützt.** Jede Anfrage muss den privaten Schlüssel aus Ihrer Konfiguration enthalten.
-- **Was danach passiert, entscheidet die verbundene App.** Der Server antwortet nur auf diesem Mac, aber eine KI-App, die Ihre Meetings liest, kann das Gelesene an ihr eigenes Cloud-Modell senden. Verbinden Sie nur Apps, denen Sie diese Inhalte anvertrauen.
-- **Beachtet Sperren.** Meetings in einem gesperrten Ordner bleiben vor KI-Apps verborgen, sofern Sie den Ordner nicht in IndexOne entsperrt haben, und die Kopien von Personal und Ihren Organisationen sind nicht lesbar, solange IndexOne selbst gesperrt ist. Siehe [Das Sperrmodell](/docs/lock-model/).
+1. Öffnen Sie in der Mac-App Einstellungen › Meine Agenten.
+2. Wählen Sie unter **Lokaler MCP-Server** die Option **Starten**. Bei einer neuen Installation ist der Server aus.
+3. Wählen Sie **Konfiguration kopieren**.
+4. Fügen Sie sie in die MCP-Konfiguration Ihrer KI-App ein und starten Sie diese App neu.
 
-KI-Apps können Meetings, Transkripte, Notizen und importierte Dokumente nach Wörtern oder nach Bedeutung durchsuchen, Notiz, Transkript und Themen eines Meetings lesen, offene Zusagen auflisten, eine Zusammenfassung von allem über eine Person oder ein Projekt erstellen und Ihre Workspaces, Notizordner, Projekte und Organisationsaufgaben durchsehen.
+> [!WARNING]
+> Eine verbundene App kann an ihren eigenen KI-Anbieter senden, was sie liest. Verbinden Sie nur Apps, denen Sie Ihre Meetings anvertrauen.
 
-## Einschalten
-
-1. Öffnen Sie Settings › Connectors und suchen Sie **Local server for Claude**.
-2. Schalten Sie **Turn on the local server** ein. Claude Desktop und Claude Code können sich nur verbinden, solange er an ist.
-3. Wählen Sie unter **Config** die Option **Copy config**.
-4. Fügen Sie sie in Ihre Claude-Konfiguration ein und starten Sie Claude neu.
-
-Die kopierte Konfiguration sieht so aus, mit Ihrem eigenen Schlüssel anstelle des Platzhalters:
+Die kopierte Konfiguration enthält Ihren eigenen Schlüssel anstelle von `<your-token>`:
 
 ```json
 {
@@ -39,48 +32,43 @@ Die kopierte Konfiguration sieht so aus, mit Ihrem eigenen Schlüssel anstelle d
 }
 ```
 
-> [!WARNING]
-> Die Konfiguration enthält einen privaten Schlüssel für Ihren lokalen Server. Wer ihn hat, kann Ihre Meetings lesen. Behalten Sie ihn daher für sich und fügen Sie ihn nie in ein Ticket oder einen Chat ein.
+Der Schlüssel öffnet Ihre Meetings für jedes Programm auf Ihrem Mac, das ihn hat. Halten Sie ihn also geheim. Der Server lauscht nur auf Ihrem Mac und ist aus dem Internet nicht erreichbar. Er funktioniert, solange IndexOne läuft.
 
-Steht auf der Karte, dass eine andere App den Port belegt, beenden Sie diese App. IndexOne verbindet sich dann von selbst, ein Neustart ist nicht nötig.
+Meldet die Karte, dass eine andere App den Port belegt, beenden Sie diese App. IndexOne verbindet sich dann von selbst.
 
-## Wählen, welche Workspaces KI-Apps lesen dürfen
+## Wählen, was die App lesen darf
 
-Unter **Workspaces Claude can read** hat jeder Workspace einen eigenen Schalter: On this Mac (Notizen und Meetings, die auf diesem Mac gespeichert sind), Personal und jede Ihrer Organisationen.
+**Lesebereich** auf derselben Karte hat zwei Optionen:
 
-- On this Mac und Personal sind an, sofern Sie sie nicht ausschalten.
-- **Organisationen sind aus**, bis Sie sie einschalten.
-- Eine KI-App liest eine Organisation nur, wenn sie diese Organisation in ihrer Anfrage nennt.
+- **Auf diesem Mac** beschränkt Apps auf das, was Sie auf diesem Mac aufbewahren.
+- **Ausgewählte Orte** gibt jedem Ort einen eigenen Schalter.
 
-Wenn eine KI-App vor [3.17](/changelog/#v3.17.0) eine Organisation genutzt hat, schalten Sie diese Organisation erneut ein.
+**Auf diesem Mac** und **Persönlich** sind an, bis Sie sie ändern. Organisationen sind aus, bis Sie sie einschalten, und eine App liest eine nur, wenn sie sie namentlich anfragt.
 
-## Programme, die IndexOne startet
+Gesperrte Ordner, Notizen und Meetings bleiben für Apps verborgen, bis Sie sie entsperren. Solange IndexOne selbst gesperrt ist, können Apps nichts lesen. Siehe [App und Ordner sperren](/docs/app-lock/).
 
-Bevor IndexOne in Ihrem Auftrag ein Programm startet, etwa einen neuen Pfad zu Claude Code, den Sie unter Settings › Connectors festlegen, bittet es Sie in einem Dialog, der das Programm nennt, um Bestätigung. Sagen Sie nein, läuft nichts.
+## Eine App mit Ihren Cloud-Orten verbinden
 
-## Remote-MCP für Ihre Cloud-Bereiche
+Das funktioniert ohne die Mac-App. Die Serveradresse lautet `https://api.index-one.io/mcp`.
 
-Personal und Organisationsbereiche liegen bei IndexOne im Web und haben einen eigenen schreibgeschützten MCP-Server unter `https://api.index-one.io/mcp`. Er funktioniert ohne die Mac-App.
+1. Öffnen Sie in der [Web-App](https://app.index-one.io/) Einstellungen › Meine Agenten und wählen Sie **Neues Token**.
+2. Benennen Sie es, wählen Sie, welche Orte es lesen kann und wann es abläuft, und wählen Sie dann **Token erstellen**.
+3. Kopieren Sie die Einrichtung für **Claude Code**, **Codex** oder **Cursor und andere**. Das Token wird nur einmal angezeigt.
 
-1. Öffnen Sie in IndexOne im Web Settings › Connectors und erstellen Sie ein persönliches MCP-Token. Wählen Sie, welche Organisationen es lesen darf und wann es abläuft.
-2. Kopieren Sie das Token. Es wird nur einmal angezeigt.
-3. Fügen Sie den Server mit dem Token zu Ihrer KI-App hinzu. In Claude Code zum Beispiel:
+Für Claude Code sieht der Befehl so aus:
 
 ```bash
 claude mcp add --transport http --scope user index-one https://api.index-one.io/mcp --header "Authorization: Bearer <your-token>"
 ```
 
-- Er liest die Meetings, Transkripte, Notizen, Dokumente, Personen und Zusagen, die Sie in diesen Bereichen lesen können, und schreibt nie.
-- Inhalte, die Sie nicht öffnen können, und Bereiche mit ausgeschalteter KI-Verarbeitung bleiben für ihn unsichtbar.
-- Eine Organisation ist nur lesbar, solange ihre Inhaber und Admins MCP-Zugriff erlauben. Bei einer neuen Organisation ist er aus.
-- Löschen oder erneuern Sie ein Token unter Settings › Connectors, um eine App sofort abzuschneiden.
+Die App sieht nur die Spaces, die Sie öffnen können. **Ändern** bearbeitet Namen und Orte des Tokens, **Erneuern** ersetzt das Token, und **Widerrufen** trennt sofort jede App, die es nutzt.
 
-> [!WARNING]
-> Wer das Token hat, kann die Inhalte lesen, die es erlaubt. Behalten Sie es für sich und fügen Sie es nie in ein Issue oder einen Chat ein.
+## Agenten in einer Organisation erlauben
 
-## Bringen Sie Ihrem Agenten IndexOne bei
+Inhaber und Admins entscheiden, ob Tokens eine Organisation lesen können. Öffnen Sie Einstellungen › Agenten der Organisation und nutzen Sie neben **Remote-MCP** **Einschalten** oder **Ausschalten**. **Letzte Lesezugriffe** auf derselben Seite zeigt, wer die Organisation über einen Agenten gelesen hat, mit welchem Werkzeug und wann. Diese Einstellung ändert nicht den lokalen Server auf irgendeinem Mac.
 
-Wenn Sie Claude Code oder einen anderen Agenten über Ihre Notizen laufen lassen, geben Sie ihm die beiden öffentlichen Leitfäden aus dem IndexOne-Repository. Sie beschreiben die Notizkonventionen von IndexOne und jedes MCP-Werkzeug, damit der Agent den Server fragt, statt Dateien zu durchsuchen:
+## Ihrem Agenten IndexOne beibringen
 
-- Der Agenten-Leitfaden: [use-with-your-agent.md](https://github.com/monoone-dev/index-one-landing-page/blob/main/docs/use-with-your-agent.md)
-- Das Skill-Paket: [vault-skills](https://github.com/monoone-dev/index-one-landing-page/tree/main/vault-skills)
+Der [Agenten-Leitfaden](https://github.com/monoone-dev/index-one-landing-page/blob/main/docs/use-with-your-agent.md) und das [Skill-Paket](https://github.com/monoone-dev/index-one-landing-page/tree/main/vault-skills) beschreiben die verfügbaren Werkzeuge, damit Ihr Agent weiß, wann er IndexOne fragen soll.
+
+Damit Ivy stattdessen aus anderen Diensten liest, siehe [Was Ivy nutzen und sich merken kann](/docs/ivy-tools/).

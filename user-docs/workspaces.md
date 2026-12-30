@@ -1,62 +1,62 @@
 ---
-title: Workspaces and folders
-description: How On this Mac is organized: the space switcher, the Inbox, the Workspaces tree, the Browse menu, filing by hand or by rule, the Trash and locking.
-keywords: workspaces, folders, sidebar, inbox, browse, space switcher, smart organize, automatic filing, trash, lock, protect
+title: Spaces and folders
+description: Create spaces and folders on your Mac, move notes and meetings into them, let Ivy sort your library, and get deleted items back.
+keywords: spaces, workspaces, folders, sidebar, inbox, place switcher, move, organize, smart organize, automatic filing, trash, restore
 ---
 
-On this Mac keeps everything you record and write in one tree of workspaces and folders. This page explains the sidebar, how items get filed, the Trash, and locking a workspace.
+Spaces and folders keep the meetings, notes and projects on your Mac in order. This page shows how to create them, file things in them and bring back something you deleted.
 
-![The sidebar with the space switcher set to On this Mac, the Inbox with three meetings, and the Workspaces tree with Product, Engineering, Clients and a locked workspace](shot:hero-spaces "The sidebar of On this Mac")
+![A folder called Project Atlas with six meetings and three other notes, next to the sidebar with the Inbox and the list of spaces](shot:hero-spaces "A folder in a space on this Mac")
 
-## The space switcher
+## Choose where you work
 
-The menu above the sidebar shows where you are working: **On this Mac**, **Personal** or one of your organizations. Click it to open the panel. It shows the current place with a short line about where its notes live, the other places you can switch to, and, when you are signed in, **New organization** and **Join organization**. Signed out, it offers **Sign in to open your workspaces**.
+The switcher at the top of the sidebar shows the place you are in: **On this Mac**, **Personal** or an organization. Click it to go to another one. Each place has its own spaces, notes and meetings.
 
-This page is about On this Mac. Personal and organizations have their own spaces and folders: see [Organizations and Personal](/docs/organizations/).
+On this Mac needs no account. The rest of this page is about it. For the other places, see [Personal and organizations](/docs/organizations/).
 
-## The sidebar
+## Create a space or a folder
 
-- **Inbox** holds what you have not filed yet, such as a new recording. Drag an item onto the Inbox to unfile it.
-- **Workspaces** is your tree. A workspace holds folders, and folders can hold folders. A folder holds your recordings, notes, tasks and projects side by side, so a meeting's note sits next to the work it belongs to. Use **+** next to Workspaces to create a workspace or a folder.
-- Icons are coloured by kind, so spaces, meetings and notes are easy to tell apart.
-- At the bottom: **Capture** opens the Record screen, the note button creates a **Quick note**, and **+** creates a new note, project or reminder. When some protected items are unlocked, the footer shows how many, with **Lock all**. Signed in, a card there also shows your plan limits; see [Plans and billing](/docs/plans-and-billing/).
+A space is the top level, for example one per client. It holds folders, and folders can hold more folders.
 
-The slim rail on the far left has **Search** (`⌘K`), **Smart organize** and **Browse** at the top, and **Ask Ivy**, **Plugins**, **Send feedback**, **Settings** and your account at the bottom. When you collapse the sidebar, Capture and Quick note move to the rail.
+1. Click **Spaces** in the sidebar, then **New Space**.
+2. Give it a name and create it.
+3. Open the space and choose **Add** › **New folder**. Inside a folder, the same menu has **New subfolder**.
 
-## The Browse menu
+**Add** also starts a recording or a new note in the place you have open. A space or folder page lists its materials, with the tabs **All**, **Meetings** and **Notes**, a search field, and a switch between a list and a tree.
 
-**Browse** lists everything by kind, across all folders:
+To rename or delete a space or folder, open its ⋯ menu. Deleting a space or folder keeps the items in it and moves them out. Delete the folders inside it first.
 
-| Group | Items |
-| --- | --- |
-| Work | Meetings, Processing queue, Notes, Tasks, Projects, Reminders |
-| Intelligence | Ivy |
-| Insights | Analytics, Graph, People |
-| Storage | Trash |
+## File a note or a meeting
 
-## Filing
+Anything without a folder waits in the **Inbox**, under Spaces in the sidebar. To file it, drag it onto a space or folder, or choose **Move…** in its menu. Drag an item back to the Inbox to take it out of its folder.
 
-Drag an item where it belongs, or use **Move…** in its menu.
+## Let Ivy sort your library
 
-**Smart organize** (in the rail) reorganizes the whole library from an instruction in your own words. It plans the change, creating, renaming and moving folders, workspaces and projects, and shows every step in a preview. Only what you accept is applied, and **Undo reorganization** puts it back. A plan never deletes a project. If your AI for On this Mac is Claude Code or Codex, Smart organize asks once for permission to send titles, labels and folder names to it.
+Ivy can suggest a structure for everything on this Mac. Nothing moves until you confirm.
 
-After you apply a plan, its folders become rules for new items. **Automatic filing** in Settings › Notes files new notes and recordings that have no folder yet:
+1. In the sidebar, open **More** › **Organizing**.
+2. Describe the order you want, for example "one space per client, then a folder per project".
+3. Choose **Prepare a preview** and check what would move.
+4. Choose **Check and move**, then confirm.
 
-- **Filing**: **Off**, **Trial** (shows what it would have filed, without moving anything) or **On**.
-- **When the rules can't place an item**: **Rules only** leaves the item where it is, and nothing is sent anywhere. **Rules, then ask the model** asks your AI where the item belongs.
+**Undo reorganization** puts everything back. Locked folders are left out of the plan, and a plan never deletes a project. If Claude Code or Codex writes the text for On this Mac, titles, labels and folder names go to it.
 
-Anything you put in a folder yourself is never moved.
+## File new items automatically
 
-## The Trash
+After you apply a plan, its folders become rules for new items. Open Settings › Notes and templates › More and find **Automatic filing**:
 
-Deleted items go to Browse › **Trash** first. **Restore** puts one back, **Delete for good** removes it, and **Empty Trash** removes everything. Items are kept for 30 days by default; you can choose 7, 14, 30, 60 or 90 days. Items from a locked folder can only be seen or restored after you unlock it.
+- **Off** leaves new items in the Inbox.
+- **Trial** shows where items would go and moves nothing.
+- **On** files new notes and recordings that have no folder yet.
 
-## Locking a workspace
+When the rules can't place an item, **Rules only** leaves it where it is and sends nothing anywhere. **Rules, then ask the model** asks the AI you chose for On this Mac. Items you filed yourself are never moved.
 
-Choose **Protect…** on a workspace, folder, note or meeting to lock it with Touch ID or your Mac password. Everything inside is encrypted and hidden from search, Ivy and connected apps until you unlock it. A locked workspace shows only its name in the sidebar, because you need the name to unlock it: no counts and no items. Locked folders always stay on this Mac.
+## Get something back from the Trash
 
-Unlocked items lock again after a period of inactivity, or all at once with **Lock all**. See [What a lock protects](/docs/lock-model/) and [App lock](/docs/app-lock/).
+Open **More** › **Trash**. **Restore** returns an item, and **Delete for good** removes it. **Empty Trash** removes everything that isn't in a locked folder.
 
-## Old shared notes
+Items stay for 30 days unless you pick another period at the top of the page: 7, 14, 30, 60 or 90 days. Unlock a locked folder to see and restore what was deleted from it.
 
-If you used the end-to-end encrypted sharing of earlier versions, everything that was shared with you, and every old encrypted organization on this Mac, is in **On this Mac › Shared**. See [Organizations and Personal](/docs/organizations/#what-happened-to-old-shared-notes).
+## Lock a space
+
+Choose **Protect…** in the menu of a space, folder, note or meeting. To open it again, use **Unlock on this Mac**. [Lock the app and folders](/docs/app-lock/) explains what a lock protects.

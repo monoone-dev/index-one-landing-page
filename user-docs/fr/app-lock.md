@@ -1,61 +1,65 @@
 ---
-title: Verrouillage et Touch ID
-description: Verrouillez IndexOne avec Touch ID ou le mot de passe du Mac, choisissez le délai, verrouillez au partage d'écran et protégez dossiers, notes et réunions.
-keywords: verrouillage de l'app, app lock, touch id, mot de passe du Mac, verrouiller après, partage d'écran, protéger, protection, tout verrouiller, déverrouiller, inactivité
+title: Verrouiller l’app et les dossiers
+description: Verrouillez IndexOne avec Touch ID ou le mot de passe de votre Mac, réglez le délai et chiffrez des dossiers, notes ou réunions.
+keywords: verrouillage de l’app, touch id, mot de passe du mac, protection, protéger un dossier, espace verrouillé, partage d’écran, inactivité, clé perdue, chiffrement
 ---
 
-IndexOne peut demander Touch ID ou le mot de passe de votre Mac avant de s'ouvrir, et se verrouiller quand vous vous éloignez ou partagez votre écran. Vous pouvez aussi protéger un Workspace, un dossier, une note ou une réunion : son contenu reste alors chiffré jusqu'à ce que vous le déverrouilliez.
+Verrouillez toute l’app quand vous vous absentez, ou protégez un seul dossier pour que son contenu reste chiffré jusqu’à ce que vous l’ouvriez. Les deux utilisent Touch ID ou le mot de passe de votre Mac.
 
-![La page de réglages Privacy & Security avec la section App lock en haut](shot:settings-privacy "Settings › Privacy & Security")
+![La page Protection avec le verrouillage de l’app, le délai d’inactivité et une liste de dossiers](shot:settings-privacy "Réglages › Verrouillage et protection")
 
-## Verrouiller toute l'app
+## Verrouiller l’app
 
-Ouvrez Settings › Privacy & Security › App lock.
+1. Ouvrez Réglages › Verrouillage et protection.
+2. Sous **Après inactivité**, choisissez 1 minute, 5 minutes, 15 minutes ou 1 heure. **Jamais** laisse le verrouillage désactivé.
+3. Confirmez avec Touch ID ou le mot de passe de votre Mac.
+4. Cochez **En changeant d’app** pour verrouiller dès que vous quittez IndexOne.
+5. Cochez **Pendant le partage d’écran** pour verrouiller quand un appel commence à partager votre écran.
 
-- **Require Touch ID or your Mac password to open IndexOne** active le verrouillage. IndexOne demande Touch ID ou votre mot de passe avant d'enregistrer ce réglage : vous ne risquez donc pas de vous enfermer dehors.
-- **Lock after** définit le moment du verrouillage : **Immediately**, ou après **1 minute**, **5 minutes** (valeur par défaut), **15 minutes** ou **1 hour** sans activité. **Immediately** verrouille dès que vous passez à une autre app ou masquez la fenêtre.
-- **Lock when screen sharing starts** verrouille IndexOne quand il détecte Zoom, Teams, Meet, Webex, Slack ou une autre app de partage d'écran. Ce réglage est activé par défaut.
-- **Lock now** apparaît une fois le verrouillage activé et verrouille l'app aussitôt.
+**Verrouiller maintenant** verrouille l’app immédiatement. Quand le verrouillage est activé, IndexOne démarre aussi verrouillé. Choisissez **Déverrouiller** pour revenir.
 
-Désactiver le verrouillage, choisir un délai plus long ou désactiver **Lock when screen sharing starts** demande aussi Touch ID ou votre mot de passe.
+Le partage d’écran est détecté à partir des fenêtres d’apps comme Zoom, Teams, Meet, Webex et Slack. Un partage peut échapper à la détection : verrouillez vous-même l’app avant de montrer quelque chose de sensible.
 
-Quand le verrouillage est activé, IndexOne démarre verrouillé. Une app verrouillée affiche seulement « IndexOne is locked ». Choisissez **Unlock**, puis utilisez Touch ID ou le mot de passe de votre Mac.
+### Pendant que l’app est verrouillée
 
-Verrouiller l'app verrouille aussi tous les dossiers, notes et réunions protégés que vous aviez déverrouillés.
+- Un enregistrement en cours continue.
+- Les enregistrements en attente d’envoi vers votre compte partent après le déverrouillage.
+- Les apps connectées via Mes agents ne peuvent pas lire vos notes.
+- Les notifications de rappel masquent leur contenu.
+- Les dossiers protégés que vous aviez ouverts sont de nouveau verrouillés.
 
-> [!NOTE]
-> L'enregistrement et les apps connectées continuent de fonctionner pendant qu'IndexOne est verrouillé. Une app d'IA connectée par le serveur MCP local peut toujours lire les workspaces que vous lui avez autorisés. Pour garder un contenu hors de portée des apps connectées, protégez-le (voir plus bas) ou désactivez son workspace dans les réglages MCP. Voir [MCP](/docs/mcp/).
+## Protéger un dossier, une note ou une réunion
 
-## Protéger un Workspace, un dossier, une note ou une réunion
+La protection fonctionne dans **Sur ce Mac**. Dans Personnel et les organisations, les [règles d’accès](/docs/organizations/) décident de qui voit quoi.
 
-Dans On this Mac, vous pouvez protéger un élément seul :
+1. Ouvrez le menu d’un dossier ou d’un espace dans la barre latérale, ou le menu d’une note ou d’une réunion.
+2. Choisissez **Protéger…**.
+3. Activez **Exiger Touch ID ou le mot de passe du Mac**.
+4. Sous **Reverrouiller après inactivité**, choisissez combien de temps il peut rester ouvert.
 
-- un Workspace ou un dossier : choisissez **Protect…** dans son menu, dans la barre latérale ;
-- une note ou une réunion : choisissez **Protect…** dans son menu.
+Vous pouvez aussi choisir **Activer la protection** à côté d’un dossier dans Réglages › Verrouillage et protection. Protéger un dossier couvre ses sous-dossiers. Pour protéger la note d’une réunion, protégez la réunion.
 
-Le panneau latéral **Protect** s'ouvre. Activez **Require Touch ID or your Mac password**. L'élément, ou tout le contenu d'un Workspace ou d'un dossier, est alors chiffré et masqué de la recherche, d'Ivy et des apps connectées jusqu'à ce que vous le déverrouilliez.
+Un élément protégé est chiffré avec sa propre clé. Ses aperçus, citations et résultats de recherche sont masqués tant qu’il est verrouillé.
 
-**Lock again after inactivity** définit combien de temps un élément déverrouillé reste ouvert sans activité : **Never**, **1 minute**, **5 minutes**, **15 minutes** ou **1 hour**. **Lock now** le verrouille tout de suite.
+![Un espace protégé dans la barre latérale et son écran verrouillé avec un bouton de déverrouillage](shot:spaces-locked "Un espace verrouillé n’affiche aucun contenu tant que vous ne le déverrouillez pas")
 
-Quelques règles :
+## Ouvrir et reverrouiller
 
-- Une note qui appartient à une réunion est protégée par sa réunion.
-- Une note ou une réunion placée dans un dossier verrouillé est déjà protégée par le verrou de ce dossier.
-- Pour retirer la protection, ouvrez **Protection…** et désactivez l'interrupteur. IndexOne vous demande de confirmer, puis demande Touch ID ou votre mot de passe. Tout est alors déchiffré et de nouveau visible.
-- Un élément protégé ne peut ni être supprimé ni être déplacé tant que vous n'avez pas retiré sa protection.
+Ouvrez l’élément et choisissez **Déverrouiller sur ce Mac**. Il se reverrouille après le délai choisi, quand vous fermez la fenêtre ou quittez l’app, quand l’app se verrouille ou quand un partage d’écran est détecté.
 
-La protection est disponible dans On this Mac. Les espaces personnels et d'organisation vivent dans votre compte IndexOne et suivent les règles d'accès de ce compte. Voir [Organisations](/docs/organizations/).
+Pour tout verrouiller vous-même, choisissez **Tout verrouiller** dans la barre latérale. Le bouton apparaît tant que quelque chose est ouvert.
 
-## Déverrouiller et reverrouiller
+Pour ne plus protéger un élément, ouvrez **Protection…** dans son menu et choisissez **Retirer la protection**. Vous devez le faire avant de déplacer ou de supprimer un élément protégé.
 
-Sélectionnez un élément verrouillé et choisissez **Unlock**, puis utilisez Touch ID ou le mot de passe de votre Mac. Un élément reste déverrouillé pour cette session seulement.
+## Ce que le verrou ne couvre pas
 
-La barre latérale indique combien d'éléments protégés sont déverrouillés, avec **Lock all**. Verrouiller un dossier verrouille aussi tout ce qu'il contient.
+- Les fichiers exportés ou partagés avant le verrouillage du dossier. Arrêtez les partages séparément.
+- Les sauvegardes : les dossiers protégés en sont toujours exclus, même ouverts. Consultez [Sauvegardes](/docs/backups/).
+- Le contenu stocké dans votre compte. Consultez [Ce qui quitte votre Mac](/docs/data-flow/).
 
-Les dossiers et éléments déverrouillés se reverrouillent aussi tout seuls quand IndexOne détecte un partage d'écran, même si App lock est désactivé.
+## Si un dossier ne s’ouvre pas
 
-## À ne pas confondre avec le verrou d'une note
+La clé est dans le Trousseau du Mac où vous avez protégé le dossier. Essayez d’abord de le déverrouiller dans Réglages › Protection de l’enregistrement. Si cela échoue, choisissez **Je n’ai pas la clé**, puis **Clé perdue ? Réinitialiser ce dossier…**.
 
-Le verrou de l'éditeur, qui met une note en lecture seule, est une autre fonction. Il ne chiffre rien. Pour chiffrer une note, protégez-la comme décrit plus haut.
-
-Pour savoir comment la protection fonctionne en interne, voir [Le modèle de verrouillage](/docs/lock-model/).
+> [!WARNING]
+> **Supprimer le contenu et réinitialiser** supprime définitivement les notes, transcriptions, enregistrements et images de ce dossier. L’option n’est proposée que si la clé est introuvable.

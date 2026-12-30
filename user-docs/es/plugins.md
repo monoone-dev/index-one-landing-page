@@ -1,59 +1,53 @@
 ---
-title: Plugins
-description: Explora e instala plugins de IndexOne desde la pantalla Plugins, elige dónde funciona cada uno y encuentra los ajustes de cada plugin en Settings.
-keywords: plugins, pantalla de plugins, instalar, desinstalar, grabación de pantalla, idiomas, study notes, bot de reuniones, organización, administradores, personal, on this mac, descubrir, instalados
+title: Complementos
+description: Añade grabación de pantalla, idiomas adicionales para las notas, notas de estudio o un bot de Google Meet, y elige dónde funciona cada complemento.
+keywords: complementos, plugins, instalar, desinstalar, catálogo, instalaciones, grabación de pantalla, idiomas, notas de estudio, bot de reuniones, organización
 ---
 
-Los plugins añaden funciones a IndexOne, para ti o para toda una organización. Tienen su propia pantalla, que se abre desde la barra izquierda, y cada uno funciona solo en los lugares donde lo instalas.
+Los complementos añaden funciones a IndexOne. Cada uno se instala en los lugares donde lo quieras: «En este Mac», tu lugar Personal o una organización.
 
-## La pantalla Plugins
+## Instalar un complemento
 
-Ábrela con el botón **Plugins**, cerca de la parte inferior de la barra izquierda. Tiene dos vistas:
+1. Haz clic en **Complementos** en la barra lateral. La pestaña **Catálogo** muestra lo que puedes añadir.
+2. Abre un complemento. **Acerca de** explica qué hace, a qué puede acceder y cómo se procesa tu contenido.
+3. Abre **Instalaciones** y elige **Instalar** junto a un lugar.
+4. Confirma la instalación.
 
-- **Discover** enumera todo lo que puedes instalar, con un filtro para todos los plugins o las skills de Ivy y categorías como Recording, AI & notes, Integrations y For teams. Abre un plugin para leer qué hace, ver sus capturas, qué cambia en IndexOne, sus permisos y qué ocurre si lo desinstalas.
-- **Installed** enumera los plugins que tienes, con el lugar donde está instalado cada uno.
+El complemento solo funciona en los lugares que hayas elegido. Para añadir otro más adelante, vuelve a **Instalaciones**.
 
-La página de un plugin también muestra dónde está instalado, quién lo instaló y cuándo, con un enlace para gestionarlo.
+En una organización, solo los propietarios y administradores pueden instalar complementos, y el complemento funciona entonces para todos. Si no puedes añadir uno, **¿Quién puede añadirlo?** te dice quién puede.
 
-Los plugins pasaron de Settings a esta pantalla en la [3.18](/changelog/#v3.18.0). Los enlaces antiguos a plugins en Settings abren la nueva pantalla.
+## Complementos disponibles
 
-Las skills de Ivy aparecen en la misma pantalla; consulta [Skills de Ivy](/docs/ivy-skills/).
-
-## Debes haber iniciado sesión
-
-Los plugins necesitan tu cuenta de IndexOne. Si no has iniciado sesión, la pantalla Plugins te pide que lo hagas. Los plugins se activan en cuanto inicias sesión, y una vez instalados siguen funcionando cuando tu Mac está sin conexión.
-
-Si IndexOne no puede confirmar un plugin con tu cuenta, muestra "Couldn't turn on this plugin." con un botón **Try again**. Comprueba tu conexión e inténtalo de nuevo.
-
-## Elige dónde funciona un plugin
-
-Cuando instalas un plugin, IndexOne te pregunta dónde debe funcionar:
-
-- **On this Mac**
-- **Personal**
-- una de tus **organizaciones**
-
-Un plugin se ejecuta solo donde está instalado, y cada lugar tiene sus propios ajustes. La pantalla Record usa los plugins del lugar en el que grabas, y una reunión usa los plugins del lugar donde reside. Más adelante puedes añadir un plugin a más lugares. Cuando cambias de organización, los plugins y los ajustes de la anterior desaparecen al instante.
-
-Solo los propietarios y administradores de una organización pueden instalar o cambiar plugins para esa organización. Los demás miembros ven "Only admins can install for an organization". Un plugin que también funciona para una persona puede instalarse igualmente en tus propios lugares.
-
-## Los plugins
-
-Hay cuatro. Instalar un plugin es gratis; la tabla indica cuándo una función requiere un plan.
-
-| Plugin | Dónde | Qué hace |
+| Complemento | Qué hace | Dónde puedes instalarlo |
 | --- | --- | --- |
-| Screen recording | Para ti o para una organización, en el Mac y en la web | Graba tu pantalla junto con una reunión y añade fotogramas de ella a la nota. Mientras no está instalado, los controles de grabación de pantalla permanecen ocultos. En el Mac, voice + screen requiere macOS 14 o posterior y es gratis; guardar las grabaciones de pantalla en la nube requiere Personal o Team. Consulta [Grabación de pantalla](/docs/screen-recording/). |
-| Languages | Para ti o para una organización, en el Mac y en la web | Escribe las notas en el idioma que elijas, añade un segundo idioma, traduce reuniones más tarde y mantiene un glosario. Incluido en todos los planes. Consulta [Idiomas](/docs/languages/). |
-| Study notes | Para ti, para una organización o en On this Mac, en el Mac y en la web | Convierte una grabación o un vídeo importado en una nota de estudio con capítulos, preguntas de repaso, diagramas y capturas de pantalla con pie. Incluido en todos los planes; en la nube usa tus unidades Ivy. Tiene su propia sección en Settings. |
-| Meeting bot | Solo organizaciones; se ejecuta en IndexOne en la web | Se une a una llamada de Google Meet como participante para grabarla y transcribirla para la organización. Incluido en Team. |
+| **Grabación de pantalla** | Graba tu pantalla con la reunión y añade a la nota las pantallas clave. Consulta [Grabación de pantalla](/docs/screen-recording/). | En este Mac, Personal, organizaciones |
+| **Idiomas** | Escribe las notas en el idioma que elijas y traduce reuniones. Consulta [Idiomas](/docs/languages/). | Personal, organizaciones |
+| **Notas de estudio** | Convierte una clase o un tutorial grabados en una nota con capítulos, diagramas y preguntas de repaso. En el Mac parte de un vídeo. | En este Mac, Personal, organizaciones |
+| **Bot de reuniones** | Se une a llamadas de Google Meet para grabarlas para el equipo. | Organizaciones, solo en la app web |
 
-## Los ajustes de los plugins están en Settings
+Instalar es gratis, pero dos funciones necesitan un plan de pago. Guardar grabaciones de pantalla en la nube requiere Personal o Team, y el Bot de reuniones requiere Team. Las notas de estudio creadas en la nube consumen tu asignación de Ivy. Consulta [Planes y facturación](/docs/plans-and-billing/).
 
-Los ajustes propios de un plugin están en Settings, no en la pantalla Plugins. Cuando un plugin con ajustes está activado, Settings recibe un grupo **Plugins** con una sección que lleva su nombre, como Screen recording, Languages o Study notes. Cada sección pertenece al lugar en el que estás trabajando.
+## Usar complementos sin cuenta
 
-Los ajustes de plugins de una organización son una pestaña en Settings › Organization, que gestionan los propietarios y administradores.
+Los complementos que pueden funcionar en «En este Mac» aparecen en **Disponibles sin cuenta**: Grabación de pantalla y Notas de estudio. Inicia sesión para ver los demás y para instalar complementos en Personal o en una organización.
 
-## Desinstalar un plugin
+## Cambiar los ajustes de un complemento
 
-Abre el plugin en la pantalla Plugins y elige **Uninstall**. Su página explica de antemano qué ocurre si lo desinstalas en ese lugar.
+Abre **Complementos** › **Instalados**, que muestra cada instalación por lugar, y elige **Ajustes** junto al complemento. Los complementos con ajustes tienen además una fila bajo **Complementos** en la barra lateral.
+
+Los ajustes son independientes en cada lugar. En una organización, los gestionan los propietarios y administradores.
+
+## Desinstalar un complemento
+
+1. Abre **Complementos** › **Instalados**.
+2. Busca el complemento en el lugar del que quieres quitarlo y abre sus **Ajustes**.
+3. Elige **Desinstalar**. IndexOne muestra qué va a cambiar y tú lo confirmas.
+
+Las grabaciones y las notas de estudio que ya tienes se quedan. Si vuelves a instalar el complemento, recuperas tus ajustes.
+
+## Si un complemento no se activa
+
+«No se pudo activar el plugin.» significa que IndexOne no pudo confirmarlo con tu cuenta. Comprueba la conexión y elige **Volver a intentarlo**.
+
+Para las habilidades que cambian cómo Ivy escribe y responde, consulta [Habilidades de Ivy](/docs/ivy-skills/).

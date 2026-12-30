@@ -1,40 +1,55 @@
 ---
-title: Developer mode and diagnostics
-description: Turn on developer mode to read IndexOne's app log, filter it, and save a diagnostics bundle when you need to look into a problem.
-keywords: developer mode, logs, app log, diagnostics bundle, debug, crash, troubleshooting, retention, previous session, reveal in finder
+title: Get help
+description: Check what is wrong with IndexOne on your Mac, send a report to the team, follow the reply, and save logs when support asks you for them.
+keywords: help, support, report a problem, feedback, bug, idea, diagnostics, sound test, permissions, developer mode, logs, diagnostics bundle
 ---
 
-Developer mode is off by default. Turn it on when something went wrong and you want to see what the app actually did. It changes nothing about how IndexOne records, transcribes or writes notes.
+When something does not work, start with Diagnostics. If that does not solve it, send a report from the app and follow the answer there.
 
-## Turn on developer mode
+## Check what is wrong
 
-In Settings › Developer, turn on **Developer mode**. A **Developer mode** group with the app log appears in the sidebar. You can also choose **Open logs** in the **Logs** row of the same page.
+1. Open Settings › Diagnostics.
+2. Choose **Check again**.
+3. Look at the microphone and screen recording rows, and any other problem listed there.
+4. Choose **Fix** beside a problem.
+5. Run the **Sound test** if a recording is silent.
 
-## The app log
+Open **More** for the full list of checks, grouped into **Needs attention**, **Working** and **Optional**. An item under Optional, such as a calendar you have not connected, is not a fault.
 
-The log is a readable list of what IndexOne did while it ran: stages, counts and failures. It holds IDs and stage names, never your note text, transcript text, titles or keys.
+## Send a report
 
-- Switch between the **Current** session and the **Previous** one. IndexOne keeps the previous session's log so a crash can be read after the restart, including the last words of a run that crashed.
-- Filter by level (**All**, **Errors**, **Warnings**, **Info**, **Debug**) or by message text.
-- Click a row to see the whole entry, with its time, level, target, message and raw text, and **Copy entry**.
-- Use **Auto-refresh**, **Refresh**, **Copy**, **Reveal in Finder** or **Clear**.
+1. Choose the speech bubble at the bottom of the sidebar.
+2. Pick **Bug**, **Idea** or **Other**.
+3. Add a title and describe what happened. For a bug, say what you did and what you expected.
+4. Add up to three images if they help. For a bug, you can attach **Screenshot of this window**.
+5. Check **Include technical details**. The form lists each one: the app and macOS version, the screen, your language, the ID of the place you are in and any error code.
+6. Choose **Send**.
 
-## How long the log is kept
+You do not need an account. If you are signed out, add your email if you want IndexOne to be able to write to you. If sending fails, your report is kept so you can try again.
 
-The log lives only on this Mac. The log viewer shows the last 24 hours; older entries stay in the log file only. The file itself drops entries older than seven days and never grows past 16 MB, whichever limit comes first, so a long or noisy session cannot fill the disk.
+> [!IMPORTANT]
+> Look at a screenshot before you send it. It shows whatever is in the window, including meeting text and names.
 
-## The diagnostics bundle
+## Follow the reply
 
-**Save diagnostics bundle** on the log page writes one text file next to the logs; **Reveal in Finder** opens that folder. It contains:
+Open Settings › Report a problem to see your reports and their numbers. Choose **Details** to read the reply and see the current step, from **Received** to a result such as **Resolved** or **Not planned**. A dot on the speech bubble means there is something new.
 
-- the app version, the operating system and the chip architecture
-- the log settings
-- the file names of the speech models on disk
-- the log entries of the current and the previous session
+The same page has the switches for error reports and usage statistics. [What leaves your Mac](/docs/data-flow/) explains both.
 
-It reads only logs and model file names, never your notes, recordings or transcripts. It can still contain file paths from your Mac, and those can include your macOS user name.
+For help with your account or a payment, write to [support@index-one.io](mailto:support@index-one.io).
 
-> [!WARNING]
-> Do not attach the diagnostics bundle to a public issue or discussion. Describe the problem there, or use [Send feedback](/docs/feedback/). If the team needs the bundle, it will ask for it privately.
+## Save logs for support
 
-The file stays on your Mac. It leaves only if you choose to send it.
+You need logs only when support asks for them, or when you want to look into a problem yourself.
+
+1. Open Settings › Diagnostics and turn on **Developer mode** under **Tools**.
+2. Choose **Open logs**.
+3. Pick **Current** or **Previous**. Previous covers the time before the last restart.
+4. Narrow the list by level, or type in **Filter messages**.
+5. Open the log actions menu and choose **Save diagnostics bundle**.
+
+Developer mode also adds **Logs** to the sidebar in On this Mac. It does not change how IndexOne records or writes notes.
+
+The bundle holds the app and macOS versions, the chip, the names of your model files and the logs from both sessions. It is saved on your Mac and is not sent anywhere. Logs can contain file paths with your Mac user name, so read the bundle before you share it.
+
+The log file on your Mac can hold up to seven days of entries. **Clear** in the same menu clears it.

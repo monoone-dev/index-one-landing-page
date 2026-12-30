@@ -17,7 +17,7 @@ body:
     id: index-one-version
     attributes:
       label: IndexOne version
-      description: Settings → About.
+      description: Settings › Updates.
       placeholder: "2.8.0"
     validations:
       required: true
@@ -68,7 +68,7 @@ body:
     id: ai-connection
     attributes:
       label: AI connection for notes
-      description: Settings → AI & Models. Only matters if the problem involves notes or answers.
+      description: Settings › Processing. Only matters if the problem involves notes or answers.
       options:
         - Not relevant
         - Ivy (on-device)
@@ -129,7 +129,7 @@ body:
     id: diagnostics
     attributes:
       label: Diagnostics (optional)
-      description: For crashes and hangs — Settings → Developer → Developer mode → Logs → **Save diagnostics bundle**.
+      description: For crashes and hangs — Settings › Diagnostics → Developer mode → Logs → **Save diagnostics bundle**.
       options:
         - label: I have a diagnostics bundle and can share it privately if asked.
           required: false

@@ -1,89 +1,75 @@
 ---
-title: Importazione ed esportazione
-description: Porta le note da Notion, Obsidian, Apple Notes o Markdown, importa trascrizioni e video, sposta cartelle sul web ed esporta in Markdown o PDF.
-keywords: importazione, trascrizione, video, mp4, mov, teams, zoom, google meet, vtt, srt, notion, obsidian, apple notes, markdown, backup, ripristino, indexone sul web, indexone.tar, esportazione, pdf, migrazione
+title: Importazioni ed esportazione
+description: Importa note da Notion, Obsidian, Apple Notes o Markdown, aggiungi registrazioni e trascrizioni e salva o sposta copie del tuo lavoro.
+keywords: importa, esporta, notion, obsidian, apple notes, markdown, trascrizione, vtt, srt, video, registrazione, backup, ripristino, copia, archivio per il web, pdf
 ---
 
-Settings › Imports porta le note da altre app e sposta le cartelle tra il tuo Mac e IndexOne sul web. Una riunione può anche uscire dall'app come Markdown o PDF.
+Puoi importare note, trascrizioni e registrazioni, salvare il lavoro come file e spostarlo tra il Mac e il tuo account.
 
-![Settings › Imports con la sezione IndexOne on the web e la sezione Import from another app, con Notion selezionato](shot:settings-imports "Settings › Imports")
+## Importare note da un’altra app
 
-## Importare da un'altra app
+Questi passaggi valgono per l’app per Mac.
 
-Ogni importazione da un'altra app avviene sul tuo Mac. Non viene caricato nulla. Scegli una fonte a sinistra:
+1. Apri Impostazioni › Importa dati.
+2. Sotto **Fonte**, scegli Notion, Obsidian, Apple Notes o File Markdown.
+3. Scegli **Scegli e analizza**. IndexOne mostra cosa è nuovo e cosa aggiornerà.
+4. Scegli la cartella di destinazione.
+5. Avvia l’importazione. Se la interrompi a metà, le note già importate restano.
 
-| Fonte | Cosa fare |
-| --- | --- |
-| Notion | In Notion usa Settings › Workspace › General › Export all workspace content, formato **Markdown & CSV**, con **Create folders for subpages** attivo. Poi scegli **Choose export .zip…** per l'archivio che Notion ti invia per email, oppure **Choose unpacked folder…**. |
-| Obsidian | Scegli la cartella del vault. I `[[wikilinks]]` e il front matter sono già nel formato usato da IndexOne, quindi nulla viene riscritto. Le impostazioni `.obsidian` e `.trash` vengono ignorate. |
-| Apple Notes | Scegli **Read my Notes**. Notes non ha un'esportazione, quindi IndexOne interroga direttamente l'app. macOS chiede il tuo permesso la prima volta. |
-| Markdown files | Scegli una qualsiasi cartella di file `.md`. Ogni file `.md` al suo interno, sottocartelle comprese, diventa una nota. Arrivano anche le immagini PNG e WebP a cui le note rimandano. |
-| Meeting transcript | Vedi sotto. |
-| IndexOne backup | Ripristina un backup creato in Settings › Backups. Vedi sotto. |
+![Le impostazioni di importazione con il selettore della fonte e il pulsante di analisi](shot:settings-imports "Impostazioni › Importa dati")
 
-### Controlla prima di importare
+Cosa sapere su ogni fonte:
 
-Ogni importazione viene pianificata prima che venga scritto qualsiasi dato. **What this will do** mostra quante nuove note verranno create, quante sono **already here — will update** e gli allegati che porta con sé. Scegli dove vanno le note sotto **Import into** e attiva **Mirror the source tree** per mantenere l'annidamento originale delle cartelle. Poi scegli **Import** (per un backup, **Restore**).
+- **Notion**: prima esporta da Notion l’intero workspace come **Markdown & CSV**, con le cartelle per le sottopagine. I database vengono saltati.
+- **Obsidian**: scegli la cartella del tuo vault. IndexOne non ne modifica i file.
+- **Apple Notes**: macOS ti chiede di consentire l’accesso.
+- **File Markdown**: vengono letti tutti i file `.md` della cartella e delle sottocartelle, con le immagini PNG e WebP collegate.
 
-Ripetere un'importazione non duplica nulla: le note già importate vengono aggiornate. Se interrompi un'importazione, quanto importato fino a quel momento viene conservato, e rilanciandola si recupera il resto. IndexOne non scrive in una cartella bloccata: sbloccala prima.
+Un’importazione è una copia fatta una sola volta. Le modifiche successive nell’altra app non vengono riportate. Una cartella bloccata non può ricevere un’importazione finché non la sblocchi.
 
-Le note importate sono note normali: archiviate in una cartella, ricercabili, collegabili e parte di ciò che Ivy può leggere.
+## Importare una trascrizione o una registrazione
 
-### Importare la trascrizione di una riunione
+- **Trascrizione**: scegli Crea › **Importa una trascrizione** e seleziona un file `.vtt`, `.srt`, `.docx` o `.txt`. Controlla titolo, data e interlocutori prima di salvare.
+- **Registrazione**: scegli Crea › **Carica una registrazione** e seleziona un file MP4, MOV o M4V, uno alla volta. IndexOne ne ricava una riunione, e puoi aggiungere screenshot dal video.
 
-Se hai una trascrizione ma non la registrazione, IndexOne può trasformarla in una riunione. Legge le trascrizioni esportate da Teams, Zoom o Google Meet, i file di sottotitoli (`.vtt` o `.srt`) e il testo semplice.
+> [!IMPORTANT]
+> In un account, audio e video di una registrazione importata vengono conservati sui server di IndexOne. Prima confermi di avere il diritto di usare la registrazione.
 
-1. In Settings › Imports, scegli l'importazione di trascrizioni e seleziona il file.
-2. Inserisci la data della riunione. Se manca, IndexOne mostra un errore sotto il campo.
-3. Scegli una cartella, oppure lascia la riunione senza archiviazione.
+## Salvare una copia del lavoro
 
-IndexOne apre la nuova riunione con i suoi orari e gli interlocutori, poi scrive la nota.
+1. Sul Mac, apri Impostazioni › Copie ed esportazione.
+2. Scegli un formato: **Markdown + struttura**, **Solo Markdown** o **Archivio per il web**.
+3. Scegli **Salva una copia**.
 
-### Ripristinare un backup di IndexOne
+La copia esclude il cestino, le attività, i materiali di altre persone e le cartelle protette. Per conservare copie che puoi ripristinare, vedi [Backup](/docs/backups/).
 
-Scegli la cartella `index-one.backup` (viene usato il backup più recente al suo interno) oppure una delle cartelle con data al suo interno.
+Per ripristinarne una, apri Impostazioni › Importa dati e scegli **Backup di IndexOne** come fonte.
 
-- Un backup creato con **Restorable in IndexOne** attivo ricostruisce spazi, progetti, cartelle, note e riunioni esattamente com'erano. Le cartelle già esistenti con lo stesso nome vengono riutilizzate, quindi nulla viene duplicato.
-- Qualsiasi altro backup riporta le note in una nuova cartella **Restored from backup**, con note di riunione e trascrizioni in una cartella **Meetings** e le immagini ricollegate, così nulla di ciò che hai già viene sovrascritto.
+## Esportare una riunione o una nota
 
-È anche il modo per spostare On this Mac su un nuovo Mac. Vedi [Install and update](/docs/install-and-updates/#moving-to-a-new-mac) e [Backups](/docs/backups/).
+In una riunione, scegli ⋯ › **Esporta** e seleziona cosa salvare. Secondo la riunione puoi scegliere Markdown, PDF, audio o video con audio.
 
-## Importare un video
+Per una nota nel tuo account, apri ⋯ › Altro › **Salva Markdown…**.
 
-Sul Mac e sul web, un video MP4 o MOV diventa una nota con trascrizione, riepilogo e screenshot presi lungo il video. Seleziona uno screenshot per portare il lettore a quel momento.
+I file esportati sono fuori dalla protezione dell’app, compresi eventuali blocchi che hai impostato.
 
-- **Sul Mac**, trascina il video sull'elenco delle riunioni. In On this Mac, IndexOne elabora il video sul tuo Mac. Per ogni video scegli se Claude Code o Codex possono guardarne le immagini. IndexOne legge i fotogrammi in due passaggi, ignora i sottotitoli impressi nell'immagine e inserisce fino a 45 screenshot nella nota.
-- **Sul web**, usa il pulsante di importazione, trascina il file oppure importalo in una nota aperta. Il video viene caricato nel tuo spazio ed elaborato sui server di IndexOne. Un riquadro di elaborazione mostra l'importazione in ogni schermata finché non è completata.
+## Spostare il lavoro dal Mac al tuo account
 
-Con il plugin [Study notes](/docs/plugins/) attivo, un video può diventare anche una nota di studio con capitoli, domande di ripasso e diagrammi.
+1. In Impostazioni › Copie ed esportazione, scegli **Archivio per il web** e poi **Salva una copia**.
+2. Seleziona le cartelle e scegli **Salva file…**.
+3. Nel tuo account sul web, apri Impostazioni › Importa dati, scegli **Archive from the Mac** come fonte e seleziona il file.
 
-## IndexOne sul web
+L’archivio contiene le note con la loro cronologia e le riunioni con trascrizione e nota di Ivy. Non contiene audio, registrazioni dello schermo, attività, progetti né la memoria di Ivy. Le cartelle bloccate e le riunioni senza trascrizione restano sul Mac.
 
-La sezione **IndexOne on the web** sposta le cartelle tra il tuo Mac e app.index-one.io.
+## Spostare il lavoro dal web al Mac
 
-### Copiare su IndexOne sul web
+1. Sul web, passa al luogo che vuoi copiare e apri Impostazioni › Copie ed esportazione. Sotto **Esportazione dal server**, scegli **Prepare** e poi **Scarica**. Solo proprietari e amministratori possono scaricare un’organizzazione.
+2. Sul Mac, apri Impostazioni › Importa dati e scegli **Archivio dal web** come fonte.
+3. Scegli **Scegli e analizza** e seleziona una cartella.
 
-1. Scegli **Export for the web…** e seleziona le cartelle da copiare.
-2. Scegli **Save file…**. IndexOne le salva in un unico file `.indexone.tar`. Tutto resta anche sul tuo Mac.
-3. Su app.index-one.io apri Settings › Imports, scegli **Import from IndexOne desktop** e seleziona il file.
+Ogni spazio diventa una cartella. Gli elementi già importati vengono saltati. L’audio viene incluso se il web lo ha ancora.
 
-Il file contiene le tue note, con la loro cronologia, e le tue riunioni con la trascrizione e la nota IA. Gli audio e le registrazioni dello schermo restano sul tuo Mac, e le attività, i progetti e la memoria di Ivy non sono inclusi.
+## Pagine correlate
 
-### Importare da IndexOne sul web
-
-1. Scarica un'esportazione da app.index-one.io.
-2. In Settings › Imports, scegli **Choose file…** sotto **Import from IndexOne on the web** e aprilo.
-3. IndexOne controlla l'intero file e mostra cosa contiene ogni spazio e quanto ne hai già. Per ogni spazio, scegli una nuova cartella o una già esistente.
-4. Ogni spazio diventa una cartella sul tuo Mac. Gli elementi che hai già importato vengono saltati.
-
-L'importazione porta note, riunioni con la loro trascrizione e nota IA, e documenti caricati. L'audio arriva se il web lo conserva ancora. IndexOne rifiuta un file danneggiato o alterato prima di scrivere qualsiasi cosa, e una cartella bloccata non può ricevere un'importazione.
-
-## Esportare una riunione o le tue note
-
-Una riunione può uscire da IndexOne da sola. Nel menu **More** della riunione:
-
-- **Copy Markdown** copia la nota negli appunti.
-- **Save Markdown…** la salva come file `.md`.
-- **Save as PDF** la salva come PDF.
-
-Per esportare tutte le tue note in una volta, crea un backup: scrive note, note di riunione e trascrizioni come semplici file `.md` in una cartella a tua scelta. Vedi [Backups](/docs/backups/).
+- [Spazio di archiviazione](/docs/storage/)
+- [Cosa lascia il tuo Mac](/docs/data-flow/)

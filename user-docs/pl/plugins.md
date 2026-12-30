@@ -1,59 +1,53 @@
 ---
 title: Wtyczki
-description: Przeglądaj i instaluj wtyczki IndexOne na ekranie Plugins, wybieraj, gdzie każda z nich działa, i znajdź ustawienia każdej wtyczki w Settings.
-keywords: wtyczki, ekran plugins, instalacja, odinstalowanie, nagrywanie ekranu, języki, study notes, bot spotkań, organizacja, administratorzy, personal, on this mac, odkrywaj, zainstalowane
+description: Dodaj nagrywanie ekranu, dodatkowe języki notatek, notatki do nauki lub bota na Google Meet i wybierz, w których miejscach działa każda wtyczka.
+keywords: wtyczki, plugins, instalacja, odinstalowanie, katalog, instalacje, nagrywanie ekranu, języki, notatki do nauki, bot spotkań, organizacja, administrator
 ---
 
-Wtyczki dodają funkcje do IndexOne, dla Ciebie lub dla całej organizacji. Mają własny ekran, otwierany z lewego paska, a każda działa tylko w miejscach, w których ją zainstalujesz.
+Wtyczki dodają funkcje do IndexOne. Każdą instalujesz tam, gdzie chcesz z niej korzystać: na tym Macu, w Osobistych lub w organizacji.
 
-## Ekran Plugins
+## Zainstaluj wtyczkę
 
-Otwórz go przyciskiem **Plugins** w dolnej części lewego paska. Ma dwa widoki:
+1. Kliknij **Wtyczki** na pasku bocznym. Zakładka **Katalog** pokazuje, co możesz dodać.
+2. Otwórz wtyczkę. Zakładka **O wtyczce** mówi, co wtyczka robi, do czego ma dostęp i jak przetwarzane są Twoje treści.
+3. Otwórz **Instalacje** i wybierz **Zainstaluj** przy miejscu.
+4. Potwierdź instalację.
 
-- **Discover** wymienia wszystko, co możesz zainstalować, z filtrem wszystkich wtyczek lub umiejętności Ivy oraz kategoriami takimi jak Recording, AI & notes, Integrations i For teams. Otwórz wtyczkę, aby przeczytać, co robi, zobaczyć jej zrzuty ekranu, co zmienia w IndexOne, jej uprawnienia i co się stanie po jej odinstalowaniu.
-- **Installed** wymienia Twoje wtyczki wraz z miejscami, w których każda jest zainstalowana.
+Wtyczka działa tylko w wybranych miejscach. Aby później dodać kolejne, wróć do zakładki **Instalacje**.
 
-Strona wtyczki pokazuje też, gdzie jest zainstalowana, przez kogo i kiedy, z linkiem do zarządzania nią.
-
-Wtyczki przeniosły się z Settings na ten ekran w [3.18](/changelog/#v3.18.0). Stare linki do wtyczek w Settings otwierają nowy ekran.
-
-Umiejętności Ivy są wymienione na tym samym ekranie. Zobacz [Umiejętności Ivy](/docs/ivy-skills/).
-
-## Musisz być zalogowany
-
-Wtyczki wymagają Twojego konta IndexOne. Gdy nie jesteś zalogowany, ekran Plugins prosi o zalogowanie. Wtyczki włączają się, gdy tylko się zalogujesz, a po zainstalowaniu działają dalej, gdy Twój Mac jest offline.
-
-Jeśli IndexOne nie może potwierdzić wtyczki na Twoim koncie, pokazuje „Couldn't turn on this plugin.” z przyciskiem **Try again**. Sprawdź połączenie i spróbuj ponownie.
-
-## Wybierz, gdzie wtyczka działa
-
-Gdy instalujesz wtyczkę, IndexOne pyta, gdzie ma działać:
-
-- **On this Mac**
-- **Personal**
-- jedna z Twoich **organizacji**
-
-Wtyczka działa tylko tam, gdzie jest zainstalowana, a każde miejsce ma własne ustawienia. Ekran nagrywania używa wtyczek miejsca, do którego nagrywasz, a spotkanie używa wtyczek miejsca, w którym się znajduje. Później możesz dodać wtyczkę do kolejnych miejsc. Gdy przełączysz organizację, wtyczki i ustawienia poprzedniej znikają od razu.
-
-Wtyczki dla organizacji mogą instalować lub zmieniać tylko jej właściciele i administratorzy. Pozostali członkowie widzą „Only admins can install for an organization”. Wtyczkę, która działa także dla pojedynczej osoby, nadal możesz zainstalować we własnych miejscach.
+W organizacji wtyczki mogą instalować tylko właściciele i administratorzy, a wtyczka działa wtedy u wszystkich. Jeśli nie możesz jej dodać, **Kto może dodać?** mówi, kto może.
 
 ## Dostępne wtyczki
 
-Są cztery. Instalacja wtyczki jest bezpłatna; tabela podaje, kiedy funkcja wymaga planu.
-
-| Wtyczka | Gdzie | Co robi |
+| Wtyczka | Co robi | Gdzie można ją zainstalować |
 | --- | --- | --- |
-| Screen recording | Dla Ciebie lub organizacji, na Macu i w sieci | Nagrywa Twój ekran razem ze spotkaniem i dodaje do notatki klatki z nagrania. Dopóki nie jest zainstalowana, elementy sterowania nagrywaniem ekranu są ukryte. Na Macu głos + ekran wymaga macOS 14 lub nowszego i jest bezpłatny; zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team. Zobacz [Nagrywanie ekranu](/docs/screen-recording/). |
-| Languages | Dla Ciebie lub organizacji, na Macu i w sieci | Pisze notatki w wybranym przez Ciebie języku, dodaje drugi język, tłumaczy spotkania później i prowadzi glosariusz. W cenie każdego planu. Zobacz [Języki](/docs/languages/). |
-| Study notes | Dla Ciebie, organizacji lub On this Mac, na Macu i w sieci | Zamienia nagranie lub zaimportowane wideo w notatkę do nauki z rozdziałami, pytaniami powtórkowymi, diagramami i podpisanymi zrzutami ekranu. W cenie każdego planu; w chmurze zużywa Twoje jednostki Ivy. Ma własną sekcję w Settings. |
-| Meeting bot | Tylko organizacje; działa w IndexOne w sieci | Dołącza do rozmowy Google Meet jako uczestnik, aby nagrać ją i przetranskrybować dla organizacji. W cenie Team. |
+| **Nagrywanie ekranu** | Nagrywa ekran razem ze spotkaniem i dodaje do notatki najważniejsze widoki. Zobacz [Nagrywanie ekranu](/docs/screen-recording/). | Na tym Macu, Osobiste, organizacje |
+| **Języki** | Pisze notatki w wybranym języku i tłumaczy spotkania. Zobacz [Języki](/docs/languages/). | Osobiste, organizacje |
+| **Notatki do nauki** | Zamienia nagrany wykład lub samouczek w notatkę z rozdziałami, diagramami i pytaniami sprawdzającymi. Na Macu punktem wyjścia jest wideo. | Na tym Macu, Osobiste, organizacje |
+| **Bot spotkań** | Dołącza do rozmów w Google Meet, aby nagrywać je dla zespołu. | Organizacje, tylko w aplikacji w przeglądarce |
 
-## Ustawienia wtyczek zostają w Settings
+Instalacja jest bezpłatna, ale dwie funkcje wymagają płatnego planu. Zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team, a Bot spotkań wymaga Team. Notatki do nauki tworzone w chmurze korzystają z Twojego przydziału Ivy. Zobacz [Plany i płatności](/docs/plans-and-billing/).
 
-Własne ustawienia wtyczki są w Settings, a nie na ekranie Plugins. Gdy włączona jest wtyczka z ustawieniami, Settings dostaje grupę **Plugins** z sekcją nazwaną jak wtyczka, na przykład Screen recording, Languages lub Study notes. Każda sekcja należy do miejsca, w którym pracujesz.
+## Wtyczki bez konta
 
-Ustawienia wtyczek organizacji to karta w Settings › Organization, którą zarządzają właściciele i administratorzy.
+Wtyczki działające w miejscu „Na tym Macu” są w sekcji **Dostępne bez konta**: Nagrywanie ekranu i Notatki do nauki. Zaloguj się, aby zobaczyć pozostałe i instalować wtyczki w Osobistych lub organizacji.
 
-## Odinstalowanie wtyczki
+## Zmień ustawienia wtyczki
 
-Otwórz wtyczkę na ekranie Plugins i wybierz **Uninstall**. Jej strona mówi wcześniej, co się stanie po odinstalowaniu jej w tym miejscu.
+Otwórz **Wtyczki** › **Zainstalowane**, gdzie są wszystkie instalacje według miejsc, i wybierz **Ustawienia** przy wtyczce. Wtyczki z ustawieniami mają też wiersz pod pozycją **Wtyczki** na pasku bocznym.
+
+Ustawienia są osobne dla każdego miejsca. W organizacji zarządzają nimi właściciele i administratorzy.
+
+## Odinstaluj wtyczkę
+
+1. Otwórz **Wtyczki** › **Zainstalowane**.
+2. Znajdź wtyczkę pod miejscem, z którego chcesz ją usunąć, i otwórz jej **Ustawienia**.
+3. Wybierz **Odinstaluj**. IndexOne pokaże, co się zmieni, a Ty to potwierdzasz.
+
+Nagrania i notatki do nauki, które już masz, zostają. Po ponownej instalacji wtyczki Twoje ustawienia wracają.
+
+## Gdy wtyczka się nie włącza
+
+„Nie udało się włączyć wtyczki” oznacza, że IndexOne nie mógł potwierdzić jej z Twoim kontem. Sprawdź połączenie i wybierz **Spróbuj ponownie**.
+
+O umiejętnościach zmieniających sposób pisania i odpowiadania Ivy przeczytasz w [Umiejętności Ivy](/docs/ivy-skills/).

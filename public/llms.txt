@@ -1,13 +1,13 @@
 # IndexOne
 
-> IndexOne is a meeting notes app for macOS, made by MonoOne. IndexOne records your microphone without a bot. With system audio capture enabled and macOS permission granted, it can also record other participants. It transcribes the recording on your Mac in the On this Mac space, writes a structured note and lets you ask Ivy, its AI assistant, about your meetings. On Mac, when the recording is available, select an entry in the Receipts card below the note. IndexOne opens the Audio tab and highlights the likely passage in the transcript. A speaker label appears when available. Optional cloud spaces open in any browser.
+> IndexOne is a meeting notes app for macOS, made by MonoOne. IndexOne records your microphone without a bot. With system audio capture enabled and macOS permission granted, it can also record other participants. It transcribes the recording on your Mac in the On this Mac space, writes a structured note and lets you ask Ivy, its AI assistant, about your meetings. For meetings on the Mac, receipts link lines of the note to the moment in the recording they most likely came from; lines without a match get no receipt. Optional cloud spaces open in any browser.
 
 Facts, as published on index-one.io:
 
 - Platform: macOS 13.4 or later, Apple Silicon only (M1 or later). Intel Macs and Windows can use the web app at https://app.index-one.io/. An iPhone app is coming to the App Store.
 - Price: the Mac app is free, with no account needed. Cloud plans are sold in the web app, priced in PLN: Free (0 PLN), Personal (49 PLN a month, tax included) and Team (75 PLN net per seat a month, from two seats).
 - Personal and Team include cloud transcription, subject to plan limits. With heavy use, new recordings may go into a slower queue. Limits and fair-use rules are set out in the Terms of Service. On-device transcription in the On this Mac space is not subject to plan quotas. Recordings in that space can last up to four hours. Recordings processed on IndexOne’s servers can last up to two hours.
-- Privacy: in the On this Mac space, recording, transcription, search and Ivy on this Mac run without a network once the models are downloaded. Cloud spaces in an IndexOne account are not end-to-end encrypted. Claude Code and Codex send redacted text to their provider only after consent.
+- Privacy: in the On this Mac space, recording, transcription, search and Ivy on this Mac run without a network once the models are downloaded. Cloud spaces in an IndexOne account are not end-to-end encrypted. Claude Code and Codex send text to their provider only after consent; emails, phone, card and bank account numbers are removed first, people's names are not.
 - Local AI: Ivy on this Mac (Bielik or Qwen models) or your own local AI server such as Ollama or LM Studio.
 - Agents: a read-only MCP server, off until you turn it on, listens only on 127.0.0.1 and lets AI apps on your Mac read the workspaces you choose; meetings in locked folders stay hidden. What an AI app reads is sent to that app's own model provider.
 - Install: download the DMG from the latest GitHub release, or `brew install --cask monoone-dev/tap/index-one`.
@@ -17,6 +17,8 @@ Facts, as published on index-one.io:
 - [Welcome](https://index-one.io/docs/welcome/): what IndexOne does
 - [Your first recording](https://index-one.io/docs/first-recording/)
 - [Install and update](https://index-one.io/docs/install-and-updates/)
+- [Meetings](https://index-one.io/docs/meetings/)
+- [Check a note against its source](https://index-one.io/docs/receipts/)
 - [What leaves your Mac](https://index-one.io/docs/data-flow/)
 - [MCP server](https://index-one.io/docs/mcp/)
 - [Plans and billing](https://index-one.io/docs/plans-and-billing/)

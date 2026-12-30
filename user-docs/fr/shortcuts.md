@@ -1,53 +1,67 @@
 ---
 title: Raccourcis clavier
-description: Les raccourcis clavier d’IndexOne, du seul raccourci global de la barre d’enregistrement à l’éditeur de notes, Ask Ivy et les aperçus de fichiers.
-keywords: raccourcis clavier, raccourci global, barre d’enregistrement, recherche rapide, nouvelle note, gras, italique, barré, liste de tâches, titre, menu slash, ask ivy, cmd j, échap, aperçu de fichier
+description: Les raccourcis clavier d’IndexOne sur Mac pour l’enregistrement, la recherche, les onglets, l’éditeur, les menus et l’aperçu de fichiers, partout.
+keywords: raccourcis clavier, hotkeys, touches, commande, enregistrer, rechercher, nouvelle note, barre flottante, éditeur, markdown, menu slash, demander à ivy
 ---
 
-IndexOne garde ses raccourcis courts et prévisibles. Un seul fonctionne depuis n’importe où sur votre Mac ; les autres fonctionnent dans la fenêtre d’IndexOne. Là où un tableau indique ⌘, la touche Contrôle fonctionne aussi.
+Ces touches permettent d’enregistrer, de chercher et d’écrire sans toucher la souris. Elles fonctionnent toutes dans l’app Mac. Une seule fonctionne quand vous êtes dans une autre app.
 
-## Global
+## Dans toutes les apps
 
-| Raccourci | Ce qu’il fait |
+| Touches | Effet |
 | --- | --- |
-| ⌘⇧R | Affiche ou masque la barre d’enregistrement flottante, depuis n’importe quelle application. Elle figure aussi dans le menu de la barre des menus sous **Recorder bar**. |
+| `⌘⇧R` | Affiche ou masque la barre d’enregistrement flottante |
 
-C’est le seul raccourci qu’IndexOne enregistre à l’échelle du système.
+Vous pouvez aussi ouvrir la barre depuis l’icône IndexOne de la barre des menus, avec **Recorder bar**. Consultez [Enregistrer une réunion](/docs/recording/).
 
-## Dans l’application
+## Dans la fenêtre d’IndexOne
 
-| Raccourci | Ce qu’il fait |
+| Touches | Effet |
 | --- | --- |
-| ⌘K | Ouvre ou ferme la recherche rapide, avec un mode Search et un mode Ask Ivy |
-| ⌘N ou ⌘T | Crée une nouvelle note. Dans On this Mac, il ouvre le panneau de création avec Note choisi ; dans Personal ou une organisation, il ouvre aussitôt une note vierge. |
-| ⌘W | Ferme l’onglet actuel |
-| Esc | Ferme la recherche rapide, Settings ou tout ce qui est ouvert |
-| ⌘R | Sur l’écran Record : démarre un enregistrement, ou l’arrête et crée la note |
-| ⌘↩ | Dans le sélecteur de déplacement : confirme la destination. Dans Smart organize : génère l’aperçu. |
+| `⌘R` | Démarre un enregistrement, ou arrête l’enregistrement en cours et crée la note |
+| `⌘K` | Ouvre ou ferme la recherche |
+| `⌘N` ou `⌘T` | Crée une nouvelle note |
+| `⌘W` | Ferme l’onglet actif |
+| `Esc` | Ferme la recherche ou un panneau ouvert |
 
-## Dans l’éditeur de notes
+Sur l’écran d’enregistrement, `⌘R` ne lance un enregistrement qu’après que vous avez coché la case indiquant que les participants sont informés.
 
-| Raccourci | Ce qu’il fait |
+## Dans une note
+
+| Touches | Effet |
 | --- | --- |
-| ⌘B | Gras |
-| ⌘I | Italique |
-| ⌘⇧X | Barré |
-| ⌘⇧9 | Élément de liste de tâches |
-| ⌘1, ⌘2, ⌘3 | Titre de niveau 1, 2 ou 3 |
-| / au début d’une ligne | Ouvre le menu slash, qui comprend une entrée Ask Ivy |
-| ↑ et ↓, puis ↩ ou Tab | Se déplacer dans le menu slash ou le sélecteur de liens, puis insérer |
-| [[ | Ouvre le sélecteur de liens, pour lier une autre note |
-| Esc | Ferme le menu slash, le sélecteur de liens ou la bulle de sélection |
-| ⌘V | Colle une capture d’écran, une image ou un autre fichier dans la note |
+| `⌘B` | Gras |
+| `⌘I` | Italique |
+| `⌘⇧X` | Barré |
+| `⌘1`, `⌘2`, `⌘3` | Titre 1, 2 ou 3 |
+| `⌘⇧9` | Liste de cases à cocher |
+| `⌘V` | Colle du texte ou une image copiée |
+| `⌘J` | Interroge Ivy sur le texte sélectionné |
+| `Return` | Continue la liste en cours |
 
-## Interroger Ivy sur une sélection
+`⌘J` fonctionne aussi sur un texte sélectionné dans une note de réunion.
 
-Sélectionnez un passage dans une note ou une note de réunion, et un bouton Ask Ivy apparaît à côté. Appuyez sur ⌘J pour l’ouvrir au clavier. Il mène aux actions du menu Ivy, que vous pouvez raccourcir dans Settings › Ivy. Voir [Notes](/docs/notes/).
+### Ouvrir un menu en tapant
 
-## Aperçus de fichiers
+- Tapez `/` en début de ligne pour ouvrir la liste des blocs à insérer.
+- Tapez `[[` pour créer un lien vers une autre note.
 
-| Raccourci | Ce qu’il fait |
+Dans les deux menus, utilisez `↑` et `↓` pour vous déplacer, `Return` ou `Tab` pour choisir et `Esc` pour fermer. Consultez [Écrire des notes](/docs/notes/).
+
+## Dans un aperçu de fichier
+
+| Touches | Effet |
 | --- | --- |
-| ← et → | Fichier précédent ou suivant |
-| ⌘F | Rechercher dans un document |
-| Esc | Ferme l’aperçu |
+| `←` et `→` | Fichier précédent ou suivant |
+| `⌘F` | Cherche du texte dans le fichier |
+| `Esc` | Ferme l’aperçu |
+
+## Quand vous déplacez un élément
+
+Dans la fenêtre où vous choisissez le nouvel emplacement d’une note ou d’une réunion, appuyez sur `⌘↩` pour confirmer la destination choisie.
+
+## Si un raccourci ne fait rien
+
+- Cliquez d’abord dans la fenêtre d’IndexOne. À part `⌘⇧R`, les raccourcis ne fonctionnent que là.
+- Si `⌘⇧R` ne fait rien, une autre app utilise peut-être les mêmes touches. Ouvrez la barre depuis l’icône de la barre des menus.
+- Si `⌘N` ne fait rien, les notes ne sont peut-être pas disponibles dans le lieu ouvert. Changez de lieu en haut de la barre latérale.

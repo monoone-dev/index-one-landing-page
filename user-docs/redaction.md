@@ -1,84 +1,60 @@
 ---
 title: Redaction and cloud processing
-description: What IndexOne removes from text before it goes to Claude Code, Codex or a network AI server, how name masking works, and how to see what was sent.
-keywords: redaction, cloud processing, consent, name masking, emails, phone numbers, card numbers, claude code, codex, what leaves this mac
+description: Allow or stop cloud processing, see what IndexOne removes from text before an outside AI gets it, and learn what redaction cannot hide.
+keywords: redaction, cloud processing, name masking, emails, phone numbers, card numbers, iban, claude code, codex, images, model calls
 ---
 
-Before text goes to a cloud AI, IndexOne removes personal details from it and puts them back in your notes afterwards. Nothing goes to Claude Code or Codex until you allow cloud processing once, and every call is listed in Analytics.
+When you use an AI outside your Mac, IndexOne removes certain personal details from the text first. This page shows how to allow or stop that traffic, and what redaction misses.
 
+![The Processing page with the current AI, cloud processing and image settings](shot:settings-ai "Settings › Processing")
 
-For cloud plans and allowances, see [Plans and billing](/docs/plans-and-billing/). Standard cloud content is stored and processed on servers readable by the operator, not end-to-end encrypted. Local Mac locks do not change that boundary. Pattern masking is not complete anonymization.
+## Allow or stop cloud processing
 
-## When redaction applies
+Claude Code and Codex do not run until you allow cloud processing.
 
-Redaction runs on this Mac before text is sent to:
+1. Open Settings › Processing.
+2. Next to **Who writes the text**, choose **Change** and pick an AI.
+3. Read where your notes are kept, what the AI receives and what is removed.
+4. Choose **Allow and use**.
 
-- **Claude Code**, through the `claude` program on your Mac, which sends it to Anthropic;
-- **Codex**, through the `codex` program on your Mac, which sends it to OpenAI;
-- a **Local AI server** at an address that is not on this Mac.
+The permission covers Claude Code and Codex in every place that uses them. To withdraw it, choose **Turn off** under **Cloud processing**. New notes and answers cannot be made with them until you allow it again. You can switch to **Ivy on this Mac** instead.
 
-It covers transcripts, notes, your questions, the glossary and the context sent with them. Connector searches (web search, Jira, Slack, Notion, ClickUp) send only your query, redacted the same way.
+**Review** next to **Sample request** shows the current route at any time.
 
-**Ivy on this Mac** and a Local AI server on this Mac keep everything here, so nothing needs to be removed. **Ivy on the web** works differently: your recordings go to IndexOne's servers, which make the transcript and the note. See [What leaves your Mac](/docs/data-flow/).
+## What is always removed
 
-## What is removed
+IndexOne looks for these patterns and replaces them before sending:
 
-IndexOne replaces these with placeholders before the text leaves:
+- email addresses
+- phone numbers
+- card numbers
+- bank account numbers
 
-- email addresses;
-- card numbers and bank account numbers;
-- phone numbers.
+The real values are put back in the note or answer on your Mac. Dates and amounts are sent, because a summary needs them.
 
-When the answer or note comes back, IndexOne puts the real values back in, so your notes read normally.
+This applies to Claude Code, Codex, a [local AI server](/docs/local-ai-server/) on another computer, and searches in connected services. With Ivy on this Mac nothing is sent, so nothing is removed.
 
-Dates and amounts are kept, so a note still says when something is due and how much it costs.
+Ivy on the web works differently: your recordings go to IndexOne servers as they are. See [What leaves your Mac](/docs/data-flow/).
 
-## Name masking
+## Names
 
-By default, people's names are **not** removed. Pattern matching cannot find names reliably, so without name masking they leave the Mac with the transcript.
+> [!WARNING]
+> In version 3.42 the name masking model cannot be downloaded, so you cannot turn name masking on for the first time. Expect names to be sent to an outside AI. If a name must not leave your Mac, use Ivy on this Mac.
 
-To mask names too, open Settings › Privacy & Security and choose **Turn on name masking (download model)**. IndexOne downloads a small model once; the download sends no meeting content. The model runs on this Mac and replaces people's names, in Polish and English, before any text leaves. When it is ready, the page shows **Name masking on**.
+Name masking still works on Macs that already have the model. It finds names in Polish and English text and can miss some. The switch is **Hide emails and names before sending** in Settings › Processing. Emails are removed whether it is on or off.
 
-![The Privacy & Security settings page with the sections on what is removed before text leaves and cloud processing](shot:settings-privacy "What is removed before text leaves, name masking and cloud processing")
+On those Macs masking pauses during a recording. A question you ask then is held back. Choose **Send without name masking** to send it anyway, or keep it until the recording ends.
 
-### During a recording
+## Images
 
-The name-masking model cannot run while you record. If you ask a cloud AI something during a recording, IndexOne does not send the question and says so. You can ask again after the recording, or choose **Send without name masking** for that one question. Such a call is marked **Names not masked** in Analytics.
+Text in images is read on your Mac and sent with the note's text, after the same patterns are removed.
 
-## Cloud processing permission
+The pictures stay on your Mac unless you turn on **Send note images to the AI model**, which works with Claude Code, or allow pictures for a video you import. Nothing inside a picture can be masked, including faces, handwriting and names on a slide.
 
-Claude Code and Codex stay off until you allow cloud processing once. Choose **Allow cloud processing** in Settings › Privacy & Security › Cloud processing, or in the prompt IndexOne shows the first time a cloud AI is needed. The page then shows **Cloud processing allowed**. Asking Ivy on the web needs the same permission.
+## Check what was removed
 
-You can keep using Ivy on this Mac with no cloud at all.
+Switch to **On this Mac** and open Settings › Model calls. **Patterns removed** shows the total. **Details** beside a call lists how many emails, phone numbers, cards and names were removed, and says when names were not masked.
 
-### Stopping cloud processing
+## What redaction cannot do
 
-IndexOne 3.19 has no switch to take the permission back. To stop sending text to a cloud AI, choose **Ivy on this Mac** in Settings › AI Models › AI in this workspace for each workspace that uses Claude Code, Codex or Ivy on the web. See [AI models](/docs/ai-models/).
-
-A request that is already on its way may still finish.
-
-## Images in notes
-
-IndexOne reads the text inside images in your notes on this Mac. That text travels with the note like the rest of its text, and is redacted the same way.
-
-The images themselves stay on this Mac unless you turn on **Send note images to the AI model** in Settings › Privacy & Security › Images in notes. It is off by default. When it is on, images go to Claude Code:
-
-- in Ask, up to four images from the notes you ask about, as smaller copies without metadata;
-- in meeting notes, up to 36 frames from the meeting's screen recording.
-
-Faces, handwriting and anything else visible in a picture cannot be masked the way text is. Codex and Ivy on this Mac get only the text recognized on this Mac.
-
-## Automatic filing
-
-When a cloud AI files a note for you, it receives your instruction, the item's title, up to three labels, its month and kind, and your folder names. It never receives transcripts, full notes or audio.
-
-## See what was sent
-
-Analytics has a **What leaves this Mac** panel. For the last 7, 30 or 90 days it shows:
-
-- **Cloud calls** and **Tokens sent**;
-- how many emails, phone numbers, cards and names were removed;
-- tokens **By model** and **By day**;
-- **Recent calls**, with the destination, the workspace, the model, any images sent and the **Names not masked** mark.
-
-The panel records counts, sizes and destinations, never the text that was sent. See [Graph and analytics](/docs/graph-and-analytics/).
+Redaction hides patterns. It does not make a text anonymous: job titles, company names, projects and the story itself can still identify someone. An unusual way of writing a number can also slip through. For sensitive meetings, keep the work in On this Mac with Ivy on this Mac.

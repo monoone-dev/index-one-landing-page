@@ -1,71 +1,72 @@
 ---
-title: Graph, Personen und Analytics
-description: Die Personen und Projekte, die IndexOne in Meetings findet, der vollständige Ivy-Graph und Analytics samt Protokoll von allem, was Ihren Mac verlassen hat.
-keywords: graph, wissensgraph, personen, projekte, entitäten, dossier, zusagen, fakten, entscheidungsprotokoll, vollständiger ivy-graph, analytics, statistik, themenstränge, wochenübersicht, was diesen mac verlässt, cloud-aufrufe, tokens
+title: Wissenskarte, Personen und Statistiken
+description: Personen und Projekte aus Meetings erkunden, ein Profil korrigieren, Meeting-Zahlen sehen und prüfen, was an Cloud-KI-Modelle ging.
+keywords: wissenskarte, graph, personen, projekte, verbindungen, zusagen, profil korrigieren, personen zusammenführen, statistiken, themen, ivy-überblick, modellaufrufe, tokens, cloud
 ---
 
-Während Sie aufnehmen und schreiben, erkennt IndexOne die Personen und Projekte, über die Sie sprechen, und verbindet sie auf Ihrem Mac zu einem Graphen. Mit Browse › Graph und Browse › People erkunden Sie ihn, die Ivy-Seite zeichnet alles als eine Karte, und Browse › Analytics zeigt, wie viel Sie meeten und was genau Ihren Mac verlassen hat.
+IndexOne erkennt die Personen und Projekte in Ihren Meetings und verbindet sie. Die Karte wächst mit jeder Aufnahme, ohne dass Sie etwas einrichten.
 
-## Der Graph baut sich selbst auf
+## Die Wissenskarte erkunden
 
-Jede Meeting-Notiz nennt die Personen und Projekte, die darin vorkommen. IndexOne verknüpft sie automatisch über Meetings hinweg, ohne Einrichtung: Öffnen Sie eine Person oder ein Projekt, und Sie sehen jedes Meeting, in dem sie oder es vorkam. **Link people & projects** im More-Menü eines Meetings verknüpft die Personen und Projekte in dessen Notiz.
+1. Öffnen Sie in der Seitenleiste **Mehr** und wählen Sie **Graph** (im Web **Wissenskarte**). Die Seite heißt in beiden Fällen **Wissenskarte**.
+2. Grenzen Sie mit **Karte durchsuchen** oder **Filter** ein.
+3. Wählen Sie eine Person oder ein Projekt, um die Details neben der Karte zu sehen.
 
-Der Graph zeigt nur, was Sie öffnen können. Inhalte in einem gesperrten Ordner bleiben verborgen, bis Sie ihn entsperren, und die Seite weist darauf hin, wenn etwas verborgen ist. On this Mac zeigt nur Meetings, die nicht in einer Organisation liegen.
+![Wissenskarte mit Personen als Kreisen, Projekten als Quadraten und den Details einer Person rechts](shot:graph "Die Wissenskarte auf diesem Mac")
 
-## Graph
+Auf diesem Mac wechseln Sie zwischen zwei Ansichten:
 
-Browse › **Graph** listet die Personen und Projekte aus Ihren Meetings auf, jeweils mit der Zahl der Erwähnungen.
+- **Verbindungen** zeigt Personen und Projekte. Ein größeres Element wird öfter erwähnt, eine dickere Linie bedeutet mehr gemeinsame Meetings.
+- **Materialien** ergänzt die Meetings, Notizen und Dokumente selbst. Ivys vorgeschlagene Verknüpfungen blenden Sie unter **Filter** ein oder aus.
 
-![Die Graph-Seite mit People und Projects, jeweils mit ihrer Zahl an Erwähnungen](shot:graph "Browse › Graph")
+Ziehen Sie, um die Karte zu verschieben, und scrollen Sie zum Zoomen. Die Schaltflächen neben **Filter** wechseln zwischen Karte und Liste.
 
-- **Search people and projects…** schränkt die Liste ein.
-- **All**, **People** und **Projects** filtern nach Art.
-- **Sort** nach **Most mentioned** oder **Name**.
+In Ihrem Konto umfasst die Karte die Spaces, die Sie lesen können. Wählen Sie einen Space oder **Alle Spaces** und filtern Sie nach Personen, Projekten und Erkenntnissen.
 
-Öffnen Sie einen Eintrag, um die Details zu sehen: die Meetings, in denen er **Mentioned in** ist, die Einträge, mit denen er zusammen vorkommt, und ein Entscheidungsprotokoll mit **Changes** der letzten 90 Tage oder aus der gesamten Zeit. Jeder Eintrag verweist auf sein Quell-Meeting. Siehe [Belege](/docs/receipts/).
+## Eine Person nachschlagen
 
-## People
+Öffnen Sie **Mehr** › **Personen**, suchen Sie einen Namen und sortieren Sie nach **Neueste** oder **Nachname A–Z**. Auf diesem Mac hat die Seite einer Person drei Tabs:
 
-Browse › **People** listet alle Personen aus Ihren Meetings auf: wie kürzlich Sie gesprochen haben, wie viele offene Zusagen und bekannte Fakten es gibt. Öffnen Sie eine Person für ihr Dossier:
+- **Jetzt**: offene Zusagen mit Fälligkeit und Fakten, die Ivy kennt. Jeder Eintrag verweist auf sein Meeting.
+- **Verbindungen**: Personen und Projekte, die mit ihr Meetings teilen.
+- **Verlauf**: die Meetings, in denen sie erwähnt wird, und Fakten, die sich geändert haben.
 
-- **Timeline**: die Meetings, in denen sie erwähnt wird.
-- **Who owes what**: offene Zusagen mit Fälligkeitsdaten.
-- **Facts**: was IndexOne derzeit über sie weiß, und **What changed** im Lauf der Zeit.
-- **Also appears with**: die Personen und Projekte, mit denen sie am häufigsten vorkommt.
+## Ein Profil korrigieren
 
-## Der vollständige Ivy-Graph
+Wählen Sie **Profil korrigieren**, wenn ein Name falsch ist oder eine Person zweimal erscheint. Auf diesem Mac können Sie:
 
-Auf der Ivy-Seite (Browse › Ivy) zeichnet **Full Ivy graph** alles, Meetings, Notizen, Dokumente, Personen und Projekte, als eine Karte.
+- einen weiteren Namen hinzufügen, etwa einen Spitznamen oder Initialen,
+- **Mit anderer Person zusammenführen** wählen, wenn zwei Einträge dieselbe Person sind,
+- sie später wieder **Trennen**.
 
-![Der vollständige Ivy-Graph mit Gruppen aus Meetings, Notizen, Dokumenten und Personen](shot:ivy-graph "Der vollständige Ivy-Graph im Layout Clusters")
+Beim Zusammenführen wird nichts gelöscht. Änderungen hier gelten für diesen Mac und nicht für ein Konto. In einem Konto entscheidet Ihre Rolle im Space, ob Sie eine Änderung vornehmen oder vorschlagen.
 
-- **Layers** oder **Clusters** ordnet die Karte an.
-- **Nodes** blendet People & projects, Meetings, Notes und Documents ein oder aus.
-- **Links** blendet jede Art von Verbindung ein oder aus: Co-occurrence, Mentions, Wikilinks, Companion, Manual und Semantic, dazu **Suggested**-Verknüpfungen.
-- Die Größe zeigt, wie stark ein Eintrag vernetzt ist, die Linienstärke, wie stark eine Verbindung ist. Ziehen verschiebt die Karte, Scrollen zoomt, ein Klick fokussiert und ein Doppelklick öffnet. **List** zeigt dieselben Einträge als Liste, und **Fit** passt die Karte an das Fenster an.
+## Sehen, wie viel Sie in Meetings sind
 
-Der Graph lässt sich auch mit der Tastatur bedienen: Die Pfeiltasten springen zum nächstgelegenen Eintrag, Bild auf und Bild ab gehen durch alle, die Eingabetaste öffnet den ausgewählten, und Esc hebt die Auswahl auf.
+**Mehr** › **Statistiken** umfasst die letzten 30 Tage auf diesem Mac: die Zahl der Meetings, wie viele fertig oder in Bearbeitung sind, das längste und ein Diagramm nach Tagen. **Themen** listet wiederkehrende Themen auf, mit den Meetings und Zeiten, in denen sie vorkamen. Für die Summen seit Beginn wählen Sie ⋯ › **Seit Beginn**.
 
-## Analytics
+Unter **Ivy-Überblick** wählen Sie 7 oder 30 Tage und dann **Überblick erstellen** für eine schriftliche Zusammenfassung Ihrer Meeting-Notizen. Sie wird von der KI aus Einstellungen › Verarbeitung geschrieben.
 
-Browse › **Analytics** fasst Ihre Meetings zusammen:
+## Prüfen, was an ein Modell gesendet wurde
 
-- **Total meetings**, **Total time**, **This week** und **Avg length**.
-- **Activity**: Meetings pro Tag in den letzten 30 Tagen.
-- **By status**, **Longest session**, **Notes created** und **Recording since**.
-- **Topic threads**: Themen, die in mehreren Meetings wiederkehren.
+Wählen Sie **Modellaufrufe** in den Statistiken, oder öffnen Sie Einstellungen › Modellaufrufe, während Sie unter **Auf diesem Mac** sind. Das Protokoll umfasst 7, 30 oder 90 Tage und zeigt:
 
-### Wochenübersicht
+- die Zahl der Aufrufe und Tokens,
+- wie viele E-Mail-Adressen, Telefonnummern, Kartennummern und Namen entfernt wurden,
+- jeden letzten Aufruf. **Details** zeigt Ziel, Zeit, Größe und eventuelle Bilder.
 
-Wählen Sie 7 oder 30 Tage und dann **Generate digest** für eine schriftliche Zusammenfassung dieses Zeitraums. Sie wird von der KI erstellt, die für den Workspace gewählt ist, mit der üblichen Schwärzung.
+Das Protokoll hält fest, dass ein Aufruf stattfand, ohne den Inhalt. Ein Aufruf mit dem Vermerk **Namen nicht maskiert** wurde während einer Aufnahme gesendet, während die Namensmaskierung pausierte.
 
-### Was diesen Mac verlässt
+> [!NOTE]
+> Die Maskierung kann Namen und andere personenbezogene Daten übersehen. Die Zählung erfasst nur erkannte Muster. Siehe [Schwärzung und Cloud-Verarbeitung](/docs/redaction/).
 
-Das ist das Protokoll hinter der Schwärzung: jeder Aufruf, den IndexOne an eine Cloud-KI gerichtet hat, über 7, 30 oder 90 Tage.
+## Wo diese Seiten funktionieren
 
-- **Cloud calls** und **Tokens sent** (ein Token entspricht etwa ¾ eines Wortes).
-- **Emails, phones and cards removed** vor dem Senden und in Ihren Notizen wiederhergestellt, dazu die Zahl der maskierten Namen, wenn die Namensmaskierung aktiv ist.
-- Aufschlüsselungen **By model** und **By day** sowie die **Recent calls**, einschließlich gesendeter Bilder.
-- Ein Aufruf ohne Namensmaskierung ist mit **Names not masked** markiert. Bei einem Aufruf während einer Aufnahme steht, dass nur die Musterschwärzung angewendet wurde, weil das Namensmodell auf dem Gerät pausiert war.
+- **Statistiken** und das Protokoll der Modellaufrufe gibt es nur in der Mac-App, für **Auf diesem Mac**.
+- **Wissenskarte** und **Personen** funktionieren auf diesem Mac und in Ihrem Konto, jeweils mit eigenen Daten.
+- Elemente aus einem gesperrten Ordner sind verborgen. Die Karte sagt, wenn etwas fehlt.
 
-Wurde nichts gesendet, steht dort, dass alles auf diesem Mac geblieben ist. Siehe [Schwärzung](/docs/redaction/) und [Datenfluss](/docs/data-flow/).
+## Verwandte Seiten
+
+- [Was Ivy nutzen und sich merken kann](/docs/ivy-tools/)
+- [Was Ihren Mac verlässt](/docs/data-flow/)

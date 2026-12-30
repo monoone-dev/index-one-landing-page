@@ -1,67 +1,46 @@
 ---
-title: Local AI server
-description: Let a model you run yourself in Ollama, LM Studio, oMLX or llama.cpp write IndexOne's notes and answers, on this Mac or on your own network.
-keywords: local ai server, ollama, lm studio, omlx, llama.cpp, openai-compatible, context allowance, api key, keychain, test connection, load models, network server
+title: Use your own AI server
+description: Connect IndexOne to a model you run in Ollama, LM Studio, oMLX or another OpenAI-compatible server, on your Mac or on your network.
+keywords: local ai server, ollama, lm studio, omlx, openai-compatible, context allowance, num_ctx, api key, test connection
 ---
 
-If you already run your own models, IndexOne can use them. The Local AI server section lets Ollama, LM Studio, oMLX, llama.cpp or another OpenAI-compatible server write your notes and Ivy's answers. Ivy stays the default; this is an advanced option that is off until you set it up.
+If you already run a model in Ollama, LM Studio, oMLX or another OpenAI-compatible server, it can write your notes and answers in the Mac app. Your Mac still makes the transcript.
 
-## Set it up
+## Connect your server
 
-1. Open Settings › AI Models and expand **Local AI server (advanced)** at the bottom.
-2. Enter the server's **Address**. The usual ones are:
+1. Start your server and make sure a model is available in it.
+2. Open Settings › Processing › More and expand **Local AI server (advanced)**.
+3. Enter the **Address**. It is usually `http://localhost:11434` for Ollama, `http://localhost:1234` for LM Studio and `http://localhost:8000` for oMLX.
+4. If the server asks for a key, enter it in **API key (optional)**.
+5. Choose **Load models** and pick one, or type its name.
+6. Choose **Test connection**. A working server answers with the model name and the response time.
+7. Choose **Save**.
 
-   | Server | Address |
-   | --- | --- |
-   | Ollama | `http://localhost:11434` |
-   | LM Studio | `http://localhost:1234` |
-   | oMLX | `http://localhost:8000` |
+## Use it in a place
 
-3. If your server asks for one, enter its **API key (optional)**.
-4. Type a **Model** name, or choose **Load models** and pick one the server offers.
-5. Set the **Context allowance**.
-6. Choose **Test connection**, then **Save**.
+Saving the server doesn't switch anything yet. Go to the place where you want it, open Settings › Processing, choose **Change** next to **Who writes the text**, and pick **Local AI server**. IndexOne checks the server with a fixed test prompt that contains no meeting text.
 
-Once saved, the section shows **On**, and **Local AI server** becomes one more choice in **AI in this workspace**. Pick it for each workspace where you want it; see [AI in each workspace](/docs/ai-models/). To stop using it, choose **Turn off**.
+If the server stops answering later, it stays the AI of that place and nothing is sent anywhere else instead. Start the server again, or [choose another AI](/docs/ai-models/).
 
-Transcription still runs on this Mac with Whisper. The server writes the notes and answers.
+## Set the context allowance
 
-## Context allowance
+**Context allowance** is how much text the model can take in at once, the same as `num_ctx` in Ollama. The default is 32,768 tokens and the minimum is 16,384.
 
-The context allowance is the amount of text the model can read at once: its context window, the same idea as Ollama's `num_ctx`. The smallest value is 16K (16,384 tokens), so a note request always fits; the default is 32K.
+- Ollama receives this value with every request.
+- In other servers, load the model with at least this window.
 
-- Ollama gets your context allowance with every request.
-- For other servers, load the model with at least this window.
+A transcript that is too long is condensed in parts to fit. A larger allowance needs more memory, so lower it or pick a smaller model if the server runs out.
 
-A long meeting is condensed part by part to fit the allowance, instead of being cut off. The room left for the transcript is measured from the real request, including your typed notes and related notes. If the server stops a note at its length limit, IndexOne reports the note as incomplete and does not save it.
+## Use a server on another computer
 
-## API key
+A server at `localhost` runs on your Mac, so your text stays there. With any other address, IndexOne treats the server as an outside AI:
 
-The API key field is for servers that ask for one, such as oMLX with an API key set. The key is kept in your Mac's Keychain, never in IndexOne's settings, and is sent only to the address you entered. If you change the address, enter the key again. **Remove key** deletes it.
+- Meeting text goes to that computer. You have to tick **Send meeting text to** with its name before you can save.
+- Emails, phone numbers, card numbers and bank account numbers are masked first. Names are masked only when name masking is on. See [Redaction and cloud processing](/docs/redaction/).
+- An API key can be sent only over HTTPS.
 
-## Test connection
+IndexOne contacts only the address you entered. If the server redirects to another address, the test tells you, and you enter the new address yourself.
 
-When the server answers, Test connection shows the model and the response time, for example "Connected · your-model answered in 850 ms". When something goes wrong, it says what happened:
+## Remove the key or the server
 
-| Message | What to do |
-| --- | --- |
-| Your local AI server didn't answer. | Check that it is running and that the address and port are right. |
-| Your local AI server asks for an API key. | Enter it in the API key field. |
-| Your local AI server refused the API key. | Copy the key from the server's settings and enter it again. |
-| Your local AI server doesn't have this model. | Press Load models and pick one it offers. |
-| Your local AI server ran out of memory for this model. | Lower the context allowance or pick a smaller model. |
-| Your local AI server redirected to another address. | Enter the address it redirects to. |
-| Something answers at this address, but it isn't an Ollama or OpenAI-compatible AI server. | Check the port. |
-| Your local AI server answered with an error. | Its own window or log says why. |
-
-## A server on this Mac or on your network
-
-Where your text goes depends only on the address.
-
-- **On this Mac** (`localhost`, `127.0.0.1` or `::1`): nothing leaves your Mac. The workspace choice reads "Nothing goes to an outside AI."
-- **Anywhere else on your network**: IndexOne treats it like an outside AI. The section warns that meeting text will be sent to that host, and you must tick **Send meeting text to** that host before you can save. Names are masked first; see [Redaction](/docs/redaction/).
-
-IndexOne contacts only the address you entered and confirmed. It does not follow redirects and does not use a proxy from your environment, so meeting text and the API key never reach another host.
-
-> [!NOTE]
-> Older notes written with the former Ollama provider are labelled "Ollama on this Mac". The Local AI server section arrived in [3.17.1](/changelog/#v3.17.1); API keys and the detailed test messages in [3.17.2](/changelog/#v3.17.2).
+The API key is kept in your Mac's Keychain and goes only to the address you saved it with. **Remove key** deletes it. **Turn off** disconnects the server, and places that used it go back to their default AI.

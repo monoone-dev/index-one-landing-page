@@ -1,47 +1,60 @@
 ---
 title: Willkommen bei IndexOne
-description: Was IndexOne ist, wo Ihre Notizen liegen (On this Mac, Personal, Organisationen), was lokal bleibt und welchen Mac Sie zum Betrieb brauchen.
-keywords: willkommen, überblick, erste schritte, local-first, on this mac, personal, organisationen, systemvoraussetzungen, apple silicon
+description: Was IndexOne tut, wo Ihre Meetings und Notizen liegen, was Sie auf dem Mac brauchen und welche Seite der Dokumentation Sie zuerst lesen.
+keywords: willkommen, überblick, erste schritte, auf diesem mac, persönlich, organisation, voraussetzungen, apple silicon, web, seitenleiste, ivy, getting started
 ---
 
-IndexOne nimmt Ihre Meetings auf, transkribiert sie und schreibt aus jedem eine saubere Notiz. Ohne weitere Einrichtung geschieht das alles auf Ihrem Mac, und Ihre Notizen können die App jederzeit als einfaches Markdown verlassen.
+IndexOne nimmt Ihre Meetings auf, transkribiert sie und schreibt zu jedem eine Notiz. Diese Seite erklärt, wo Ihre Arbeit liegt, wie die App aufgebaut ist und wo Sie anfangen.
 
+## Hier beginnen
 
-Zu Cloud-Tarifen und Kontingenten siehe [Tarife und Abrechnung](/docs/plans-and-billing/). Standard-Cloud-Inhalte werden auf Servern gespeichert und verarbeitet, die für den Betreiber lesbar sind, und sind nicht Ende-zu-Ende-verschlüsselt. Lokale Sperren auf dem Mac ändern daran nichts. Musterschwärzung ist keine vollständige Anonymisierung.
+1. Prüfen Sie, ob Ihr Mac einen Apple-Chip (M1 oder neuer) und macOS 13.4 oder neuer hat.
+2. [Installieren Sie IndexOne](/docs/install-and-updates/).
+3. Durchlaufen Sie die Einrichtung und [nehmen Sie Ihr erstes Meeting auf](/docs/first-recording/).
 
-## Drei Orte, an denen Ihre Arbeit liegt
+Auf dem Mac können Sie IndexOne ohne Konto nutzen.
 
-Der Space-Umschalter oben in der Seitenleiste wählt, wo Sie arbeiten. Es gibt drei Arten von Orten, und jeder sagt in einer kurzen Zeile, wo seine Notizen liegen.
+## Wo Ihre Arbeit liegt
 
-| Ort | Wer ihn sieht | Wo er gespeichert ist |
+Der Umschalter oben in der Seitenleiste zeigt den Ort, an dem Sie gerade arbeiten. Wählen Sie ihn, um den Ort zu wechseln.
+
+| Ort | Wer ihn sehen kann | Wo er gespeichert ist |
 | --- | --- | --- |
-| **On this Mac** | Nur Sie | In einer verschlüsselten Bibliothek auf diesem Mac. Kein Konto nötig. |
-| **Personal** | Nur Sie | In Ihrem IndexOne-Konto, mit einer verschlüsselten Kopie auf diesem Mac. |
-| Eine **Organisation** | Die Mitglieder jedes Spaces | In der Organisation in Ihrem IndexOne-Konto, mit einer verschlüsselten Kopie auf diesem Mac. |
+| **Auf diesem Mac** | Sie | Auf Ihrem Mac. Kein Konto nötig. |
+| **Persönlich** | Sie | In Ihrem IndexOne-Konto |
+| Eine Organisation | Ihre Mitglieder, je nach Zugriffsrecht | Im Konto der Organisation |
 
-On this Mac ist der Ort, an dem Sie beginnen. Er funktioniert ohne Konto und ohne Netzwerkverbindung. Personal und Organisationen erscheinen, nachdem Sie sich bei einem IndexOne-Konto angemeldet haben. Ihre Inhalte werden im Konto gespeichert, daher sehen andere Personen in einer Organisation und IndexOne im Web dieselben Spaces wie Sie. Die Kopie auf Ihrem Mac lässt sie auch offline öffnen. Siehe [Organisationen und Personal](/docs/organizations/).
+**Persönlich** und Organisationen erscheinen, nachdem Sie sich angemeldet haben. Sie können sie auch in IndexOne im Web öffnen. Die Web-App zeigt nicht, was Sie unter **Auf diesem Mac** aufbewahren.
 
-## Local-first
+Jeder Ort hat eigene Meetings, Notizen und eine eigene KI-Einstellung. Wie Ordner und Spaces innerhalb eines Orts funktionieren, steht unter [Spaces und Ordner](/docs/workspaces/). Wie Sie mit anderen zusammenarbeiten, steht unter [Persönlich und Organisationen](/docs/organizations/).
 
-- **On this Mac bleibt auf diesem Mac.** Aufnahme und Transkription laufen auf Ihrem Mac. Standardmäßig schreibt auch Ivy, der KI-Assistent, Notizen und Antworten mit einem Modell auf Ihrem Mac (Ivy on this Mac).
-- **Cloud-KI ist eine Wahl.** Jeder Ort hat unter Settings › AI Models eine KI-Einstellung. Claude Code, Codex und, für Personal und Organisationen, Ivy on the web sind freiwillig. Bevor Text an Claude Code oder Codex geht, entfernt IndexOne E-Mail-Adressen, Telefonnummern und Kartennummern und kann Namen maskieren. Siehe [KI-Modelle](/docs/ai-models/).
-- **Ein Speicher.** In On this Mac hält eine verschlüsselte Datenbank Ihre Bibliothek. Die App und der lokale MCP-Server lesen denselben Speicher, es gibt also nie eine zweite Kopie, die auseinanderläuft.
-- **Ihnen gehört alles.** Ein Meeting lässt sich als Markdown oder PDF kopieren oder speichern, und ein Backup schreibt Ihre Notizen und Transkripte als einfache `.md`-Dateien.
+## Was Ihren Mac verlässt
 
-> [!NOTE]
-> Einiges nutzt durchaus das Netzwerk. IndexOne prüft beim Start auf GitHub, ob es eine neue Version gibt, und sendet einmal am Tag eine kleine Nutzungsmeldung (ohne Notizen, Aufnahmen oder Namen, nur anonym, solange Sie abgemeldet sind). Beides lässt sich in Settings › Privacy & Security ausschalten. Inhalte von Personal und Organisationen liegen in Ihrem IndexOne-Konto. Plugins und Ivy-Skills setzen voraus, dass Sie angemeldet sind, und eine Feedback-Meldung, die Sie senden, geht an das IndexOne-Team. [Datenfluss](/docs/data-flow/) listet alles auf, was Ihren Mac verlässt.
+Unter **Auf diesem Mac** erstellt IndexOne das Transkript auf Ihrem Mac. Was danach mit dem Text passiert, hängt von der KI ab, die Sie wählen:
 
-## Systemvoraussetzungen
+- **Ivy auf diesem Mac** schreibt Notizen und Antworten auf Ihrem Mac. Nichts geht an eine externe KI.
+- **Claude Code** und **Codex** erhalten Text aus Ihren Meetings und Notizen. IndexOne entfernt vorher E-Mail-Adressen, Telefonnummern, Kartennummern und Kontonummern.
 
-- Ein Mac mit Apple Silicon (M1 oder neuer). Intel-Macs werden ab 3.19 nicht unterstützt.
-- macOS 13.4 oder neuer.
-- Festplattenplatz für das Sprachmodell, das Sie wählen, und für Ihre Aufnahmen.
+Arbeit in **Persönlich** und in Organisationen liegt in einem Konto und verlässt daher Ihren Mac. Die Mac-App sendet außerdem einmal am Tag Nutzungsstatistiken. Sie enthalten nie Ihre Meetings, Notizen oder Aufnahmen. Sie können sie unter Einstellungen › Problem melden abschalten. Die vollständige Liste steht unter [Was Ihren Mac verlässt](/docs/data-flow/).
+
+## So finden Sie sich zurecht
+
+![Das IndexOne-Fenster mit der Seitenleiste links und einem geöffneten Ordner, der seine Meetings und Notizen auflistet](shot:hero-spaces "Die Seitenleiste führt zu allem am geöffneten Ort")
+
+- **Suchen** durchsucht Ihre Meetings und Notizen. Mit `⌘K` öffnen Sie die Suche.
+- **Meetings**, **Notizen** und **Aufgaben** listen auf, was an diesem Ort liegt.
+- **Ivy fragen** öffnet eine Unterhaltung mit Ivy, der Assistentin, die aus Ihren eigenen Meetings und Notizen antwortet.
+- **Spaces** enthält Ihre Ordner und Projekte. Neue Aufnahmen landen im **Eingang**.
+- **Plugins** fügt Funktionen wie die Bildschirmaufnahme hinzu.
+- **Mehr** enthält die Seiten, die Sie seltener brauchen, etwa Projekte, Personen und Statistiken.
+- **Meeting aufnehmen** öffnet den Aufnahmebildschirm.
+- **Aktivität** zeigt, was gerade verarbeitet wird und was Ihre Aufmerksamkeit braucht.
+- Das Zahnrad öffnet die [Einstellungen](/docs/settings/).
 
 ## Wie es weitergeht
 
-- [Ihre erste Aufnahme](/docs/first-recording/): vom Start bis zur fertigen Notiz.
-- [Workspaces und Ordner](/docs/workspaces/): wie On this Mac organisiert ist.
-- [Organisationen und Personal](/docs/organizations/): anmelden, Arbeit mit einem Team teilen.
-- [Ivy](/docs/ivy/): Fragen zu Ihren Meetings und Notizen stellen.
-- [KI-Modelle](/docs/ai-models/): wählen, wer Ihre Transkripte, Notizen und Antworten schreibt.
-- [Datenfluss](/docs/data-flow/): was auf Ihrem Mac bleibt und was ihn verlässt.
+- [Ein Meeting aufnehmen](/docs/recording/) behandelt Ton, Untertitel und Zeitlimits.
+- [Meetings](/docs/meetings/) zeigt, wie Sie ein Meeting lesen, korrigieren und exportieren.
+- [Ivy fragen](/docs/ivy/) erklärt, was Sie fragen können.
+- [Import und Export](/docs/imports-and-export/) holt Notizen aus anderen Apps.
+- Unter [Hilfe erhalten](/docs/diagnostics/) schauen Sie nach, wenn etwas nicht funktioniert.

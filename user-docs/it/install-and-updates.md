@@ -1,77 +1,73 @@
 ---
-title: Installazione e aggiornamenti
-description: Scarica e verifica il DMG di IndexOne, installalo, tienilo aggiornato con gli aggiornamenti nell'app e sposta la libreria su un nuovo Mac.
-keywords: installazione, download, dmg, sha256, checksum, aggiornamento, aggiornamento software, intel, apple silicon, nuovo mac, migrare, ripristino, murmur
+title: Installare e aggiornare IndexOne
+description: Installa IndexOne sul Mac, verifica il download, tieni aggiornata l’app e sposta note e riunioni da un vecchio Mac a uno nuovo.
+keywords: installare, download, dmg, checksum, aggiornamento, controlla versione, riavvio, aggiornamento obbligatorio, nuovo mac, backup, ripristino, apple silicon
 ---
 
-IndexOne arriva come DMG firmato e, dalla versione 3.8, si aggiorna da solo dall'interno dell'app. Questa pagina spiega la prima installazione, gli aggiornamenti e il passaggio a un nuovo Mac.
-
-## Download
-
-Scarica l'ultimo DMG e `SHA256SUMS.txt` dall'[ultima release](https://github.com/monoone-dev/index-one-landing-page/releases/latest). Il DMG è firmato e notarizzato da Apple.
-
-IndexOne funziona sui Mac Apple Silicon (M1 o successivi) con macOS 13.4 o successivo.
-
-### Verificare il download
-
-Metti il DMG e `SHA256SUMS.txt` nella stessa cartella, apri Terminale in quella cartella ed esegui:
-
-```
-shasum -a 256 -c SHA256SUMS.txt
-```
-
-La riga del DMG deve terminare con `OK`. Se non è così, elimina il file e scaricalo di nuovo.
+Questa pagina mostra come installare IndexOne, tenerlo aggiornato e spostare il lavoro su un nuovo Mac. Serve un Mac con chip Apple silicon (M1 o successivo) e macOS 13.4 o successivo. Non esiste una versione per Mac con chip Intel.
 
 ## Installazione
 
-1. Apri il DMG. Si apre come finestra di installazione.
-2. Trascina IndexOne su Applicazioni.
+1. Scarica il file `.dmg` dall’[ultima versione](https://github.com/monoone-dev/index-one-landing-page/releases/latest).
+2. Apri il file e trascina IndexOne nella cartella **Applicazioni**.
 3. Apri IndexOne da Applicazioni.
+4. Segui la configurazione. Vedi [La tua prima registrazione](/docs/first-recording/).
 
-Il primo avvio mostra una breve configurazione. Scegli il modello vocale e l'IA per On this Mac e puoi attivare i modelli di Ivy sul dispositivo. [La tua prima registrazione](/docs/first-recording/) ti guida passo dopo passo.
+### Verifica il download
 
-## Aggiornamenti
+Questo passaggio è facoltativo. Ogni versione include un file chiamato `SHA256SUMS.txt`. Salvalo nella stessa cartella del `.dmg`, apri Terminale in quella cartella ed esegui:
 
-Dalla versione 3.8, IndexOne si aggiorna dall'interno dell'app. Non devi più scaricare a mano ogni release.
+```bash
+shasum -a 256 --ignore-missing -c SHA256SUMS.txt
+```
 
-- **Settings › About › Software update** ha **Check for updates**. Quando esiste una nuova versione, lo dice, con un link alle note di rilascio.
-- **Download** scarica l'aggiornamento e ne controlla la firma. Quando compare "Signature verified. Ready to install.", scegli **Install update**.
-- Quando l'aggiornamento è installato, scegli **Restart now**, oppure riavvia più tardi.
+La riga del `.dmg` deve terminare con `OK`. In caso contrario, elimina il file e scaricalo di nuovo.
 
-IndexOne ti avvisa anche quando un aggiornamento è consigliato o obbligatorio.
+## Aggiornamento
 
-Prima termina qualsiasi registrazione o elaborazione. IndexOne non installa né si riavvia mentre una è in corso.
+1. Apri Impostazioni › Aggiornamenti.
+2. Scegli **Controlla versione**.
+3. Se c’è una versione più recente, scegli **Scarica**. IndexOne controlla la firma del file.
+4. Scegli **Installa aggiornamento**.
+5. Quando sei pronto, scegli **Riavvia ora**.
 
-IndexOne chiede inoltre a GitHub, una volta all'avvio, se esiste una versione più recente. La richiesta non invia note, riunioni né nulla di ciò che hai scritto, ma indica il nome dell'app e la versione che usi. Disattivala con **Check for updates on launch** in Settings › Privacy & Security. **Check for updates** in Settings › About continua a funzionare in ogni caso.
+Prima porta a termine eventuali registrazioni o elaborazioni. IndexOne non installa e non si riavvia mentre una è in corso. Per leggere cosa è cambiato, scegli **Novità** nella stessa pagina.
 
-> [!NOTE]
-> Se usi una versione precedente alla 3.8, scarica a mano il DMG attuale una sola volta. Le versioni successive arrivano nell'app.
+### Controllo all’avvio dell’app
 
-### Mac Intel
+Vai in Impostazioni › Aggiornamenti › **Altro** e usa **Verifica gli aggiornamenti all’avvio**. Quando è attivo, IndexOne chiede a GitHub a ogni avvio, una volta, se c’è una nuova versione. La richiesta identifica l’app e la sua versione. Non contiene nessuno dei tuoi contenuti.
 
-Dalla versione 3.19, IndexOne funziona solo su Apple Silicon (M1 o successivi). I Mac Intel non sono più supportati. La versione 3.18.0 è stata l'ultima a funzionare sui Mac Intel, e l'aggiornamento nell'app propone nuove versioni solo su un Mac supportato.
+### Quando IndexOne ti chiede di aggiornare
 
-### Aggiornare da Murmur
+A volte una fascia in alto dice che è disponibile una nuova versione. Scegli **Aggiorna e riavvia** per fare tutto in un solo passaggio.
 
-Prima della versione 3.0, IndexOne si chiamava Murmur. Se hai ancora Murmur.app, IndexOne si installa accanto e apre la stessa libreria: note, registrazioni, cartelle, impostazioni e chiavi del Keychain restano dove sono. Le due app non possono essere in esecuzione insieme. Una volta avviato IndexOne, puoi eliminare Murmur.app.
+Se la tua versione non funziona più con IndexOne, vedi **Aggiorna IndexOne per continuare**. Anche lì scegli **Aggiorna e riavvia**. Le tue note restano sul Mac. Una registrazione in corso non viene interrotta: il messaggio aspetta che tu la termini.
 
-Una libreria più vecchia può richiedere anche una **Ivy engine migration** una tantum. IndexOne mostra un avviso quando serve, e la migrazione si trova anche in Settings › About.
+Se l’aggiornamento non riesce, scarica l’ultima versione e installala sopra quella vecchia.
 
 ## Passare a un nuovo Mac
 
-Ciò che si sposta dipende da dove vive il tuo lavoro.
+Il lavoro in Personale e nelle organizzazioni è nel tuo account. Accedi sul nuovo Mac per vederlo. Per il lavoro in **Su questo Mac**, fai una copia e ripristinala.
 
-- **Personal e organizzazioni** vivono nel tuo account IndexOne. Accedi sul nuovo Mac e si aprono lì, con una copia nuova su quel Mac.
-- **On this Mac** vive solo sul tuo Mac precedente. Spostalo con un backup ripristinabile.
+Sul vecchio Mac:
 
-Per spostare On this Mac:
+1. Apri Impostazioni › Copie ed esportazione.
+2. Scegli una cartella che puoi spostare sul nuovo Mac, per esempio su un disco esterno.
+3. Imposta il formato **Markdown + struttura**. Gli altri formati non possono ricostruire le cartelle.
+4. Scegli **Salva una copia**.
 
-1. Sul tuo Mac precedente, apri Settings › Backups e crea un backup con **Restorable in IndexOne** attivo.
-2. Copia la cartella `index-one.backup` sul nuovo Mac.
-3. Sul nuovo Mac, apri Settings › Imports › IndexOne backup e scegli quella cartella. Un backup ripristinabile ricostruisce spazi, progetti, cartelle, note e riunioni com'erano.
-4. Tieni la libreria del Mac precedente finché non hai controllato che sia arrivato tutto.
+Sul nuovo Mac:
+
+1. Installa IndexOne e completa la configurazione.
+2. Apri Impostazioni › Importa dati e scegli **Backup di IndexOne**.
+3. Scegli **Scegli e analizza** e seleziona la cartella con la copia.
+4. Controlla il riepilogo, poi avvia il ripristino.
 
 > [!WARNING]
-> Un backup esclude le cartelle bloccate, il Cestino, le attività e gli elementi condivisi con te. Se vuoi spostare una cartella, togline il blocco prima del backup. Vedi [Backup](/docs/backups/).
+> La copia esclude le registrazioni audio e dello schermo, le attività, il cestino e le cartelle protette. Prima di crearla, esporta le registrazioni che vuoi conservare e rimuovi la protezione dalle cartelle che vuoi portare con te. Controlla il nuovo Mac prima di cancellare quello vecchio.
 
-Se IndexOne trova una libreria cifrata di cui non riesce a leggere la chiave, cosa che di solito succede dopo aver copiato una libreria su un nuovo Mac, si rifiuta di creare una nuova chiave, così nessuna riunione diventa illeggibile. In quel caso ripristina da un backup come descritto sopra.
+Vedi [Backup](/docs/backups/) per saperne di più su copie e formati.
+
+## Eseguire di nuovo la configurazione
+
+Per ripetere la configurazione del primo avvio, apri Impostazioni › Aggiornamenti › **Altro** e scegli **Esegui di nuovo la configurazione**.

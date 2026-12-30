@@ -1,65 +1,70 @@
 ---
 title: Skill di Ivy
-description: Le skill di Ivy danno forma al modo in cui Ivy scrive le tue note e risponde alle domande. Installale, scrivine di tue, provale su una nota e condividile.
-keywords: skill di ivy, skill, le mie skill, community, condividere una skill, stile delle note, stile delle risposte, scaffale delle skill, rewrite, barra di registrazione, ask ivy, skill dell'organizzazione, accesso
+description: Attiva skill pronte che cambiano il modo in cui Ivy scrive note e risposte, scrivi le tue istruzioni, provale su una nota e condividile.
+keywords: skill di ivy, skill, le mie skill, catalogo, skill della community, condividere una skill, stile delle note, stile delle risposte, istruzioni, limite
 ---
 
-Le skill di Ivy cambiano il modo in cui Ivy scrive: lo stile e la forma delle note delle tue riunioni e delle sue risposte in Ask. Una skill non cambia mai ciò che dice una nota. Ivy resta fedele a ciò che è stato detto nella riunione, mantiene decisioni e impegni così come erano e scrive nella lingua che hai scelto. Le skill sono arrivate nella [3.19](/changelog/#v3.19.0).
+Una skill è un insieme di istruzioni su stile e impaginazione. Cambia il modo in cui Ivy scrive le note delle riunioni, risponde alle domande, o entrambe le cose.
 
-## Prima di iniziare
+## Attivare una skill
 
-- **Accedi.** Le skill di Ivy vengono dal catalogo di IndexOne, quindi le sfogli e le installi con il tuo account IndexOne. Senza accesso, nessuna skill viene applicata.
-- **Scegli la tua IA.** Le skill sono pensate per guidare note e risposte scritte con Ivy nel cloud. Anche Ivy on this Mac riceve le tue skill, ma il suo modello più piccolo potrebbe non seguirle in modo affidabile. L'IA di ogni luogo si imposta in Settings › AI Models; vedi [Modelli di IA](/docs/ai-models/).
+1. Apri **Chiedi a Ivy** e scegli **Competenze**. Impostazioni › Abilità di Ivy apre la stessa pagina.
+2. In **Catalogo**, cerca oppure filtra per **Tutte**, **Note** o **Risposte di Ivy**.
+3. Apri una skill. Molte mostrano una nota di esempio senza e con la skill.
+4. Scegli **Attiva** e decidi dove deve funzionare: su questo Mac, nel tuo account o in un’organizzazione. Solo gli amministratori di un’organizzazione possono attivare una skill per tutti.
 
-## Sfogliare le skill
+La skill si applica alla nota o risposta successiva. Le note già scritte restano come sono.
 
-Apri **Plugins** nella barra a sinistra. In **Discover**, il filtro **Ivy skills** mostra solo le skill; **All** mostra insieme plugin e skill. Apri una skill per vedere la sua pagina:
+In un luogo possono funzionare insieme fino a cinque skill. Quando raggiungi il limite, IndexOne ti chiede di disattivarne una.
 
-- **What it does**, in poche righe.
-- **See the difference**: la stessa riunione di esempio, una volta senza la skill e una volta con.
-- Dove è installata, se lo è.
+## Vedere quali skill sono attive
 
-Una skill non richiede alcuna configurazione. Una volta attivata, funziona da sola.
+La scheda **Attive** elenca le skill che funzionano dove ti trovi ora. In un’organizzazione vengono prima quelle attivate dagli amministratori, a cui si aggiungono le tue. Una skill segnata come **Impostata da un amministratore** può essere disattivata solo da un amministratore, per tutti.
 
-## Installare una skill
+La nota di una riunione elenca le **Abilità usate**. Per riscrivere una nota vecchia, apri la riunione, scegli ⋯ › **Nuova versione della nota** e poi **Riassumi di nuovo**. Confronti le due versioni prima che venga sostituito qualcosa.
 
-Scegli **Install** e indica dove deve funzionare: **On this Mac**, **Personal** o una delle tue organizzazioni. Una skill funziona solo nei luoghi in cui la installi, e puoi aggiungerla ad altri luoghi in seguito. Solo gli amministratori di un'organizzazione possono installare skill per quell'organizzazione, e allora valgono per tutti i membri.
+> [!IMPORTANT]
+> Ivy su questo Mac applica solo le skill di IndexOne. Le tue e quelle della community richiedono Ivy nel cloud. Scegli l’AI in Impostazioni › Elaborazione; vedi [Scegliere la tua AI](/docs/ai-models/).
 
-Le note già scritte non cambiano. Per applicare le tue skill a una nota più vecchia, usa **Rewrite** sulla nota, descritto più avanti.
+## Scrivere una skill
 
-## Le tue skill in questo luogo
+Devi aver effettuato l’accesso.
 
-In cima a Plugins, **Your skills in** (On this Mac, Personal o l'organizzazione) elenca le skill attive dove stai lavorando, con chi ha attivato ciascuna:
+1. Nella scheda **Le mie**, crea una skill.
+2. Dalle un nome di massimo 60 caratteri. La descrizione è facoltativa.
+3. Compila **Come scrivere le note?**, **Come rispondere alle domande?** o entrambi. Ciascuno contiene fino a 4.000 caratteri.
+4. Sotto **Provalo sulla tua nota**, scegli una riunione con trascrizione e seleziona **Prova**. Ivy scrive una nota di prova e l’originale non cambia.
+5. Scegli **Salva in privato**.
+6. Attiva la skill. Finché non lo fai, è solo salvata.
 
-- **You**: una skill che hai installato tu. Disattivala con il suo interruttore.
-- **Organization … · for everyone**: una skill dell'organizzazione che puoi disattivare per tutti, perché sei amministratore.
-- **Organization … · turned on by an admin**: una skill dell'organizzazione mostrata con un lucchetto. Solo i suoi amministratori possono disattivarla.
+La prova viene eseguita nel cloud su una riunione del tuo account, con un numero limitato all’ora. Mostra solo note.
 
-## Scrivere le tue skill
+Una skill non può cambiare la lingua di una nota né i fatti. Nomi, numeri e scadenze restano quelli della conversazione.
 
-Apri **My skills** per creare una skill, modificarla e attivarla o disattivarla. Una skill può essere privata, così la vedi solo tu, oppure disabilitata mentre ci lavori.
+## Condividere una skill
 
-Prima di attivare una skill, provala su una nota del tuo account. IndexOne mostra il risultato e lascia la nota originale com'era.
+Apri la tua skill e scegli chi può vederla:
 
-## Condividere e scoprire le skill
+- **Solo tu**: nessun altro la vede né la installa.
+- **Chiunque abbia il link**: chi ha il link può leggerne il testo e installarla. Non è nello store.
+- **Scaffale «Community»**: la vedono tutti nello store, con le valutazioni.
 
-- **Share** una skill con un link, oppure mettila sullo scaffale della community. Prima di installare una skill condivisa, chiunque può leggerne le istruzioni.
-- Le pagine delle skill mostrano un badge di verifica, quante persone hanno installato la skill e la sua valutazione.
-- Puoi valutare una skill condivisa o segnalarne una che sembra sbagliata. Quando compare una versione più recente, puoi esaminarla prima di aggiornare.
-- Per inserire una skill nello store, inviala per la revisione.
+La prima volta che condividi scegli un nickname pubblico. Gli altri non vedono il tuo nome, la tua email né la tua organizzazione. Le modifiche successive arrivano alle persone solo quando le pubblichi.
 
-## Dove vedi le skill al lavoro
+> [!WARNING]
+> Chi può aprire una skill condivisa può leggerne tutto il testo. Lascia fuori nomi di clienti e informazioni riservate.
 
-Le skill compaiono come piccoli chip con l'icona di Ivy:
+## Usare una skill della community
 
-- **La barra di registrazione**: "The note will be written by Ivy with skills:" elenca le skill del luogo in cui stai registrando. L'elenco resta lo stesso per tutta la registrazione.
-- **Una nota di riunione**: "Written by Ivy with skills:" indica con quali skill è stata scritta una nota. **Rewrite** riscrive la nota con le skill attive oggi.
-- **Ask Ivy**: accanto al campo della domanda, i chip indicano le skill che danno forma alle risposte di Ivy lì. Fai clic su uno per aprire le tue skill in Plugins.
+Le skill della community sono scritte da altre persone. Una skill segnata come **Non verificata** non è stata controllata da IndexOne, quindi leggi **Cosa dice esattamente a Ivy** prima di installarla.
 
-Una riunione usa le skill del luogo in cui si trova, e una registrazione usa quelle del luogo in cui registri.
+- **L’autore non vede le tue note.** La skill non legge e non invia nulla.
+- **Decidi tu sugli aggiornamenti.** La tua versione resta finché non ne accetti una nuova.
+- **Crea la mia copia** ti dà una versione modificabile. Puoi avere fino a 50 skill tue.
+- **Segnala questo skill** avvisa IndexOne di un problema. L’autore non vede chi l’ha segnalata.
 
 ## Pagine correlate
 
-- [Plugin](/docs/plugins/): installazione, luoghi e plugin dell'organizzazione.
-- [Conosci Ivy](/docs/ivy/)
-- [Note ed editor](/docs/notes/)
+- [Plugin](/docs/plugins/)
+- [Chiedi a Ivy](/docs/ivy/)
+- [Note](/docs/notes/)

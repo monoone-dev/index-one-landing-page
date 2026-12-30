@@ -36,7 +36,7 @@ const mobileMenuItems = computed<DropdownMenuItem[][]>(() => [
 <template>
   <header class="nav">
     <div class="wrap">
-      <div class="nav__inner glass">
+      <div class="nav__inner">
         <BrandMark />
         <nav class="nav__links" :aria-label="c.common.primaryNav">
           <NuxtLink v-for="link in links" :key="link.label" :to="link.to" class="nav__link" :data-section="link.to === to('/docs') && route.path.includes('/docs/') || undefined" :data-anchor="String(link.to).includes('#') || undefined">
@@ -70,18 +70,19 @@ const mobileMenuItems = computed<DropdownMenuItem[][]>(() => [
 <style lang="scss" scoped>
 @use '~/assets/scss/mixins' as *;
 
-// Surface's page bar: a glass strip floating over the sky, an island gap from the top.
+// A plain bar on the page's own ground.
 .nav {
   position: sticky;
   top: 0;
   z-index: 40;
-  padding-top: var(--gap);
+  background: var(--page);
 
   > .wrap {
-    padding: 0 calc(var(--gap) * 2);
+    max-width: 1312px;
+    padding: 0 24px;
 
     @include below(xs) {
-      padding: 0 var(--gap);
+      padding: 0 16px;
     }
   }
 
@@ -90,10 +91,7 @@ const mobileMenuItems = computed<DropdownMenuItem[][]>(() => [
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    height: 56px;
-    padding: 0 8px 0 14px;
-    border-radius: var(--radius);
-    box-shadow: 0 0 0 1px var(--border), 0 14px 36px -18px rgb(16 24 40 / 0.35);
+    height: 68px;
 
     > :first-child {
       flex: none;

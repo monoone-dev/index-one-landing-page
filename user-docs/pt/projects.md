@@ -1,58 +1,66 @@
 ---
 title: Projetos
-description: Reúna notas, gravações, documentos e pessoas em uma página de projeto, leia por cinco lentes, mantenha respostas vivas em dia e pergunte ao projeto.
-keywords: projetos, dashboards, quadros, blocos, lentes, resumo, visão geral, compromissos, fontes, pessoas, resposta viva, registro de promessas, perguntar a um projeto
+description: Reúna reuniões, notas, documentos e promessas em aberto em uma página, organize do seu jeito e pergunte à Ivy sobre o material do projeto.
+keywords: projetos, página do projeto, novo projeto, adicionar material, promessas, pessoa, pergunta para a ivy, mudar disposição, remover, perguntar sobre o projeto, projects
 ---
 
-Um projeto reúne em uma página as coisas que importam para você e deixa você lê-las pela lente que precisar. Antes da 3.1, os projetos se chamavam dashboards ou quadros.
-
-Os projetos fazem parte de On this Mac. Organizações e Personal não têm projetos.
+Um projeto é uma página que reúne gravações, notas e documentos sobre um assunto. Os projetos funcionam no app para Mac, em Neste Mac.
 
 ## Criar um projeto
 
-- Escolha **+** na parte de baixo da barra lateral e depois **New project**.
-- Ou abra Browse › **Projects** e escolha **New project**.
+1. Na barra lateral, abra **Mais** e escolha **Projetos**.
+2. Escolha **Novo projeto**, digite um nome e escolha **Salvar**.
+3. Na página do projeto, escolha **Adicionar**.
+4. Procure uma nota, gravação ou documento e selecione.
 
-Um projeto fica na sua árvore de Workspaces como um item de pasta, então você pode arquivá-lo ao lado do trabalho a que ele pertence.
+Você também pode começar por **Criar**, na barra lateral.
 
-## Blocos
+![A página de um projeto com uma pergunta para a Ivy, uma lista de promessas, uma reunião e um documento](shot:dashboard "Um projeto neste Mac")
 
-Escolha **Compose** em um projeto para organizá-lo. **Add tile** abre a paleta, e você pode arrastar os blocos, ou usar Move earlier e Move later, para reordená-los. Escolha **Done** quando terminar. Existem sete tipos de bloco:
+Adicionar material não o move. Uma nota ou gravação continua na pasta dela.
 
-| Bloco | O que mostra |
-| --- | --- |
-| Note | Uma nota da sua biblioteca, com as primeiras linhas. |
-| Recording | Uma reunião gravada: quando ocorreu, quanto durou e o áudio dela. |
-| Document | Um PDF, apresentação ou documento que você importou. |
-| Person | Com que frequência você se encontra com a pessoa e o que ela ainda lhe deve. |
-| Promise ledger | Quem se comprometeu com o quê e se foi cumprido no prazo. |
-| Reminders | Seus lembretes em aberto, o mais próximo primeiro. |
-| Living answer | Uma pergunta salva com a última resposta. |
+## Adicionar uma visualização
 
-Os blocos Note, Recording, Document e Person são material: o que o projeto pode ler. Os blocos Promise ledger, Reminders e Living answer são visões derivadas desse material; eles não acrescentam nada de novo para o Ask ler.
+**Adicionar** também oferece blocos que se preenchem a partir das suas reuniões e notas:
 
-## Respostas vivas
+- **Pessoa** mostra o que se sabe sobre alguém.
+- **Promessas** lista os compromissos das suas reuniões, com quem os assumiu e o prazo.
+- **Lembretes** mostra os lembretes deste Mac.
+- **Pergunta para a Ivy** mantém uma pergunta e a resposta na página.
 
-Uma resposta viva é uma pergunta que o projeto continua respondendo, por exemplo "O que ainda impede o lançamento?". O bloco mostra a resposta e quando ela foi dada. **Re-answer** pergunta de novo a partir do que o projeto pode ler agora.
+## Manter uma resposta atualizada
 
-Se uma fonte em que a resposta se baseou não puder mais ser lida, por exemplo porque você bloqueou a pasta dela, o bloco retém a resposta em vez de mostrar uma baseada em material que você não vê mais.
+Um bloco **Pergunta para a Ivy** mostra a resposta e quando ela foi escrita. Ela não muda sozinha. Escolha **Atualizar** para perguntar de novo, ou **Responder agora** se ainda não houver resposta.
 
-## Cinco lentes
+Se a resposta pode ter usado material que agora está bloqueado, o IndexOne a oculta até você desbloquear esse material.
 
-As abas no topo de um projeto leem os mesmos blocos de maneiras diferentes. Nenhuma lente guarda uma segunda cópia de nada.
+## Perguntar sobre o projeto inteiro
 
-![A lente Brief de um projeto com uma resposta em cache, um cartão Needs attention, um cartão Recent evidence e a linha Project boundary](shot:dashboard "A lente Brief de um projeto")
+1. Em **Perguntar sobre o projeto**, confira quais fontes estão listadas.
+2. Escolha **Perguntar à Ivy**.
+3. Digite sua pergunta e envie.
 
-- **Brief**: a leitura resumida. A resposta viva fixada, o que **Needs attention** (como uma promessa atrasada) e a **Recent evidence** em que o projeto se baseou.
-- **Overview**: os próprios blocos.
-- **Commitments**: toda promessa e lembrete que o projeto consegue resolver, com o que ainda está em aberto.
-- **Sources**: o material que o projeto pode ler, separado das visões derivadas dele.
-- **People**: as pessoas do projeto.
+A Ivy usa as fontes do projeto. Itens bloqueados ficam de fora, e a página informa quantos. A resposta é escrita pela IA definida em Ajustes › Processamento. Veja [Perguntar à Ivy](/docs/ivy/).
 
-Na parte de baixo, a linha **Project boundary** diz quantas fontes legíveis o projeto tem e quantas visões derivadas. Os itens em uma pasta bloqueada são contados como selados e ficam de fora. Assim você distingue "nada a relatar" de "o projeto não enxerga o material".
+## Organizar a página
 
-## Perguntar a um projeto
+1. Escolha **Mudar disposição**.
+2. Arraste um bloco ou use os botões que o movem para antes ou depois.
+3. Para tirar um bloco da página, escolha **Remover**. A gravação, nota ou documento continua onde está.
+4. Escolha **Concluído**.
 
-Escolha **Ask** para abrir **Ask this project**. A resposta usa apenas o que está no projeto, nunca o resto da sua biblioteca. Perguntas sugeridas ajudam a começar, como "What needs attention?" ou "Which commitments are still open?".
+## Renomear, fixar ou excluir um projeto
 
-O Ask usa a IA que você escolheu para On this Mac em Settings › AI Models. Veja [Ivy](/docs/ivy/) e [Modelos de IA](/docs/ai-models/).
+Abra ⋯ na página do projeto para renomeá-lo ou fixá-lo. **Excluir projeto** remove a página e a disposição dela. As gravações e notas continuam neste Mac.
+
+## Limites
+
+- Os projetos não estão disponíveis na sua conta pessoal nem em organizações. Para trabalhar com material compartilhado ali, use um espaço. Veja [Espaços e pastas](/docs/workspaces/).
+- Um projeto não é compartilhado com outras pessoas.
+- Os projetos não vão junto em uma exportação para a web. Veja [Importação e exportação](/docs/imports-and-export/).
+
+## Páginas relacionadas
+
+- [Notas](/docs/notes/)
+- [Tarefas e lembretes](/docs/tasks-and-reminders/)
+- [O que a Ivy pode usar e lembrar](/docs/ivy-tools/), incluindo resumos programados

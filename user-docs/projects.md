@@ -1,58 +1,66 @@
 ---
 title: Projects
-description: Pull notes, recordings, documents and people onto one project page, read it through five lenses, keep living answers current and ask the project.
-keywords: projects, dashboards, boards, tiles, lenses, brief, overview, commitments, sources, people, living answer, promise ledger, ask a project
+description: Collect meetings, notes, documents and open promises on one page, arrange them your way, and ask Ivy about the material in the project.
+keywords: projects, project page, new project, add material, promises, person, question for ivy, change layout, detach, ask about the project, delete project
 ---
 
-A project pulls the things you care about onto one page, then lets you read them through whichever lens you need. Before 3.1, projects were called dashboards or boards.
-
-Projects are part of On this Mac. Organizations and Personal don't have projects.
+A project is a page that brings together recordings, notes and documents about one subject. Projects work in the Mac app, in On this Mac.
 
 ## Create a project
 
-- Choose **+** at the bottom of the sidebar, then **New project**.
-- Or open Browse › **Projects** and choose **New project**.
+1. In the sidebar, open **More** and choose **Projects**.
+2. Choose **New project**, enter a name and choose **Save**.
+3. On the project page, choose **Add**.
+4. Search for a note, recording or document and pick it.
 
-A project sits in your Workspaces tree like a folder item, so you can file it next to the work it belongs to.
+You can also start from **Create** in the sidebar.
 
-## Tiles
+![A project page with a question for Ivy, a list of promises, a meeting and a document](shot:dashboard "A project on this Mac")
 
-Choose **Compose** on a project to arrange it. **Add tile** opens the palette, and you can drag tiles, or use Move earlier and Move later, to reorder them. Choose **Done** when you are finished. There are seven kinds of tile:
+Adding material doesn't move it. A note or recording stays in its folder.
 
-| Tile | What it shows |
-| --- | --- |
-| Note | A note from your library, with its opening lines. |
-| Recording | A recorded meeting: when it ran, how long, and its audio. |
-| Document | A PDF, deck or doc you imported. |
-| Person | How often you meet them, and what they still owe you. |
-| Promise ledger | Who committed to what, and whether it landed on time. |
-| Reminders | Your open reminders, soonest first. |
-| Living answer | A saved question with its last answer. |
+## Add a view
 
-Note, Recording, Document and Person tiles are material: what the project can read. Promise ledger, Reminders and Living answer tiles are views derived from that material; they don't add anything new for Ask to read.
+**Add** also offers blocks that fill themselves from your meetings and notes:
 
-## Living answers
+- **Person** shows what is known about someone.
+- **Promises** lists commitments from your meetings, with who made them and when they are due.
+- **Reminders** shows reminders from this Mac.
+- **Question for Ivy** keeps one question and its answer on the page.
 
-A living answer is a question the project keeps answering, for example "What still blocks the release?". The tile shows the answer and when it was answered. **Re-answer** asks again from what the project can read now.
+## Keep an answer up to date
 
-If a source the answer drew on can't be read any more, for example because you locked its folder, the tile holds back the answer instead of showing one from material you can no longer see.
+A **Question for Ivy** block shows the answer and when it was written. It doesn't change by itself. Choose **Refresh** to ask again, or **Answer now** if there is no answer yet.
 
-## Five lenses
+If the answer may have used material that is now locked, IndexOne hides it until you unlock that material.
 
-The tabs at the top of a project read the same tiles in different ways. No lens keeps a second copy of anything.
+## Ask about the whole project
 
-![A project's Brief lens with a cached answer, a Needs attention card, a Recent evidence card and the project boundary line](shot:dashboard "The Brief lens of a project")
+1. Under **Ask about the project**, check which sources are listed.
+2. Choose **Ask Ivy**.
+3. Type your question and send it.
 
-- **Brief**: the summary read. The pinned living answer, what **Needs attention** (such as a late promise), and the **Recent evidence** the project drew on.
-- **Overview**: the tiles themselves.
-- **Commitments**: every promise and reminder the project can resolve, with what is still open.
-- **Sources**: the material the project can read, apart from the views derived from it.
-- **People**: the people on the project.
+Ivy uses the project's sources. Locked items are left out, and the page tells you how many. The answer is written by the AI set in Settings › Processing; see [Ask Ivy](/docs/ivy/).
 
-At the bottom, the **Project boundary** line says how many readable sources the project has and how many derived views. Items in a locked folder are counted as sealed and left out. That way you can tell "nothing to report" apart from "the project can't see the material".
+## Arrange the page
 
-## Ask a project
+1. Choose **Change layout**.
+2. Drag a block, or use the buttons that move it earlier or later.
+3. To take a block off the page, choose **Detach**. The recording, note or document itself stays where it is.
+4. Choose **Done**.
 
-Choose **Ask** to open **Ask this project**. The answer uses only what is on the project, never the rest of your library. Suggested questions help you start, such as "What needs attention?" or "Which commitments are still open?".
+## Rename, pin or delete a project
 
-Ask uses the AI you chose for On this Mac in Settings › AI Models. See [Ivy](/docs/ivy/) and [AI models](/docs/ai-models/).
+Open ⋯ on the project page to rename it or pin it. **Delete project** removes the page and its layout. The recordings and notes stay on this Mac.
+
+## Limits
+
+- Projects aren't available in your personal account or in organizations. To work on shared material there, use a Space; see [Spaces and folders](/docs/workspaces/).
+- A project isn't shared with other people.
+- Projects don't travel with an export for the web. See [Imports and export](/docs/imports-and-export/).
+
+## Related pages
+
+- [Notes](/docs/notes/)
+- [Tasks and reminders](/docs/tasks-and-reminders/)
+- [What Ivy can use and remember](/docs/ivy-tools/), including scheduled briefs

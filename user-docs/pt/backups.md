@@ -1,60 +1,56 @@
 ---
-title: Backups e Health Check
-description: Faça backup de tudo neste Mac em Markdown simples, restaure no IndexOne deste Mac ou de um novo e confira se cada parte do IndexOne funciona.
-keywords: backup, backups, restaurar, restaurável no indexone, markdown, front matter, index-one.backup, novo mac, health check, permissões, modelos, banco de dados criptografado
+title: Backups
+description: Salve uma cópia das notas, transcrições e pastas deste Mac, restaure no IndexOne e leve o trabalho de Neste Mac para um Mac novo.
+keywords: backup, cópia, restaurar, markdown, exportar, mac novo, mover, pastas protegidas, arquivo para a web, cópias e exportação
 ---
 
-Settings › Backups guarda uma cópia completa e legível dos seus dados em arquivos Markdown simples. Settings › Health Check mostra de relance se tudo o que o IndexOne precisa está funcionando.
+Um backup salva as notas, documentos, transcrições e imagens de Neste Mac em uma pasta que você escolhe. Você pode ler os arquivos em qualquer editor de texto ou restaurá-los no IndexOne.
 
-## Fazer backup de tudo
+## Fazer um backup
 
-Escolha **Create backup** em Settings › Backups e selecione uma pasta. O IndexOne salva uma pasta `index-one.backup` dentro dela. Cada backup é uma nova pasta com data, então os backups anteriores nunca são sobrescritos.
+1. Abra Ajustes › Cópias e exportação.
+2. Em **Salvar no Mac**, escolha uma pasta. Um disco externo protege você se o Mac falhar.
+3. Mantenha o formato **Markdown + estrutura**.
+4. Escolha **Salvar uma cópia** e espere aparecer **Backup concluído**.
+5. Escolha **Mostrar no Finder** para ver os arquivos.
 
-Um backup contém:
+Cada backup vai para uma pasta própria, então cópias anteriores não são sobrescritas. O IndexOne não faz backups programados. Faça um novo antes de uma mudança grande ou de passar para outro Mac.
 
-- **Meetings**: todas as notas de reunião e a transcrição completa de cada uma.
-- **Notes**: suas notas e documentos, na estrutura de pastas.
-- **Images**: todas as imagens, ligadas às notas que as usam.
+> [!WARNING]
+> Um backup não é criptografado. Qualquer pessoa que consiga abrir a pasta pode lê-lo. Guarde-o em um disco criptografado e apague-o quando não precisar mais.
 
-Tudo é gravado em arquivos `.md` simples, com o YAML front matter da nota e `[[wikilinks]]` entre as notas, então você pode abrir em qualquer app de Markdown.
+## Escolher um formato
 
-A lixeira, as tarefas e os itens compartilhados com você não entram. As pastas bloqueadas ficam sempre de fora, mesmo que você as tenha desbloqueado nesta sessão.
+| Formato | Use para |
+| --- | --- |
+| **Markdown + estrutura** | Restaurar reuniões e pastas no IndexOne |
+| **Só Markdown** | Manter texto legível. Restaurá-lo não reconstrói espaços, projetos nem reuniões |
+| **Arquivo para a web** | Importar seu trabalho uma vez no IndexOne no navegador |
 
-O IndexOne mostra o progresso enquanto trabalha e depois o número de arquivos e onde foram salvos, com **Show in Finder**. **Your backups** lista seus backups anteriores.
+## O que um backup deixa de fora
 
-### Restaurável no IndexOne
+- gravações de áudio e de tela
+- pastas protegidas, mesmo quando estão abertas
+- tarefas e a lixeira
+- materiais que pertencem a outras pessoas
 
-Deixe **Restorable in IndexOne** ativado para tornar o backup restaurável. Isso adiciona um arquivo `index-one-backup.json` que registra seus Spaces, projetos, pastas, notas e reuniões com as transcrições. Sem ele, o backup tem apenas os arquivos `.md`: legíveis em qualquer app, mas, ao importá-los, as notas voltam sem a estrutura dos seus workspaces e sem as reuniões.
+Para incluir uma pasta protegida, remova antes a proteção dela. Veja [Bloquear o app e as pastas](/docs/app-lock/). Para manter uma gravação, exporte o áudio da reunião antes de excluir qualquer coisa. Veja [Importação e exportação](/docs/imports-and-export/).
 
 ## Restaurar um backup
 
-Abra Settings › Imports e escolha **Restore an IndexOne backup**. Selecione a pasta `index-one.backup` (o backup mais recente dentro dela é usado) ou uma das pastas com data. Você vê o que vai acontecer antes de qualquer coisa ser gravada.
+1. Abra Ajustes › Cópias e exportação.
+2. Encontre o backup em **Cópias no Mac** e escolha **Restaurar a cópia**.
+3. Confira **O que isto vai fazer**.
+4. Escolha **Restaurar**. O botão mostra o número de itens.
 
-- Um backup feito com **Restorable in IndexOne** ativado reconstrói exatamente seus Spaces, projetos, pastas e reuniões, com todas as transcrições no lugar. Pastas que já existem aqui com o mesmo nome são reaproveitadas, então nada é duplicado.
-- Qualquer outro backup volta dentro de uma nova pasta **Restored from backup**: as notas vão para as pastas dos seus workspaces, as notas de reunião e as transcrições vão para uma pasta **Meetings**, e as imagens são ligadas de novo. Nada do que você já tem é sobrescrito.
+Se existir uma pasta com o mesmo nome, os itens restaurados vão para ela. Para um backup que não está na lista, use Ajustes › Importar dados e selecione a pasta dele.
 
-Veja [Importar e exportar](/docs/imports-and-export/) para as outras fontes de importação.
+## Mudar para um Mac novo
 
-### Mudar para um novo Mac
+Faça um backup **Markdown + estrutura** em um disco externo e restaure-o no Mac novo. [Instalar e atualizar o IndexOne](/docs/install-and-updates/) traz todos os passos.
 
-Sua biblioteca é criptografada com uma chave guardada no seu Mac. Para mudar para um novo Mac, crie um backup no antigo com **Restorable in IndexOne** ativado e restaure-o no novo em Settings › Imports. Mantenha a biblioteca do Mac antigo até conferir a do novo.
+As chaves que abrem sua biblioteca e as pastas protegidas ficam no Keychain do Mac antigo. Copiar os próprios arquivos do app para outro Mac não substitui um backup.
 
-Se o IndexOne encontrar uma biblioteca criptografada cuja chave não consegue ler, ele não cria uma chave nova, para que nenhuma reunião fique ilegível, e explica esses passos.
+## Cópias do conteúdo da conta
 
-## Health Check
-
-Settings › Health Check roda quando você o abre e de novo quando você escolhe **Run again**. Um resumo no topo diz se tudo o que é importante está conectado, se algo precisa da sua atenção ou se algo importante não está funcionando. As verificações são agrupadas em **Needs attention**, **Working** e **Optional**.
-
-Ele verifica:
-
-- o banco de dados criptografado e a integridade dele
-- as chaves do mecanismo da Ivy
-- o provedor de IA para as notas
-- a conexão para outros apps (o [servidor MCP local](/docs/mcp/))
-- o login da sua conta
-- o acesso ao microfone, a gravação de tela e de áudio do sistema e o acesso ao calendário
-- o modelo de fala para texto, o modelo da Ivy no dispositivo, o modelo de busca semântica e o modelo de ocultação de nomes
-
-Os plugins instalados podem adicionar as próprias verificações; o plugin Screen recording verifica a permissão dele.
-
-A maioria das linhas oferece uma correção. Uma permissão ausente tem **Allow** ou **Open System Settings**, e um modelo ou ajuste ausente tem um botão que abre a seção certa de Settings. Se a verificação do banco de dados encontrar um problema, ela pede que você faça um backup antes de qualquer outra mudança.
+Pessoal e as organizações são guardados na sua conta, então aparecem em um Mac novo depois que você entra. Para baixar uma cópia, abra Ajustes › Cópias e exportação naquele lugar e escolha **Preparar na web** em **Exportação do servidor**. Em uma organização, proprietários e administradores podem fazer isso.

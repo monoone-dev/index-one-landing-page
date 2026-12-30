@@ -1,65 +1,70 @@
 ---
 title: Ivy-Skills
-description: Ivy-Skills bestimmen, wie Ivy Ihre Notizen schreibt und Ihre Fragen beantwortet. Installieren Sie sie, schreiben Sie eigene, testen Sie sie an einer Notiz und teilen Sie sie.
-keywords: Ivy-Skills, Skills, My skills, Community, Skill teilen, Notizstil, Antwortstil, Skill-Regal, Rewrite, Aufnahmeleiste, Ask Ivy, Organisations-Skills, anmelden, ivy skills
+description: Fertige Skills einschalten, die ändern, wie Ivy schreibt und antwortet, eigene Anweisungen verfassen, an einer Notiz testen und teilen.
+keywords: ivy-skills, skills, meine skills, katalog, community-skills, skill teilen, notizstil, antwortstil, verwendete skills, skills der organisation, skill-limit, eigene anweisungen
 ---
 
-Ivy-Skills verändern, wie Ivy schreibt: den Stil und die Form Ihrer Meeting-Notizen und seiner Antworten in Ask. Ein Skill ändert nie, was eine Notiz sagt. Ivy hält sich weiter an das, was im Meeting gesagt wurde, behält Entscheidungen und Zusagen, wie sie waren, und schreibt in der Sprache, die Sie gewählt haben. Skills kamen mit [3.19](/changelog/#v3.19.0).
+Ein Skill ist ein Satz von Anweisungen zu Stil und Aufbau. Er ändert, wie Ivy Ihre Meeting-Notizen schreibt, wie sie Fragen beantwortet oder beides.
 
-## Bevor Sie anfangen
+## Einen Skill einschalten
 
-- **Melden Sie sich an.** Ivy-Skills stammen aus dem IndexOne-Katalog. Sie durchsuchen und installieren sie also mit Ihrem IndexOne-Konto. Abgemeldet greift kein Skill.
-- **Wählen Sie Ihre KI.** Skills sind dafür gedacht, Notizen und Antworten zu steuern, die mit Ivy in der Cloud geschrieben werden. Ivy on this Mac erhält Ihre Skills ebenfalls, aber sein kleineres Modell befolgt sie möglicherweise nicht zuverlässig. Die KI für jeden Ort legen Sie in Settings › AI Models fest, siehe [KI-Modelle](/docs/ai-models/).
+1. Öffnen Sie **Ivy fragen** und wählen Sie **Skills**. Einstellungen › Ivy-Skills öffnet dieselbe Seite.
+2. Suchen Sie im **Katalog** oder filtern Sie nach **Alle**, **Notizen** oder **Ivys Antworten**.
+3. Öffnen Sie einen Skill. Viele zeigen eine Beispielnotiz ohne und mit dem Skill.
+4. Wählen Sie **Einschalten** und wo er wirken soll: auf diesem Mac, in Ihrem Konto oder in einer Organisation. Nur die Admins einer Organisation können einen Skill für alle einschalten.
 
-## Skills durchsuchen
+Der Skill gilt für die nächste Notiz oder Antwort. Bereits geschriebene Notizen bleiben, wie sie sind.
 
-Öffnen Sie **Plugins** in der linken Leiste. In **Discover** zeigt der Filter **Ivy skills** nur Skills, **All** zeigt Plugins und Skills zusammen. Öffnen Sie einen Skill, um seine Seite zu sehen:
+An einem Ort können bis zu fünf Skills gleichzeitig wirken. Ist das Limit erreicht, bittet IndexOne Sie, zuerst einen auszuschalten.
 
-- **What it does**, in ein paar Zeilen.
-- **See the difference**: dasselbe Beispiel-Meeting, einmal ohne den Skill und einmal mit ihm.
-- Wo er installiert ist, falls er es ist.
+## Sehen, welche Skills an sind
 
-Ein Skill muss nicht eingerichtet werden. Ist er eingeschaltet, arbeitet er von selbst.
+Der Tab **Aktiv** listet die Skills auf, die an Ihrem jetzigen Ort wirken. In einer Organisation kommen die von den Admins eingeschalteten Skills zuerst, und Ihre eigenen kommen hinzu. Einen Skill mit dem Vermerk **Von einem Admin festgelegt** kann nur ein Admin ausschalten, für alle.
 
-## Einen Skill installieren
+Eine Meeting-Notiz nennt ihre **Verwendete Skills**. Um eine ältere Notiz neu schreiben zu lassen, öffnen Sie das Meeting und wählen ⋯ › **Neue Version der Notiz** und dann **Neu zusammenfassen**. Sie vergleichen beide Versionen, bevor etwas ersetzt wird.
 
-Wählen Sie **Install** und bestimmen Sie, wo er wirken soll: **On this Mac**, **Personal** oder eine Ihrer Organisationen. Ein Skill wirkt nur an den Orten, an denen Sie ihn installieren. Später können Sie ihn weiteren Orten hinzufügen. Nur die Admins einer Organisation können Skills für diese Organisation installieren, und dann gelten sie für alle Mitglieder.
+> [!IMPORTANT]
+> Ivy auf diesem Mac wendet nur Skills von IndexOne an. Ihre eigenen Skills und Community-Skills brauchen Ivy in der Cloud. Wählen Sie die KI unter Einstellungen › Verarbeitung; siehe [Ihre KI wählen](/docs/ai-models/).
 
-Bereits geschriebene Notizen ändern sich nicht. Um Ihre Skills auf eine ältere Notiz anzuwenden, nutzen Sie **Rewrite** an der Notiz, wie unten beschrieben.
+## Einen eigenen Skill schreiben
 
-## Ihre Skills an diesem Ort
+Sie müssen angemeldet sein.
 
-Oben in Plugins listet **Your skills in** (On this Mac, Personal oder die Organisation) die Skills auf, die dort gelten, wo Sie arbeiten, und wer jeden eingeschaltet hat:
+1. Erstellen Sie auf dem Tab **Meine** einen Skill.
+2. Geben Sie ihm einen Namen mit bis zu 60 Zeichen. Eine Beschreibung ist optional.
+3. Füllen Sie **Wie sollen Notizen geschrieben werden?**, **Wie sollen Fragen beantwortet werden?** oder beides aus. Jedes Feld fasst bis zu 4.000 Zeichen.
+4. Wählen Sie unter **An deiner Notiz ausprobieren** ein Meeting mit Transkript und dann **Ausprobieren**. Ivy schreibt eine Probenotiz, und das Original ändert sich nicht.
+5. Wählen Sie **Privat speichern**.
+6. Schalten Sie den Skill ein. Bis dahin ist er nur gespeichert.
 
-- **You**: ein Skill, den Sie installiert haben. Schalten Sie ihn mit seinem Schalter aus.
-- **Organization … · for everyone**: ein Organisations-Skill, den Sie für alle ausschalten können, weil Sie Admin sind.
-- **Organization … · turned on by an admin**: ein Organisations-Skill, der mit einem Schloss angezeigt wird. Nur seine Admins können ihn ausschalten.
+Der Probelauf läuft in der Cloud über ein Meeting aus Ihrem Konto, mit begrenzter Anzahl pro Stunde. Er zeigt nur Notizen.
 
-## Eigene Skills schreiben
+Ein Skill kann weder die Sprache einer Notiz noch ihre Fakten ändern. Namen, Zahlen und Fristen bleiben so, wie sie im Gespräch waren.
 
-Öffnen Sie **My skills**, um einen Skill zu erstellen, zu bearbeiten und ein- oder auszuschalten. Ein Skill kann privat sein, sodass nur Sie ihn sehen, oder deaktiviert, während Sie daran arbeiten.
+## Einen Skill teilen
 
-Bevor Sie einen Skill einschalten, testen Sie ihn an einer Notiz aus Ihrem Konto. IndexOne zeigt das Ergebnis und lässt die ursprüngliche Notiz, wie sie war.
+Öffnen Sie Ihren Skill und wählen Sie, wer ihn sehen kann:
 
-## Skills teilen und entdecken
+- **Nur du**: Niemand sonst sieht oder installiert ihn.
+- **Jeder mit dem Link**: Personen mit dem Link können seinen Text lesen und ihn installieren. Er ist nicht im Store.
+- **Regal „Community“**: Alle sehen ihn im Store, mit Bewertungen.
 
-- **Share** teilt einen Skill per Link oder stellt ihn ins Community-Regal. Bevor jemand einen geteilten Skill installiert, kann er seine Anweisungen lesen.
-- Skill-Seiten zeigen ein Verifiziert-Zeichen, wie viele Personen den Skill installiert haben, und seine Bewertung.
-- Sie können einen geteilten Skill bewerten oder einen melden, der falsch aussieht. Erscheint eine neuere Version, können Sie sie vor dem Update prüfen.
-- Um einen Skill im Store zu listen, reichen Sie ihn zur Prüfung ein.
+Beim ersten Teilen wählen Sie einen öffentlichen Spitznamen. Andere sehen weder Ihren Namen noch Ihre E-Mail-Adresse oder Organisation. Spätere Änderungen erreichen die Personen erst, wenn Sie sie veröffentlichen.
 
-## Wo Sie Skills bei der Arbeit sehen
+> [!WARNING]
+> Wer einen geteilten Skill öffnen kann, kann seinen ganzen Text lesen. Lassen Sie Kundennamen und Vertrauliches weg.
 
-Skills erscheinen als kleine Chips mit dem Symbol von Ivy:
+## Einen Community-Skill nutzen
 
-- **Die Aufnahmeleiste**: „The note will be written by Ivy with skills:“ listet die Skills des Ortes auf, in den Sie aufnehmen. Die Liste bleibt für die ganze Aufnahme gleich.
-- **Eine Meeting-Notiz**: „Written by Ivy with skills:“ nennt die Skills, mit denen eine Notiz geschrieben wurde. **Rewrite** schreibt die Notiz noch einmal mit den Skills, die heute eingeschaltet sind.
-- **Ask Ivy**: Neben dem Fragefeld nennen die Chips die Skills, die Ivys Antworten dort prägen. Klicken Sie auf einen, um Ihre Skills in Plugins zu öffnen.
+Community-Skills stammen von anderen Personen. Ein Skill mit dem Vermerk **Ungeprüft** wurde von IndexOne nicht geprüft. Lesen Sie daher vor der Installation **Was genau er Ivy sagt**.
 
-Ein Meeting nutzt die Skills des Ortes, an dem es liegt, und eine Aufnahme die des Ortes, in den Sie aufnehmen.
+- **Kein Zugriff auf deine Daten.** Der Skill liest und sendet nichts. Wer ihn geschrieben hat, sieht Ihre Notizen nicht.
+- **Neue Versionen nur mit Zustimmung.** Ihre Version bleibt, bis Sie eine neue annehmen.
+- **Eigene Kopie erstellen** gibt Ihnen eine Version, die Sie bearbeiten können. Sie können bis zu 50 eigene Skills haben.
+- **Diesen Skill melden** informiert IndexOne über ein Problem. Die Autorin oder der Autor sieht nicht, wer gemeldet hat.
 
 ## Verwandte Seiten
 
-- [Plugins](/docs/plugins/): Installation, Orte und Organisations-Plugins.
-- [Lernen Sie Ivy kennen](/docs/ivy/)
-- [Notizen und der Editor](/docs/notes/)
+- [Plugins](/docs/plugins/)
+- [Ivy fragen](/docs/ivy/)
+- [Notizen](/docs/notes/)

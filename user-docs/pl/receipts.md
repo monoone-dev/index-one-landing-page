@@ -1,38 +1,50 @@
 ---
-title: Paragony
-description: Paragony łączą twierdzenia w notatce ze spotkania z ich prawdopodobnym źródłem w transkrypcji, z czasem oraz, gdy są dostępne, etykietą mówcy i wyrazistością dźwięku.
-keywords: paragony, receipts, cytaty, źródła, twierdzenia, dźwięk, mówca, znacznik czasu, pewność, oparte na źródłach, twierdzenia bez poparcia, zaufanie
+title: Porównaj notatkę ze źródłem
+description: Znajdź dzięki dowodom moment nagrania stojący za zdaniem z notatki ze spotkania i sprawdź, których zdań IndexOne nie dopasował do transkrypcji.
+keywords: dowody, źródła, cytaty, sprawdzanie notatki, twierdzenia, transkrypcja, znacznik czasu, mówca, dźwięk wyraźny, dźwięk niewyraźny, unverified, receipts
 ---
 
-Notatka jest użyteczna tylko wtedy, gdy możesz jej zaufać. Paragony (Receipts) pozwalają to sprawdzić: twierdzenia w notatce ze spotkania, które można wskazać w konkretnej części transkrypcji, dostają paragon. Na Macu, gdy nagranie jest dostępne, wybierz pozycję na karcie **Receipts** pod notatką. IndexOne otworzy kartę **Audio** i podświetli prawdopodobny fragment transkrypcji. Gdy jest dostępna, pojawia się etykieta mówcy.
+Dowód łączy zdanie z notatki ze spotkania z fragmentem nagrania, z którego najprawdopodobniej pochodzi. Używaj dowodów, aby sprawdzić decyzję, liczbę lub nazwisko, zanim przekażesz je dalej.
 
-![Notatka ze spotkania z listą Receipts twierdzeń, z czasami nagrania i widocznymi etykietami mówców](shot:detail-receipts "Paragony z czasami nagrania i widocznymi etykietami mówców")
+Dowody są w aplikacji na Maca, dla spotkań przechowywanych w miejscu **Na tym Macu**.
 
-## Gdzie pojawiają się paragony
+## Otwórz źródło zdania
 
-Pod notatką spotkania karta **Receipts** wymienia każde twierdzenie, które IndexOne zdołał dopasować do dźwięku, wraz z liczbą. Każdy wiersz pokazuje:
+1. Otwórz spotkanie i wybierz zakładkę **Notatka Ivy**.
+2. Otwórz menu **⋯** w prawym górnym rogu i wybierz **Szczegóły, tagi i języki**. Bez tego dowody pozostają ukryte.
+3. Przewiń do karty **Dowody** pod notatką.
+4. Kliknij dowód. IndexOne przełączy się na zakładkę **Transkrypcja**, przesunie odtwarzacz do tego momentu i podświetli fragment.
+5. Naciśnij odtwarzanie, aby go usłyszeć.
 
-- twierdzenie, skrócone do jednego wiersza,
-- etykietę mówcy, taką jak **Me** lub **Others**, gdy jest dostępna,
-- czas w nagraniu.
+![Strona spotkania z widocznymi szczegółami i kartą „Dowody” z trzema twierdzeniami, każde z etykietą mówcy i czasem](shot:detail-receipts "Karta „Dowody” pojawia się pod notatką po otwarciu szczegółów")
 
-Na Macu, gdy nagranie jest dostępne, wybierz pozycję na karcie **Receipts** pod notatką. IndexOne otworzy kartę **Audio** i podświetli prawdopodobny fragment transkrypcji. Gdy jest dostępna, pojawia się etykieta mówcy. W spotkaniu z nagraniem ekranu ta karta nazywa się **Recording**.
+## Jak czytać dowód
 
-## Jak czytać paragon
+Każdy wiersz pokazuje skróconą wersję twierdzenia, kto je wypowiedział i czas w nagraniu. **Ja** to Twój mikrofon. **Inni** to dźwięk od pozostałych uczestników.
 
-Najedź na paragon, aby zobaczyć jego szczegóły, na przykład „Likely source · 3:34 · Others”. Gdy IndexOne wie, jak dobrze rozpoznano tam mowę, dodaje **audio: clear** lub **audio: unclear**. Niewyraźne źródło warto odsłuchać, zanim zaufasz twierdzeniu.
+Zatrzymaj wskaźnik nad dowodem, aby zobaczyć więcej, na przykład „Prawdopodobne źródło · 3:51 · Ja · dźwięk: wyraźny”. Gdy etykieta mówi **dźwięk: niewyraźny**, mowę w tym miejscu trudno było rozpoznać. Odsłuchaj ten fragment, zanim oprzesz się na twierdzeniu.
 
-Paragon wskazuje *prawdopodobne* źródło: część transkrypcji, która najlepiej pasuje do twierdzenia. Wiersz w notatce bez paragonu nie został dopasowany do jednego momentu, na przykład dlatego, że podsumowuje kilka części spotkania. To sygnał, aby go sprawdzić, a nie dowód, że jest błędny.
+Dowód pokazuje prawdopodobne źródło, wybrane dlatego, że jego słowa najlepiej pasują do twierdzenia. Nie potwierdza, że twierdzenie jest prawdziwe.
 
-## Paragony w innych miejscach
+## Zdania bez dowodu
 
-- **Osoby i projekty.** Szczegóły osoby lub projektu w grafie zawierają historię zmian. Każdy wpis prowadzi do spotkania, z którego pochodzi. Zobacz [Graf, osoby i analityka](/docs/graph-and-analytics/).
-- **Ask Ivy.** Odpowiedzi wymieniają swoje **Sources**, czyli spotkania i notatki, z których pochodzą. Zobacz [Poznaj Ivy](/docs/ivy/).
+Niektóre zdania nie mają dowodu, bo IndexOne nie dopasował ich do jednego fragmentu. Często dzieje się tak, gdy zdanie streszcza kilka części spotkania. Wyszukaj w transkrypcji słowo z tego zdania albo zapytaj Ivy, skąd pochodzi.
 
-## Oznaczaj twierdzenia bez poparcia
+## Oznaczanie twierdzeń bez źródła
 
-Dla drugiej kontroli włącz **Flag potentially unsupported claims** w Settings › Notes. Po napisaniu notatki IndexOne porównuje ją z transkrypcją spotkania i oznacza wiersze, które mogą wymagać przeglądu. Kontrola działa na Twoim Macu i nie dodaje żadnego żądania do chmury. Jej progi są ostrożne i jeszcze nieskalibrowane, więc oznaczenie nie jest dowodem, że twierdzenie jest prawdziwe lub fałszywe.
+IndexOne może też oznaczać słabe zdania w samej notatce. Po napisaniu notatki porównuje słowa każdego twierdzenia z transkrypcją. Porównanie odbywa się na Twoim Macu.
 
-## Paragony a zablokowane foldery
+- **unverified** oznacza, że żaden fragment nie pasował dość dobrze.
+- **unverified (low audio confidence)** oznacza, że najbliższy fragment był słabo słyszalny.
 
-Paragony podążają za spotkaniem, do którego należą. Gdy spotkanie jest w zablokowanym folderze, jego notatka, transkrypcja i dźwięk, a więc i paragony, pozostają ukryte, dopóki nie odblokujesz folderu. Zobacz [Model blokad](/docs/lock-model/).
+Oznaczenie pojawia się pod zdaniem. Samo zdanie nigdy nie jest usuwane, więc to Ty decydujesz, czy je zostawić, poprawić czy usunąć.
+
+To sprawdzanie jest domyślnie włączone. Aby je zmienić, przejdź do Ustawienia › Notatki i szablony i użyj opcji **Oznaczaj twierdzenia bez źródła**.
+
+## Gdy nie ma dowodów
+
+- Spotkanie jest zablokowane. Dopóki tak jest, jego notatka, transkrypcja i dźwięk pozostają ukryte. Zobacz [Blokada aplikacji i folderów](/docs/app-lock/).
+- Spotkanie należy do Osobistych lub organizacji albo korzystasz z IndexOne w przeglądarce.
+- Spotkanie nie ma jeszcze notatki. Zobacz [Spotkania](/docs/meetings/).
+
+Odpowiedzi Ivy mają własne źródła. Zobacz [Zapytaj Ivy](/docs/ivy/).

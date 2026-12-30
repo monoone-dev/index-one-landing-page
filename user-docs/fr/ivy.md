@@ -1,70 +1,67 @@
 ---
-title: Découvrir Ivy
-description: Ivy est l'assistant IA d'IndexOne. Interrogez-le sur vos réunions et notes, voyez les sources de chaque réponse et utilisez-le pendant un enregistrement.
-keywords: ivy, ask ivy, assistant, questions, sources, historique des conversations, notes épinglées, portée, espaces, modèle, qwen, fenêtre de contexte, en direct, pendant les réunions, phrase d'éveil, suggestions proactives
+title: Demander à Ivy
+description: Interrogez Ivy sur vos réunions et vos notes, choisissez ses sources, ouvrez celles d’une réponse et posez vos questions pendant l’enregistrement.
+keywords: ivy, demander à ivy, assistant, question, sources, historique, choisir une source, pendant l’enregistrement, suggestions, assistant vocal, masquage des noms
 ---
 
-Ivy est l'assistant IA d'IndexOne. Il rédige vos notes de réunion, répond aux questions sur tout ce que vous avez enregistré et écrit, et travaille dans l'éditeur de notes. Chaque réponse s'appuie sur vos propres réunions et notes, et montre d'où elle vient.
+Ivy est l’assistant IA d’IndexOne. Il rédige vos notes de réunion et répond aux questions sur ce que vous avez enregistré et écrit.
 
-![Ask Ivy avec une réponse, ses Sources et l'historique des conversations à droite](shot:ask "Ask Ivy : la réponse, ses sources et vos conversations précédentes côte à côte")
+## Poser une question
 
-## Quelle IA fait fonctionner Ivy
+1. Choisissez **Demander à Ivy** dans la barre latérale.
+2. Pour limiter la réponse, choisissez **Choisir une source** et sélectionnez des réunions, des notes, des documents ou un projet. Sans source, Ivy parcourt tout ce qu’il peut lire ici.
+3. Saisissez votre question et choisissez **Envoyer**.
+4. Ouvrez une réunion ou une note sous **Sources** pour vérifier la réponse.
 
-Chaque espace (On this Mac, Personal ou une organisation) a un réglage d'IA dans Settings › AI Models, utilisé pour les notes, Ask, la traduction et tout le reste de ce qu'Ivy fait à cet endroit :
+![Demander à Ivy avec une réponse, ses sources, une question suivante suggérée et le champ de saisie](shot:ask "Une réponse et ses sources")
 
-- **Ivy on this Mac** : un modèle qui s'exécute sur votre Mac. Rien n'en sort. C'est le réglage par défaut.
-- **Ivy on the web** : pour Personal et les organisations, Ivy s'exécute sur le serveur d'IndexOne.
-- **Claude Code** ou **Codex** : votre propre outil d'IA dans le cloud. Le texte est masqué sur votre Mac avant de partir.
-- **Local AI server** : un modèle que vous faites tourner vous-même, par exemple dans Ollama ou LM Studio.
+Ivy peut se tromper : vérifiez les éléments importants dans la source. Dans votre compte, une source peut aussi indiquer l’heure dans l’enregistrement. « Sur ce Mac », elle ouvre la réunion sans indiquer d’heure.
 
-Settings › AI Models indique exactement quel modèle rédige les notes et les réponses, par exemple « Notes and answers: Qwen3 4B Instruct 2507 · Q4_K_M · 32K context » : le modèle, sa quantification et la quantité de texte qu'il peut lire d'un coup. Si Ivy on this Mac n'est pas encore téléchargé, ou si votre Mac n'a pas assez de mémoire pour lui, IndexOne le dit et propose un autre choix. Voir [Modèles d'IA](/docs/ai-models/) et [Serveur d'IA local](/docs/local-ai-server/).
+Dans un compte, vous choisissez **Toutes les sources disponibles** ou un espace. Ivy ne lit que ce que vous pouvez ouvrir, et un dossier verrouillé reste exclu tant que vous ne le déverrouillez pas.
 
-## Ask Ivy
+## Poursuivre après une réponse
 
-**Ask Ivy** dans la barre de gauche ouvre un chat en pleine page sur toute votre bibliothèque. Posez des questions sur les décisions, les responsables, les suites à donner ou tout autre sujet de vos réunions et notes.
+- Sous une réponse fondée sur une réunion, **Me le rappeler** crée un rappel sur ce Mac. Dans un compte, le bouton s’appelle **Créer la tâche**.
+- **Nouvelle conversation** repart sans les questions précédentes.
+- **Historique** retrouve une conversation antérieure par sa question ou sa source. Vous pouvez y supprimer des conversations ; vos réunions, notes et tâches restent.
 
-- **C'est une IA qui répond.** La zone de saisie indique que les réponses viennent d'un système d'IA : vérifiez donc tout ce qui est important avec les sources.
-- **Sources.** Sous chaque réponse, **Sources** liste les réunions et les notes utilisées, avec leurs dates. Cliquez sur l'une d'elles pour l'ouvrir.
-- **Historique.** Vos conversations sont listées à côté du chat, de la plus récente à la plus ancienne, avec **New chat** et un champ de recherche. Faites glisser le bord de l'historique pour le redimensionner ; la largeur est mémorisée sur ce Mac.
-- **Portée.** Utilisez **Sources** dans le champ de question (**Scope to a note or meeting…**) pour épingler une note ou une réunion : Ivy répond alors à partir de celle-ci seulement.
-- **Espaces.** Quand vous pouvez ouvrir plusieurs espaces, choisissez **All workspaces** ou un seul espace. Quand Ivy lit du contenu de Personal ou d'une organisation, chaque réponse indique de quel espace il vient.
+Les conversations récentes apparaissent aussi sous **Demander à Ivy** dans la barre latérale.
 
-Ask ne lit que ce que vous pouvez ouvrir. Le contenu d'un dossier verrouillé reste hors des réponses tant que vous ne le déverrouillez pas.
+## Interroger une réunion ou une note
 
-### Quand une note épinglée est vide
+Ouvrez une réunion ou une note et choisissez **Demander à Ivy**. La question part avec cet élément comme source. Pour modifier un texte sélectionné dans une note, consultez [Notes](/docs/notes/).
 
-Si toutes les notes que vous avez épinglées sont vides, Ivy cherche dans vos autres notes comme pour une question ordinaire, avec les mêmes dossiers verrouillés et le même choix de dossier. Si rien ne correspond, il indique que la note épinglée est vide. Si vous posez la question depuis une note partagée qui est vide ou qui n'est plus disponible pour vous, Ivy le dit au lieu de répondre à partir de vos propres notes.
+## Poser une question pendant l’enregistrement
 
-### Interroger une seule réunion ou note
+1. Pendant un enregistrement, choisissez **Demander à Ivy**.
+2. Saisissez une question sur la conversation et choisissez **Demander**.
+3. Pour garder la réponse, choisissez **Ajouter la réponse à la note**.
 
-Une réunion a son propre bouton **Ask Ivy**. Il répond sur cette réunion et tout ce qui s'y rattache, avec les sources, et suggère des questions comme « What did we decide? » ou « Draft a follow-up message ». **Add to note** place une réponse directement dans la note de la réunion. Une note a **Ask about this note** de la même façon.
+![Demander à Ivy pendant un enregistrement : un champ de question, une réponse avec deux sources et le bouton Ajouter la réponse à la note](shot:record-ivy "Demander à Ivy pendant un enregistrement")
 
-### Interroger dans une organisation
+L’enregistrement continue pendant que vous posez vos questions. Sur le web, **Interroger l’espace** ouvre une recherche plus large dans un onglet séparé. Dans l’app Mac, Ivy traite deux demandes à la fois pendant un enregistrement. Si les deux sont en cours, attendez que l’une se termine.
 
-Dans Personal et les organisations, Ask cherche dans les espaces que vous pouvez ouvrir, et les conversations sont enregistrées pour que vous puissiez y revenir. Avec Ivy on the web, Ivy s'exécute dans le cloud et demande d'abord votre autorisation de traitement dans le cloud. Tant qu'IndexOne prépare encore une organisation sur ce Mac, Ask le dit et montre sa progression. Voir [Organisations](/docs/organizations/).
+Cochez **Signaler les contradictions** sur la même page pour recevoir une carte quand Ivy en remarque une.
 
-## Ivy pendant l'enregistrement
+Le masquage des noms est suspendu pendant l’enregistrement. S’il est activé et que votre question devait partir vers une IA cloud, Ivy n’envoie rien et vous laisse choisir **Envoyer sans masquage des noms** ou **Demander après l’enregistrement**.
 
-Ivy continue de travailler pendant un enregistrement :
+## Obtenir de l’aide pendant les réunions
 
-- **Poser une question pendant la réunion.** Le bouton **Ask Ivy** de l'écran Record interroge sur la réunion jusqu'à présent et tout ce qui s'y rattache. Une réponse peut être ajoutée à votre note.
-- **Deux à la fois.** Pour garder la transcription à jour, Ivy traite au plus deux demandes pendant un enregistrement. Si vous en posez une troisième, il vous demande de réessayer dans un instant.
-- **Travail en pause.** Certains traitements sur l'appareil, comme le masquage des noms, se mettent en pause pendant l'enregistrement pour que la transcription reste rapide. Si une question à une IA dans le cloud en avait besoin, Ivy s'arrête avant d'envoyer quoi que ce soit et propose **Send without name masking** pour cette question seulement, ou **Ask after the recording**. Rien n'est envoyé sans masquage si vous ne le choisissez pas.
+Ces options se trouvent dans Réglages › Mémoire et index d’Ivy, dans l’app Mac :
 
-Settings › Ivy › Live during meetings propose deux autres options :
+- **Suggestions pendant les réunions** affiche de courtes cartes pendant l’enregistrement. Vous pouvez fermer chacune.
+- **Assistant vocal en réunion**, sous **Plus**, guette votre phrase d’activation et répond à vos questions, avec des sources. Il est désactivé par défaut et ne fonctionne qu’avec Ivy sur ce Mac.
 
-- **In-meeting voice assistant** : Ivy écoute votre phrase d'éveil et répond en direct à des questions fondées sur vos données, avec les sources. Il est désactivé par défaut et ne fonctionne qu'avec Ivy on this Mac ; rien ne quitte votre Mac.
-- **Proactive Ivy hints** : pendant l'enregistrement, Ivy affiche une carte de rappel que vous pouvez fermer quand la conversation touche une réunion passée, un engagement en cours ou un fait connu. Elle s'exécute entièrement sur votre Mac et affiche au plus une carte toutes les deux minutes.
+## Choisir où tourne Ivy
 
-La transcription en direct signale aussi les questions possibles de l'autre côté, pour que vous puissiez y répondre avant que le moment passe.
+Réglages › Traitement définit l’IA de chaque lieu. Avec Ivy sur ce Mac, les questions et les sources restent sur votre Mac, hormis les recherches dans les services que vous avez [connectés vous-même](/docs/ivy-tools/). Avec une IA cloud, la question, des passages de vos sources et les messages précédents de la conversation peuvent lui être envoyés.
 
-## Ivy dans vos notes
+La ligne sous le champ de question indique où la question en cours est traitée. Après une réponse, l’icône de réglages à côté du nom d’Ivy ouvre **À propos de cette réponse**, avec sa source et son traitement.
 
-Sélectionnez du texte dans une note, puis **Ask Ivy** (⌘J) propose dix-neuf actions, de Refine à Draft follow-up. Voir [Notes et éditeur](/docs/notes/#the-ivy-command-menu).
+Consultez [Choisir votre IA](/docs/ai-models/) pour les choix possibles et [Ce qui quitte votre Mac](/docs/data-flow/) pour ce que chacun reçoit.
 
-## En savoir plus sur Ivy
+## Pages associées
 
-- [Ce qu'Ivy sait faire](/docs/ivy-tools/) : les outils de réunion, les connecteurs, la mémoire, les synthèses et l'audit du coffre.
-- [Skills d'Ivy](/docs/ivy-skills/) : façonnez la manière dont Ivy rédige les notes et répond.
-- [Receipts](/docs/receipts/) : comment les affirmations d'une note renvoient à l'enregistrement.
-- [Masquage](/docs/redaction/) : ce qui est supprimé avant que le texte quitte votre Mac.
+- [Ce qu’Ivy peut utiliser et retenir](/docs/ivy-tools/)
+- [Compétences d’Ivy](/docs/ivy-skills/)
+- [Vérifier une note avec sa source](/docs/receipts/)

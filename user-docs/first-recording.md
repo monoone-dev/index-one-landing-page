@@ -1,71 +1,59 @@
 ---
 title: Your first recording
-description: From the first launch to a finished meeting note: setup, the Record screen, the floating bar, processing later, and where your new note appears.
-keywords: first recording, quick start, onboarding, setup, capture, record, saves to, floating bar, process later, consent, shortcut
+description: Go through the setup, make a short test recording and open the finished note. Covers the speech model, macOS permissions and where to look.
+keywords: first recording, setup, onboarding, quick start, speech model, permission, microphone, consent, start recording, finish, first note
 ---
 
-This page takes you from the first launch to a finished note. It takes a few minutes, most of it the one-time speech model download.
+This page takes you from the first launch to a finished note. Most of the time goes into one download, the model that turns speech into text.
 
-## First launch
+## Go through the setup
 
-![The first-launch welcome card reading Welcome to IndexOne, with a Get started button](shot:onboarding "The welcome card on first launch")
+Open IndexOne and choose **Get started**.
 
-The first launch opens a short setup. Choose **Get started**, then:
+1. **Choose your transcription model.** Pick the language you speak in meetings, or **Auto-detect**. Keep the recommended quality and choose **Download model**. You download it once.
+2. **Choose who writes your notes and answers.** **Ivy on this Mac** keeps the text on your Mac. **Claude Code** and **Codex** get the text after IndexOne removes email addresses, phone numbers, card numbers and bank account numbers. You can change this later in Settings › Processing.
+3. **Enable Ivy.** Two small models help Ivy remember facts about you and search your notes by meaning. Both run on your Mac. Choose **Skip for now** if you don't want them yet.
+4. **Finish.** The last card shows the main shortcuts. Choose **Start recording** to close the setup. This does not start a recording yet.
 
-1. **Choose your transcription model.** Whisper turns speech into text on your Mac. Pick the language of your meetings (or Auto-detect) and a quality, then **Download model**. The download happens once. A small extra model for live captions comes along with it.
-2. **AI on this Mac.** Choose who writes your notes and answers in On this Mac: **Ivy on this Mac** (made on this Mac, nothing goes to an outside AI), **Claude Code** or **Codex**. With Claude Code or Codex, transcription still happens on your Mac, and the text is redacted before it goes out. You can change this later in Settings › AI Models.
-3. **Enable Ivy.** Two small optional models let Ivy remember facts about you and search your notes by meaning, all on your Mac. You can skip this and do it later from the Ivy page.
-4. **You're all set.** The last card lists the shortcuts below. Choose **Start recording** to go to the Record screen.
+If you are not signed in, IndexOne then asks where you want to work. Choose **On this Mac** to continue without an account. You can sign in later.
 
-## Before you record
+## Make a test recording
 
-The first time you start a recording, IndexOne asks you to let people know: everyone in the meeting must know it is being recorded. Tell them every time you record. IndexOne shows this reminder only once.
+Try it with a minute of your own voice before a real meeting.
 
-To record the other participants, turn on **Capture system audio** in Settings › Audio & Capture and grant the **Screen & System Audio Recording** permission in macOS. Use headphones to keep their voices out of your microphone track.
+1. Choose **Record a meeting** in the sidebar.
+2. Tick **Participants know about the recording and who will have access.** You do this each time you start from this screen.
+3. Choose **Start recording**. The first time, IndexOne reminds you to let people know. Choose **I'll let them know**.
+4. If macOS asks for access to the microphone, allow it.
+5. Say a few sentences. For example: "We'll send the draft on Friday. Next week we choose the venue."
+6. Choose **Finish** in the red bar at the top.
 
-## The Record screen
+![The Record a meeting screen with the confirmation box and the Start recording button](shot:record-setup "Tick the box to turn on Start recording")
 
-Open it with **Capture** at the bottom of the sidebar, or press `⌘R` to start and stop recording.
+## Open your note
 
-Above **Start recording**, the **Saves to** row shows three things on one line:
+IndexOne saves the recording, then writes the transcript and the note. You can use the app while it works.
 
-- **Where the recording is saved.** On this Mac, Personal or a space in one of your organizations. Click it to choose. Signed out, only On this Mac is offered. See [Organizations and Personal](/docs/organizations/).
-- **A processing badge.** It says who makes the transcript and the note, for example **Ivy on this Mac** or **Ivy on the web**. Hover over it for details.
-- **The time left.** On this Mac shows when the recording stops by itself, for example "stops at 4:00:00": a recording runs for at most four hours. A place in your account also shows how much storage is free.
+1. Choose **Open saved meeting**. You can also find it under **Meetings** in the sidebar.
+2. Read the **Transcript** tab to check that the words are right.
+3. Open the **Ivy note** tab to read the note.
 
-If a meeting app is running, the Record screen may offer to start recording for you.
+Something wrong in the transcript? Check the language and the model in Settings › Sound and speakers.
 
-![A recording in progress: the note editor, the live transcript panel, badges On this Mac and Ivy on this Mac, and Ask Ivy and Process later at the bottom](shot:hero-record "Recording: your notes on the left, live captions on the right")
+## Before your first call
 
-While you record, the top bar shows the time, where it saves, the processing badge and the time left. Write your own notes in the editor; Ivy uses them to shape the summary. Live captions appear in the transcript panel, split into **Me** (your microphone) and **Others** (system audio). At the bottom you can mute your microphone and **Ask Ivy** about the meeting so far. See [Recording](/docs/recording/) for everything on this screen.
+To record the other people on a call, IndexOne needs to hear the sound of your Mac.
 
-## The floating bar
+1. Open Settings › Sound and speakers.
+2. Next to **System audio**, choose **Check**.
+3. If macOS asks, allow **Screen & System Audio Recording** for IndexOne.
+4. Put on headphones, so your microphone doesn't pick up the other voices.
 
-Choose **Pop out**, or press `⌘⇧R` from any app, to open the small floating recording bar. It shows where the recording is saved, the processing badge and the time left, and has the same stop buttons as the Record screen. IndexOne also has an icon in the menu bar.
+> [!TIP]
+> Press `⌘⇧R` in any app to show a small recorder bar on top of your call.
 
-## Stop: now or later
+## Where to go next
 
-There are two ways to stop:
-
-- **The stop button** creates the note now: the transcript is finished and Ivy writes a structured note.
-- **Process later** (a small icon button next to the other controls; on the bar, **Later**) stops the recording and saves it to the queue on this Mac. Use it when you need your Mac for something else.
-
-Recordings you process later wait in Browse › **Processing queue**. **Process now** handles the ones you select, **Process all** handles everything, and a recording that couldn't be processed says why and offers **Retry** or **Remove**.
-
-> [!NOTE]
-> Process later is not offered when a recording is processed on the IndexOne server (Ivy on the web).
-
-## Where the note appears
-
-When you stop, IndexOne shows **Recording complete** with the meeting's location. A new recording in On this Mac starts unfiled, so it appears in the sidebar under **Inbox › Meetings** and in Browse › **Meetings**. Choose **Open saved meeting** to read it, or **Move recording** to file it in a folder. A recording saved to Personal or an organization appears in the space you chose. See [Workspaces and folders](/docs/workspaces/).
-
-From the meeting you can read the note and the transcript, [ask Ivy](/docs/ivy/) about it, or copy and save it as Markdown or a PDF. See [Notes](/docs/notes/).
-
-## Shortcuts
-
-| Shortcut | What it does |
-| --- | --- |
-| `⌘R` | Start or stop recording |
-| `⌘⇧R` | Open the floating recording bar, from any app |
-
-More in [Keyboard shortcuts](/docs/shortcuts/).
+- [Record a meeting](/docs/recording/) explains notes during the meeting, processing later and time limits.
+- [Meetings](/docs/meetings/) shows what you can do with a finished meeting.
+- [Languages](/docs/languages/) helps when you meet in one language and write in another.

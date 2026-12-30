@@ -1,38 +1,50 @@
 ---
-title: Receipts
-description: Les receipts relient les affirmations d'une note de réunion à leur source probable dans la transcription, avec l'heure et, si possible, l'interlocuteur.
-keywords: receipts, citations, sources, affirmations, audio, interlocuteur, horodatage, confiance, fondé sur les sources, affirmations non étayées
+title: Vérifier une note avec sa source
+description: Les preuves permettent de retrouver le moment de l’enregistrement derrière une ligne de la note et de repérer les lignes sans correspondance.
+keywords: preuves, receipts, sources, citations, vérifier une note, affirmations, transcription, horodatage, intervenant, audio clair, non vérifié, confiance
 ---
 
-Une note n'est utile que si vous pouvez lui faire confiance. Les receipts vous permettent de vérifier : les affirmations d'une note de réunion que l'on peut rattacher à une partie précise de la transcription reçoivent un receipt. Sur Mac, quand l'enregistrement est disponible, sélectionnez une entrée dans la carte **Receipts** sous la note. IndexOne ouvre l'onglet **Audio** et surligne le passage probable dans la transcription. Une étiquette d'interlocuteur apparaît quand elle est disponible.
+Une preuve relie une ligne d’une note de réunion à la partie de l’enregistrement dont elle provient le plus probablement. Utilisez les preuves pour vérifier une décision, un chiffre ou un nom avant de le transmettre.
 
-![Une note de réunion avec une liste Receipts d'affirmations, avec les heures de l'enregistrement et les étiquettes d'interlocuteur visibles](shot:detail-receipts "Receipts avec les heures de l'enregistrement et les étiquettes d'interlocuteur visibles")
+Les preuves sont disponibles dans l’app Mac, pour les réunions conservées dans **Sur ce Mac**.
 
-## Où apparaissent les receipts
+## Ouvrir la source d’une ligne
 
-Sous la note d'une réunion, la carte **Receipts** liste chaque affirmation qu'IndexOne a pu associer à l'audio, avec un compteur. Chaque ligne montre :
+1. Ouvrez une réunion et choisissez l’onglet **Note d’Ivy**.
+2. Ouvrez le menu **⋯** en haut à droite et choisissez **Détails, étiquettes et langues**. Les preuves restent masquées tant que vous ne l’avez pas fait.
+3. Faites défiler jusqu’à la carte **Preuves**, sous la note.
+4. Sélectionnez une preuve. IndexOne passe à l’onglet **Transcription**, place le lecteur à ce moment et surligne le passage.
+5. Appuyez sur lecture pour l’écouter.
 
-- l'affirmation, raccourcie sur une ligne,
-- une étiquette d'interlocuteur, comme **Me** ou **Others**, quand elle est disponible,
-- l'heure dans l'enregistrement.
+![La page d’une réunion avec les détails affichés et la carte Preuves listant trois affirmations, chacune avec un intervenant et une heure](shot:detail-receipts "La carte Preuves apparaît sous la note une fois les détails affichés")
 
-Sur Mac, quand l'enregistrement est disponible, sélectionnez une entrée dans la carte **Receipts** sous la note. IndexOne ouvre l'onglet **Audio** et surligne le passage probable dans la transcription. Une étiquette d'interlocuteur apparaît quand elle est disponible. Pour une réunion avec un enregistrement d'écran, cet onglet s'appelle **Recording**.
+## Lire une preuve
 
-## Lire un receipt
+Chaque ligne montre une version abrégée de l’affirmation, qui l’a dite et à quel moment de l’enregistrement. **Moi** correspond à votre micro. **Autres** correspond au son des autres participants.
 
-Survolez un receipt pour voir ses détails, par exemple « Likely source · 3:34 · Others ». Quand IndexOne sait dans quelle mesure la parole y a été bien reconnue, il ajoute **audio: clear** ou **audio: unclear**. Une source peu claire mérite une écoute avant que vous vous fiiez à l'affirmation.
+Placez le pointeur sur une preuve pour en voir plus, par exemple « Source probable · 3:51 · Moi · audio : clair ». Quand l’étiquette indique **audio : peu clair**, la parole était difficile à reconnaître à cet endroit. Écoutez ce passage avant de vous fier à l’affirmation.
 
-Un receipt pointe vers la source *probable* : la partie de la transcription qui correspond le mieux à l'affirmation. Une ligne de la note sans receipt n'a pas été associée à un moment précis, par exemple parce qu'elle résume plusieurs parties de la réunion. C'est un signal pour la vérifier, pas la preuve qu'elle est fausse.
+Une preuve montre la source probable, choisie parce que ses mots correspondent le mieux à l’affirmation. Elle ne prouve pas que l’affirmation est juste.
 
-## Les receipts ailleurs
+## Lignes sans preuve
 
-- **Personnes et projets.** Les détails d'une personne ou d'un projet dans le graphe incluent un historique des modifications. Chaque entrée renvoie à sa réunion d'origine. Voir [Graphe, personnes et analytics](/docs/graph-and-analytics/).
-- **Ask Ivy.** Les réponses listent leurs **Sources**, c'est-à-dire les réunions et les notes dont elles viennent. Voir [Découvrir Ivy](/docs/ivy/).
+Certaines lignes n’ont pas de preuve parce qu’IndexOne n’a pas pu les associer à un passage précis. C’est fréquent quand une ligne résume plusieurs moments de la réunion. Cherchez dans la transcription un mot de la ligne, ou demandez à Ivy d’où elle vient.
 
-## Signaler les affirmations non étayées
+## Signaler les affirmations sans source
 
-Pour une seconde vérification, activez **Flag potentially unsupported claims** dans Settings › Notes. Après avoir rédigé une note, IndexOne la compare à la transcription de la réunion et marque les lignes qui peuvent demander une relecture. La vérification s'exécute sur votre Mac et n'ajoute aucune requête vers le cloud. Ses seuils sont prudents et pas encore calibrés : un marqueur n'est donc pas la preuve qu'une affirmation est vraie ou fausse.
+IndexOne peut aussi marquer les lignes fragiles dans la note. Une fois la note rédigée, il compare les mots de chaque affirmation avec la transcription. La comparaison se fait sur votre Mac.
 
-## Receipts et dossiers verrouillés
+- **non vérifié** signifie qu’aucun passage ne correspond assez bien.
+- **non vérifié (audio peu fiable)** signifie que le passage le plus proche était difficile à entendre.
 
-Les receipts suivent la réunion à laquelle ils appartiennent. Quand une réunion est dans un dossier verrouillé, sa note, sa transcription et son audio, et donc ses receipts, restent masqués tant que vous ne déverrouillez pas le dossier. Voir [Le modèle de verrouillage](/docs/lock-model/).
+La mention est ajoutée sous la ligne. La ligne elle-même n’est jamais supprimée : c’est vous qui décidez de la garder, de la corriger ou de la retirer.
+
+Cette vérification est activée par défaut. Pour la modifier, allez dans Réglages › Notes et modèles et utilisez **Signaler les affirmations sans source**.
+
+## Quand il n’y a pas de preuves
+
+- La réunion est verrouillée. Sa note, sa transcription et son audio restent masqués tant qu’elle l’est. Consultez [Verrouiller l’app et les dossiers](/docs/app-lock/).
+- La réunion appartient à Personnel ou à une organisation, ou vous utilisez IndexOne sur le web.
+- La réunion n’a pas encore de note. Consultez [Réunions](/docs/meetings/).
+
+Les réponses d’Ivy listent leurs propres sources. Consultez [Demander à Ivy](/docs/ivy/).

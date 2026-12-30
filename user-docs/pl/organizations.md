@@ -1,124 +1,87 @@
 ---
-title: Organizacje i Personal
-description: Zaloguj się, aby używać Personal i organizacji: utwórz organizację lub dołącz, zapraszaj osoby, nagrywaj do przestrzeni i pracuj offline.
-keywords: organizacje, personal, konto, logowanie, zaproszenie, role, przestrzenie, foldery, nagrywanie do organizacji, wysyłanie, jeszcze nie wysłano, offline, kopia konfliktu, przetwarzanie ai, współdzielone notatki
+title: Osobiste i organizacje
+description: Zaloguj się, aby korzystać z Osobistych i organizacji, twórz je lub dołączaj, zapraszaj ludzi, przyznawaj dostęp do przestrzeni i pracuj offline.
+keywords: organizacje, osobiste, konto, logowanie, zaproszenia, członkowie, role, przestrzenie, dostęp, jeszcze nie wysłano, offline, kopia konfliktowa, przetwarzanie na serwerze
 ---
 
-Personal i organizacje to miejsca, które żyją na Twoim koncie IndexOne. Personal jest tylko dla Ciebie, a organizacja jest współdzielona z zespołem. Są to te same miejsca, które widzisz w IndexOne w sieci, i oba otwierają się na Twoim Macu na tych samych ekranach co On this Mac.
+Z kontem IndexOne masz Osobiste, miejsce tylko dla Ciebie, oraz organizacje, które dzielisz z zespołem. Jedne i drugie otwierają się w aplikacji na Maca i w [aplikacji w przeglądarce](https://app.index-one.io/).
 
+Ich zawartość jest przechowywana na serwerach IndexOne. Kto może ją czytać, wyjaśnia strona [Co opuszcza Twojego Maca](/docs/data-flow/).
 
-O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+## Zaloguj się na Macu
 
-## Logowanie
+1. Kliknij przełącznik u góry paska bocznego.
+2. Wybierz **Zaloguj się, aby otworzyć swoje przestrzenie**.
+3. Zaloguj się albo wybierz **Utwórz konto**.
 
-On this Mac nie wymaga konta. Aby korzystać z Personal i organizacji, zaloguj się na konto IndexOne w Settings › Account albo wybierz **Sign in to open your workspaces** w przełączniku przestrzeni. Konto może założyć każdy, używając adresu e-mail.
+Przełącznik pokazuje teraz Na tym Macu, Osobiste i Twoje organizacje. Wylogowanie nie rusza tego, co trzymasz w miejscu „Na tym Macu”.
 
-Po zalogowaniu Settings › Account pokazuje konto z przyciskiem **Sign out**. Twoje notatki w On this Mac zostają na tym Macu po wylogowaniu.
+## Utwórz organizację
 
-## Personal i organizacje
+1. W przełączniku wybierz **Nowa organizacja**.
+2. Wpisz nazwę i zaakceptuj umowę powierzenia przetwarzania danych dla organizacji.
+3. Wybierz **Utwórz organizację**.
 
-Po zalogowaniu przełącznik przestrzeni wymienia **On this Mac**, **Personal** i każdą organizację, do której należysz.
+Twoje Osobiste pozostają osobne. Co obejmuje bezpłatna organizacja, wyjaśniają [Plany i płatności](/docs/plans-and-billing/).
 
-- **Personal** („Just you”) to osobista przestrzeń Twojego konta. Widzisz ją tylko Ty.
-- **Organizacja** zawiera **przestrzenie**. Każda przestrzeń jest otwarta dla wszystkich w organizacji albo tylko dla osób, które dodasz. Członkowie widzą przestrzenie, które mogą otworzyć, te same co w sieci.
+## Dołącz do organizacji
 
-Zawartość w Personal i w organizacjach jest przechowywana na Twoim koncie IndexOne, a na Macu jest zaszyfrowana kopia. To, kto tworzy tam transkrypcje, notatki i odpowiedzi, to osobny wybór. Zobacz niżej [Przetwarzanie AI](#ai-processing).
+W przełączniku wybierz **Dołącz do organizacji**. Są tam zaproszenia wysłane na adres e-mail Twojego konta. Wybierz **Przyjmij zaproszenie**. Jeśli Twojego brakuje, wybierz **Odśwież zaproszenia** i sprawdź, czy wysłano je na adres, którym się logujesz.
 
-## Tworzenie organizacji i dołączanie do niej
+## Zapraszaj ludzi
 
-Otwórz przełącznik przestrzeni:
+Zapraszać mogą właściciele i administratorzy.
 
-- **New organization** tworzy organizację firmową. Twoja przestrzeń Personal pozostaje osobna.
-- **Join organization** przyjmuje zaproszenie wysłane na adres, którym się zalogowałeś. Wklej e-mail z zaproszeniem albo wpisz identyfikator organizacji i identyfikator zaproszenia.
+1. Przejdź do organizacji i otwórz Ustawienia › Członkowie i dostęp.
+2. Wybierz **Zaproś** i wpisz adres e-mail osoby.
+3. Wybierz rolę. W sekcji **Dostęp do przestrzeni** zaznacz, które przestrzenie może otwierać. Gość musi mieć co najmniej jedną.
+4. Wybierz **Wyślij zaproszenie**.
 
-## Członkowie, role i zaproszenia
-
-Właściciele i administratorzy zapraszają osoby w Settings › Organization › **Members**: wpisz e-mail, wybierz rolę, a w **Space access** przestrzenie, które osoba może otworzyć, a potem **Send invitation**.
-
-| Rola | Co oznacza |
+| Rola | Co może |
 | --- | --- |
-| Owner | Zarządza organizacją, jej osobami i jej właścicielami. |
-| Admin | Zarządza osobami i przestrzeniami. |
-| Member | Widzi każdą przestrzeń otwartą dla organizacji. |
-| Guest | Widzi tylko przestrzenie, które wskażesz. Gość potrzebuje co najmniej jednej przestrzeni. |
+| **Właściciel** | Zarządza organizacją, jej członkami i właścicielami |
+| **Administrator** | Zarządza ludźmi i przestrzeniami |
+| **Członek** | Widzi każdą przestrzeń otwartą dla organizacji |
+| **Gość** | Widzi tylko wskazane przez Ciebie przestrzenie |
 
-Właściciele mogą nadać każdą rolę, a administratorzy mogą zapraszać członków i gości. W przestrzeni osoba jest **Viewer**, **Editor** lub **Owner**. Role w organizacji nie omijają przestrzeni przeznaczonej tylko dla dodanych osób. Gdy ktoś odchodzi, organizacja zachowuje każdą przestrzeń i notatkę.
+Właściciele mogą nadać każdą rolę. Administratorzy mogą zapraszać członków i gości. **Zmień dostęp** i **Usuń** są obok każdej osoby na tej samej stronie. Gdy ktoś odchodzi, organizacja zachowuje wszystkie przestrzenie i notatki.
 
-## Przestrzenie i foldery
+## Zdecyduj, kto otwiera przestrzeń
 
-Przestrzenie organizacji pojawiają się w drzewie na pasku bocznym. Od wersji 3.18 przestrzeń może zawierać foldery, także foldery w folderach, jak foldery na tym Macu:
+Właściciele i administratorzy ustawiają to przy tworzeniu przestrzeni:
 
-- Twórz, zmieniaj nazwy, przenoś i usuwaj foldery z drzewa przestrzeni.
-- Utwórz notatkę od razu w folderze albo przenieś notatkę do innego folderu w tej samej przestrzeni.
-- Jeśli możesz tylko przeglądać przestrzeń, widzisz jej foldery, ale nie możesz ich zmieniać.
+1. W Ustawienia › Członkowie i dostęp wybierz **Przestrzenie**.
+2. W sekcji **Nowa przestrzeń** wpisz nazwę.
+3. W polu **Kto go widzi** wybierz **Wszyscy członkowie organizacji** albo **Tylko dodane przez Ciebie osoby**.
+4. Wybierz **Utwórz przestrzeń**.
 
-Właściciele i administratorzy tworzą przestrzenie przyciskiem **+** obok drzewa na pasku bocznym albo w Settings › Organization › **Spaces & access**. Tam **Who sees it** ustawia, czy przestrzeń jest otwarta dla wszystkich w organizacji, czy tylko dla dodanych osób.
+Aby dać komuś dostęp, zaznacz przestrzeń na liście, wskaż członka i wybierz **Oglądający**, **Edytor** lub **Właściciel**. Członkowie mogą czytać przestrzeń otwartą dla wszystkich. Aby coś w niej zmieniać, potrzebują roli Edytor lub Właściciel.
 
-Organizacja ma notatki, spotkania, nagrywanie, Ask Ivy, zadania, wyszukiwanie i Kosz. Nie ma projektów, przypomnień, strony Ivy, analityki, grafu, osób ani kolejki przetwarzania. Te pozycje zostają w menu Browse i mówią o tym. Nowa notatka w organizacji jest tworzona właśnie tam.
+Właściciele i administratorzy nie dostają automatycznie dostępu do przestrzeni dla wybranych osób. Foldery przejmują dostęp od przestrzeni, w której się znajdują.
 
-## Nagrywanie do organizacji
+## Nagrywaj do organizacji
 
-Na ekranie nagrywania wiersz **Saves to** wybiera miejsce docelowe: On this Mac, Personal albo przestrzeń w jednej z Twoich organizacji. Menu wymienia każdą organizację z jednym wierszem na przestrzeń. Organizacja bez przestrzeni, do której możesz nagrywać, jest wyszarzona i podaje powód.
+Przed rozpoczęciem [nagrywania](/docs/recording/) wybierz miejsce i przestrzeń. Gdy spotkanie jest gotowe, Mac je tam wysyła. Status pokazuje, gdzie ono jest:
 
-To, gdzie powstają transkrypcja i notatka, zależy od wyboru AI dla tego miejsca w Settings › AI Models, a plakietka przetwarzania w wierszu Saves to to pokazuje:
+- **Wysyłanie…** oznacza, że jest w drodze.
+- **Jeszcze nie wysłano** oznacza, że czeka. IndexOne sam ponawia próbę, gdy może. W przeciwnym razie spotkanie pokazuje powód, na przykład brak miejsca, i proponuje **Wyślij teraz**, jeśli to może pomóc.
 
-- **Ivy on this Mac**: nagranie, transkrypcja i notatka powstają na Twoim Macu. Potem nagranie, jego transkrypcja i notatka są wysyłane do przestrzeni. Zewnętrzne AI nie bierze w tym udziału.
-- **Ivy on the web**: nagranie trafia do przestrzeni, a serwery IndexOne tworzą transkrypcję, notatkę i odpowiedzi.
-- **Claude Code** lub **Codex**: transkrypcja powstaje na Twoim Macu, a zanonimizowany tekst trafia do tego narzędzia, które pisze notatkę.
-
-### Wysyłanie i znaczenie statusów
-
-Nagranie zapisane w Personal lub w organizacji pojawia się w jej przestrzeni od razu: gdy jest nagrywane, gdy Twój Mac je przetwarza i gdy jest wysyłane. Możesz je otworzyć, zanim dotrze. Notatka, transkrypcja i dźwięk pochodzą z Twojego Maca, dopóki przestrzeń ich nie ma. Nigdy nie jest wymienione dwa razy.
-
-Każde nagranie ma jeden status:
-
-- **Sending…**: IndexOne je wysyła. Nic nie musisz robić.
-- **Not sent yet**: czeka na Ciebie. Spotkanie i jego strona podają powód, a **Send now** pojawia się, gdy ponowne wysłanie może pomóc.
-
-Większość nagrań jest wysyłana ponownie sama, gdy problem zniknie, na przykład gdy wrócisz online, zalogujesz się ponownie lub odblokujesz aplikację. Gdy Twoja pamięć jest pełna, zwolnij miejsce, a nagranie zostanie wysłane. Przełącznik pokazuje liczbę przy organizacji, która ma nagrania czekające na Ciebie.
-
-Gdy nagranie dotrze na miejsce, kopia na Twoim Macu jest usuwana. Poza kopią w przestrzeni nic nie zostaje na Twoim Macu.
-
-Aby zabrać nagranie z organizacji, wybierz **Move to On this Mac** w menu spotkania. Zostaje ono wtedy tylko na tym Macu. Nagranie, którego nie możesz otworzyć w jego organizacji, na przykład po wylogowaniu, zostaje w On this Mac razem ze swoim statusem, więc nigdy nie znika.
+Gdy serwer potwierdzi, że ma nagranie, oryginał na Macu jest usuwany. Aby zachować spotkanie, które jeszcze czeka, wybierz **Przenieś do „Na tym Macu”** w jego menu na liście Spotkania. Spotkanie opuszcza wtedy organizację.
 
 ## Praca offline
 
-Personal i każda organizacja, do której należysz, mają zaszyfrowaną kopię na Twoim Macu, więc otwierają się bez połączenia z siecią. Przełącznik mówi, jak świeża jest kopia: „Up to date”, „Syncing…” albo „Offline, showing your copy from” z podaną godziną.
+Twój Mac przechowuje zaszyfrowaną kopię Osobistych i organizacji, więc możesz je otworzyć bez połączenia. Przełącznik pokazuje, jak świeża jest kopia i ile Twoich zmian czeka na wysłanie.
 
-- Zmiany wprowadzone offline czekają w kolejce, a przełącznik pokazuje, ile zmian oczekuje. Są wysyłane, gdy wrócisz online.
-- Jeśli w międzyczasie ktoś zmienił tę samą notatkę, zachowane są obie wersje: ich w notatce, Twoja w notatce oznaczonej „(conflict copy)” obok niej.
-- Jeśli zmian nie da się wysłać w ogóle, IndexOne zachowuje je w On this Mac, po jednej notatce na miejsce, i mówi Ci, gdzie.
+Jeśli ktoś edytuje tę samą notatkę, gdy jesteś offline, zostają obie wersje. Twoja staje się osobną notatką z dopiskiem „(conflict copy)” w tytule.
 
-Nagrania, które odtwarzasz, zostają na Twoim Macu. Aby wszystkie nagrania danego miejsca były dostępne offline, włącz **Keep recordings on this Mac** w Settings › AI Models, gdy to miejsce jest wybrane.
+Aby mieć offline także nagrania, przejdź do tego miejsca, otwórz Ustawienia › Na urządzeniu i włącz **Pobieraj kolejne nagrania**.
 
-## Przetwarzanie AI
+## Włącz lub wyłącz przetwarzanie na serwerze
 
-Każde miejsce ma jedno ustawienie AI w Settings › AI Models, w sekcji **AI in this workspace**. Dla Personal i organizacji dostępne są Ivy on this Mac, Ivy on the web, Claude Code i Codex (oraz Local AI server, jeśli go skonfigurujesz). Jest używane do transkrypcji, notatek, Ask i innych funkcji AI w tym miejscu. Zobacz [Modele AI](/docs/ai-models/).
+Właściciele i administratorzy mogą wstrzymać tworzenie na serwerach IndexOne transkrypcji i podsumowań, czytanie dokumentów i odpowiadanie jako Ivy. Otwórz Ustawienia › Przetwarzanie w organizacji i użyj **Wyłącz** lub **Włącz**. Wybór obejmuje wszystkie przestrzenie, także nowe.
 
-Organizacja ma też **AI processing for this organization**, jedno ustawienie dla każdej przestrzeni, także nowych. Właściciele i administratorzy zmieniają je w Settings › Organization › General. Gdy jest wyłączone, nic z organizacji nie jest przetwarzane na serwerach IndexOne: nagranie zapisane tam z Ivy on the web nie dostaje transkrypcji ani notatki, a plakietka pokazuje **Server processing is off**. Nagrania przetwarzane na Macu nadal działają.
+Pliki pozostają przechowywane, a przetwarzanie na Macu każdej osoby działa dalej. Gdy przetwarzanie jest wyłączone, serwer nie tworzy transkrypcji ani notatek z nowych nagrań. Jak wybrać AI dla organizacji na swoim Macu, opisuje [Wybierz swoje AI](/docs/ai-models/).
 
-## Ustawienia organizacji
+## Co działa tylko na tym Macu
 
-Gdy wybrana jest organizacja, Settings › **Organization** (albo **Settings** i **People** w przełączniku przestrzeni) otwiera jej ustawienia. Karty:
-
-| Karta | Co zawiera |
-| --- | --- |
-| General | Nazwa organizacji (zmieniają ją właściciele i administratorzy), AI processing oraz **Refresh access** |
-| Members | Zaproszenia, członkowie i ich role |
-| Spaces & access | Przestrzenie i to, kto może otworzyć każdą z nich |
-| Storage | Ile pamięci zajmuje organizacja. Właściciele i administratorzy widzą też, kto co przesłał |
-
-Każda wtyczka zainstalowana w organizacji dodaje własną kartę. Zobacz [Wtyczki](/docs/plugins/).
-
-Użyj **Refresh access**, gdy ktoś zmieni to, co możesz widzieć.
-
-> [!NOTE]
-> Aplikacje AI podłączone przez lokalny serwer MCP mogą czytać organizację dopiero po włączeniu jej w ustawieniach serwera MCP. Organizacje są wyłączone, dopóki tego nie zrobisz. Zobacz [Serwer MCP](/docs/mcp/).
-
-## Co się stało ze starymi współdzielonymi notatkami
-
-Przed wersją 3.15 IndexOne miał udostępnianie szyfrowane end-to-end z osobami, linki do udostępniania i własne zaszyfrowane organizacje. Zostały wycofane.
-
-- Wszystko, co było Ci udostępnione, i każda stara zaszyfrowana organizacja na tym Macu przeniosły się do **On this Mac › Shared**: foldery, notatki, spotkania, transkrypcje, nagrania i pliki. IndexOne informuje Cię jeden raz, dokąd trafiły, a także ile nagrań nie udało się zachować, jeśli takie były.
-- Settings › Account wymienia Twoje stare linki do udostępniania w sekcji **Old shared links**. Każdy, kto ma taki link, może otworzyć notatkę, dopóki nie wybierzesz **Stop sharing** albo link nie wygaśnie.
-- Zadania ze starych organizacji zostają na tym Macu. Zobacz [Zadania i przypomnienia](/docs/tasks-and-reminders/).
+Projekty, briefy i Analityka są tylko w miejscu „Na tym Macu”. Przełącz się na nie, aby z nich korzystać.

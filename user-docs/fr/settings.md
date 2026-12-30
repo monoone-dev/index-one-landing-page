@@ -1,51 +1,68 @@
 ---
-title: Tour des réglages
-description: Toutes les sections des réglages d’IndexOne, dans l’ordre de la barre latérale, avec ce que chacune contient et où en savoir plus.
-keywords: réglages, préférences, plan and usage, billing and seats, supprimer le compte, apparence, transparence de la fenêtre, surface, audio, transcription, stockage, notes, modèles d’ia, ivy, connecteurs, compte, confidentialité, imports, sauvegardes, health check, développeur, feedback, à propos
+title: Se repérer dans les Réglages
+description: Trouvez la bonne page des réglages d’IndexOne, du micro et des modèles à l’IA, aux verrous, au stockage et aux mises à jour, selon le lieu.
+keywords: réglages, préférences, rechercher dans les réglages, apparence, langue, thème, son, micro, traitement, compte, déconnexion, supprimer le compte, mises à jour
 ---
 
-Settings s’ouvre au-dessus de l’application, avec ses sections dans une barre latérale à gauche. Une zone **Search** en haut de la barre latérale retrouve n’importe quel réglage par son nom. Cette page parcourt les sections dans l’ordre de la barre latérale.
+Utilisez cette page pour trouver où se trouve un réglage. Ouvrez les Réglages avec la roue dentée en bas de la barre latérale, puis tapez dans **Rechercher dans les réglages** ou choisissez une page dans la liste. Appuyez sur Esc pour revenir d’un niveau.
 
-## General et Appearance
+![La liste des réglages avec un champ de recherche et des pages groupées](shot:settings "Réglages")
 
-- **General** : **Run setup again** rouvre la configuration du premier lancement. Vos réglages existants sont conservés et préremplis.
-- **Appearance** : **App language** (System par défaut ; le changer recharge la fenêtre), **Light & dark** (Light, Dark ou System), **Window transparency**, **Accent color** (Blue par défaut, ou Warm orange, Teal, Green, Orange ou Pink) et l’emplacement de la **Formatting toolbar** de l’éditeur de notes (**Top bar** ou **Dock**).
+La liste change selon le lieu où vous êtes. Certaines pages n’apparaissent que dans « Sur ce Mac », d’autres seulement quand vous êtes connecté à Personnel ou à une organisation.
 
-IndexOne a une seule apparence, appelée Surface, sur le Mac et sur le web ; les anciennes apparences Studio, Paper et Minimalist ont été supprimées dans la [3.16](/changelog/#v3.16.0). La fenêtre du Mac est translucide au-dessus de la barre latérale. Window transparency règle la part de votre bureau qui transparaît à travers le verre dépoli : 0 % est le plus dépoli. Quand « Reduce transparency » est activé dans macOS, la fenêtre devient opaque.
+## Réunions et Ivy
 
-## Capture
+| Page | Ce que vous y réglez |
+| --- | --- |
+| **Son et intervenants** | Micro, audio du système, langue et modèle de transcription, noms des intervenants. Voir [Enregistrer une réunion](/docs/recording/) |
+| **Notes et modèles** | Style des résumés, langue des notes, glossaire, classement automatique |
+| **Traitement** | Quelle IA rédige le texte, traitement cloud, images. Voir [Choisir votre IA](/docs/ai-models/) |
+| **Plugins** | Ouvre l’écran [Plugins](/docs/plugins/), qui contient aussi les réglages de chaque plugin |
+| **Compétences d’Ivy** | Consignes qu’Ivy peut suivre. Voir [Compétences d’Ivy](/docs/ivy-skills/) |
+| **Mémoire et index d’Ivy** | Ce qu’Ivy retient, les suggestions en réunion, la détection des réunions, l’index de recherche |
+| **Services connectés** | Sources externes où Ivy peut chercher. Mac uniquement |
+| **Mes agents** | Apps d’IA autorisées à lire vos notes. Voir [Connecter des apps d’IA avec MCP](/docs/mcp/) |
+| **Appels aux modèles** | Journal des appels à l’IA depuis ce Mac. Uniquement dans « Sur ce Mac » |
 
-- **Audio & Capture** : le micro, **Capture system audio**, **Smart speech detection**, **Keep high-fidelity masters**, **Split "Others" into individual speakers**, **Recognise speakers across meetings**, **Remove speaker echo from recordings** et **Voice trigger**. Voir [Enregistrement](/docs/recording/).
-- **Transcription** : la langue de transcription (Auto-detect ou une langue fixe), le modèle Whisper, qui tourne sur ce Mac et se télécharge une seule fois, et un **Custom model file** facultatif.
-- **Storage** : l’espace disque que vos enregistrements utilisent sur ce Mac, une limite de stockage, la suppression automatique des anciens enregistrements, **Free up space now** et les enregistrements à récupérer. Voir [Stockage](/docs/storage/).
+## Compte et lieux
 
-## Notes & AI
+- **Espaces de travail** liste les lieux où vous pouvez travailler.
+- **Connexion et récupération** permet de vous connecter ou de vous déconnecter, de changer de mot de passe ou de récupérer l’accès. Votre travail dans « Sur ce Mac » reste quand vous vous déconnectez.
+- **Sessions et appareils** montre où vous êtes connecté.
+- **Organisations**, **Membres et accès** et les réglages de traitement de l’organisation apparaissent dans une organisation. Ce que vous pouvez modifier dépend de votre rôle. Voir [Personnel et organisations](/docs/organizations/).
+- **Fermeture du compte** supprime votre compte IndexOne. La page apparaît dans Personnel et les organisations.
 
-- **Notes** : comment les notes de réunion sont rédigées et rangées : le **Summary style** et vos propres modèles, l’usage de **Your typed notes**, la langue des notes, un **Workspace glossary**, **Flag potentially unsupported claims** et **Automatic filing**. Voir [Notes](/docs/notes/).
-- **AI Models** : qui produit les transcriptions, les notes et les réponses dans chaque espace de travail, le téléchargement d’Ivy on this Mac et le Local AI server. Voir [L’IA de chaque espace de travail](/docs/ai-models/) et [Serveur d’IA local](/docs/local-ai-server/).
-- **Ivy** : ce que fait votre assistant et ce dont il se souvient : l’assistant vocal en réunion et les suggestions proactives, l’assistant de notes, la mémoire entre réunions, l’index de recherche, l’audit hebdomadaire du coffre et la durée pendant laquelle Ivy sur l’appareil reste chargé. Voir [Ivy](/docs/ivy/).
-- **Connectors** : les outils qu’Ivy peut utiliser (recherche web, Jira, Slack, Notion et ClickUp, chacun désactivé tant que vous ne l’autorisez pas), les **AI connections** pour Claude Code et Codex, et le **Local server for Claude**. Voir [Ce que peut faire Ivy](/docs/ivy-tools/) et [Le serveur MCP local](/docs/mcp/).
+## App et confidentialité
 
-## Plugins
+| Page | Ce que vous y réglez |
+| --- | --- |
+| **Apparence et raccourcis** | Thème, couleur d’accent, langue de l’app, arrière-plan transparent, barre de l’éditeur |
+| **Verrouillage et protection** | Verrouillage de l’app et dossiers protégés. Mac uniquement. Voir [Verrouiller l’app et les dossiers](/docs/app-lock/) |
+| **Protection de l’enregistrement** | Dossiers verrouillés et que faire si une clé est perdue. Uniquement dans « Sur ce Mac » |
+| **Copies et export** | [Sauvegardes](/docs/backups/) et export |
+| **Sur l’appareil** | Espace utilisé sur ce Mac. Mac uniquement. Voir [Stockage](/docs/storage/) |
+| **Fichiers et conservation** | Fichiers de votre compte et durée de conservation des enregistrements. Uniquement dans Personnel et les organisations |
+| **Importer des données** | Importez notes et fichiers. Voir [Importation et export](/docs/imports-and-export/) |
+| **Corbeille** | Restaurer ou supprimer les éléments effacés |
 
-Ce groupe n’apparaît que si un plugin ayant des réglages est activé à l’endroit où vous travaillez, comme **Screen recording**, **Languages** ou **Study notes**. Les réglages de chaque plugin forment une section ici ; l’installation et la suppression des plugins se font sur l’écran Plugins. Voir [Plugins](/docs/plugins/).
+## Offre et aide
 
-## Organization
+- **Offre et utilisation** montre votre offre et ce que vous avez consommé. Dans un lieu lié à un compte, vous voyez aussi les paiements et les factures. Voir [Offres et facturation](/docs/plans-and-billing/).
+- **Signaler un problème** contient vos signalements et les interrupteurs des rapports d’erreurs et des statistiques d’utilisation.
+- **Diagnostic** vérifie les autorisations, les modèles et les connexions. Voir [Obtenir de l’aide](/docs/diagnostics/).
+- **Mises à jour** affiche votre version, les nouvelles versions et les documents juridiques.
 
-- **Plan and usage** et **Billing and seats** : votre forfait, la part de ses quotas que vous avez utilisée, et les sièges d’une organisation. L’achat et le changement de forfait se font dans l’application web. Voir [Forfaits et facturation](/docs/plans-and-billing/).
-- **Account** : si vous êtes déconnecté, c’est le formulaire de connexion lui-même. Une fois connecté, il affiche le compte avec lequel vous êtes connecté, avec **Sign out**. Il liste aussi les **Old shared links** issus du partage supprimé, pour que vous puissiez les arrêter. Pour supprimer votre compte, connectez-vous à IndexOne sur le web et choisissez **Delete account** dans Settings › Account.
-- **Organization** : apparaît quand une organisation est choisie dans le sélecteur d’espaces. Il contient les onglets General (nom, AI processing, accès), Members, Spaces & access et Storage, ainsi qu’un onglet pour chaque plugin installé dans l’organisation. Voir [Organisations](/docs/organizations/).
+## Changer l’apparence ou la langue
 
-## Privacy & Data
+1. Ouvrez Réglages › Apparence et raccourcis.
+2. Choisissez un thème : Clair, Sombre ou Système.
+3. Choisissez une couleur d’accent.
+4. Sous **Langue de l’app**, choisissez une langue ou gardez celle du système.
 
-- **Cloud storage** : apparaît quand vous êtes connecté. Tout ce que vous avez enregistré ou téléversé dans votre compte IndexOne, dans tous les espaces et toutes les organisations. Voir [Stockage](/docs/storage/).
-- **Privacy & Security** : l’**App lock**, ce qui est retiré avant que le texte ne parte (y compris le masquage des noms), le consentement au traitement dans le cloud, les images dans les notes, les dossiers verrouillés, la vérification des mises à jour et **Send anonymous usage statistics**. Voir [Verrouillage de l’application](/docs/app-lock/), [Masquage des données](/docs/redaction/) et [Ce qui quitte votre Mac](/docs/data-flow/).
-- **Imports** : importer des notes depuis Notion, Obsidian, des fichiers Markdown et Apple Notes, restaurer une sauvegarde IndexOne et déplacer des dossiers vers et depuis IndexOne sur le web. Voir [Imports et export](/docs/imports-and-export/).
-- **Backups** : tout enregistrer en Markdown simple, restaurable dans IndexOne. Voir [Sauvegardes et Health Check](/docs/backups/).
-- **Health Check** : indique si tout ce dont IndexOne a besoin fonctionne. Voir [Sauvegardes et Health Check](/docs/backups/#health-check).
-- **Developer** : le mode développeur et le journal de l’application. Voir [Mode développeur et diagnostics](/docs/diagnostics/).
+La langue de l’app ne change pas celle des transcriptions ni des notes. Voir [Langues](/docs/languages/).
 
-## Help
+Si **Arrière-plan transparent** n’a aucun effet, vérifiez si l’option Réduire la transparence est activée dans macOS. Le réglage de macOS l’emporte.
 
-- **Feedback** : les bugs que vous avez signalés et les idées que vous avez envoyées, avec leur statut et les réponses de l’équipe. Voir [Envoyer un retour](/docs/feedback/).
-- **About** : la version que vous utilisez, **Check for updates** et l’installation d’une mise à jour, ainsi que les modèles open source qu’IndexOne utilise. Voir [Installation et mises à jour](/docs/install-and-updates/).
+## Relancer la configuration initiale
+
+Ouvrez Réglages › Mises à jour › Plus et choisissez **Relancer la configuration**. Utilisez cette option pour repasser par les autorisations et les modèles.

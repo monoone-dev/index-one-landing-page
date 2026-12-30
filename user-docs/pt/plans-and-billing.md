@@ -1,67 +1,67 @@
 ---
 title: Planos e cobrança
-description: Compare as cotas na nuvem dos planos Free, Personal e Team, a cobrança da transcrição, o armazenamento e a exportação no IndexOne.
-keywords: preços, planos, cobrança, ASR, armazenamento, cancelamento, exportação, retenção
+description: Compare os planos Free, Personal e Team, veja como o uso é contado e saiba como comprar, mudar, cancelar ou desistir de um plano.
+keywords: preços, planos, cobrança, free, personal, team, lugares, unidades ivy, transcrição, armazenamento, iva, cancelar, desistência, reembolso, fatura, billing, pricing
 ---
 
-Os planos na nuvem abaixo seguem o catálogo **2026-11-15.v1**. Compre um plano e gerencie sua assinatura no [app web](https://app.index-one.io/) depois de entrar na conta. O pagamento é feito pelo Stripe Checkout. A gravação, a transcrição, o Ivy, as ferramentas do vault, o MCP e a exportação locais no Mac continuam gratuitos, sem cota de plano, sujeitos aos limites do hardware.
+Tudo o que você faz em Neste Mac é grátis, sem conta e sem limites de plano. Os planos cobrem o que roda nos servidores do IndexOne para Pessoal e para as organizações. O operador pode ler o conteúdo guardado ali. Veja [O que sai do seu Mac](/docs/data-flow/).
 
-## Planos mensais em PLN
+## Comparar os planos
 
-| | Free | Personal | Team |
+| Por mês | Free | Personal | Team |
 | --- | --- | --- | --- |
-| Preço mensal | 0 PLN | 49 PLN com impostos incluídos | 75 PLN sem impostos por assento, mínimo de 2 |
-| Notas básicas na nuvem, edição, pesquisa, sincronização, leitura e exportação | Incluído | Incluído | Incluído, sujeito aos direitos de acesso |
-| Ivy na nuvem | 200.000 unidades/mês | 1,2 milhão de unidades/mês | 2,5 milhões de unidades/assento/mês |
-| Transcrição na nuvem cobrada | 2 horas por mês-calendário | 10 horas por período de cobrança no modo rápido, depois o modo econômico | 15 horas por assento por período de cobrança no modo rápido, depois o modo econômico |
-| Armazenamento na nuvem | 1 GB | 20 GB | 50 GB × assentos pagos, compartilhado |
-| Bot do Google Meet | — | — | Incluído |
-| Gravações de tela na nuvem | — | Incluído | Incluído |
+| Preço | 0 PLN | 49 PLN, com IVA incluído | 75 PLN por lugar, sem IVA, a partir de 2 lugares |
+| Unidades Ivy | 200.000 | 1.200.000 | 2.500.000 por lugar |
+| Transcrição na nuvem | 2 horas | 10 horas rápidas, depois modo econômico | 15 horas rápidas por lugar, depois modo econômico |
+| Armazenamento na nuvem | 1 GB | 20 GB | 50 GB por lugar, compartilhados |
+| Guardar o áudio na nuvem por | 7, 14 ou 30 dias | até 90 dias | até 90 dias |
+| Gravações de tela na nuvem | Não | Sim | Sim |
+| Bot para Google Meet | Não | Não | Sim |
 
-O Team começa em 150 PLN líquidos por mês. Com uma alíquota ilustrativa de IVA de 23%, isso dá 92,25 PLN por assento e 184,50 PLN por dois. O imposto aplicável a você pode ser diferente. O aplicativo deve mostrar os assentos, o imposto e o total final antes de qualquer compra. Não são oferecidos planos anuais, outras moedas nem complementos pagos no lançamento; os preços que o site mostra em EUR ou USD são aproximados, e o pagamento e as faturas são em PLN. Gravar a tela em um Mac é gratuito; salvar gravações de tela na nuvem exige Personal ou Team.
+Você paga em PLN. Os preços em EUR e USD são aproximados. O Personal cobre o seu próprio lugar. Cada organização tem o próprio plano, comprado pelo proprietário dela.
 
-As unidades do Ivy medem um orçamento de processamento, não tokens brutos do modelo nem um número garantido de respostas. O Team divide a cota de cada assento em 2,25 milhões de unidades interativas e 250.000 unidades para um pool de automação compartilhado. O ASR é por assento. Trocar o titular de um assento não zera a cota já gasta. A cota do Free se renova no início de cada mês-calendário em UTC. As cotas do Personal e do Team se renovam no início de cada período de cobrança. GB significa um bilhão de bytes.
+## Como o uso é contado
 
-## Transcrição na nuvem nos planos pagos
+- **Unidades Ivy** medem o trabalho que a Ivy faz nos servidores do IndexOne. Das unidades do Team, 250.000 por lugar vão para um fundo comum de automações.
+- A **Transcrição** conta pelo menos 20 minutos por gravação, depois a duração real.
+- O **Modo econômico** é uma fila mais lenta para gravações que já não cabem nas horas rápidas. Não custa nada a mais, até o limite de uso justo de 150 horas por período de cobrança (por lugar no Team). Acima disso, gravações novas não são aceitas até a cota se renovar.
+- O **Armazenamento** inclui a lixeira, então esvazie-a para recuperar espaço. 1 GB é um bilhão de bytes.
 
-Personal e Team incluem transcrição na nuvem. Com uso intenso, novas gravações podem ir para uma fila mais lenta. Os limites e as regras de uso justo estão nos [Termos de Serviço](https://app.index-one.io/legal/en/terms.html). A transcrição no dispositivo, no seu Mac, não está sujeita às cotas do plano.
+As cotas gratuitas se renovam no primeiro dia de cada mês (UTC). As cotas pagas se renovam a cada período de cobrança.
 
-As gravações que não cabem na cota rápida restante podem ir para a fila econômica, mais lenta. Quando uma gravação não cabe na cota econômica restante, o serviço não a aceita para transcrição. Você pode enviá-la de novo depois que a cota se renovar. Os Termos de Serviço explicam como o uso é contado e qual é o tamanho de cada cota.
+## Conferir seu uso
 
-## Comprar e conferir seu plano
+O cartão perto do rodapé da barra lateral mostra suas unidades Ivy e o armazenamento. Para mais detalhes, abra Ajustes › Plano e uso.
 
-Ao comprar, você aceita os termos, a política de privacidade e o aviso de desistência. Um plano pago aparece como um selo na sua conta. Você pode desistir de uma assinatura Personal em até 14 dias nas configurações de cobrança. A tela Plugins mostra quais plugins o seu plano inclui.
+## Comprar ou mudar um plano
 
-No app do Mac, um cartão na parte de baixo da barra lateral mostra os limites do seu plano em dois anéis: unidades Ivy e armazenamento na nuvem. Uma conta Free vê ali a cota mensal do Ivy.
+Você compra planos no [app web](https://app.index-one.io/). O app para Mac o abre para você.
 
-## Free todo mês
+1. Vá até Pessoal ou até a organização para a qual é o plano.
+2. Abra Ajustes › Plano e pagamentos e escolha um plano.
+3. No Team, defina o número de lugares.
+4. Confira o total com impostos, aceite os termos e escolha **Continuar para o pagamento**. O pagamento é feito no Stripe.
 
-Toda conta pessoal gratuita recebe 200.000 unidades do Ivy e 2 horas de transcrição na nuvem a cada mês-calendário (UTC), sem cartão. As organizações não recebem uma cota gratuita separada. Notas comuns, edição, pesquisa, sincronização, leitura e exportação continuam gratuitas dentro dos limites de armazenamento.
+Só o proprietário pode comprar. Novos lugares valem na hora, e você paga pelo restante do período. Menos lugares valem a partir do período seguinte.
 
-## Cobrança mínima de transcrição
+## Atribuir lugares do Team
 
-Cada gravação ou tarefa distinta de ASR na nuvem é cobrada por no mínimo **20 minutos**, e depois pela duração real em segundos. Uma gravação de 2 minutos usa 20 minutos; uma gravação de 21 minutos usa 21. Trinta arquivos separados de 2 minutos consomem as dez horas do modo rápido do Personal; seis consomem as duas horas do Free.
+Proprietários e administradores atribuem lugares em Ajustes › Lugares e faturas. Uma pessoa sem lugar ainda pode ler e editar o que tem acesso, mas não pode usar os recursos pagos da Ivy na nuvem.
 
-Novas tentativas da mesma tarefa não cobram o mínimo de novo. Reprocessar de propósito com outro modelo é uma nova tarefa e exige confirmação. A transcrição local e o envio de uma transcrição já pronta não consomem ASR na nuvem.
+## Cancelar ou desistir
 
-## Personal, organizações e permissões
+Abra Ajustes › Faturas e renovação, ou Ajustes › Lugares e faturas em uma organização, no app web.
 
-Um plano pessoal e o plano de cada organização têm pagadores e saldos separados. O Personal não compra um assento em organização. Comprar um assento não dá acesso a espaços restritos. Os proprietários autorizam as compras; um administrador pode atribuir assentos já comprados sem aumentar a fatura. Assentos contratados e não atribuídos continuam sendo assentos pagos. As reduções valem a partir do período seguinte; os convites não compram assentos automaticamente.
+- **Desligar a renovação** cancela. O plano continua ativo até o fim do período pago.
+- **Desistir do contrato** aparece em um plano Personal. Consumidores podem desistir em até 14 dias após a compra e receber reembolso. Se você pediu que o plano começasse imediatamente, paga pelos dias usados. Veja os [Termos de serviço](https://app.index-one.io/legal/en/terms.html).
 
-Sem um assento pago, membros e convidados podem ler ou editar conforme permitem os direitos de acesso existentes, mas não podem iniciar IA ou ASR pagos. As automações da organização usam o pool compartilhado; o ASR nunca usa esse pool. Ao sair de uma organização, o acesso termina e o conteúdo fica com a organização, não com a conta privada de quem saiu.
+Encerrar um plano não apaga seu conteúdo. Acima do limite de armazenamento do Free, você não pode adicionar mais, mas pode ler, exportar e excluir por pelo menos 90 dias. Uma renovação com pagamento recusado é tentada de novo por 14 dias, e o plano continua ativo enquanto isso.
 
-Até duas organizações gratuitas com cinco membros ativos cada compartilham a cota de armazenamento da conta do fundador; criar outra organização não acrescenta armazenamento nem cota. As transferências de patrocínio exigem aceitação explícita e cota suficiente. O Team dá à organização um armazenamento compartilhado próprio, sem copiar os dados dela.
+> [!IMPORTANT]
+> O áudio na nuvem é excluído quando o prazo termina, 30 dias por padrão. Exporte as gravações que quiser manter. Notas e transcrições ficam.
 
-## Retenção, cancelamento e exportação
+## Organizações gratuitas
 
-O áudio na nuvem é mantido por 30 dias por padrão. O Free pode escolher 7, 14 ou 30 dias; os planos pagos também permitem 90. Exporte o áudio antes de a retenção expirar. Notas e transcrições não são excluídas por mudanças de cobrança. A lixeira dura 30 dias e conta no armazenamento.
+Uma conta pode ter até duas organizações gratuitas com até cinco membros cada. Elas compartilham o armazenamento da conta que as criou.
 
-Cancelar preserva os direitos pagos até o fim do período pago. Uma renovação que falha tem 14 dias de carência, conforme o contrato de cobrança. Após um downgrade, exceder o armazenamento restringe o novo crescimento, enquanto a leitura, a exportação e a exclusão continuam disponíveis, com 90 dias de proteção de downgrade. A cobrança não exclui conteúdo automaticamente. O trabalho já aceito e os rascunhos devem ser preservados.
-
-Compras, faturas, forma de pagamento e cancelamento são gerenciados no app web, que abre o Stripe Checkout e o portal do cliente do Stripe. O Stripe mostra o preço final com impostos antes de você pagar. Nenhum SLA é prometido. Para ajuda com a sua conta ou a cobrança, escreva para [support@index-one.io](mailto:support@index-one.io). Para perguntas gerais, use as [discussões públicas](https://github.com/monoone-dev/index-one-landing-page/discussions) sem publicar conteúdo pessoal de reuniões.
-
-## Plataformas e privacidade
-
-O aplicativo do Mac entregue oferece suporte a um vault local sem conta. Os workspaces da conta guardam o conteúdo na nuvem. A web usa workspaces da conta; a disponibilidade de um iOS nativo exige um canal de distribuição próprio já lançado. Esta página não anuncia um download ou canal de compra de iOS disponível.
-
-O conteúdo padrão na nuvem é legível pelo operador para processamento e não tem criptografia de ponta a ponta. A criptografia local e os bloqueios de pasta em um Mac não mudam o limite de confiança da nuvem. O mascaramento por padrões não é anonimização completa. Veja o [fluxo de dados](/docs/data-flow/) e a [redação](/docs/redaction/).
+Para ajuda com um pagamento, escreva para [support@index-one.io](mailto:support@index-one.io).

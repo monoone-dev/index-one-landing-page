@@ -36,9 +36,10 @@ usePageSeo({
   <main id="main">
     <section class="section" aria-labelledby="meeting-bot-title">
       <div class="wrap">
-        <SectionHead id="meeting-bot-title" :level="1" :eyebrow="c.meetingBot.eyebrow" :title="c.meetingBot.title">
+        <SectionHead id="meeting-bot-title" :level="1" :title="c.meetingBot.title">
           {{ c.meetingBot.lead }}
         </SectionHead>
+        <p class="urgent">{{ c.meetingBot.rights.items.object.body }}</p>
 
         <figure v-reveal class="notice island">
           <figcaption class="notice__label">
@@ -50,14 +51,15 @@ usePageSeo({
         </figure>
 
         <ul class="cards">
-          <li v-for="card in cards" :key="card.id" v-reveal class="card island">
-            <span class="card__icon" aria-hidden="true"><UIcon :name="card.icon" /></span>
-            <h2 class="card__title">{{ c.meetingBot.cards[card.id].title }}</h2>
-            <p>{{ c.meetingBot.cards[card.id].body }}</p>
-            <a v-if="card.id === 'storage' || card.id === 'processor'" class="card__link" :href="legal.privacy" :hreflang="legal.lang">
-              {{ c.meetingBot.policyLink }}
-              <UIcon name="i-lucide-arrow-up-right" aria-hidden="true" />
-            </a>
+          <li v-for="card in cards" :key="card.id" v-reveal class="card">
+            <h2 class="card__title"><UIcon :name="card.icon" aria-hidden="true" />{{ c.meetingBot.cards[card.id].title }}</h2>
+            <div>
+              <p>{{ c.meetingBot.cards[card.id].body }}</p>
+              <a v-if="card.id === 'storage' || card.id === 'processor'" class="card__link" :href="legal.privacy" :hreflang="legal.lang">
+                {{ c.meetingBot.policyLink }}
+                <UIcon name="i-lucide-arrow-up-right" aria-hidden="true" />
+              </a>
+            </div>
           </li>
         </ul>
       </div>
@@ -65,14 +67,13 @@ usePageSeo({
 
     <section class="section" aria-labelledby="meeting-bot-rights">
       <div class="wrap">
-        <SectionHead id="meeting-bot-rights" :eyebrow="c.meetingBot.rights.eyebrow" :title="c.meetingBot.rights.title" tone="safe">
+        <SectionHead id="meeting-bot-rights" :title="c.meetingBot.rights.title">
           {{ c.meetingBot.rights.lead }}
         </SectionHead>
 
-        <ul class="cards cards--rights">
-          <li v-for="right in rights" :key="right.id" v-reveal class="card card--safe island">
-            <span class="card__icon" aria-hidden="true"><UIcon :name="right.icon" /></span>
-            <h3 class="card__title">{{ c.meetingBot.rights.items[right.id].title }}</h3>
+        <ul class="cards">
+          <li v-for="right in rights" :key="right.id" v-reveal class="card">
+            <h3 class="card__title"><UIcon :name="right.icon" aria-hidden="true" />{{ c.meetingBot.rights.items[right.id].title }}</h3>
             <p>{{ c.meetingBot.rights.items[right.id].body }}</p>
           </li>
         </ul>
@@ -103,11 +104,21 @@ usePageSeo({
 <style lang="scss" scoped>
 @use '~/assets/scss/mixins' as *;
 
+.urgent {
+  max-width: 34em;
+  margin: -12px auto 48px;
+  color: var(--text-primary);
+  font-size: clamp(18px, 1.5vw, 21px);
+  font-weight: 500;
+  line-height: 1.42;
+  text-align: center;
+  text-wrap: balance;
+}
+
 .notice {
   max-width: 780px;
   margin: 0 auto 56px;
-  padding: 22px 24px;
-  border-left: 3px solid var(--accent);
+  padding: clamp(24px, 3vw, 40px);
 
   &__label {
     display: flex;
@@ -121,8 +132,8 @@ usePageSeo({
   blockquote {
     margin: 12px 0 0;
     color: var(--text-primary);
-    font-size: 15.5px;
-    line-height: 1.6;
+    font-size: clamp(18px, 1.5vw, 21px);
+    line-height: 1.5;
   }
 
   &__note {
@@ -133,62 +144,48 @@ usePageSeo({
 }
 
 .cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--gap);
   margin: 0;
   padding: 0;
+  border-top: 1px solid var(--rule);
   list-style: none;
-
-  &--rights {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  @include below(lg) {
-    &,
-    &--rights {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @include below(sm) {
-    &,
-    &--rights {
-      grid-template-columns: 1fr;
-    }
-  }
 }
 
+// One fact to a row: its name on the left, what it means on the right.
 .card {
-  display: flex;
-  flex-direction: column;
-  padding: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 8px 40px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--rule);
 
-  &__icon {
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    margin-bottom: 14px;
-    border-radius: 10px;
-    background: var(--accent-soft);
-    color: var(--accent-text);
-    font-size: 21px;
-  }
-
-  &--safe &__icon {
-    background: var(--safe-soft);
-    color: var(--safe-text);
+  @include below(md) {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 22px 0;
   }
 
   &__title {
-    margin-bottom: 8px;
-    font-size: 18px;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    font-size: clamp(20px, 1.9vw, 25px);
+    line-height: 1.25;
+
+    .iconify {
+      flex: none;
+      color: var(--accent-text);
+      font-size: 22px;
+      transform: translateY(3px);
+    }
   }
 
   p {
     color: var(--text-secondary);
-    font-size: 14.5px;
+    font-size: 17px;
+    line-height: 1.5;
+
+    @include below(sm) {
+      font-size: 16px;
+    }
   }
 
   &__link {
@@ -210,8 +207,8 @@ usePageSeo({
 }
 
 .steps {
-  margin-top: var(--gap);
-  padding: 28px;
+  margin-top: 56px;
+  padding: clamp(24px, 3vw, 44px);
 
   &__title {
     font-size: 18px;
@@ -260,7 +257,7 @@ usePageSeo({
 
   p {
     color: var(--text-secondary);
-    font-size: 14.5px;
+    font-size: 16px;
   }
 }
 

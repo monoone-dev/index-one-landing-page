@@ -1,62 +1,62 @@
 ---
-title: Przestrzenie robocze i foldery
-description: Jak zorganizowane jest On this Mac: przełącznik przestrzeni, Inbox, drzewo Workspaces, menu Browse, przypisywanie ręczne lub regułami, Trash i blokowanie.
-keywords: przestrzenie robocze, workspaces, foldery, pasek boczny, inbox, browse, przełącznik przestrzeni, smart organize, automatyczne przypisywanie, kosz, blokada, ochrona
+title: Przestrzenie i foldery
+description: Twórz przestrzenie i foldery na Macu, przenoś do nich notatki i spotkania, pozwól Ivy uporządkować bibliotekę i odzyskuj usunięte elementy.
+keywords: przestrzenie, workspaces, foldery, pasek boczny, skrzynka, przełącznik miejsc, przenoszenie, porządkowanie, automatyczne odkładanie, kosz, przywracanie
 ---
 
-On this Mac trzyma wszystko, co nagrywasz i piszesz, w jednym drzewie przestrzeni roboczych i folderów. Ta strona wyjaśnia pasek boczny, sposób przypisywania elementów, Trash i blokowanie przestrzeni roboczej.
+Przestrzenie i foldery utrzymują porządek w spotkaniach, notatkach i projektach na Macu. Ta strona pokazuje, jak je tworzyć, odkładać do nich rzeczy i odzyskiwać to, co zostało usunięte.
 
-![Pasek boczny z przełącznikiem przestrzeni ustawionym na On this Mac, Inbox z trzema spotkaniami i drzewem Workspaces z Product, Engineering, Clients i zablokowaną przestrzenią roboczą](shot:hero-spaces "Pasek boczny On this Mac")
+![Folder Project Atlas z sześcioma spotkaniami i trzema innymi notatkami, obok pasek boczny ze Skrzynką i listą przestrzeni](shot:hero-spaces "Folder w przestrzeni na tym Macu")
 
-## Przełącznik przestrzeni
+## Wybierz miejsce pracy
 
-Menu nad paskiem bocznym pokazuje, gdzie pracujesz: **On this Mac**, **Personal** albo jedna z Twoich organizacji. Kliknij je, aby otworzyć panel. Pokazuje on bieżące miejsce z krótkim zdaniem o tym, gdzie leżą jego notatki, inne miejsca, na które możesz się przełączyć, a gdy jesteś zalogowany, także **New organization** i **Join organization**. Gdy nie jesteś zalogowany, oferuje **Sign in to open your workspaces**.
+Przełącznik u góry paska bocznego pokazuje miejsce, w którym jesteś: **Na tym Macu**, **Osobiste** albo organizację. Kliknij go, aby przejść do innego. Każde miejsce ma własne przestrzenie, notatki i spotkania.
 
-Ta strona dotyczy On this Mac. Personal i organizacje mają własne przestrzenie i foldery: zobacz [Organizacje i Personal](/docs/organizations/).
+Miejsce „Na tym Macu” nie wymaga konta. Reszta tej strony dotyczy właśnie jego. O pozostałych miejscach przeczytasz w [Osobiste i organizacje](/docs/organizations/).
 
-## Pasek boczny
+## Utwórz przestrzeń lub folder
 
-- **Inbox** zawiera to, czego jeszcze nie przypisałeś, na przykład nowe nagranie. Przeciągnij element na Inbox, aby cofnąć jego przypisanie.
-- **Workspaces** to Twoje drzewo. Przestrzeń robocza zawiera foldery, a foldery mogą zawierać foldery. Folder trzyma obok siebie Twoje nagrania, notatki, zadania i projekty, więc notatka spotkania leży obok pracy, do której należy. Użyj **+** obok Workspaces, aby utworzyć przestrzeń roboczą lub folder.
-- Ikony są kolorowane według rodzaju, więc łatwo odróżnić przestrzenie, spotkania i notatki.
-- Na dole: **Capture** otwiera ekran Record, przycisk notatki tworzy **Quick note**, a **+** tworzy nową notatkę, projekt lub przypomnienie. Gdy część chronionych elementów jest odblokowana, stopka pokazuje ile, wraz z **Lock all**. Gdy jesteś zalogowany, widać tam też kartę z limitami Twojego planu; zobacz [Plany i rozliczenia](/docs/plans-and-billing/).
+Przestrzeń to najwyższy poziom, na przykład po jednej na klienta. Zawiera foldery, a foldery mogą zawierać kolejne foldery.
 
-Wąski pasek po lewej stronie ma u góry **Search** (`⌘K`), **Smart organize** i **Browse**, a na dole **Ask Ivy**, **Plugins**, **Send feedback**, **Settings** i Twoje konto. Gdy zwiniesz pasek boczny, Capture i Quick note przenoszą się na ten wąski pasek.
+1. Kliknij **Przestrzenie** na pasku bocznym, a potem **Nowa przestrzeń**.
+2. Nadaj jej nazwę i utwórz ją.
+3. Otwórz przestrzeń i wybierz **Dodaj** › **Nowy folder**. Wewnątrz folderu to samo menu ma **Nowy podfolder**.
 
-## Menu Browse
+**Dodaj** rozpoczyna też nagranie lub nową notatkę w otwartym miejscu. Strona przestrzeni lub folderu pokazuje jej materiały: ma zakładki **Wszystkie**, **Spotkania** i **Notatki**, pole wyszukiwania oraz przełącznik między listą a drzewem.
 
-**Browse** wymienia wszystko według rodzaju, ze wszystkich folderów:
+Aby zmienić nazwę przestrzeni lub folderu albo je usunąć, otwórz menu ⋯. Usunięcie przestrzeni lub folderu nie usuwa zawartości, tylko ją z nich wyprowadza. Najpierw usuń foldery, które są w środku.
 
-| Grupa | Pozycje |
-| --- | --- |
-| Work | Meetings, Processing queue, Notes, Tasks, Projects, Reminders |
-| Intelligence | Ivy |
-| Insights | Analytics, Graph, People |
-| Storage | Trash |
+## Odłóż notatkę lub spotkanie
 
-## Przypisywanie
+Wszystko bez folderu czeka w folderze **Skrzynka**, pod przestrzeniami na pasku bocznym. Aby to odłożyć na miejsce, przeciągnij element na przestrzeń lub folder albo wybierz **Przenieś…** w jego menu. Przeciągnij element z powrotem do Skrzynki, aby wyjąć go z folderu.
 
-Przeciągnij element tam, gdzie należy, albo użyj **Move…** w jego menu.
+## Pozwól Ivy uporządkować bibliotekę
 
-**Smart organize** (na wąskim pasku) porządkuje całą bibliotekę na podstawie polecenia zapisanego Twoimi słowami. Planuje zmianę, czyli tworzenie, zmianę nazw i przenoszenie folderów, przestrzeni roboczych i projektów, i pokazuje każdy krok w podglądzie. Stosowane jest tylko to, co zaakceptujesz, a **Undo reorganization** przywraca poprzedni stan. Plan nigdy nie usuwa projektu. Jeśli Twoim AI dla On this Mac jest Claude Code lub Codex, Smart organize raz prosi o zgodę na wysyłanie do niego tytułów, etykiet i nazw folderów.
+Ivy może zaproponować strukturę dla wszystkiego na tym Macu. Nic się nie przeniesie bez Twojego potwierdzenia.
 
-Po zastosowaniu planu jego foldery stają się regułami dla nowych elementów. **Automatic filing** w Settings › Notes przypisuje nowe notatki i nagrania, które nie mają jeszcze folderu:
+1. Na pasku bocznym otwórz **Więcej** › **Porządkowanie**.
+2. Opisz porządek, jakiego chcesz, na przykład „jedna przestrzeń na klienta, a w niej folder na każdy projekt”.
+3. Wybierz **Przygotuj podgląd** i sprawdź, co zostałoby przeniesione.
+4. Wybierz **Sprawdź i przenieś**, a potem potwierdź.
 
-- **Filing**: **Off**, **Trial** (pokazuje, co by przypisał, niczego nie przenosząc) albo **On**.
-- **When the rules can't place an item**: **Rules only** zostawia element tam, gdzie jest, i nic nie jest nigdzie wysyłane. **Rules, then ask the model** pyta Twoje AI, gdzie element należy.
+**Cofnij reorganizację** przywraca wszystko na dawne miejsce. Zablokowane foldery nie wchodzą do planu, a plan nigdy nie usuwa projektu. Jeśli dla miejsca „Na tym Macu” tekst pisze Claude Code lub Codex, trafiają do niego tytuły, etykiety i nazwy folderów.
 
-To, co sam umieścisz w folderze, nigdy nie jest przenoszone.
+## Automatyczne odkładanie nowych elementów
 
-## Trash
+Po zastosowaniu planu jego foldery stają się regułami dla nowych elementów. Otwórz Ustawienia › Notatki i szablony › Więcej i znajdź **Automatyczne odkładanie**:
 
-Usunięte elementy trafiają najpierw do Browse › **Trash**. **Restore** przywraca element, **Delete for good** usuwa go na stałe, a **Empty Trash** usuwa wszystko. Elementy są przechowywane domyślnie przez 30 dni; możesz wybrać 7, 14, 30, 60 lub 90 dni. Elementy z zablokowanego folderu można zobaczyć lub przywrócić dopiero po jego odblokowaniu.
+- **Wył.** zostawia nowe elementy w Skrzynce.
+- **Próba** pokazuje, dokąd trafiłyby elementy, i niczego nie przenosi.
+- **Wł.** odkłada nowe notatki i nagrania, które nie mają jeszcze folderu.
 
-## Blokowanie przestrzeni roboczej
+Gdy reguły nie potrafią przypisać elementu, **Tylko reguły** zostawia go tam, gdzie jest, i niczego nigdzie nie wysyła. **Reguły, potem zapytaj model** pyta AI wybrane dla miejsca „Na tym Macu”. Elementy odłożone przez Ciebie nigdy nie są przenoszone.
 
-Wybierz **Protect…** przy przestrzeni roboczej, folderze, notatce lub spotkaniu, aby zablokować je za pomocą Touch ID lub hasła do Maca. Wszystko w środku jest szyfrowane i ukryte przed wyszukiwaniem, Ivy i połączonymi aplikacjami do czasu odblokowania. Zablokowana przestrzeń robocza pokazuje na pasku bocznym tylko swoją nazwę, bo nazwa jest potrzebna do odblokowania: bez liczników i bez elementów. Zablokowane foldery zawsze zostają na tym Macu.
+## Odzyskaj coś z kosza
 
-Odblokowane elementy blokują się ponownie po okresie braku aktywności albo wszystkie naraz przyciskiem **Lock all**. Zobacz [Co chroni blokada](/docs/lock-model/) i [Blokada aplikacji](/docs/app-lock/).
+Otwórz **Więcej** › **Kosz**. **Przywróć** zwraca element, a **Usuń trwale** go usuwa. **Opróżnij kosz** usuwa wszystko, co nie jest w zablokowanym folderze.
 
-## Stare udostępnione notatki
+Elementy zostają przez 30 dni, chyba że u góry strony wybierzesz inny okres: 7, 14, 30, 60 lub 90 dni. Odblokuj zablokowany folder, aby zobaczyć i przywrócić to, co z niego usunięto.
 
-Jeśli korzystałeś z udostępniania z szyfrowaniem end-to-end z wcześniejszych wersji, wszystko, co zostało Ci udostępnione, i każda stara zaszyfrowana organizacja na tym Macu znajdują się w **On this Mac › Shared**. Zobacz [Organizacje i Personal](/docs/organizations/#what-happened-to-old-shared-notes).
+## Zablokuj przestrzeń
+
+W menu przestrzeni, folderu, notatki lub spotkania wybierz **Chroń…**. Aby je znów otworzyć, użyj **Odblokuj na Macu**. Co chroni blokada, wyjaśnia [Blokada aplikacji i folderów](/docs/app-lock/).

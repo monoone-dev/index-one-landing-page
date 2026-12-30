@@ -1,76 +1,74 @@
 ---
-title: Notes and the editor
-description: Write standalone notes and meeting notes in IndexOne's Markdown editor, add files, use the formatting bar and tags, and edit any selection with Ivy.
-keywords: notes, editor, markdown, standalone note, meeting note, files, attachments, formatting bar, toolbar, dock, ivy menu, ask ivy, tags, links, lock, preview, wikilinks
+title: Notes
+description: Write and format notes, link them together, change selected text with Ivy, go back to an earlier version and choose how meeting notes look.
+keywords: notes, new note, editor, slash menu, checklist, links, wikilinks, files, ask ivy, edit with ivy, shorten, translate, version history, pin, lock editing, templates, my notes
 ---
 
-Every meeting gets a note, and you can write your own notes too. Both use the same Markdown editor, live in the same folders and are read by Ivy the same way. This page covers writing and editing; how Ivy writes the meeting note is in [Recording and transcription](/docs/recording/).
+Notes hold your own writing next to the notes Ivy makes from meetings. Changes save as you type.
 
-![The note editor with the Ivy command menu open over a selected passage](shot:notes-editor-ivy-menu "Select text and Ask Ivy offers its actions")
+## Write a note
 
-## Meeting notes
+1. Open **Notes** in the sidebar and choose **New**, or press ⌘T.
+2. Type a title, then click in the note and start writing.
+3. Type `/` to add a heading, list, checklist, table, quote, code block, callout or divider.
+4. Drop or paste a file to attach it. On this Mac, images appear in the text.
 
-When a recording is processed, Ivy writes a structured note from the transcript: a summary, decisions, action items and notable quotes. A meeting's note sits next to its transcript and, where there is one, its recording.
+In your account you first choose the Space. Everyone with access to that Space can read the note.
 
-- **Typing during the meeting.** Anything you type in the note while you record shapes the summary. In Settings › Notes › Your typed notes, **Enhance** (recommended) uses your notes as the outline and fills them in from the transcript; **Append** keeps them word for word at the end.
-- **Templates.** Settings › Notes sets the default structure, and you can add your own templates. For one meeting, choose **Choose note template** in its More menu.
-- **Rewriting.** **Re-summarize** in the More menu writes the note again from the transcript. On the Mac, the note panel shows progress while it works and keeps the current note readable. If it fails, you see why and can try again.
-- **Unsupported claims.** With **Flag potentially unsupported claims** on in Settings › Notes, IndexOne checks the note against the transcript after writing it and marks lines that may need a second look. It runs on your Mac. A marker is a prompt to check, not proof either way.
-- **Convert to note.** **Convert to note** in the More menu turns a meeting into a linked standalone note.
+![A note open in the editor with the notes list beside it](shot:note-open "A note on this Mac")
 
-## Standalone notes
+A formatting bar appears at the bottom while you edit. To keep it at the top, turn on **Always show the editor toolbar** in Settings › Appearance and shortcuts.
 
-Create a note with **New note** (⌘T), **Quick note** in the sidebar, or from a folder. Browse › Notes lists them, with **All notes** showing everything you can open in the current place. A note you write becomes part of what Ivy can read, right next to your recordings.
+On this Mac a note can hold up to 100 files of up to 2 GB each.
 
-### Files in notes
+## Find a note
 
-A note can hold any file: images, PDFs, recordings, documents. Use **Add file**, paste with ⌘V or drop a file on the note. Images and file links sit inline, with previews for images, PDFs, audio, video and text. A note holds up to 100 files of up to 2 GB each.
+In **Notes**, use **Search notes**, or show **All**, **From meetings** or **Other**. You can also limit the list to one folder or Space. In an account, pin a note to keep it under **Pinned**.
 
-## Writing
+## Link notes
 
-The editor writes Markdown and shows it formatted as you type.
+Type `[[` and pick a note. **Links** under the title shows what the note links to, what links to it, and suggestions. Choose **Link a note** there to connect a note without changing the text.
 
-- **Blocks.** Type `/` for blocks: headings, lists, checklists, quotes, code blocks, tables, dividers, callouts, images and **Link to note**.
-- **Pasting.** Rich text you paste, including tables and images, is turned into Markdown.
-- **Tab** indents list items and moves between table cells.
-- **Write / Preview.** Switch between editing and a read-only preview.
-- **Links.** `[[wikilinks]]` link notes, meetings and people. Web links open in your browser; the IndexOne window stays on IndexOne.
-- **Lock.** **Lock** in a note's More menu makes it read-only ("Locked — read-only") until you turn it off. This is separate from locking a folder; see [App lock](/docs/app-lock/).
-- **Front matter.** Any YAML front matter a note already has is kept as it is.
+## Change text with Ivy
 
-### The formatting bar
+1. Select text and press ⌘J.
+2. Choose **Shorten**, **Refine** or **Translate**, open **More**, or write your own instruction.
+3. Check the result, then choose **Replace selection** or **Insert below**. You can undo it afterwards.
 
-The formatting bar has a **Headings** menu (Heading 1 to Heading 6), bold, italic, strikethrough, inline code, link and wikilink, bulleted, numbered and task lists, quote, code block, increase and decrease indent, and a new-section template. **Ask Ivy** is at its far right.
+![Selected text in a note with Ivy's menu of actions](shot:notes-editor-ivy-menu "Ivy's actions for selected text")
 
-Choose where it sits in Settings › Appearance › Formatting toolbar:
-
-- **Top bar**: always pinned above the note.
-- **Dock**: a floating bar at the bottom of the window.
-
-## The Ivy command menu
-
-Select text in any note and an **Ask Ivy** button appears beside it. Click it, or press ⌘J. The menu has nineteen actions in five groups:
+**More** groups all the actions:
 
 | Group | Actions |
 | --- | --- |
-| Edit | Refine, Fix grammar, Shorten, Expand, Simplify, Change tone, Translate |
-| Structure | Bullet points, Table, Key points |
-| From your Ivy | Enhance context, Find related, Link entities, Fact-check, Ask about this |
-| Extract | Action items, Decisions |
-| Create | Draft follow-up, Spin-off note |
+| Improve the text | Shorten, Refine, Simplify, Expand, Fix grammar |
+| Language and form | Change tone, Translate, Bullet points, Table, Key points |
+| Check and connect | Fact-check, Find related, Ask about this, Link entities, Enhance context |
+| Based on the text | Action items, Decisions, Draft follow-up, Spin-off note |
 
-Or type what you want into **Ask Ivy to edit…** and press Return to run it as your own instruction. Ivy shows the result first; **Accept**, **Insert** or **Discard** it. The "From your Ivy" actions use your own meetings and notes, the same way [Ask Ivy](/docs/ivy/) does.
+The shield button, **What will Ivy see?**, shows what the action reads. The actions use the AI set in Settings › Processing. You can turn off single actions in Settings › Ivy memory and index, under **More**.
 
-Actions run on the AI chosen for the workspace in Settings › AI Models. When that AI is in the cloud, sensitive details are removed before the text leaves your Mac. To hide actions you don't use, open Settings › Ivy › Note assistant and turn single actions or whole groups off; they stay available from the command box. More on each action in [What Ivy can do](/docs/ivy-tools/).
+## Keep a note safe
 
-## Tags
+The ⋯ menu in a note has **Lock editing**, which prevents accidental changes, along with **Move to…**, **Create a copy** and **Move to trash**. On your Mac, ⋯ › More also has **Protect…**; see [Lock the app and folders](/docs/app-lock/). **Who has access?** shows who can read the note.
 
-Add tags to a meeting with **+ Add tag**. The Meetings list can be filtered by tag, and the notes list shows a Tags column. Tags you add are kept apart from the tags IndexOne suggests. They are included in backups and in the local MCP server. Tags of meetings in a locked folder stay hidden until you unlock it.
+In an account you also get:
 
-## Notes in an organization
+- **Version history**: compare an earlier version, keep it as a copy or choose **Restore this version**.
+- **Compare versions**: shown when someone else changed the note while you were editing.
 
-In an organization space, notes come from your IndexOne account and open the same way. If you only have view access, the editor says so. If someone else changed a note while you were editing, IndexOne keeps your text and lets you choose **Load the organization's version** or **Keep my version**. A note written offline is saved on your Mac and sent when you are back online. See [Organizations](/docs/organizations/).
+## Choose how meeting notes look
 
-## Taking notes with you
+Settings › Notes and templates sets the language, style and template of the notes Ivy writes:
 
-A meeting's More menu has **Copy Markdown**, **Save Markdown…** and **Save as PDF**. See [Imports and export](/docs/imports-and-export/).
+- **Style** can be Standard, Concise, Detailed or Tasks first.
+- **My notes** decides whether what you typed during the meeting is used while writing or added at the end.
+- **New template** creates your own set of sections, with an instruction for each.
+
+To write one meeting's note again, open the meeting and choose ⋯ › **New version of the note**. **Re-summarize** shows Ivy's proposal beside the saved note. **Create note** makes a separate note from it.
+
+## Related pages
+
+- [Meetings](/docs/meetings/)
+- [Ivy skills](/docs/ivy-skills/)
+- [Imports and export](/docs/imports-and-export/)

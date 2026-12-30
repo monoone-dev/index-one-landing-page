@@ -1,91 +1,101 @@
 ---
-title: Recording and transcription
-description: How IndexOne records your mic and, with system audio capture on and macOS permission granted, the other side of a call, transcribes on your Mac with Whisper in local mode or on IndexOne's servers in server processing mode, shows live captions and recovers a failed recording.
-keywords: recording, transcription, whisper, live captions, system audio, microphone, me others, process later, recover recording, generate note again, four hour limit, echo, speakers
+title: Record a meeting
+description: Start, control and finish a recording on your Mac or on the web, choose its sound and destination, process it later, and recover one that stopped.
+keywords: recording, record a meeting, microphone, system audio, live captions, floating bar, process later, queue, recover, speakers, time limit
 ---
 
-IndexOne records your microphone and, with system audio capture on and macOS permission granted, the other side of the call, turns both into one transcript, and then has Ivy write the note. In local mode, IndexOne transcribes the recording on your Mac with Whisper. In server processing mode (Ivy on the web), the transcript is made on IndexOne's servers. This page covers what happens while you record, which settings shape it, and what to do when a recording does not turn into a note.
+Record a call or a conversation in the room, and IndexOne turns it into a transcript and a note. This page covers starting, what you can do during the meeting, and what happens after it.
 
-![A recording in progress with Ivy answering a question beside the live transcript](shot:record-ivy "Recording with the live transcript on the right and Ask Ivy open over the note")
+## Start a recording
 
-## Two streams, one transcript
+1. Choose **Record a meeting** in the sidebar.
+2. Check the line under the title. It shows the microphone, whether other participants are recorded, and where the meeting will be saved. Select it to change any of these.
+3. Tell everyone that you are recording. Then tick **Participants know about the recording and who will have access.**
+4. Choose **Start recording**.
 
-IndexOne records two sources separately:
+On this screen you tick the box for every recording. The floating bar, the menu bar and `⌘R` on other pages start without it, so tell people before you use them. The first time you record, IndexOne also asks you to confirm that you will let people know.
 
-- **Me**: your microphone. Choose which one in Settings › Audio & Capture › Microphone. "System default" follows your macOS input; a chosen device falls back to the default if it is unplugged.
-- **Others**: the sound of the call on your Mac, from Zoom, Meet, Teams or any other app. Turn it on or off with **Capture system audio** in Settings › Audio & Capture. The first time, macOS asks you to allow IndexOne under Screen & System Audio Recording.
+![The Record a meeting screen with the confirmation box, the Start recording button and the More section](shot:record-setup "Check the sound and the destination before you start")
 
-Each stream is transcribed on its own and the two are merged by time into one Me / Others transcript.
+## Set up this recording
 
-> [!TIP]
-> Wear headphones when you capture system audio. On speakers, the other participants' voices also reach your microphone. If you do record on speakers, **Remove speaker echo from recordings** in Settings › Audio & Capture cancels their voices out of your microphone track after each recording, on your Mac.
+Choose **More** on the Record screen to change:
 
-## Starting and stopping
+- **Sound:** the microphone, and **System audio** or **Off** for the other participants.
+- **Saving:** the place and folder. Choose **Change** to pick another one.
+- **Processing:** who writes the note. The choice belongs to the place where you save. See [Choose your AI](/docs/ai-models/).
+- **Meeting name:** optional.
+- **Ivy notes:** the language of the note. See [Languages](/docs/languages/).
 
-Start a recording from the Record screen, the floating recording bar or the IndexOne icon in the menu bar. The bar can be popped out of the main window, so it stays on top of your call.
+To record the picture too, add the [Screen recording](/docs/screen-recording/) plugin.
 
-Before you start, the **Saves to** row on the Record screen shows where the recording goes (On this Mac, Personal or a space in an organization), a badge for where the transcript and note are made, and how long you can record. The first time you record, IndexOne reminds you to tell everyone in the meeting that it is being recorded. See [Organizations](/docs/organizations/) for recording into a space.
+### Record the other participants
 
-When you stop, you choose:
+IndexOne records your microphone as **Me** and the sound of your Mac as **Others**. The second one needs the **Screen & System Audio Recording** permission in macOS. If it is missing, choose **Allow access in macOS** on the Record screen.
 
-- **Stop and create the note now**: IndexOne finishes the transcript and Ivy writes the note.
-- **Process later**: the recording waits on this Mac in the Processing queue (Browse › Processing queue). Use **Process now** for one recording or **Process all** for everything. Nothing is written or sent until you process it.
+Wear headphones. Without them, your microphone picks up the other voices as well.
 
-You can keep working while a long recording is transcribed.
+## During the meeting
 
-> [!NOTE]
-> In the On this Mac space, a single recording is limited to 4 hours. A recording processed on IndexOne's servers stops at 2 hours, and one saved to an organization stops at 2 hours by default. IndexOne warns you a few minutes before the limit, then stops the recording and writes the note. When you record to your account, the time left can also be limited by your storage.
+A red bar at the top shows the time, **Microphone** to mute yourself, and **Finish**. It stays there when you open other pages. **Return to recording** takes you back.
 
-### Hands-free start
+On the recording page you can:
 
-With **Voice trigger** on (Settings › Audio & Capture), say "start recording" and IndexOne starts. It listens with your Whisper model while idle, on your Mac.
+- write in **My notes**,
+- choose **Add bookmark** to put the current time in your notes,
+- choose **Ask Ivy** to ask about the meeting so far,
+- read **Live captions**. For the full text, choose **⋯** › **Show all captions**.
 
-## Transcription
+![The recording page with the red recording bar at the top, live captions and a field for your own notes](shot:record-ivy "Write notes and ask Ivy while you record")
 
-In local mode, IndexOne transcribes the recording on your Mac with Whisper. In server processing mode (Ivy on the web), the transcript is made on IndexOne's servers. For transcription on your Mac, Settings › Transcription offers:
+There is no pause on the Mac. Mute the microphone or finish the recording. Muting does not stop the sound of the other participants.
 
-- **Language**: Auto-detect, or force one language. Forcing helps when you mostly speak one language, because auto-detect can misfire on short clips.
-- **Model**: IndexOne recommends a size for your Mac and downloads it once. **Show every size** lists the others. Larger models are more accurate and slower.
-- **Custom model file**: point IndexOne at your own Whisper model file instead.
+Captions, notes and Ask Ivy on this page are not available when the recording is processed on IndexOne servers. You get the transcript after the meeting.
 
-Optional extras in Settings › Audio & Capture:
+## Use the floating bar
 
-- **Smart speech detection** skips silence for cleaner, faster transcripts. Recommended.
-- **Keep high-fidelity masters** keeps a separate full-quality file for your mic and for system audio. It roughly doubles the disk space a meeting uses. Export them from the meeting's More menu with **Export master (mic)…** and **Export master (system)…**.
-- **Split "Others" into individual speakers** labels people on the other side as Speaker 1, 2, 3. It is experimental, needs system audio and downloads about 40 MB of models the first time.
-- **Recognise speakers across meetings** recognizes the same speaker in later meetings, on your Mac. It is experimental and opt-in, and stores a voice fingerprint of remote participants. **Forget** removes one, **Forget all** removes every one.
+Press `⌘⇧R` in any app to show or hide a small recorder bar that stays on top of your call. It has the timer, the microphone and **Finish**. The IndexOne icon in the menu bar can also start and stop a recording.
 
-## Live captions
+## Finish
 
-While you record, the **Live transcript** panel shows captions as people talk. They come from a small on-device caption model that IndexOne downloads together with your transcription model; IndexOne never runs a large model live, to keep your Mac cool. The panel's status shows whose voice it can follow, for example **Me + Others** or **Me only**.
+Choose **Finish**. IndexOne saves the recording, writes the transcript and then the note. Choose **Open saved meeting** to go to it. Unless you picked a folder, a meeting recorded on this Mac is under Inbox › Meetings. See [Meetings](/docs/meetings/).
 
-Captions are only a preview. The saved transcript is made from the full recording after you stop. If captions stop, pause to let your Mac cool down, or are hidden because a folder is locked, the recording itself continues. **Restart captions** tries again.
+### Process it later
 
-The panel can also translate captions as they come in. Choose a language in the **Translate** menu at the top of the panel. See [Languages and translation](/docs/languages/).
+If you want to do the processing at another time, choose **⋯** › **Process later** instead of **Finish**. In the floating bar, open the arrow next to **Finish** and choose **Finish · process later**.
 
-Ivy can answer questions during the meeting. See [Meet Ivy](/docs/ivy/#ivy-while-you-record).
+The recording waits on your Mac. To process it, open **Activity**, then **Open processing queue**. Select the recordings and choose **Run**. **Remove from queue** keeps the recording in Meetings.
 
-## When capture goes wrong
+This option is not available for recordings processed on IndexOne servers.
 
-IndexOne tells you on screen instead of carrying on quietly:
+## Time limits on the Mac
 
-- If system audio stops unexpectedly, IndexOne says so and keeps your microphone recording, so you know the other side may be missing.
-- If a device or storage problem stops the audio, IndexOne keeps what was recorded and writes the note from it.
-- A recording with no speech says "Nothing to send — no speech was recorded" and stays on this Mac.
+| Where it is saved or processed | Longest recording |
+| --- | --- |
+| On this Mac | 4 hours |
+| Processed on IndexOne servers | 2 hours |
+| An organization | 2 hours |
 
-### A recording that did not become a note
+IndexOne warns you 10 minutes before the limit. Then it stops and creates the note. Low storage in your account can shorten the time.
 
-Your audio is not deleted when something fails. It is removed only after a note has been made.
+## Change the defaults
 
-- **Transcribe again**: the transcription did not finish, but the recording is still on disk. Run it again to get the transcript and the note.
-- **Recover recording**: the meeting ended in an error but still has its audio. IndexOne transcribes it and writes the note. If it fails again, it shows the reason, and **Copy error** copies it for a report.
-- **Generate note again**: the transcript is ready but the note failed. This writes the note from the saved transcript without transcribing the recording again.
+Go to Settings › Sound and speakers.
 
-**Settings › Storage › Recordings to recover** lists kept recordings that have no meeting. **Recover** turns one into a meeting with a transcript and note. **Export as WAV** saves a copy to your Downloads folder and never changes the original. The list appears only when there is something to recover.
+- **Check** tests the microphone and system audio.
+- **Speech language** and **Model on this Mac** control the transcript.
+- **Tell voices apart in a recording** separates the other speakers. It is on by default.
+- **Remember voices across meetings** is experimental and off by default. It keeps voice fingerprints of other people on your Mac. **Forget all voices** removes them.
+- **Start when speech is heard** starts a recording when you say "start recording". It is off by default and listens on your Mac.
+- **Keep a high-quality copy** saves better sound and roughly doubles the audio size.
 
-## Related pages
+## Record in the browser
 
-- [Your first recording](/docs/first-recording/)
-- [The Screen recording plugin](/docs/screen-recording/)
-- [Storage](/docs/storage/): limits on how much space recordings use.
-- [Shortcuts](/docs/shortcuts/)
+IndexOne on the web can record too, and there you can pause and resume. To include your computer's sound, use Chrome or Edge. Long recordings are split into parts every 2 hours.
+
+## If something goes wrong
+
+- **"Microphone access is blocked":** choose **Allow access in macOS**.
+- **"The microphone isn't connected":** choose **Choose another**.
+- **Storage is full:** free up space, or save this recording on your Mac.
+- **The app closed while recording:** open **Activity** and find **Recordings to recover**. Choose **Recover…**, or **Save WAV** to keep only the sound.

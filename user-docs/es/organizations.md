@@ -1,124 +1,87 @@
 ---
-title: Organizaciones y Personal
-description: Inicia sesión para usar Personal y las organizaciones: crea una o únete, invita a personas, trabaja en espacios y carpetas, graba en un espacio y trabaja sin conexión.
-keywords: organizaciones, personal, cuenta, iniciar sesión, invitar, roles, espacios, carpetas, grabar en organización, enviando, aún no enviado, sin conexión, copia en conflicto, procesamiento de ia, notas compartidas
+title: Personal y organizaciones
+description: Inicia sesión para usar Personal y las organizaciones, crea una o únete, invita a gente, decide quién abre cada espacio y sigue trabajando sin conexión.
+keywords: organizaciones, personal, cuenta, iniciar sesión, invitar, miembros, roles, spaces, acceso, sin enviar, sin conexión, copia en conflicto, procesamiento en servidor, organizations
 ---
 
-Personal y las organizaciones son los lugares que viven en tu cuenta de IndexOne. Personal es solo para ti; una organización se comparte con un equipo. Ambos son los mismos que ves en IndexOne en la web, y ambos se abren en tu Mac con las mismas pantallas que On this Mac.
+Con una cuenta de IndexOne tienes Personal, un lugar solo para ti, y organizaciones, que compartes con un equipo. Los dos se abren en la app para Mac y en la [app web](https://app.index-one.io/).
 
+Su contenido se guarda en los servidores de IndexOne. En [Qué sale de tu Mac](/docs/data-flow/) se explica quién puede leerlo.
 
-Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+## Iniciar sesión en tu Mac
 
-## Iniciar sesión
+1. Haz clic en el selector de la parte superior de la barra lateral.
+2. Elige **Inicia sesión para abrir tus espacios de trabajo**.
+3. Inicia sesión o elige **Crear una cuenta**.
 
-On this Mac no necesita cuenta. Para usar Personal y las organizaciones, inicia sesión en una cuenta de IndexOne en Settings › Account, o elige **Sign in to open your workspaces** en el selector de espacios. Cualquiera puede crear una cuenta con una dirección de correo electrónico.
+El selector muestra ahora «En este Mac», Personal y tus organizaciones. Cerrar sesión no toca lo que guardas en «En este Mac».
 
-Con la sesión iniciada, Settings › Account muestra la cuenta con **Sign out**. Tus notas de On this Mac se quedan en este Mac cuando cierras sesión.
+## Crear una organización
 
-## Personal y organizaciones
+1. En el selector, elige **Nueva organización**.
+2. Escribe un nombre y acepta el acuerdo de tratamiento de datos de la organización.
+3. Elige **Crear organización**.
 
-Después de iniciar sesión, el selector de espacios enumera **On this Mac**, **Personal** y todas las organizaciones a las que perteneces.
+Tu lugar Personal sigue aparte. En [Planes y facturación](/docs/plans-and-billing/) se explica qué incluye una organización gratuita.
 
-- **Personal** ("Just you") es el espacio personal de tu cuenta. Solo tú lo ves.
-- Una **organización** contiene **espacios**. Cada espacio está abierto a todos los miembros de la organización o solo a las personas que añades. Los miembros ven los espacios que pueden abrir, los mismos que en la web.
+## Unirte a una organización
 
-El contenido de Personal y de las organizaciones se almacena en tu cuenta de IndexOne, con una copia cifrada en tu Mac. Quién genera allí las transcripciones, las notas y las respuestas es una elección aparte; consulta [Procesamiento de IA](#ai-processing) más abajo.
+Elige **Unirse a organización** en el selector. Ahí aparecen las invitaciones enviadas a la dirección de correo de tu cuenta. Elige **Aceptar invitación**. Si falta la tuya, elige **Actualizar invitaciones** y comprueba que se envió a la dirección con la que has iniciado sesión.
 
-## Crear una organización o unirse a una
+## Invitar a personas
 
-Abre el selector de espacios:
+Los propietarios y los administradores pueden invitar.
 
-- **New organization** crea una organización de empresa. Tu espacio Personal sigue separado.
-- **Join organization** acepta una invitación enviada a la dirección con la que iniciaste sesión. Pega el correo de invitación, o introduce el ID de la organización y el ID de la invitación.
+1. Ve a la organización y abre Ajustes › Miembros y acceso.
+2. Elige **Invitar** y escribe el correo de la persona.
+3. Elige un rol. En **Acceso al Space**, escoge qué espacios puede abrir. Un invitado necesita al menos uno.
+4. Elige **Enviar invitación**.
 
-## Miembros, roles e invitaciones
-
-Los propietarios y administradores invitan a personas en Settings › Organization › **Members**: introduce un correo electrónico, elige un rol y, en **Space access**, los espacios que la persona puede abrir; después **Send invitation**.
-
-| Rol | Qué significa |
+| Rol | Qué puede hacer |
 | --- | --- |
-| Owner | Gestiona la organización, a sus personas y a sus propietarios. |
-| Admin | Gestiona personas y espacios. |
-| Member | Ve todos los espacios abiertos a la organización. |
-| Guest | Ve solo los espacios que elijas. Un invitado necesita al menos un espacio. |
+| **Propietario** | Gestiona la organización, su gente y sus propietarios |
+| **Administrador** | Gestiona personas y espacios |
+| **Miembro** | Ve todos los espacios abiertos a la organización |
+| **Invitado** | Solo ve los espacios que elijas |
 
-Los propietarios pueden asignar todos los roles; los administradores pueden invitar a miembros e invitados. Dentro de un espacio, una persona es **Viewer**, **Editor** u **Owner**. Los roles de la organización no se saltan un espacio que es solo para las personas que añades. Cuando alguien se va, la organización conserva todos los espacios y notas.
+Los propietarios pueden dar cualquier rol. Los administradores pueden invitar a miembros e invitados. **Cambiar acceso** y **Quitar** están junto a cada persona en la misma página. Cuando alguien se va, la organización conserva todos los espacios y las notas.
 
-## Espacios y carpetas
+## Decidir quién abre un espacio
 
-Los espacios de una organización aparecen en el árbol de la barra lateral. Desde la 3.18, un espacio puede contener carpetas, y carpetas dentro de carpetas, como las carpetas de este Mac:
+Los propietarios y administradores lo definen al crear un espacio:
 
-- Crea, renombra, mueve y elimina carpetas desde el árbol del espacio.
-- Crea una nota directamente en una carpeta, o mueve una nota a otra carpeta del mismo espacio.
-- Si solo puedes ver un espacio, ves sus carpetas, pero no puedes cambiarlas.
+1. En Ajustes › Miembros y acceso, elige **Spaces**.
+2. En **Nuevo Space**, escribe un nombre.
+3. En **Quién lo ve**, elige **Toda la organización** o **Solo las personas que añadas**.
+4. Elige **Crear Space**.
 
-Los propietarios y administradores crean espacios con **+** junto al árbol de la barra lateral, o en Settings › Organization › **Spaces & access**. Allí, **Who sees it** hace que un espacio esté abierto a todos los miembros de la organización o solo a las personas que añades.
+Para dar acceso a una persona, selecciona el espacio en la lista, elige al miembro y escoge **Lector**, **Editor** o **Propietario**. Los miembros pueden leer un espacio abierto a todos. Para cambiar cosas en él, necesitan ser Editor o Propietario.
 
-Una organización tiene notas, reuniones, grabación, Ask Ivy, tareas, búsqueda y una papelera. No tiene proyectos, recordatorios, la página de Ivy, analíticas, el grafo, personas ni la cola de procesamiento; esos elementos permanecen en el menú Browse y lo indican. Una nota nueva en una organización se crea allí.
+Los propietarios y administradores no entran automáticamente en un espacio para personas elegidas. Las carpetas heredan el acceso del espacio en el que están.
 
 ## Grabar en una organización
 
-En la pantalla Record, la fila **Saves to** elige el destino: On this Mac, Personal o un espacio de una de tus organizaciones. El menú enumera cada organización con una fila por espacio. Una organización sin ningún espacio en el que puedas grabar aparece atenuada e indica el motivo.
+Elige el lugar y el espacio antes de empezar a [grabar](/docs/recording/). Cuando la reunión está lista, tu Mac la envía allí. Su estado te dice dónde está:
 
-Dónde se generan la transcripción y la nota depende de la elección de IA de ese lugar en Settings › AI Models, y la insignia de procesamiento de la fila Saves to lo muestra:
+- **Enviando…** significa que está en camino.
+- **Aún no se ha enviado** significa que está esperando. IndexOne vuelve a intentarlo solo cuando puede. Si no, la reunión explica por qué, por ejemplo que tu almacenamiento está lleno, y ofrece **Enviar ahora** si eso puede servir.
 
-- **Ivy on this Mac**: la grabación, la transcripción y la nota se generan en tu Mac. Después, la grabación, su transcripción y su nota se envían al espacio; no interviene ninguna IA externa.
-- **Ivy on the web**: la grabación va al espacio, y los servidores de IndexOne generan la transcripción, la nota y las respuestas.
-- **Claude Code** o **Codex**: se transcribe en tu Mac; el texto censurado va a esa herramienta, que escribe la nota.
-
-### El envío y qué significan los estados
-
-Una grabación guardada en Personal o en una organización aparece enseguida en su espacio: mientras se graba, mientras tu Mac la procesa y mientras se envía. Puedes abrirla antes de que llegue; la nota, la transcripción y el audio proceden de tu Mac hasta que el espacio los tiene. Nunca aparece duplicada.
-
-Cada grabación muestra un estado:
-
-- **Sending…**: IndexOne la está enviando. No tienes que hacer nada.
-- **Not sent yet**: está esperando por ti. La reunión y su página explican el motivo, y aparece **Send now** cuando volver a enviarla puede ayudar.
-
-La mayoría de las grabaciones se vuelven a enviar solas cuando el problema desaparece, por ejemplo cuando vuelves a tener conexión, inicias sesión de nuevo o desbloqueas la aplicación. Cuando tu almacenamiento está lleno, libera espacio y la grabación se enviará. El selector muestra un número junto a una organización con grabaciones que te esperan.
-
-Cuando una grabación ha llegado, se elimina la copia de tu Mac; no queda nada en tu Mac fuera de la copia del espacio.
-
-Para sacar una grabación de su organización, elige **Move to On this Mac** en el menú de la reunión. Entonces se queda solo en este Mac. Una grabación que no puedes abrir en su organización, por ejemplo porque cerraste sesión, permanece en On this Mac con su estado, así que nunca desaparece.
+Cuando el servidor confirma que tiene la grabación, se elimina el original de tu Mac. Para quedarte con una que aún espera, elige **Mover a «En este Mac»** en su menú de la lista Reuniones. Entonces deja de pertenecer a la organización.
 
 ## Trabajar sin conexión
 
-Personal y todas las organizaciones a las que perteneces conservan una copia cifrada en tu Mac, así que se abren sin conexión a la red. El selector indica lo reciente que es la copia: "Up to date", "Syncing…" u "Offline, showing your copy from" una hora determinada.
+Tu Mac guarda una copia cifrada de Personal y de tus organizaciones, así que puedes abrirlos sin conexión. El selector muestra lo reciente que es la copia y cuántos de tus cambios están pendientes de envío.
 
-- Las ediciones que haces sin conexión se ponen en cola, y el selector muestra cuántos cambios están esperando. Se envían cuando vuelves a estar en línea.
-- Si alguien cambió la misma nota mientras tanto, se conservan ambas versiones: la suya en la nota y la tuya en una nota marcada como "(conflict copy)" junto a ella.
-- Si los cambios no se pueden enviar en absoluto, IndexOne los conserva en On this Mac, una nota por lugar, y te dice dónde.
+Si alguien edita la misma nota mientras estás sin conexión, se conservan las dos versiones. La tuya pasa a ser una nota aparte con «(conflict copy)» en el título.
 
-Las grabaciones que reproduces se quedan en tu Mac. Para mantener disponibles sin conexión todas las grabaciones de un lugar, activa **Keep recordings on this Mac** en Settings › AI Models mientras ese lugar esté seleccionado.
+Para tener también las grabaciones sin conexión, ve a ese lugar, abre Ajustes › En el dispositivo y activa **Descargar las próximas grabaciones**.
 
-## Procesamiento de IA
+## Activar o desactivar el procesamiento en servidores
 
-Cada lugar tiene un ajuste de IA en Settings › AI Models, en **AI in this workspace**. Para Personal y las organizaciones, las opciones son Ivy on this Mac, Ivy on the web, Claude Code y Codex (y un Local AI server, si configuraste uno). Se usa para la transcripción, las notas, Ask y las demás funciones de IA de ese lugar. Consulta [Modelos de IA](/docs/ai-models/).
+Los propietarios y administradores pueden impedir que los servidores de IndexOne hagan transcripciones y resúmenes, lean documentos y respondan como Ivy. Abre Ajustes › Procesamiento en la organización y usa **Desactivar** o **Activar**. La elección abarca todos los espacios, incluidos los nuevos.
 
-Una organización también tiene **AI processing for this organization**, un único ajuste para todos los espacios, incluidos los nuevos. Los propietarios y administradores lo cambian en Settings › Organization › General. Cuando está desactivado, nada de la organización se procesa en los servidores de IndexOne: una grabación guardada allí con Ivy on the web no recibe transcripción ni nota, y la insignia indica **Server processing is off**. Las grabaciones procesadas en un Mac siguen funcionando.
+Los archivos siguen guardados y el procesamiento en el Mac de cada persona continúa funcionando. Mientras está desactivado, el servidor no genera transcripciones ni notas de las grabaciones nuevas. Para elegir la IA de la organización en tu Mac, consulta [Elige tu IA](/docs/ai-models/).
 
-## Ajustes de la organización
+## Lo que solo funciona en este Mac
 
-Con una organización seleccionada, Settings › **Organization** (o **Settings** y **People** en el selector de espacios) abre sus ajustes. Las pestañas:
-
-| Pestaña | Qué contiene |
-| --- | --- |
-| General | El nombre de la organización (los propietarios y administradores lo cambian), AI processing y **Refresh access** |
-| Members | Invitaciones, miembros y sus roles |
-| Spaces & access | Los espacios y quién puede abrir cada uno |
-| Storage | Cuánto almacenamiento usa la organización; los propietarios y administradores también ven quién subió qué |
-
-Cada plugin instalado en la organización añade su propia pestaña. Consulta [Plugins](/docs/plugins/).
-
-Usa **Refresh access** cuando alguien cambie lo que puedes ver.
-
-> [!NOTE]
-> Las apps de IA conectadas mediante el servidor MCP local solo pueden leer una organización después de que la actives en los ajustes del servidor MCP. Las organizaciones están desactivadas hasta que lo hagas. Consulta [Servidor MCP](/docs/mcp/).
-
-## Qué pasó con las antiguas notas compartidas
-
-Antes de la 3.15, IndexOne tenía uso compartido con cifrado de extremo a extremo con personas, enlaces para compartir y sus propias organizaciones cifradas. Todo esto se ha retirado.
-
-- Todo lo que se compartió contigo, y toda organización cifrada antigua de este Mac, pasó a **On this Mac › Shared**: carpetas, notas, reuniones, transcripciones, grabaciones y archivos. IndexOne te avisa una vez adónde fue, y cuántas grabaciones no se pudieron conservar, si hubo alguna.
-- Settings › Account enumera tus antiguos enlaces para compartir en **Old shared links**. Cualquiera que tenga uno de estos enlaces puede abrir la nota hasta que elijas **Stop sharing** o el enlace caduque.
-- Las tareas de organizaciones antiguas permanecen en este Mac. Consulta [Tareas y recordatorios](/docs/tasks-and-reminders/).
+Los proyectos, los resúmenes y Estadísticas solo existen en «En este Mac». Cambia a ese lugar para usarlos.

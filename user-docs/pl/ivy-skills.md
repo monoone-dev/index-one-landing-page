@@ -1,65 +1,70 @@
 ---
 title: Umiejętności Ivy
-description: Umiejętności Ivy kształtują sposób, w jaki pisze on notatki i odpowiada na pytania. Instaluj je, twórz własne, wypróbuj na notatce i udostępniaj.
-keywords: ivy skills, umiejętności, moje umiejętności, społeczność, udostępnij umiejętność, styl notatek, styl odpowiedzi, półka umiejętności, rewrite, pasek nagrywania, ask ivy, umiejętności organizacji, logowanie
+description: Włącz gotowe umiejętności, które zmieniają sposób pisania notatek i odpowiedzi przez Ivy, napisz własne, wypróbuj je i udostępnij innym.
+keywords: umiejętności ivy, skills, moje umiejętności, katalog, umiejętności społeczności, udostępnianie, styl notatek, styl odpowiedzi, użyte umiejętności, umiejętności organizacji
 ---
 
-Umiejętności Ivy zmieniają sposób, w jaki Ivy pisze: styl i formę Twoich notatek ze spotkań oraz jego odpowiedzi w Ask. Umiejętność nigdy nie zmienia tego, co mówi notatka. Ivy nadal trzyma się tego, co padło na spotkaniu, zachowuje decyzje i zobowiązania w niezmienionej postaci i pisze w wybranym przez Ciebie języku. Umiejętności pojawiły się w [3.19](/changelog/#v3.19.0).
+Umiejętność to zestaw instrukcji o stylu i układzie. Zmienia sposób, w jaki Ivy pisze notatki ze spotkań, odpowiada na pytania, albo jedno i drugie.
 
-## Zanim zaczniesz
+## Włącz umiejętność
 
-- **Zaloguj się.** Umiejętności Ivy pochodzą z katalogu IndexOne, więc przeglądasz je i instalujesz za pomocą konta IndexOne. Bez zalogowania żadna umiejętność nie działa.
-- **Wybierz swoje AI.** Umiejętności są zaprojektowane do prowadzenia notatek i odpowiedzi pisanych przez Ivy w chmurze. Ivy on this Mac również je otrzymuje, ale jego mniejszy model może ich nie stosować niezawodnie. AI dla każdego miejsca ustawia się w Settings › AI Models; zobacz [Modele AI](/docs/ai-models/).
+1. Otwórz **Zapytaj Ivy** i wybierz **Umiejętności**. Ustawienia › Umiejętności Ivy otwierają tę samą stronę.
+2. W zakładce **Katalog** wyszukuj lub filtruj: **Wszystkie**, **Notatki** albo **Odpowiedzi Ivy**.
+3. Otwórz umiejętność. Wiele z nich pokazuje przykładową notatkę bez umiejętności i z nią.
+4. Wybierz **Włącz** i wskaż, gdzie ma działać: na tym Macu, na koncie lub w organizacji. Dla wszystkich w organizacji umiejętność mogą włączyć tylko jej administratorzy.
 
-## Przeglądaj umiejętności
+Umiejętność działa od następnej notatki lub odpowiedzi. Napisane już notatki się nie zmieniają.
 
-Otwórz **Plugins** na lewym pasku. W **Discover** filtr **Ivy skills** pokazuje tylko umiejętności, a **All** pokazuje wtyczki i umiejętności razem. Otwórz umiejętność, aby zobaczyć jej stronę:
+W jednym miejscu może działać naraz do pięciu umiejętności. Po osiągnięciu limitu IndexOne prosi, aby najpierw jedną wyłączyć.
 
-- **What it does**, w kilku wierszach.
-- **See the difference**: to samo przykładowe spotkanie, raz bez umiejętności, a raz z nią.
-- Gdzie jest zainstalowana, jeśli jest.
+## Sprawdź, które umiejętności są włączone
 
-Umiejętność nie wymaga żadnej konfiguracji. Po włączeniu działa sama.
+Zakładka **Aktywne** pokazuje umiejętności działające tam, gdzie teraz jesteś. W organizacji najpierw są te włączone przez administratorów, a Twoje są do nich dodawane. Umiejętność z oznaczeniem **Ustawia administrator** może wyłączyć tylko administrator, dla wszystkich.
 
-## Zainstaluj umiejętność
+Notatka ze spotkania wymienia **Użyte umiejętności**. Aby napisać starszą notatkę od nowa, otwórz spotkanie, wybierz ⋯ › **Nowa wersja notatki**, a potem **Podsumuj ponownie**. Porównujesz obie wersje, zanim cokolwiek zostanie zastąpione.
 
-Wybierz **Install** i wskaż, gdzie ma działać: **On this Mac**, **Personal** lub jedna z Twoich organizacji. Umiejętność działa tylko w miejscach, w których ją zainstalujesz, a później możesz dodać ją do kolejnych. Umiejętności dla organizacji mogą instalować tylko jej administratorzy, a wtedy obowiązują wszystkich członków.
+> [!IMPORTANT]
+> Ivy na tym Macu stosuje tylko umiejętności od IndexOne. Twoje własne i umiejętności społeczności wymagają Ivy w chmurze. AI wybierzesz w Ustawienia › Przetwarzanie; zobacz [Wybierz swoje AI](/docs/ai-models/).
 
-Już napisane notatki się nie zmieniają. Aby zastosować umiejętności do starszej notatki, użyj **Rewrite** na notatce, jak opisano niżej.
+## Napisz własną umiejętność
 
-## Twoje umiejętności w tym miejscu
+Musisz mieć zalogowane konto.
 
-Na górze Plugins lista **Your skills in** (On this Mac, Personal lub organizacja) pokazuje umiejętności obowiązujące tam, gdzie pracujesz, wraz z informacją, kto włączył każdą z nich:
+1. W zakładce **Moje** utwórz umiejętność.
+2. Nadaj jej nazwę do 60 znaków. Opis jest opcjonalny.
+3. Wypełnij pole **Jak pisać notatki?**, **Jak odpowiadać na pytania?** albo oba. Każde mieści do 4000 znaków.
+4. W sekcji **Wypróbuj na swojej notatce** wybierz spotkanie z transkrypcją i kliknij **Wypróbuj**. Ivy pisze próbną notatkę, a oryginał się nie zmienia.
+5. Wybierz **Zapisz prywatnie**.
+6. Włącz umiejętność. Dopóki tego nie zrobisz, jest tylko zapisana.
 
-- **You**: umiejętność, którą zainstalowałeś. Wyłączysz ją jej przełącznikiem.
-- **Organization … · for everyone**: umiejętność organizacji, którą możesz wyłączyć dla wszystkich, bo jesteś administratorem.
-- **Organization … · turned on by an admin**: umiejętność organizacji pokazana z kłódką. Tylko jej administratorzy mogą ją wyłączyć.
+Próba działa w chmurze na spotkaniu z Twojego konta, z ograniczoną liczbą prób na godzinę. Pokazuje tylko notatki.
 
-## Pisz własne umiejętności
+Umiejętność nie może zmienić języka notatki ani faktów w niej zawartych. Nazwiska, liczby i terminy pozostają takie, jak w rozmowie.
 
-Otwórz **My skills**, aby utworzyć umiejętność, edytować ją oraz włączać i wyłączać. Umiejętność może być prywatna, więc widzisz ją tylko Ty, albo wyłączona, gdy nad nią pracujesz.
+## Udostępnij umiejętność
 
-Zanim włączysz umiejętność, wypróbuj ją na notatce z Twojego konta. IndexOne pokazuje wynik i zostawia oryginalną notatkę bez zmian.
+Otwórz swoją umiejętność i wybierz, kto ma ją widzieć:
 
-## Udostępniaj i odkrywaj umiejętności
+- **Tylko Ty**: nikt inny jej nie widzi ani nie instaluje.
+- **Każdy z linkiem**: osoby z linkiem mogą przeczytać jej tekst i ją zainstalować. Nie ma jej w sklepie.
+- **Półka „Społeczność”**: wszyscy widzą ją w sklepie, z ocenami.
 
-- **Share** udostępnia umiejętność przez łącze albo umieszcza ją na półce społeczności. Zanim ktoś zainstaluje udostępnioną umiejętność, może przeczytać jej instrukcje.
-- Strony umiejętności pokazują odznakę weryfikacji, liczbę osób, które zainstalowały umiejętność, i jej ocenę.
-- Możesz ocenić udostępnioną umiejętność albo zgłosić taką, która wygląda źle. Gdy pojawi się nowsza wersja, możesz ją przejrzeć przed aktualizacją.
-- Aby umieścić umiejętność w sklepie, zgłoś ją do przeglądu.
+Przy pierwszym udostępnieniu wybierasz publiczny pseudonim. Inni nie widzą Twojego imienia, e-maila ani organizacji. Późniejsze zmiany trafiają do ludzi dopiero, gdy je opublikujesz.
 
-## Gdzie widać umiejętności w działaniu
+> [!WARNING]
+> Każdy, kto może otworzyć udostępnioną umiejętność, może przeczytać cały jej tekst. Nie wpisuj nazw klientów ani niczego poufnego.
 
-Umiejętności pojawiają się jako małe plakietki z ikoną Ivy:
+## Korzystaj z umiejętności społeczności
 
-- **Pasek nagrywania**: „The note will be written by Ivy with skills:” wymienia umiejętności miejsca, do którego nagrywasz. Lista pozostaje taka sama przez całe nagrywanie.
-- **Notatka ze spotkania**: „Written by Ivy with skills:” wymienia umiejętności, z którymi napisano notatkę. **Rewrite** pisze notatkę od nowa z umiejętnościami, które są włączone dzisiaj.
-- **Ask Ivy**: obok pola pytania plakietki wymieniają umiejętności kształtujące tam odpowiedzi Ivy. Kliknij jedną, aby otworzyć swoje umiejętności w Plugins.
+Umiejętności społeczności piszą inni ludzie. Umiejętność z oznaczeniem **Bez weryfikacji** nie została sprawdzona przez IndexOne, więc przed instalacją przeczytaj **Co dokładnie mówi Ivy**.
 
-Spotkanie korzysta z umiejętności miejsca, w którym się znajduje, a nagranie z umiejętności miejsca, do którego nagrywasz.
+- **Autor nie widzi Twoich notatek.** Umiejętność niczego nie czyta ani nie wysyła.
+- **O aktualizacjach decydujesz Ty.** Twoja wersja zostaje, dopóki nie przyjmiesz nowej.
+- **Zrób własną kopię** daje wersję, którą możesz edytować. Możesz mieć do 50 własnych umiejętności.
+- **Zgłoś tę umiejętność** informuje IndexOne o problemie. Autor nie widzi, kto ją zgłosił.
 
 ## Powiązane strony
 
-- [Wtyczki](/docs/plugins/): instalowanie, miejsca i wtyczki organizacji.
-- [Poznaj Ivy](/docs/ivy/)
-- [Notatki i edytor](/docs/notes/)
+- [Wtyczki](/docs/plugins/)
+- [Zapytaj Ivy](/docs/ivy/)
+- [Notatki](/docs/notes/)

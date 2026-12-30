@@ -1,40 +1,55 @@
 ---
-title: Modo desarrollador y diagnóstico
-description: Activa el modo desarrollador para leer el registro de la app de IndexOne, filtrarlo y guardar un paquete de diagnóstico si necesitas investigar un problema.
-keywords: modo desarrollador, registros, registro de la app, paquete de diagnóstico, depuración, fallo, solución de problemas, retención, sesión anterior, mostrar en finder
+title: Obtener ayuda
+description: Comprueba qué le pasa a IndexOne en tu Mac, envía un informe al equipo, sigue la respuesta y guarda los registros cuando soporte te los pida.
+keywords: ayuda, soporte, informar de un problema, comentarios, error, idea, diagnóstico, prueba de sonido, permisos, modo desarrollador, registros, paquete de diagnóstico, diagnostics, support
 ---
 
-El modo desarrollador está desactivado por defecto. Actívalo cuando algo haya salido mal y quieras ver qué hizo realmente la app. No cambia nada en cómo IndexOne graba, transcribe o escribe notas.
+Cuando algo no funcione, empieza por Diagnóstico. Si no se resuelve, envía un informe desde la app y sigue allí la respuesta.
 
-## Activar el modo desarrollador
+## Comprobar qué falla
 
-En Settings › Developer, activa **Developer mode**. En la barra lateral aparece un grupo **Developer mode** con el registro de la app. También puedes elegir **Open logs** en la fila **Logs** de la misma página.
+1. Abre Ajustes › Diagnóstico.
+2. Elige **Comprobar de nuevo**.
+3. Mira las filas del micrófono y de la grabación de pantalla, y cualquier otro problema que aparezca.
+4. Elige **Arreglar** junto a un problema.
+5. Ejecuta la **Prueba de sonido** si una grabación no tiene sonido.
 
-## El registro de la app
+Abre **Más** para ver la lista completa de comprobaciones, agrupada en **Requiere atención**, **Trabajando** y **Opcional**. Un elemento de Opcional, como un calendario que no has conectado, no es un fallo.
 
-El registro es una lista legible de lo que hizo IndexOne mientras se ejecutaba: etapas, recuentos y fallos. Contiene identificadores y nombres de etapas, nunca el texto de tus notas, el texto de las transcripciones, los títulos ni las claves.
+## Enviar un informe
 
-- Cambia entre la sesión **Current** y la **Previous**. IndexOne conserva el registro de la sesión anterior para que se pueda leer un fallo después de reiniciar, incluidas las últimas palabras de una ejecución que falló.
-- Filtra por nivel (**All**, **Errors**, **Warnings**, **Info**, **Debug**) o por el texto del mensaje.
-- Haz clic en una fila para ver la entrada completa, con su hora, nivel, destino, mensaje y texto sin procesar, y **Copy entry**.
-- Usa **Auto-refresh**, **Refresh**, **Copy**, **Reveal in Finder** o **Clear**.
+1. Elige el bocadillo en la parte inferior de la barra lateral.
+2. Elige **Error**, **Idea** u **Otro**.
+3. Añade un título y describe lo que ha ocurrido. Si es un error, di qué hiciste y qué esperabas.
+4. Añade hasta tres imágenes si ayudan. Para un error, puedes adjuntar **Captura de esta ventana**.
+5. Revisa **Incluir detalles técnicos**. El formulario enumera cada uno: la versión de la app y de macOS, la pantalla, tu idioma, el ID del lugar en el que estás y cualquier código de error.
+6. Elige **Enviar**.
 
-## Cuánto tiempo se conserva el registro
+No necesitas cuenta. Si no has iniciado sesión, añade tu correo si quieres que IndexOne pueda escribirte. Si el envío falla, tu informe se conserva para que puedas volver a intentarlo.
 
-El registro vive solo en este Mac. El visor del registro muestra las últimas 24 horas; las entradas más antiguas permanecen solo en el archivo del registro. El archivo en sí descarta las entradas de más de siete días y nunca supera los 16 MB, según el límite que se alcance primero, así que una sesión larga o muy ruidosa no puede llenar el disco.
+> [!IMPORTANT]
+> Mira la captura antes de enviarla. Muestra todo lo que haya en la ventana, incluidos textos de reuniones y nombres.
 
-## El paquete de diagnóstico
+## Seguir la respuesta
 
-**Save diagnostics bundle** en la página del registro escribe un archivo de texto junto a los registros; **Reveal in Finder** abre esa carpeta. Contiene:
+Abre Ajustes › Informar de un problema para ver tus informes y sus números. Elige **Detalles** para leer la respuesta y ver el paso actual, desde **Recibido** hasta un resultado como **Resuelto** o **No planeado**. Un punto en el bocadillo significa que hay algo nuevo.
 
-- la versión de la app, el sistema operativo y la arquitectura del chip
-- los ajustes del registro
-- los nombres de archivo de los modelos de voz que hay en el disco
-- las entradas del registro de la sesión actual y de la anterior
+La misma página tiene los interruptores de los informes de errores y las estadísticas de uso. En [Qué sale de tu Mac](/docs/data-flow/) se explican los dos.
 
-Solo lee registros y nombres de archivo de modelos, nunca tus notas, grabaciones ni transcripciones. Aun así, puede contener rutas de archivo de tu Mac, y estas pueden incluir tu nombre de usuario de macOS.
+Para ayuda con tu cuenta o un pago, escribe a [support@index-one.io](mailto:support@index-one.io).
 
-> [!WARNING]
-> No adjuntes el paquete de diagnóstico a una incidencia o discusión pública. Describe allí el problema o usa [Send feedback](/docs/feedback/). Si el equipo necesita el paquete, te lo pedirá en privado.
+## Guardar registros para soporte
 
-El archivo se queda en tu Mac. Solo sale si decides enviarlo.
+Solo necesitas los registros cuando soporte te los pide o cuando quieres investigar un problema por tu cuenta.
+
+1. Abre Ajustes › Diagnóstico y activa **Modo desarrollador** en **Herramientas**.
+2. Elige **Abrir los registros**.
+3. Escoge **Actual** o **Anterior**. Anterior abarca el tiempo previo al último reinicio.
+4. Acota la lista por nivel o escribe en **Filtrar mensajes**.
+5. Abre el menú de acciones del registro y elige **Guardar paquete de diagnóstico**.
+
+El modo desarrollador también añade **Registros** a la barra lateral en «En este Mac». No cambia cómo graba IndexOne ni cómo escribe las notas.
+
+El paquete contiene las versiones de la app y de macOS, el chip, los nombres de tus archivos de modelos y los registros de las dos sesiones. Se guarda en tu Mac y no se envía a ningún sitio. Los registros pueden contener rutas de archivos con tu nombre de usuario del Mac, así que lee el paquete antes de compartirlo.
+
+El archivo de registro de tu Mac puede guardar entradas de hasta siete días. **Borrar**, en el mismo menú, lo vacía.

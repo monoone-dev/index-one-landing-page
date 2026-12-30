@@ -109,7 +109,7 @@ onBeforeUnmount(() => observer?.disconnect())
 <template>
   <main id="main" ref="root" class="changelog">
     <div class="layout">
-      <nav class="versions island" aria-labelledby="versions-title">
+      <nav class="versions" aria-labelledby="versions-title">
         <p id="versions-title" class="versions__title">
           {{ c.changelog.versions }}
         </p>
@@ -130,7 +130,6 @@ onBeforeUnmount(() => observer?.disconnect())
 
       <div class="main">
         <header class="head">
-          <span class="eyebrow">{{ c.changelog.eyebrow }}</span>
           <h1>{{ c.changelog.title }}</h1>
           <p class="head__lead">
             {{ c.changelog.lead }}
@@ -179,7 +178,7 @@ onBeforeUnmount(() => observer?.disconnect())
               <UBadge v-if="note === latest" color="primary" variant="subtle" size="sm" :label="c.changelog.latest" />
             </div>
             <span class="dot" aria-hidden="true" />
-            <article class="body island" :aria-labelledby="note.tag" lang="en">
+            <article class="body" :aria-labelledby="note.tag" lang="en">
               <h2 :id="note.tag" class="body__title" tabindex="-1">
                 IndexOne {{ note.tag.slice(1) }}
               </h2>
@@ -228,7 +227,7 @@ onBeforeUnmount(() => observer?.disconnect())
   grid-template-columns: 9rem minmax(0, 1fr);
   align-items: start;
   gap: var(--gap);
-  max-width: 68rem;
+  max-width: 73rem;
   margin-inline: auto;
 }
 
@@ -308,8 +307,9 @@ onBeforeUnmount(() => observer?.disconnect())
 
   h1 {
     margin: 4px 0 0;
-    font-size: clamp(32px, 4.6vw, 46px);
-    line-height: 1.08;
+    font-size: clamp(38px, 5vw, 68px);
+    font-weight: 640;
+    line-height: 1.02;
     letter-spacing: -0.03em;
   }
 
@@ -362,9 +362,8 @@ onBeforeUnmount(() => observer?.disconnect())
   flex-wrap: wrap;
   gap: 2px;
   padding: 3px;
-  border: 1px solid var(--border-subtle);
   border-radius: var(--round-md);
-  background: var(--surface-hover);
+  background: var(--soft);
 
   &__option {
     padding: 4px 12px;
@@ -382,7 +381,7 @@ onBeforeUnmount(() => observer?.disconnect())
     }
 
     &[aria-checked='true'] {
-      background: var(--surface-base);
+      background: var(--page);
       color: var(--text-primary);
       box-shadow: var(--shadow-sm);
     }
@@ -456,7 +455,7 @@ onBeforeUnmount(() => observer?.disconnect())
   margin-top: 6px;
   border: 2px solid var(--border);
   border-radius: 50%;
-  background: var(--surface-base);
+  background: var(--page);
 
   .release[data-latest] & {
     border-color: var(--accent);
@@ -470,17 +469,14 @@ onBeforeUnmount(() => observer?.disconnect())
   justify-items: start;
   gap: 12px;
   min-width: 0;
-  padding: 24px 26px;
-
-  @include below(xs) {
-    padding: 20px;
-  }
+  padding: 0 0 8px 12px;
 
   &__title {
     margin: 0;
     scroll-margin-top: 96px;
-    font-size: 24px;
-    line-height: 1.25;
+    font-size: clamp(26px, 2.6vw, 34px);
+    font-weight: 640;
+    line-height: 1.15;
     letter-spacing: -0.02em;
 
     &:focus {

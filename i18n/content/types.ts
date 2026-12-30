@@ -9,7 +9,6 @@ export interface Card {
 }
 
 export interface FeatureCopy {
-  eyebrow: string
   title: string
   body: string
   points: string[]
@@ -20,23 +19,11 @@ export type FeatureId =
   | 'workspaces' | 'dashboards' | 'imports' | 'ivy' | 'ask' | 'transcription'
   | 'memory' | 'receipts' | 'markdown' | 'notes'
 
-export type DifferentiatorId = 'live' | 'capture' | 'receipts' | 'security' | 'locks' | 'markdown'
-
 export type PrivacyCardId = 'offline' | 'at-rest' | 'gated' | 'seals' | 'screen-share' | 'firewall' | 'update-check'
 
 export type ProviderId = 'on-device' | 'ivy-web' | 'claude-code' | 'codex' | 'local-server'
 
 export type PlanId = 'free' | 'personal' | 'team'
-export type OfferBenefitId = 'local' | 'sync' | 'grow'
-
-/** The five acts of the home page, in scroll order. */
-export type ChapterId = 'hero' | 'highlights' | 'mac' | 'iphone' | 'privacy'
-
-export type HighlightId = 'no-bot' | 'live' | 'receipts' | 'touch-id' | 'devices'
-
-export type MacPhaseId = 'record' | 'ask' | 'keep'
-
-export type IphoneStateId = 'record' | 'note' | 'transcript'
 
 export type MeetingBotCardId = 'bot' | 'controller' | 'processor' | 'recorded' | 'purpose' | 'storage'
 
@@ -77,89 +64,45 @@ export interface SiteContent {
   }
   hero: {
     githubAria: string
-    titleStrong: string
-    titleSoft: string
-    subHtml: string
+    title: string
+    sub: string
     download: string
-    /** The second hero button: create an account in the web app. */
-    signup: string
     note: string
-    videoLabel: string
-    play: string
-    /** Labels of the hero player's own controls (screen readers and tooltips). */
-    controls: { play: string, pause: string, mute: string, unmute: string, fullscreen: string, exitFullscreen: string, seek: string, replay: string }
   }
   home: {
-    /** The plain release link under the hero video, with a {version} placeholder. */
-    announce: { text: string }
-    /** The chapter rail beside the five acts. */
-    chapters: { aria: string, items: Record<ChapterId, string> }
-    /** Act 2: the horizontal highlights reel; `slide` has {n} and {total}. */
-    highlights: {
+    /** The film of the app in the hero; `steps` follow `filmSteps`. */
+    demo: { label: string, alt: string, steps: [string, string, string, string] }
+    motion: { pause: string, play: string, replay: string }
+    /** The sample meeting. `rows` follow `receiptMoments`; `open` is the line without a receipt. */
+    receipts: {
       title: string
-      play: string
-      pause: string
-      previous: string
-      next: string
-      slide: string
-      items: Record<HighlightId, Card>
-    }
-    /** Act 3: the pinned Mac window and its three phases. */
-    mac: {
-      eyebrow: string
-      title: string
-      lead: string
-      phases: Record<MacPhaseId, Card & { alt: string }>
+      sub: string
+      written: string
+      possible: string
+      timeline: string
       me: string
       others: string
-      question: string
-      answer: string
-      sources: string
-      locked: string
+      rows: { claim: string, said: string }[]
+      open: { claim: string, said: string }
+      link: string
     }
-    /** Act 4: the pinned iPhone, the states inside its screen and the sync with Mac and web. */
-    iphone: {
-      title: string
-      body: string
-      videoLabel: string
-      play: string
-      pause: string
-      states: Record<IphoneStateId, Card>
-      screen: {
-        recording: string
-        meeting: string
-        decisions: string
-        decisionItems: [string, string]
-        actions: string
-        actionItems: [string, string]
-        transcript: string
-        lines: [string, string, string]
-      }
-      sync: { title: string, body: string, web: string }
-    }
-    /** Act 5: on this Mac versus the optional cloud. */
+    ivy: { title: string, body: string, question: string, answer: string, sources: string, meetings: [string, string], link: string }
     privacy: {
       title: string
-      lead: string
+      optional: string
       local: { title: string, points: [string, string, string] }
-      cloud: { title: string, badge: string, points: [string, string, string] }
+      cloud: { title: string, points: [string, string, string] }
       note: string
       more: string
     }
-    news: { eyebrow: string, title: string, lead: string, read: string, all: string }
-  }
-  unique: {
-    eyebrow: string
-    title: string
-    lead: string
-    items: Record<DifferentiatorId, Card & { link: string }>
-    seeAll: string
+    pricing: { title: string }
+    /** `featureList` of the home page's structured data. */
+    schema: string[]
   }
   privacy: {
     /** Privacy page only: where the servers are, always with what leaves the EEA. */
     hosting: { title: string, body: string, policyLink: string }
     lifecycle: { title: string; items: [Card, Card, Card] }
-    eyebrow: string
     title: string
     leadHtml: string
     requirement: string
@@ -174,21 +117,12 @@ export interface SiteContent {
     footnote: string
   }
   features: {
-    eyebrow: string
     title: string
     lead: string
     items: Record<FeatureId, FeatureCopy>
   }
   offer: {
-    eyebrow: string
-    title: string
-    lead: string
-    benefits: Record<OfferBenefitId, { title: string, body: string }>
-    download: string
-    forMac: string
-    plans: string
     web: string
-    status: string
     trialTitle: string
     trial: string
     meterTitle: string
@@ -233,7 +167,6 @@ export interface SiteContent {
     unit: string
   }
   pricing: {
-    eyebrow: string
     title: string
     lead: string
     recommended: string
@@ -250,13 +183,11 @@ export interface SiteContent {
     plans: Record<PlanId, { name: string, audience: string, period: string, points: string[], cta: string, trust: string }>
   }
   faq: {
-    eyebrow: string
     title: string
     leadHtml: string
     items: { question: string, answer: string }[]
   }
   changelog: {
-    eyebrow: string
     title: string
     lead: string
     download: string
@@ -274,7 +205,6 @@ export interface SiteContent {
   }
   /** /meeting-bot: the notice for people in a meeting recorded by the IndexOne Meet bot. */
   meetingBot: {
-    eyebrow: string
     title: string
     lead: string
     /** Label above the bot's chat message, which is shown verbatim in English. */
@@ -283,15 +213,13 @@ export interface SiteContent {
     cards: Record<MeetingBotCardId, Card>
     /** Link text for the IndexOne privacy policy: the Polish document for pl, the English one otherwise. */
     policyLink: string
-    rights: { eyebrow: string, title: string, lead: string, items: Record<MeetingBotRightId, Card> }
+    rights: { title: string, lead: string, items: Record<MeetingBotRightId, Card> }
     steps: { title: string, items: [Card, Card, Card] }
     note: string
   }
   cta: {
     title: string
-    lead: string
     compare: string
-    download: string
     /** Label before the Homebrew install command. */
     brew: string
     /** Accessible name of the copy button next to the Homebrew command. */
@@ -300,6 +228,8 @@ export interface SiteContent {
     legacyHtml: string
   }
   footer: {
+    product: string
+    resources: string
     legalHtml: string
     legalNav: string
     terms: string

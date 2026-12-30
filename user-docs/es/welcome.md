@@ -1,47 +1,60 @@
 ---
 title: Te damos la bienvenida a IndexOne
-description: Qué es IndexOne, dónde viven tus notas (On this Mac, Personal, organizaciones), qué se queda en local y qué Mac necesitas para usarlo.
-keywords: bienvenida, resumen, primeros pasos, local primero, on this mac, personal, organizaciones, requisitos del sistema, apple silicon
+description: Qué hace IndexOne, dónde se guardan tus reuniones y notas, qué necesitas para usarlo en un Mac y qué página de esta documentación leer primero.
+keywords: bienvenida, resumen, primeros pasos, en este mac, personal, organización, requisitos, apple silicon, web, barra lateral, ivy, getting started, welcome
 ---
 
-IndexOne graba tus reuniones, las transcribe y escribe una nota limpia de cada una. De fábrica, todo esto ocurre en tu Mac, y tus notas pueden salir de la aplicación como Markdown sin formato cuando quieras.
+IndexOne graba tus reuniones, las transcribe y escribe una nota de cada una. Esta página explica dónde se guarda tu trabajo, cómo está organizada la app y por dónde empezar.
 
+## Empieza aquí
 
-Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+1. Comprueba que tu Mac tiene un chip Apple Silicon (M1 o posterior) y macOS 13.4 o posterior.
+2. [Instala IndexOne](/docs/install-and-updates/).
+3. Completa la configuración inicial y [graba tu primera reunión](/docs/first-recording/).
 
-## Tres lugares donde vive tu trabajo
+Puedes usar IndexOne en un Mac sin cuenta.
 
-El selector de espacios, en la parte superior de la barra lateral, elige dónde trabajas. Hay tres tipos de lugar, y cada uno indica en una línea breve dónde viven sus notas.
+## Dónde se guarda tu trabajo
 
-| Lugar | Quién lo ve | Dónde se almacena |
+El selector de la parte superior de la barra lateral muestra el lugar en el que estás trabajando. Selecciónalo para cambiar de lugar.
+
+| Lugar | Quién puede verlo | Dónde se guarda |
 | --- | --- | --- |
-| **On this Mac** | Solo tú | En una biblioteca cifrada en este Mac. No necesita cuenta. |
-| **Personal** | Solo tú | En tu cuenta de IndexOne, con una copia cifrada en este Mac. |
-| Una **organización** | Los miembros de cada espacio | En la organización de tu cuenta de IndexOne, con una copia cifrada en este Mac. |
+| **En este Mac** | Tú | En tu Mac. No hace falta cuenta. |
+| **Personal** | Tú | En tu cuenta de IndexOne |
+| Una organización | Sus miembros, según su acceso | En la cuenta de la organización |
 
-On this Mac es donde empiezas. Funciona sin cuenta y sin conexión a la red. Personal y las organizaciones aparecen después de iniciar sesión en una cuenta de IndexOne. Su contenido se almacena en la cuenta, así que las demás personas de una organización, e IndexOne en la web, ven los mismos espacios que tú. La copia de tu Mac permite abrirlos también sin conexión. Consulta [Organizaciones y Personal](/docs/organizations/).
+Personal y las organizaciones aparecen cuando inicias sesión. También puedes abrirlos en IndexOne en la web. La app web no muestra lo que guardas en «En este Mac».
 
-## Local primero
+Cada lugar tiene sus propias reuniones, notas y ajustes de IA. Para saber cómo funcionan las carpetas y los espacios dentro de un lugar, consulta [Espacios y carpetas](/docs/workspaces/). Para trabajar con otras personas, consulta [Personal y organizaciones](/docs/organizations/).
 
-- **On this Mac se queda en este Mac.** La grabación y la transcripción se ejecutan en tu Mac. De forma predeterminada, Ivy, el asistente de IA, también escribe las notas y las respuestas con un modelo de tu Mac (Ivy on this Mac).
-- **La IA en la nube es una elección.** Cada lugar tiene un ajuste de IA en Settings › AI Models. Claude Code, Codex y, para Personal y las organizaciones, Ivy on the web son opcionales. Antes de que el texto vaya a Claude Code o a Codex, IndexOne elimina correos electrónicos, números de teléfono y números de tarjeta, y puede enmascarar nombres. Consulta [Modelos de IA](/docs/ai-models/).
-- **Un único almacén.** En On this Mac, una base de datos cifrada contiene tu biblioteca. La aplicación y el servidor MCP local leen el mismo almacén, así que nunca hay una segunda copia que se desajuste.
-- **Tuyo para conservarlo.** Una reunión se puede copiar o guardar como Markdown o PDF, y una copia de seguridad escribe tus notas y transcripciones como archivos `.md` sin formato.
+## Qué sale de tu Mac
 
-> [!NOTE]
-> Algunas cosas sí usan la red. IndexOne consulta GitHub para ver si hay una versión nueva al arrancar y envía un pequeño mensaje de uso al día (sin notas, grabaciones ni nombres; anónimo solo mientras no has iniciado sesión), y ambas cosas se pueden desactivar en Settings › Privacy & Security. El contenido de Personal y de las organizaciones vive en tu cuenta de IndexOne. Los plugins y las skills de Ivy requieren que hayas iniciado sesión, y un informe de comentarios que envías llega al equipo de IndexOne. [Flujo de datos](/docs/data-flow/) enumera todo lo que sale de tu Mac.
+En «En este Mac», IndexOne hace la transcripción en tu Mac. Lo que ocurre después con el texto depende de la IA que elijas:
 
-## Requisitos del sistema
+- **Ivy en este Mac** escribe las notas y las respuestas en tu Mac. Nada va a una IA externa.
+- **Claude Code** y **Codex** reciben texto de tus reuniones y notas. Antes, IndexOne elimina las direcciones de correo electrónico, los números de teléfono, los números de tarjeta y los números de cuenta bancaria.
 
-- Un Mac con Apple Silicon (M1 o posterior). Los Mac Intel no se admiten desde la 3.19.
-- macOS 13.4 o posterior.
-- Espacio en disco para el modelo de voz que elijas y para tus grabaciones.
+El trabajo de Personal y de las organizaciones se guarda en una cuenta, así que sale de tu Mac. La app para Mac también envía estadísticas de uso una vez al día. Nunca incluyen tus reuniones, notas ni grabaciones. Puedes desactivarlas en Ajustes › Informar de un problema. La lista completa está en [Qué sale de tu Mac](/docs/data-flow/).
 
-## Adónde ir después
+## Oriéntate en la app
 
-- [Tu primera grabación](/docs/first-recording/): del arranque a una nota terminada.
-- [Espacios de trabajo y carpetas](/docs/workspaces/): cómo se organiza On this Mac.
-- [Organizaciones y Personal](/docs/organizations/): inicia sesión y comparte el trabajo con un equipo.
-- [Ivy](/docs/ivy/): haz preguntas sobre tus reuniones y notas.
-- [Modelos de IA](/docs/ai-models/): elige quién escribe tus transcripciones, notas y respuestas.
-- [Flujo de datos](/docs/data-flow/): qué se queda en tu Mac y qué sale de él.
+![La ventana de IndexOne con la barra lateral a la izquierda y una carpeta abierta, con sus reuniones y notas](shot:hero-spaces "La barra lateral lleva a todo lo que hay en el lugar que tienes abierto")
+
+- **Buscar** recorre tus reuniones y notas. Pulsa `⌘K` para abrirlo.
+- **Reuniones**, **Notas** y **Tareas** muestran lo que tienes en este lugar.
+- **Preguntar a Ivy** abre una conversación con Ivy, el asistente que responde a partir de tus propias reuniones y notas.
+- **Espacios** contiene tus carpetas y proyectos. Las grabaciones nuevas llegan a la **Bandeja de entrada**.
+- **Complementos** añade funciones como la grabación de pantalla.
+- **Más** reúne las páginas que usas menos, como los proyectos, las personas y las estadísticas.
+- **Grabar una reunión** abre la pantalla de grabación.
+- **Actividad** muestra lo que se está procesando y lo que requiere tu atención.
+- El engranaje abre los [Ajustes](/docs/settings/).
+
+## Qué leer después
+
+- [Grabar una reunión](/docs/recording/) trata el sonido, los subtítulos y los límites de duración.
+- [Reuniones](/docs/meetings/) explica cómo leer, corregir y exportar una reunión.
+- [Preguntar a Ivy](/docs/ivy/) explica qué puedes preguntar.
+- [Importar y exportar](/docs/imports-and-export/) trae las notas de otras apps.
+- [Obtener ayuda](/docs/diagnostics/) es el sitio al que acudir cuando algo no funciona.

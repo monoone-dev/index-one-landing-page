@@ -51,11 +51,11 @@ IndexOne's public home. The app's source code is not public and is not here.
    your IndexOne account (Personal or an organization) can use Ivy on the web, which transcribes on
    IndexOne's servers.
 3. **Write the note** — when you stop, the AI you chose writes a summary, decisions, action items and
-   quotes. Matched note points show their likely source in the transcript.
-4. **Ask Ivy** — mid-meeting without stopping the recording, or months later across every meeting,
-   note and document. Every answer lists its sources.
+   quotes. Where a note point matches the transcript, you can open the moment it may have come from.
+4. **Ask Ivy** — mid-meeting without stopping the recording, or months later across your meetings,
+   notes and documents. When Ivy uses your notes, you can open its sources and check them.
 
-Also included: Workspaces (one tree for recordings, notes, tasks and projects), projects you compose,
+Also included: spaces (one tree for recordings, notes, tasks and projects), projects you compose,
 offline imports from Notion, Obsidian and Apple Notes, a Markdown editor with Ivy actions, documents
 (PDF, Office, web pages, images) indexed next to your meetings, and optional cloud spaces in your
 IndexOne account that open in any browser at [app.index-one.io](https://app.index-one.io/). Cloud
@@ -112,11 +112,11 @@ Audio Recording (first recording — audio only, never your screen), Calendars, 
 Automation → Notes (Apple Notes import) and Touch ID (unlocking a locked folder). Details:
 [Your first recording](https://index-one.io/docs/first-recording/).
 
-**Updates.** From 3.8 on, IndexOne updates from inside the app: **Settings › About › Software
-update** downloads the new version, checks its signature and installs it when you choose **Install
-update**; nothing is installed without you. At launch the app also asks GitHub whether a newer
+**Updates.** From 3.8 on, IndexOne updates from inside the app: **Settings › Updates**
+downloads the new version, checks its signature and installs it when you choose **Install update**;
+nothing is installed without you. At launch the app also asks GitHub whether a newer
 release exists; the request names the app and its version, nothing else. Turn that off with **Check
-for updates on launch** in **Settings › Privacy & Security**. Versions 2.8.0 and earlier can no longer
+for updates on launch** in **Settings › Updates › More**. Versions 2.8.0 and earlier can no longer
 reach the update check: download the
 [latest release](https://github.com/monoone-dev/index-one-landing-page/releases/latest) once.
 More: [Install and update](https://index-one.io/docs/install-and-updates/).
@@ -129,19 +129,19 @@ connection once the speech models are downloaded.
 | What can leave your Mac | When | Where it goes |
 | --- | --- | --- |
 | Update check — the app version, no content, no account | At launch (can be turned off) | `api.github.com` |
-| Usage message — a random install ID, the app and macOS versions, the processor type, the language and whether you are signed in; no content. Anonymous only while you are signed out: when signed in, it is sent with your account | Once a day (can be turned off) | IndexOne's server |
+| Usage message — a random install ID, the app and macOS versions, the processor type, the system language and region; no content, and sent without your account | Once a day (can be turned off) | IndexOne's server |
 | Version support check — whether your version is still supported; the app version, no content | At launch and every hour, while **Check for updates on launch** is on (the default) or if an account has ever been signed in on this Mac | IndexOne's server |
 | Model downloads — nothing about you | Only when you start one | Hugging Face |
 | **Redacted** meeting text | Only with a cloud AI connection **and** one-time consent | The provider you chose |
 | Redacted connector queries | Only for connectors you enabled | That service |
 | Meetings and notes you save to Personal or an organization space, with their recording, transcript and files | Only when you save them there, with an account | Your IndexOne account (not end-to-end encrypted) |
 
-The database is encrypted with SQLCipher. Any Workspace or folder can also be locked with
-AES-256-GCM under a key only Touch ID or your login password releases; a locked folder is invisible
-to the app, search, the graph, MCP and the audio player until unlocked. More:
-[What never leaves your Mac](https://index-one.io/docs/data-flow/) ·
-[The lock model](https://index-one.io/docs/lock-model/) ·
-[Redaction firewall](https://index-one.io/docs/redaction/) ·
+The database is encrypted with SQLCipher. Any space, folder, note or meeting on
+your Mac can also be protected with its own key, which Touch ID or your Mac password opens; until then
+its previews, quotes and search results are hidden, and AI apps cannot read it. More:
+[What leaves your Mac](https://index-one.io/docs/data-flow/) ·
+[Lock the app and folders](https://index-one.io/docs/app-lock/) ·
+[Redaction and cloud processing](https://index-one.io/docs/redaction/) ·
 [Known limitations](https://index-one.io/docs/known-limitations/)
 
 ## Obsidian, MCP and your own agent
@@ -151,7 +151,7 @@ to the app, search, the graph, MCP and the audio player until unlocked. More:
   [Imports and export](https://index-one.io/docs/imports-and-export/).
 - **MCP** — a read-only [Model Context Protocol](https://modelcontextprotocol.io) server on
   `127.0.0.1:8765`, loopback-only and protected by a bearer token. Copy the real config, token
-  included, from **Settings › Connectors › Local server for Claude › Copy config**:
+  included, from **Settings › My agents › Local MCP server › Copy config**:
 
   ```json
   {
@@ -232,7 +232,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 - **Docs first:** [index-one.io/docs](https://index-one.io/docs/).
 - **Bug:** [open a bug report](https://github.com/monoone-dev/index-one-landing-page/issues/new?template=bug_report.yml)
-  with your app version (Settings → About), macOS version and Mac type.
+  with your app version (Settings › Updates), macOS version and Mac type.
 - **Idea:** [suggest a feature](https://github.com/monoone-dev/index-one-landing-page/issues/new?template=feature_request.yml).
 - **Question:** [Discussions](https://github.com/monoone-dev/index-one-landing-page/discussions).
 - **Security issue:** don't open a public issue — use

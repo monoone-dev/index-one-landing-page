@@ -1,61 +1,65 @@
 ---
-title: App-Sperre und Touch ID
-description: Sperren Sie IndexOne mit Touch ID oder Mac-Passwort, legen Sie fest, wann gesperrt wird, und schützen Sie einzelne Ordner, Notizen oder Meetings.
-keywords: App-Sperre, Touch ID, Mac-Passwort, Sperren nach, Bildschirmfreigabe, Schutz, schützen, alle sperren, entsperren, Inaktivität, app lock
+title: App und Ordner sperren
+description: IndexOne mit Touch ID oder Mac-Passwort sperren, den Zeitpunkt wählen und Ordner, Notizen oder Meetings verschlüsseln, bis Sie entsperren.
+keywords: app-sperre, touch id, mac-passwort, schutz, ordner schützen, gesperrter space, bildschirmfreigabe, inaktivität, alle sperren, schlüssel verloren, verschlüsselung, app lock
 ---
 
-IndexOne kann vor dem Öffnen Touch ID oder Ihr Mac-Passwort verlangen. Es sperrt sich auch selbst, wenn Sie sich entfernen oder Ihren Bildschirm teilen. Außerdem können Sie einen einzelnen Workspace, Ordner, eine Notiz oder ein Meeting schützen. Der Inhalt bleibt dann verschlüsselt, bis Sie entsperren.
+Sperren Sie die ganze App, wenn Sie weggehen, oder schützen Sie einen einzelnen Ordner, damit sein Inhalt verschlüsselt bleibt, bis Sie ihn öffnen. Beides nutzt Touch ID oder Ihr Mac-Passwort.
 
-![Die Einstellungsseite Privacy & Security mit dem Bereich App lock ganz oben](shot:settings-privacy "Settings › Privacy & Security")
+![Die Seite für den Schutz mit App-Sperre, Inaktivitätszeit und einer Liste von Ordnern](shot:settings-privacy "Einstellungen › Sperre und Schutz")
 
-## Die ganze App sperren
+## Die App sperren
 
-Öffnen Sie Settings › Privacy & Security › App lock.
+1. Öffnen Sie Einstellungen › Sperre und Schutz.
+2. Wählen Sie unter **Nach Inaktivität** 1 Minute, 5 Minuten, 15 Minuten oder 1 Stunde. Mit **Nie** bleibt die Sperre aus.
+3. Bestätigen Sie mit Touch ID oder Ihrem Mac-Passwort.
+4. Kreuzen Sie **Beim Wechsel zu einer anderen App** an, um zu sperren, sobald Sie IndexOne verlassen.
+5. Kreuzen Sie **Während der Bildschirmfreigabe** an, um zu sperren, wenn in einem Call die Freigabe Ihres Bildschirms beginnt.
 
-- **Require Touch ID or your Mac password to open IndexOne** schaltet die Sperre ein. IndexOne verlangt vor dem Speichern Touch ID oder Ihr Passwort. So können Sie sich nicht aus einer App aussperren, die Sie nicht mehr öffnen können.
-- **Lock after** legt fest, wann gesperrt wird: **Immediately** oder nach **1 minute**, **5 minutes** (Standard), **15 minutes** oder **1 hour** ohne Aktivität. **Immediately** sperrt, sobald Sie zu einer anderen App wechseln oder das Fenster ausblenden.
-- **Lock when screen sharing starts** sperrt IndexOne, sobald es Zoom, Teams, Meet, Webex, Slack oder eine andere Bildschirmfreigabe-App erkennt. Diese Option ist standardmäßig eingeschaltet.
-- **Lock now** erscheint, sobald die Sperre eingeschaltet ist, und sperrt die App sofort.
+**Jetzt sperren** sperrt die App sofort. Ist die Sperre an, startet IndexOne auch gesperrt. Mit **Entsperren** kommen Sie wieder hinein.
 
-Auch zum Ausschalten der Sperre, zum Wählen einer längeren Wartezeit oder zum Ausschalten von **Lock when screen sharing starts** verlangt IndexOne Touch ID oder Ihr Passwort.
+Die Bildschirmfreigabe wird an den Fenstern von Apps wie Zoom, Teams, Meet, Webex und Slack erkannt. Eine Freigabe kann unbemerkt bleiben. Sperren Sie die App also selbst, bevor Sie etwas Vertrauliches zeigen.
 
-Ist die Sperre eingeschaltet, startet IndexOne gesperrt. Eine gesperrte App zeigt nur „IndexOne is locked“. Wählen Sie **Unlock** und verwenden Sie dann Touch ID oder Ihr Mac-Passwort.
+### Während die App gesperrt ist
 
-Wenn Sie die App sperren, werden auch alle geschützten Ordner, Notizen und Meetings gesperrt, die Sie zuvor entsperrt hatten.
+- Eine laufende Aufnahme geht weiter.
+- Aufnahmen, die auf den Versand in Ihr Konto warten, werden gesendet, nachdem Sie entsperrt haben.
+- Über **Meine Agenten** verbundene Apps können Ihre Notizen nicht lesen.
+- Erinnerungsbenachrichtigungen verbergen ihren Inhalt.
+- Geschützte Ordner, die Sie geöffnet hatten, werden wieder gesperrt.
 
-> [!NOTE]
-> Aufnahme und verbundene Apps arbeiten weiter, während IndexOne gesperrt ist. Eine KI-App, die über den lokalen MCP-Server verbunden ist, kann die Workspaces, die Sie ihr erlaubt haben, weiterhin lesen. Damit verbundene Apps etwas nicht sehen, schützen Sie es (siehe unten) oder schalten Sie den zugehörigen Workspace in den MCP-Einstellungen aus. Siehe [MCP](/docs/mcp/).
+## Einen Ordner, eine Notiz oder ein Meeting schützen
 
-## Workspace, Ordner, Notiz oder Meeting schützen
+Der Schutz funktioniert unter **Auf diesem Mac**. In **Persönlich** und in Organisationen entscheiden [Zugriffsregeln](/docs/organizations/), wer was sieht.
 
-Unter On this Mac können Sie einzelne Elemente schützen:
+1. Öffnen Sie das Menü eines Ordners oder Space in der Seitenleiste oder das Menü einer Notiz oder eines Meetings.
+2. Wählen Sie **Schützen…**.
+3. Schalten Sie **Touch ID oder Mac-Passwort verlangen** ein.
+4. Legen Sie unter **Nach Inaktivität wieder sperren** fest, wie lange er offen bleiben darf.
 
-- einen Workspace oder Ordner: Wählen Sie im Menü des Elements in der Seitenleiste **Protect…**.
-- eine Notiz oder ein Meeting: Wählen Sie im Menü des Elements **Protect…**.
+Sie können auch in Einstellungen › Sperre und Schutz neben einem Ordner **Schutz aktivieren** wählen. Der Schutz eines Ordners umfasst seine Unterordner. Um die Notiz eines Meetings zu schützen, schützen Sie das Meeting.
 
-Die Seitenleiste **Protect** öffnet sich. Schalten Sie **Require Touch ID or your Mac password** ein. Das Element, oder bei einem Workspace oder Ordner alles darin, wird dann verschlüsselt. Bis Sie entsperren, ist es in der Suche, für Ivy und für verbundene Apps unsichtbar.
+Ein geschütztes Element wird mit einem eigenen Schlüssel verschlüsselt. Seine Vorschauen, Zitate und Suchergebnisse sind verborgen, solange es gesperrt ist.
 
-**Lock again after inactivity** legt fest, wie lange ein entsperrtes Element ohne Aktivität geöffnet bleibt: **Never**, **1 minute**, **5 minutes**, **15 minutes** oder **1 hour**. **Lock now** sperrt es sofort.
+![Ein geschützter Space in der Seitenleiste und sein gesperrter Bildschirm mit einer Schaltfläche zum Entsperren](shot:spaces-locked "Ein gesperrter Space zeigt keinen Inhalt, bis Sie ihn entsperren")
 
-Ein paar Regeln:
+## Öffnen und wieder sperren
 
-- Eine Notiz, die zu einem Meeting gehört, wird über ihr Meeting geschützt.
-- Eine Notiz oder ein Meeting in einem gesperrten Ordner ist durch die Sperre dieses Ordners bereits geschützt.
-- Um den Schutz zu entfernen, öffnen Sie **Protection…** und schalten den Schalter aus. IndexOne bittet Sie um eine Bestätigung und verlangt Touch ID oder Ihr Passwort. Danach ist alles wieder entschlüsselt und sichtbar.
-- Ein geschütztes Element kann nicht gelöscht oder verschoben werden, bevor Sie den Schutz entfernt haben.
+Öffnen Sie das Element und wählen Sie **Auf diesem Mac entsperren**. Es wird wieder gesperrt nach der gewählten Zeit, wenn Sie das Fenster schließen oder die App beenden, wenn die App sperrt oder wenn eine Bildschirmfreigabe erkannt wird.
 
-Der Schutz ist unter On this Mac verfügbar. Persönliche Bereiche und Organisationsbereiche liegen in Ihrem IndexOne-Konto und nutzen stattdessen die Zugriffsregeln dieses Kontos. Siehe [Organisationen](/docs/organizations/).
+Um alles selbst zu sperren, wählen Sie **Alle sperren** in der Seitenleiste. Die Schaltfläche erscheint, solange etwas offen ist.
 
-## Entsperren und wieder sperren
+Um den Schutz eines Elements aufzuheben, öffnen Sie in seinem Menü **Schutz…** und wählen **Schutz entfernen**. Das müssen Sie tun, bevor Sie ein geschütztes Element verschieben oder löschen.
 
-Wählen Sie ein gesperrtes Element und dann **Unlock**. Verwenden Sie danach Touch ID oder Ihr Mac-Passwort. Ein Element bleibt nur für die aktuelle Sitzung entsperrt.
+## Was die Sperre nicht abdeckt
 
-Die Seitenleiste zeigt, wie viele geschützte Elemente entsperrt sind, und bietet **Lock all**. Wenn Sie einen Ordner sperren, wird auch alles darin gesperrt.
+- Dateien, die Sie vor dem Sperren des Ordners exportiert oder geteilt haben. Beenden Sie Freigaben separat.
+- Backups: Geschützte Ordner werden immer ausgelassen, auch wenn sie offen sind. Siehe [Backups](/docs/backups/).
+- In Ihrem Konto gespeicherte Inhalte. Siehe [Was Ihren Mac verlässt](/docs/data-flow/).
 
-Entsperrte Ordner und Elemente werden außerdem automatisch wieder gesperrt, sobald IndexOne erkennt, dass eine Bildschirmfreigabe begonnen hat, selbst wenn App lock ausgeschaltet ist.
+## Wenn sich ein Ordner nicht öffnet
 
-## Nicht dasselbe wie die Sperre einer Notiz
+Der Schlüssel liegt im Schlüsselbund des Mac, auf dem Sie den Ordner geschützt haben. Versuchen Sie zuerst, ihn unter Einstellungen › Aufnahmeschutz zu entsperren. Klappt das nicht, wählen Sie **Ich habe den Schlüssel nicht** und dann **Schlüssel verloren? Diesen Ordner zurücksetzen…**.
 
-Die Sperre im Editor, die eine Notiz schreibgeschützt macht, ist etwas anderes. Sie verschlüsselt nichts. Um eine Notiz zu verschlüsseln, schützen Sie sie wie oben beschrieben.
-
-Wie der Schutz im Hintergrund funktioniert, lesen Sie unter [Das Sperrmodell](/docs/lock-model/).
+> [!WARNING]
+> **Inhalt löschen und zurücksetzen** löscht die Notizen, Transkripte, Aufnahmen und Bilder in diesem Ordner endgültig. Diese Option gibt es nur, wenn der Schlüssel nicht gefunden werden kann.

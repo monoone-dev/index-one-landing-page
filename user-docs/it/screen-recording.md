@@ -1,78 +1,72 @@
 ---
-title: Il plugin Screen recording
-description: Registra lo schermo insieme a una riunione, scegli schermo, finestra o app, riguardalo in sincrono con la trascrizione e metti i fotogrammi nella nota.
-keywords: registrazione dello schermo, plugin, voce e schermo, selettore della fonte, nascondi indexone, scheda registrazione, lettore, salva il video, schermate nelle note ia, fotogrammi, risoluzione, frequenza fotogrammi, macos 14
+title: Registrazione dello schermo
+description: Aggiungi il plugin per salvare l’immagine con l’audio di una riunione, scegli cosa registrare, nascondi l’immagine e usa i fotogrammi nelle note.
+keywords: registrazione dello schermo, video, plugin, audio e video, finestra, app, schermo intero, nascondi immagine, fotogrammi, qualità video, salva video, mp4
 ---
 
-Il plugin gratuito Screen recording registra lo schermo insieme alla tua voce. Il video si riproduce in sincrono con la trascrizione e alcuni fotogrammi chiave possono finire nella nota. Finché non installi il plugin, i controlli per la registrazione dello schermo restano nascosti. Registrare lo schermo su un Mac è gratuito; salvare le registrazioni dello schermo nel cloud richiede Personal o Team.
+Il plugin gratuito Registrazione schermo salva un’immagine dello schermo insieme all’audio di una riunione. Usalo quando slide o una demo contano quanto le parole.
 
-## Installarlo
+Su Mac serve macOS 14 o successivo. Il plugin funziona in «Su questo Mac» senza account, in Personale e nelle organizzazioni.
 
-1. Accedi al tuo account IndexOne. I plugin richiedono un account; una volta installati, continuano a funzionare quando il Mac è offline.
-2. Apri **Plugins** nella barra a sinistra e scegli **Screen recording**.
-3. Scegli **Install** e indica dove deve funzionare: On this Mac, Personal o un'organizzazione. Il plugin funziona solo nei luoghi in cui lo installi, e ogni luogo ha le sue impostazioni. Solo gli amministratori di un'organizzazione possono installarlo per quell'organizzazione.
+## Aggiungere il plugin
 
-Vedi [Plugin](/docs/plugins/) per capire come funzionano i plugin in generale.
+1. Scegli **Plugin** nella barra laterale e apri **Registrazione schermo**.
+2. Scegli **Installa** e seleziona il luogo in cui vuoi usarlo.
+3. Conferma l’installazione.
 
-> [!NOTE]
-> Registrare lo schermo sul Mac richiede macOS 14 o successivo. Su macOS 13 l'opzione mostra "Voice + screen needs macOS 14 or later." La prima volta, macOS ti chiede di consentire IndexOne in Screen & System Audio Recording; il selettore della fonte ha un pulsante che apre il punto giusto in System Settings.
+In un’organizzazione lo installa per tutti un proprietario o un amministratore.
 
-## Solo voce o voce + schermo
+## Registrare lo schermo
 
-Nella schermata Record e nella barra di registrazione, scegli cosa registrare:
+1. Scegli **Registra una riunione**.
+2. Passa da **Solo audio** ad **Audio e video**.
+3. Scegli **Scegli fonte**. Se macOS non ha ancora dato il permesso, scegli prima **Consenti accesso in macOS**.
+4. Seleziona una scheda: **Schermo intero**, **Finestra** o **App**. Indica cosa registrare e scegli **Scegli**.
+5. Spunta la casella sui partecipanti e scegli **Avvia la registrazione**.
 
-- **Voice**: il tuo microfono e l'audio di sistema, come al solito.
-- **Voice + screen**: lo stesso, più lo schermo.
+La barra mobile offre la stessa scelta, chiamata **Voce** e **Voce + schermo**.
 
-L'impostazione predefinita per le nuove registrazioni si sceglie nelle impostazioni del plugin.
+Nella scheda **Schermo intero**, **Nascondi IndexOne dalle registrazioni** tiene le finestre dell’app fuori dall’immagine. La barra mobile non viene mai registrata.
 
-## Scegliere una fonte
+### Nel browser
 
-Con Voice + screen si apre un selettore della fonte. Le sue schede elencano i tuoi schermi (**Entire screen**), le singole finestre (**Window**) di ogni scrivania e le app (**App**), con anteprime in diretta e un campo di ricerca. Ricorda l'ultima fonte che hai usato.
+Anche IndexOne sul web può registrare lo schermo. Scegli **Scegli nel browser** e seleziona cosa condividere nella finestra che apre il browser. Per includere l’audio condiviso, usa Chrome o Edge.
 
-Una finestra ridotta a icona, nascosta o su un'altra scrivania è contrassegnata come tale. Se macOS non riesce a catturarla, IndexOne registra solo la tua voce e te lo dice.
+## Nascondere o cambiare l’immagine
 
-Mentre registri puoi:
+Durante la registrazione:
 
-- **Hide screen**: smettere per un po' di registrare l'immagine. La tua voce continua a essere registrata.
-- **Change source**: passare a un altro schermo, finestra o app. La tua voce continua a essere registrata senza interruzioni.
+- **Nascondi immagine** smette di mostrare lo schermo nella registrazione. **Riprendi immagine** lo ripristina.
+- **⋯** › **Cambia la sorgente dell’immagine** passa a un’altra finestra, app o schermo.
 
-### Nascondere IndexOne dalle registrazioni
+> [!WARNING]
+> Nascondere l’immagine non ferma l’audio. Per non farti sentire, silenzia il microfono.
 
-Quando registri uno schermo intero, **Hide IndexOne from recordings** (nella scheda Entire screen del selettore e nelle impostazioni del plugin) decide se la finestra principale di IndexOne compare nel video. È attivo di default. Disattivalo se vuoi registrare IndexOne stesso. La barra di registrazione e gli altri elementi sovrapposti di IndexOne non vengono mai registrati. L'interruttore ha effetto subito, anche durante una registrazione.
+Se IndexOne non riesce a catturare la finestra scelta, registra solo l’audio e te lo dice.
 
-## Riguardarlo
+## Guardare e salvare il video
 
-Una riunione con una registrazione dello schermo ha una scheda **Recording**. Il lettore riproduce il video dello schermo in sincrono con l'audio, e la linea del tempo ha una corsia **Screen**: fai clic su di essa per saltare a un momento. Le parti tratteggiate della corsia mostrano dove lo schermo era nascosto ed è stata registrata solo la tua voce.
+Apri la riunione. Il video si riproduce nello stesso lettore dell’audio, accanto alla trascrizione. Sul Mac, scegli **⋯** › **Registrazione dello schermo** per una vista più grande. Per le riunioni conservate su questo Mac trovi lì anche **Salva video**, e puoi usare **⋯** › **Esporta** per salvare un file MP4 con audio. Vedi [Riunioni](/docs/meetings/).
 
-Puoi ancorare il lettore, ridurlo a un piccolo mini lettore, mostrarlo in picture in picture o a schermo intero, oppure chiuderlo.
+## Usare i fotogrammi nelle note
 
-Per conservare una copia, scegli **Save video…** nel menu More della riunione. Salva il video dello schermo insieme all'audio della riunione.
+IndexOne può aggiungere alla nota fotogrammi presi dal video. Attiva o disattiva la funzione con **Aggiungi fotogrammi** nelle impostazioni del plugin. È attiva per impostazione predefinita. In un’organizzazione vale una sola regola per tutti.
 
-## Schermate nelle tue note
+Aggiungere fotogrammi a una nota e inviarli a un’AI sono scelte separate. Sul Mac, apri Impostazioni › Elaborazione e cerca **Invia le immagini delle note al modello AI**. Quando è disattivata, i fotogrammi delle tue riunioni non vengono inviati a un’AI come immagini. Quando è attiva, fino a 36 fotogrammi per riunione vanno a Claude Code insieme alla trascrizione. Codex e Ivy su questo Mac ricevono solo il testo riconosciuto nei fotogrammi. Per un video che importi, scegli a parte.
 
-Quando una riunione ha una registrazione dello schermo, IndexOne sceglie i momenti in cui lo schermo era importante e aggiunge alla nota alcuni fotogrammi di quei momenti, come immagini.
+**Invia a Ivy i fotogrammi scelti**, nelle impostazioni del plugin sul Mac, cambia lo stesso permesso.
 
-L'interruttore è **Screens in AI notes** nelle impostazioni del plugin, sotto **All your devices**. È attivo di default e viene salvato nel tuo account.
+IndexOne non può nascondere volti, grafia o altro in un’immagine come fa con un indirizzo email nel testo. Vedi [Cosa lascia il tuo Mac](/docs/data-flow/).
 
-> [!NOTE]
-> Sul tuo Mac, il testo in ogni fotogramma viene letto e usato come testo. Le immagini stesse vanno all'IA solo se scegli **Allow sending images**, e le riceve solo Claude Code, fino a 36 fotogrammi per nota di riunione. Codex e Ivy on this Mac ricevono il testo riconosciuto. Volti, scrittura a mano e qualsiasi altra cosa visibile in un'immagine non si possono mascherare come il testo. Ogni invio è elencato in What leaves this Mac in Analytics. Vedi [Oscuramento](/docs/redaction/).
+## Cambiare le impostazioni
 
-## Impostazioni
+Scegli **Plugin**, apri **Registrazione schermo** e vai alle sue impostazioni.
 
-Apri Settings e scegli **Screen recording** sotto Plugins. Le impostazioni **This Mac** restano su questo dispositivo:
+- **Qualità video:** 1080p o 720p, a 15 o 30 fotogrammi al secondo. Il valore predefinito è 1080p a 15.
+- **Nascondi le finestre di IndexOne:** attivo per impostazione predefinita.
+- **Ricorda la sorgente dell’immagine:** ripropone la tua ultima scelta.
+- **Modalità predefinita:** inizia con la voce, oppure con voce e schermo.
 
-| Impostazione | Opzioni |
-| --- | --- |
-| Default mode | Voice o Voice + screen |
-| Quality | 1080p o 720p, ciascuna con la sua dimensione per ora |
-| Frame rate | 15 fps o 30 fps, ciascuno con la sua dimensione per ora |
-| Hide IndexOne from recordings | On oppure off |
+Il video occupa molto più spazio dell’audio. Per rimuovere automaticamente i video vecchi, vedi [Spazio di archiviazione](/docs/storage/).
 
-La pagina mostra anche circa quante ore di schermo entrano nel tuo spazio libero e se macOS consente a IndexOne di registrare lo schermo.
-
-## Archiviazione e cartelle bloccate
-
-I video dello schermo restano sul tuo Mac come l'audio. In una cartella bloccata sono cifrati insieme alla linea del tempo dei titoli delle finestre.
-
-Il video dello schermo conta per il limite di archiviazione in Settings › Storage. Quando IndexOne libera spazio lì, rimuove prima il video dello schermo delle registrazioni più vecchie e poi il loro audio. Note e trascrizioni vengono conservate, e la riunione dice che il video è stato rimosso per risparmiare spazio. Vedi [Archiviazione](/docs/storage/).
+Se disinstalli il plugin, puoi ancora guardare le registrazioni che hai già.

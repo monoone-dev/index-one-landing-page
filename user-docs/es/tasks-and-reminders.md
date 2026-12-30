@@ -1,53 +1,69 @@
 ---
 title: Tareas y recordatorios
-description: Las tareas son trabajo compartido de una organización; los recordatorios son seguimientos privados en este Mac, enlazados a las reuniones y notas de origen.
-keywords: tareas, recordatorios, estado, fecha de vencimiento, subtareas, lista de comprobación, organización, seguimiento, repetir, recordatorios inteligentes, atrasado
+description: Crea tareas en tu cuenta, asígnalas en una organización y configura recordatorios privados en este Mac o en tu cuenta, con notificaciones.
+keywords: tareas, recordatorios, asignar, fecha límite, tareas del equipo, tareas pendientes, posponer, repetir, recordatorios inteligentes, notificaciones, subtareas, tasks, reminders
 ---
 
-Las tareas y los recordatorios son dos cosas distintas a propósito. Las tareas son trabajo compartido que pertenece a una organización. Los recordatorios son tus propios seguimientos, guardados en On this Mac.
+Las tareas se guardan en tu cuenta y pueden compartirse con una organización. Los recordatorios son privados y también puedes crearlos en este Mac sin cuenta.
 
-## Tareas
+| | En este Mac | Personal | Organización |
+| --- | --- | --- | --- |
+| Tareas nuevas | No | Sí | Sí, con una persona asignada |
+| Recordatorios | Sí, guardados en este Mac | Sí, en tu cuenta | Sí, solo tú los ves |
 
-Las tareas viven en una organización, así que necesitas haber iniciado sesión en tu cuenta de IndexOne. Abre Browse › **Tasks** con una organización seleccionada para ver el trabajo de esa organización, compartido con los miembros de cada espacio.
+## Crear una tarea
 
-- Busca una tarea por nombre, filtra por espacio y cambia entre **Open**, **To do**, **In progress**, **Done** y **All**.
-- Una tarea tiene un título, una descripción, un **Status** (To do, In progress o Done) y una fecha **Due**.
-- En **Subtasks**, mantén una lista de comprobación con pasos más pequeños.
-- Añade imágenes a una tarea y enlaza tareas relacionadas.
-- Elige **New task** para crear una en un espacio de la organización.
+1. Cambia a tu cuenta personal o a una organización y abre **Tareas**.
+2. Elige **Nueva tarea**.
+3. Escribe un título. Añade una fecha límite y, en una organización, una persona asignada.
+4. Abre **Más opciones** para añadir una descripción, un espacio, un estado o un recordatorio privado.
+5. Elige **Crear tarea**.
 
-Las tareas eliminadas van a la papelera de la organización. Una tarea que está en la papelera solo se puede restaurar.
+También puedes crear una tarea desde una reunión, desde una línea de su transcripción o desde el menú ⋯ de una nota.
 
-![La pantalla Tasks con una tarea abierta, que muestra su estado In progress, una fecha de vencimiento y una lista de comprobación de subtareas](shot:tasks "Una tarea con su estado, su fecha de vencimiento y sus subtareas")
+## Trabajar con las tareas
 
-> [!NOTE]
-> En On this Mac, Tasks muestra las tareas de las organizaciones de versiones anteriores de IndexOne, guardadas en este Mac. El nuevo trabajo compartido pertenece a una de tus organizaciones; consulta [Organizaciones y Personal](/docs/organizations/).
+En una organización, **Mías** muestra tus tareas y **Del equipo**, las de todos. Filtra por estado, espacio o persona asignada, y agrupa por fecha límite o por reunión.
 
-## Recordatorios
+Abre una tarea para marcarla como hecha, editarla, moverla a otro espacio o enviarla a la papelera. Las personas con acceso de solo lectura pueden leer las tareas y crear sus propios recordatorios, pero no pueden cambiar las tareas.
 
-Los recordatorios forman parte de On this Mac y se guardan en este Mac. Las organizaciones y Personal no tienen recordatorios. Ábrelos desde Browse › **Reminders**.
+## Crear un recordatorio en este Mac
 
-![La pantalla Reminders con la pestaña Inbox abierta, que muestra dos recordatorios atrasados, cada uno enlazado a la reunión de la que salió](shot:reminders "Recordatorios, cada uno enlazado a la reunión de la que salió")
+1. En «En este Mac», abre **Tareas** y elige **Recordatorio**.
+2. Escribe un título y elige fecha y hora, o un atajo como **Mañana** o **La semana que viene**.
+3. Para repetirlo, elige cada 1 a 365 días, semanas, meses o años.
+4. Añade como fuentes hasta 20 notas o reuniones.
+5. Elige **Crear recordatorio**.
 
-Las pestañas:
+![Recordatorios en este Mac agrupados según cuándo vencen](shot:reminders "Recordatorios en este Mac")
 
-- **Inbox**: recordatorios que están **Overdue** o **Due now**. Permanecen hasta que los completes o los descartes.
-- **Upcoming**: recordatorios que todavía no vencen.
-- **Completed**: recordatorios terminados.
+También puedes elegir **Recordármelo** en el menú ⋯ de una reunión o debajo de una respuesta de Ivy.
 
-### Crear un recordatorio
+## Crear un recordatorio en tu cuenta
 
-Elige **New reminder** en la pantalla Reminders, o **+** al final de la barra lateral. Un recordatorio tiene:
+Abre la pestaña **Recordatorios** en **Tareas**, o elige **Recordármelo** en una tarea o una reunión. Un recordatorio puede sonar una vez o repetirse cada día, semana, mes o año. Al eliminarlo, la tarea se mantiene.
 
-- un **Title** y, si quieres, **Details**,
-- una **Date** y una **Time**,
-- **Repeat**, cada cierto número de días, semanas, meses o años,
-- **Sources**: hasta 20 notas o reuniones a las que pertenece.
+## Cuando llega la hora de un recordatorio
 
-Cada recordatorio mantiene un enlace de vuelta a sus fuentes, así que un seguimiento siempre indica de dónde salió. Los recordatorios que creas desde una nota permanecen asociados a esa nota y aparecen en tu bandeja de Reminders cuando vencen.
+IndexOne muestra una tarjeta y un contador junto a **Tareas** en la barra lateral. Puedes abrir la fuente, dar por terminado el recordatorio o posponerlo una hora.
 
-Desde la nota de una reunión, **Add to Reminders** en una tarea la convierte en un recordatorio.
+La app para Mac también puede avisarte mientras su ventana está oculta. IndexOne lo pregunta primero y después macOS pide permiso. La app vigila el lugar en el que estás: este Mac, tu cuenta personal o una organización. La notificación indica que tienes un recordatorio.
 
-### Smart reminders
+## Usar las tareas pendientes y las sugerencias
 
-En una reunión o en una nota, **Smart reminders** sugiere seguimientos a partir de lo que realmente se dijo o se escribió. Revisa cada sugerencia: créala como recordatorio o descártala. IndexOne nunca crea las sugerencias como recordatorios de forma automática.
+- **Tareas pendientes**, en el menú ⋯ de una reunión, enumera lo que salió de la conversación. Marca los elementos o elige **Añadir a Recordatorios**.
+- **Recordatorios inteligentes** sugiere recordatorios a partir de una reunión o una nota de este Mac. Elige **Editar y crear** o **Descartar**. No se crea nada hasta que lo confirmas.
+
+## Tareas de versiones anteriores
+
+En «En este Mac», **Tareas anteriores** conserva las tareas creadas en versiones antiguas de la app, con sus subtareas, enlaces y archivos adjuntos. Las tareas nuevas se crean en una cuenta y no tienen subtareas.
+
+![Tareas anteriores en este Mac, con una tarea atrasada abierta y sus subtareas](shot:tasks "Tareas anteriores en este Mac")
+
+> [!WARNING]
+> Eliminar una tarea anterior no se puede deshacer.
+
+## Páginas relacionadas
+
+- [Reuniones](/docs/meetings/)
+- [Personal y organizaciones](/docs/organizations/)

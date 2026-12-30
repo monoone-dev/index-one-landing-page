@@ -1,5 +1,5 @@
-// Surface — the one skin, shared with the IndexOne app: white islands on a painted sky, glass for
-// the bars, one 12 px radius for islands and controls, and IndexOne blue as the accent.
+// The one skin: a plain page, soft grey panels without borders, IndexOne blue as the accent, and one
+// painted shore that carries the product pictures.
 
 @mixin surface-light {
   color-scheme: light;
@@ -9,14 +9,14 @@
   --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   --radius: 12px;
   --btn-radius: var(--radius);
-  --gap: 8px;
+  --gap: 14px;
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
 
   --surface-base: #ffffff;
   --surface-raised: #ffffff;
   --surface-solid: #ffffff;
   --surface-overlay: #ffffff;
-  --surface-sunken: #f5f5f6;
+  --surface-sunken: #f3f4f6;
   --surface-hover: #f4f4f5;
   --surface-active: #ececee;
   --text-primary: #18181b;
@@ -51,48 +51,24 @@
 
   --shadow-sm: 0 1px 2px rgb(16 24 40 / 0.06);
   --shadow-md: 0 2px 6px -1px rgb(16 24 40 / 0.08), 0 1px 2px rgb(16 24 40 / 0.05);
-  --island-shadow: 0 0 0 1px var(--border), 0 1px 3px rgb(28 40 72 / 0.06);
   --pop: 0 0 0 1px rgb(24 24 27 / 0.06), 0 16px 40px -12px rgb(16 24 40 / 0.28);
-  --glass: rgb(255 255 255 / 0.82);
-  --glass-frame: rgb(255 255 255 / 0.72);
-  --glass-filter: blur(14px);
-  --sky-base: #f4f5f7;
-  --sky: linear-gradient(180deg, #fafbfc 0%, #f1f3f6 100%);
 
-  // Home page scenes: the stage behind a device and the device bezels.
-  --stage-bg: rgb(255 255 255 / 0.42);
-  --stage-text: var(--text-primary);
-  --bezel-mac: #d9dce3;
-  --bezel-mac-edge: #b9bec9;
-  --bezel-chrome: #eef0f4;
-  --bezel-phone: linear-gradient(145deg, #c9c5bf, #8f8b86 38%, #d8d4ce 62%, #7d7974);
-  --bezel-phone-inner: #0b0b0d;
-  --bezel-shadow: 0 40px 80px -28px rgb(16 24 40 / 0.45), 0 0 0 1px rgb(24 24 27 / 0.08);
-  --screen-bg: #f7f7f9;
-  --screen-text: #18181b;
-  --screen-muted: #6b6b73;
-  --screen-card: #ffffff;
-  // The scrubbed frame sequences (Acts 3 and 4) are rendered on a light #f4f7fb stage in both themes;
-  // their frame gets a hairline edge and a soft, wide shadow so it sits on the sky without a hard rim.
-  --story-frame-surface: #f4f7fb;
-  --story-frame-edge: rgb(28 40 72 / 0.1);
-  --story-frame-shadow: 0 32px 72px -32px rgb(28 40 72 / 0.38), 0 2px 8px rgb(28 40 72 / 0.06);
-  --hero-canvas-bg:
-    radial-gradient(58% 72% at 14% 22%, rgb(118 164 148 / 0.56) 0%, transparent 66%),
-    radial-gradient(54% 68% at 86% 24%, rgb(198 166 132 / 0.48) 0%, transparent 64%),
-    radial-gradient(46% 52% at 50% 0%, rgb(206 118 92 / 0.3) 0%, transparent 56%),
-    linear-gradient(165deg, #d8e2df 0%, #e4e8e6 52%, #dde3e0 100%);
-  --hero-canvas-shadow: 0 24px 64px -28px rgb(16 24 40 / 0.18);
-  --hero-window-border: rgb(24 24 27 / 0.1);
-  --hero-window-shadow: 0 -1px 0 rgb(255 255 255 / 0.8), 0 24px 56px -18px rgb(16 24 40 / 0.24);
+  // The page, its panels and rules, the painted shore, and the yellow kept for the playhead.
+  --page: #ffffff;
+  --soft: #f3f4f6;
+  --rule: #e1e4e9;
+  --wash: #edf4ff;
+  --ocean: #085eea;
+  --playhead: #ffe36a;
+  --shore: url('/assets/home/shore-light.webp');
 }
 
 @mixin surface-dark {
   color-scheme: dark;
 
-  --surface-base: #1b1b1f;
-  --surface-raised: #1b1b1f;
-  --surface-solid: #1b1b1f;
+  --surface-base: #18191d;
+  --surface-raised: #18191d;
+  --surface-solid: #18191d;
   --surface-overlay: #222227;
   --surface-sunken: #141417;
   --surface-hover: #24242a;
@@ -126,35 +102,14 @@
 
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.3);
   --shadow-md: 0 2px 6px -1px rgb(0 0 0 / 0.4), 0 1px 2px rgb(0 0 0 / 0.3);
-  --island-shadow: 0 0 0 1px rgb(255 255 255 / 0.06), 0 1px 3px rgb(0 0 0 / 0.3);
   --pop: 0 0 0 1px rgb(255 255 255 / 0.08), 0 16px 40px -12px rgb(0 0 0 / 0.7);
-  --glass: rgb(20 21 26 / 0.82);
-  --glass-frame: rgb(255 255 255 / 0.1);
-  --glass-filter: blur(14px);
-  --sky-base: #0d0e11;
-  --sky: linear-gradient(180deg, #0d0e11 0%, #121318 100%);
 
-  --stage-bg: rgb(20 20 26 / 0.5);
-  --bezel-mac: #2b2c31;
-  --bezel-mac-edge: #43454d;
-  --bezel-chrome: #232328;
-  --bezel-phone: linear-gradient(145deg, #6f6c68, #3e3c3a 38%, #7a7672 62%, #34322f);
-  --bezel-shadow: 0 40px 90px -24px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(255 255 255 / 0.08);
-  --screen-bg: #121215;
-  --screen-text: #f4f4f5;
-  --screen-muted: #a1a1aa;
-  --screen-card: #1d1d22;
-  --story-frame-surface: #f4f7fb;
-  --story-frame-edge: rgb(255 255 255 / 0.12);
-  --story-frame-shadow: 0 28px 64px -28px rgb(0 0 0 / 0.72);
-  --hero-canvas-bg:
-    radial-gradient(62% 76% at 14% 18%, rgb(72 118 110 / 0.44) 0%, transparent 66%),
-    radial-gradient(56% 72% at 86% 16%, rgb(156 116 82 / 0.32) 0%, transparent 64%),
-    radial-gradient(50% 60% at 50% 0%, rgb(176 92 72 / 0.22) 0%, transparent 56%),
-    linear-gradient(165deg, #1b2428 0%, #141920 54%, #10141a 100%);
-  --hero-canvas-shadow: 0 28px 80px -28px rgb(0 0 0 / 0.55);
-  --hero-window-border: rgb(255 255 255 / 0.12);
-  --hero-window-shadow: 0 -1px 0 rgb(255 255 255 / 0.14), 0 24px 64px -12px rgb(0 0 0 / 0.65);
+  --page: #101114;
+  --soft: #202227;
+  --rule: #34373f;
+  --wash: #182d4e;
+  --ocean: #0844af;
+  --shore: url('/assets/home/shore.webp');
 }
 
 @mixin nuxt-ui-bridge {

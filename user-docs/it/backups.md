@@ -1,60 +1,56 @@
 ---
-title: Backup e Health Check
-description: Fai il backup di tutto ciò che è su questo Mac in Markdown semplice, ripristinalo su questo Mac o su uno nuovo e controlla che tutto funzioni.
-keywords: backup, ripristino, ripristinabile in indexone, markdown, front matter, index-one.backup, nuovo mac, health check, permessi, modelli, database cifrato
+title: Backup
+description: Salva una copia di note, trascrizioni e cartelle di questo Mac, ripristinala in IndexOne e sposta il lavoro da «Su questo Mac» a un nuovo Mac.
+keywords: backup, copia, ripristino, markdown, esportazione, nuovo mac, spostare, cartelle protette, archivio per il web, copie ed esportazione
 ---
 
-Settings › Backups conserva una copia completa e leggibile dei tuoi dati come semplici file Markdown. Settings › Health Check mostra a colpo d'occhio se tutto ciò che serve a IndexOne funziona.
+Un backup salva note, documenti, trascrizioni e immagini di «Su questo Mac» in una cartella che scegli. Puoi leggere i file con qualsiasi editor di testo o ripristinarli in IndexOne.
 
-## Fare il backup di tutto
+## Creare un backup
 
-Scegli **Create backup** in Settings › Backups e seleziona una cartella. IndexOne salva al suo interno una cartella `index-one.backup`. Ogni backup è una nuova cartella con la data, quindi i backup precedenti non vengono mai sovrascritti.
+1. Apri Impostazioni › Copie ed esportazione.
+2. Sotto **Salvataggio sul Mac**, scegli una cartella. Un disco esterno ti protegge se il Mac si guasta.
+3. Mantieni il formato **Markdown + struttura**.
+4. Scegli **Salva una copia** e aspetta **Backup completato**.
+5. Scegli **Mostra nel Finder** per vedere i file.
 
-Un backup contiene:
+Ogni backup va in una propria cartella, quindi le copie precedenti non vengono sovrascritte. IndexOne non fa backup pianificati. Fanne uno nuovo prima di un grande cambiamento o del passaggio a un altro Mac.
 
-- **Meetings**: ogni nota di riunione e la sua trascrizione completa.
-- **Notes**: le tue note e i tuoi documenti, con la struttura delle cartelle.
-- **Images**: tutte le immagini, collegate dalle note che le usano.
+> [!WARNING]
+> Un backup non è cifrato. Chiunque possa aprire la cartella può leggerlo. Tienilo su un disco cifrato ed eliminalo quando non ti serve più.
 
-Tutto viene scritto come semplici file `.md`, con il front matter YAML della nota e i `[[wikilinks]]` tra le note, così puoi aprirlo con qualsiasi app Markdown.
+## Scegliere un formato
 
-Il cestino, le attività e gli elementi condivisi con te non sono inclusi. Le cartelle bloccate vengono sempre escluse, anche se le hai sbloccate per la sessione in corso.
+| Formato | Quando usarlo |
+| --- | --- |
+| **Markdown + struttura** | Ripristinare riunioni e cartelle in IndexOne |
+| **Solo Markdown** | Conservare testo leggibile. Ripristinandolo non si ricostruiscono spazi, progetti o riunioni |
+| **Archivio per il web** | Importare una volta il lavoro in IndexOne nel browser |
 
-Durante l'operazione IndexOne mostra l'avanzamento, poi il numero di file e il punto in cui sono stati salvati, con **Show in Finder**. **Your backups** elenca i backup precedenti.
+## Cosa esclude un backup
 
-### Ripristinabile in IndexOne
+- registrazioni audio e dello schermo
+- cartelle protette, anche quando sono aperte
+- attività e cestino
+- materiali di altre persone
 
-Lascia attivo **Restorable in IndexOne** per rendere il backup ripristinabile. Viene aggiunto un file `index-one-backup.json` che registra i tuoi Spaces, progetti, cartelle, note e riunioni con le relative trascrizioni. Senza di esso, il backup contiene solo i file `.md`: leggibili in qualsiasi app, ma importandoli le note tornano senza la struttura dei workspace e senza le riunioni.
+Per includere una cartella protetta, rimuovi prima la protezione. Vedi [Bloccare l’app e le cartelle](/docs/app-lock/). Per conservare una registrazione, esportane l’audio dalla riunione prima di eliminare qualcosa. Vedi [Importazioni ed esportazione](/docs/imports-and-export/).
 
 ## Ripristinare un backup
 
-Apri Settings › Imports e scegli **Restore an IndexOne backup**. Seleziona la cartella `index-one.backup` (viene usato il backup più recente al suo interno) oppure una singola cartella con la data. Prima che venga scritto qualsiasi cosa, vedi cosa succederà.
+1. Apri Impostazioni › Copie ed esportazione.
+2. Trova il backup sotto **Copie sul Mac** e scegli **Ripristina la copia**.
+3. Controlla **Cosa succederà**.
+4. Scegli **Ripristina**. Il pulsante mostra il numero di elementi.
 
-- Un backup fatto con **Restorable in IndexOne** attivo ricostruisce esattamente i tuoi Spaces, progetti, cartelle e riunioni, con ogni trascrizione al suo posto. Le cartelle già presenti qui con lo stesso nome vengono riutilizzate, quindi nulla viene duplicato.
-- Qualsiasi altro backup torna in una nuova cartella **Restored from backup**: le note vanno nelle cartelle dei rispettivi workspace, le note di riunione e le trascrizioni in una cartella **Meetings**, e le immagini vengono ricollegate. Nulla di ciò che hai già viene sovrascritto.
+Se esiste una cartella con lo stesso nome, gli elementi ripristinati vanno al suo interno. Per un backup che non è nell’elenco, usa Impostazioni › Importa dati e selezionane la cartella.
 
-Per le altre fonti di importazione, vedi [Importazione ed esportazione](/docs/imports-and-export/).
+## Passare a un nuovo Mac
 
-### Passare a un nuovo Mac
+Crea un backup **Markdown + struttura** su un disco esterno e ripristinalo sul nuovo Mac. [Installare e aggiornare IndexOne](/docs/install-and-updates/) riporta tutti i passaggi.
 
-La tua libreria è cifrata con una chiave conservata sul tuo Mac. Per passare a un nuovo Mac, crea un backup sul vecchio con **Restorable in IndexOne** attivo, poi ripristinalo sul nuovo da Settings › Imports. Tieni la libreria del vecchio Mac finché non hai controllato quella del nuovo.
+Le chiavi che aprono la tua libreria e le cartelle protette restano nel Portachiavi del vecchio Mac. Copiare i file dell’app su un altro Mac non sostituisce un backup.
 
-Se IndexOne trova una libreria cifrata la cui chiave non riesce a leggere, non crea una nuova chiave, così nessuna riunione diventa illeggibile, e ti spiega questi passaggi.
+## Copie dei contenuti dell’account
 
-## Health Check
-
-Settings › Health Check parte quando lo apri e di nuovo quando scegli **Run again**. Un riepilogo in alto dice se tutto ciò che conta è collegato, se qualcosa richiede la tua attenzione o se qualcosa di importante non funziona. I controlli sono raggruppati in **Needs attention**, **Working** e **Optional**.
-
-Controlla:
-
-- il database cifrato e la sua integrità
-- le chiavi del motore Ivy
-- il fornitore di IA per le note
-- la connessione per le altre app (il [server MCP locale](/docs/mcp/))
-- l'accesso al tuo account
-- l'accesso al microfono, la registrazione dello schermo e dell'audio di sistema e l'accesso al calendario
-- il modello di trascrizione vocale, il modello Ivy sul dispositivo, il modello di ricerca semantica e il modello per mascherare i nomi
-
-I plugin installati possono aggiungere i propri controlli; il plugin Screen recording controlla il suo permesso.
-
-Per la maggior parte delle righe è disponibile una soluzione. Per un permesso mancante ci sono **Allow** oppure **Open System Settings**, mentre per un modello o un'impostazione mancante c'è un pulsante che apre la sezione giusta di Settings. Se il controllo del database trova un problema, ti chiede di fare un backup prima che cambi qualsiasi altra cosa.
+Personale e le organizzazioni sono conservati nel tuo account, quindi compaiono su un nuovo Mac dopo l’accesso. Per scaricarne una copia, apri Impostazioni › Copie ed esportazione in quel luogo e scegli **Prepara sul web** sotto **Esportazione dal server**. In un’organizzazione possono farlo proprietari e amministratori.

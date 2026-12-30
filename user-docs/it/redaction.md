@@ -1,84 +1,60 @@
 ---
-title: Oscuramento ed elaborazione nel cloud
-description: Cosa IndexOne rimuove dal testo prima che vada a Claude Code, Codex o a un server di IA in rete, come funziona il mascheramento dei nomi.
-keywords: oscuramento, elaborazione nel cloud, consenso, mascheramento dei nomi, email, numeri di telefono, numeri di carta, claude code, codex, cosa esce da questo mac
+title: Oscuramento ed elaborazione cloud
+description: Consenti o ferma l’elaborazione cloud, scopri cosa IndexOne rimuove dal testo prima che vada a un’AI esterna e cosa non può nascondere.
+keywords: oscuramento, redaction, elaborazione cloud, mascheramento dei nomi, email, numeri di telefono, carte, iban, claude code, codex, immagini, chiamate ai modelli
 ---
 
-Prima che il testo vada a un'IA nel cloud, IndexOne ne rimuove i dati personali e poi li rimette nelle tue note. Nulla va a Claude Code o a Codex finché non consenti una volta l'elaborazione nel cloud, e ogni chiamata è elencata in Analytics.
+Quando usi un’AI fuori dal tuo Mac, IndexOne rimuove prima dal testo certi dati personali. Questa pagina mostra come consentire o fermare quel traffico e cosa sfugge all’oscuramento.
 
+![La pagina Elaborazione con l’AI attuale, l’elaborazione cloud e le impostazioni delle immagini](shot:settings-ai "Impostazioni › Elaborazione")
 
-Per i piani e le quote cloud, vedi [Piani e fatturazione](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei dati tramite schemi non è un'anonimizzazione completa.
+## Consentire o fermare l’elaborazione cloud
 
-## Quando si applica l'oscuramento
+Claude Code e Codex non funzionano finché non consenti l’elaborazione cloud.
 
-L'oscuramento viene eseguito su questo Mac prima che il testo sia inviato a:
+1. Apri Impostazioni › Elaborazione.
+2. Accanto a **Chi scrive il testo**, scegli **Cambia** e seleziona un’AI.
+3. Leggi dove sono conservate le note, cosa riceve l’AI e cosa viene rimosso.
+4. Scegli **Consenti e usa**.
 
-- **Claude Code**, tramite il programma `claude` sul tuo Mac, che lo invia ad Anthropic;
-- **Codex**, tramite il programma `codex` sul tuo Mac, che lo invia a OpenAI;
-- un **Local AI server** a un indirizzo che non è su questo Mac.
+Il permesso copre Claude Code e Codex in ogni luogo che li usa. Per ritirarlo, scegli **Disattiva** sotto **Elaborazione cloud**. Non si possono creare nuove note e risposte con loro finché non lo concedi di nuovo. Puoi invece passare a **Ivy su questo Mac**.
 
-Riguarda le trascrizioni, le note, le tue domande, il glossario e il contesto inviato con essi. Le ricerche dei connettori (web search, Jira, Slack, Notion, ClickUp) inviano solo la tua query, oscurata allo stesso modo.
+**Rivedi** accanto a **Richiesta di prova** mostra in qualsiasi momento il percorso attuale.
 
-**Ivy on this Mac** e un Local AI server su questo Mac tengono tutto qui, quindi non serve rimuovere nulla. **Ivy on the web** funziona in modo diverso: le tue registrazioni vanno ai server di IndexOne, che producono la trascrizione e la nota. Vedi [Cosa esce dal tuo Mac](/docs/data-flow/).
+## Cosa viene sempre rimosso
 
-## Cosa viene rimosso
+IndexOne cerca questi schemi e li sostituisce prima dell’invio:
 
-IndexOne sostituisce questi dati con segnaposto prima che il testo esca:
+- indirizzi email
+- numeri di telefono
+- numeri di carta
+- numeri di conto bancario
 
-- indirizzi email;
-- numeri di carta e di conto bancario;
-- numeri di telefono.
+I valori veri vengono reinseriti nella nota o nella risposta sul tuo Mac. Date e importi vengono inviati, perché servono a un riepilogo.
 
-Quando la risposta o la nota torna indietro, IndexOne rimette i valori reali, così le tue note si leggono normalmente.
+Vale per Claude Code, Codex, [un tuo server AI](/docs/local-ai-server/) su un altro computer e le ricerche nei servizi collegati. Con Ivy su questo Mac non viene inviato nulla, quindi non viene rimosso nulla.
 
-Date e importi vengono mantenuti, quindi una nota dice ancora quando scade qualcosa e quanto costa.
+Ivy sul web funziona diversamente: le registrazioni vanno ai server di IndexOne così come sono. Vedi [Cosa lascia il tuo Mac](/docs/data-flow/).
 
-## Mascheramento dei nomi
+## I nomi
 
-Di default, i nomi delle persone **non** vengono rimossi. Il riconoscimento tramite schemi non riesce a trovare i nomi in modo affidabile, quindi senza il mascheramento dei nomi questi lasciano il Mac insieme alla trascrizione.
+> [!WARNING]
+> Nella versione 3.42 il modello di mascheramento dei nomi non si può scaricare, quindi non puoi attivarlo per la prima volta. Aspettati che i nomi vengano inviati a un’AI esterna. Se un nome non deve lasciare il tuo Mac, usa Ivy su questo Mac.
 
-Per mascherare anche i nomi, apri Settings › Privacy & Security e scegli **Turn on name masking (download model)**. IndexOne scarica una volta un piccolo modello; il download non invia alcun contenuto delle riunioni. Il modello funziona su questo Mac e sostituisce i nomi delle persone, in polacco e inglese, prima che qualsiasi testo esca. Quando è pronto, la pagina mostra **Name masking on**.
+Il mascheramento dei nomi funziona ancora sui Mac che hanno già il modello. Trova i nomi nei testi in polacco e in inglese e può non riconoscerne alcuni. L’interruttore è **Nascondi e-mail e nomi prima dell’invio** in Impostazioni › Elaborazione. Le email vengono rimosse sia che sia attivo sia che non lo sia.
 
-![La pagina delle impostazioni Privacy & Security con le sezioni su cosa viene rimosso prima che il testo esca e sull'elaborazione nel cloud](shot:settings-privacy "Cosa viene rimosso prima che il testo esca, mascheramento dei nomi ed elaborazione nel cloud")
+Su quei Mac il mascheramento si sospende durante una registrazione. Una domanda fatta in quel momento viene trattenuta. Scegli **Invia senza mascheramento dei nomi** per inviarla comunque, oppure tienila fino alla fine della registrazione.
 
-### Durante una registrazione
+## Le immagini
 
-Il modello di mascheramento dei nomi non può funzionare mentre registri. Se durante una registrazione fai una domanda a un'IA nel cloud, IndexOne non invia la domanda e te lo dice. Puoi chiedere di nuovo dopo la registrazione, oppure scegliere **Send without name masking** per quella sola domanda. Una chiamata del genere è contrassegnata come **Names not masked** in Analytics.
+Il testo nelle immagini viene letto sul Mac e inviato con il testo della nota, dopo la rimozione degli stessi schemi.
 
-## Permesso per l'elaborazione nel cloud
+Le immagini restano sul Mac, salvo che tu attivi **Invia le immagini delle note al modello AI**, che funziona con Claude Code, oppure consenta le immagini di un video che importi. Nulla all’interno di un’immagine può essere mascherato, compresi volti, grafia e nomi su una slide.
 
-Claude Code e Codex restano disattivati finché non consenti una volta l'elaborazione nel cloud. Scegli **Allow cloud processing** in Settings › Privacy & Security › Cloud processing, oppure nella richiesta che IndexOne mostra la prima volta che serve un'IA nel cloud. La pagina mostra poi **Cloud processing allowed**. Anche per interrogare Ivy on the web serve lo stesso permesso.
+## Controllare cosa è stato rimosso
 
-Puoi continuare a usare Ivy on this Mac senza alcun cloud.
+Passa a **Su questo Mac** e apri Impostazioni › Chiamate ai modelli. **Schemi rimossi** mostra il totale. **Dettagli** accanto a una chiamata elenca quante email, numeri di telefono, carte e nomi sono stati rimossi, e indica quando i nomi non sono stati mascherati.
 
-### Interrompere l'elaborazione nel cloud
+## Cosa non può fare l’oscuramento
 
-IndexOne 3.19 non ha un interruttore per revocare il permesso. Per smettere di inviare testo a un'IA nel cloud, scegli **Ivy on this Mac** in Settings › AI Models › AI in this workspace per ogni workspace che usa Claude Code, Codex o Ivy on the web. Vedi [Modelli di IA](/docs/ai-models/).
-
-Una richiesta già in viaggio potrebbe comunque concludersi.
-
-## Immagini nelle note
-
-IndexOne legge su questo Mac il testo contenuto nelle immagini delle tue note. Quel testo viaggia con la nota come il resto del suo testo ed è oscurato allo stesso modo.
-
-Le immagini stesse restano su questo Mac a meno che tu non attivi **Send note images to the AI model** in Settings › Privacy & Security › Images in notes. È disattivato di default. Quando è attivo, le immagini vanno a Claude Code:
-
-- in Ask, fino a quattro immagini delle note su cui fai la domanda, come copie più piccole senza metadati;
-- nelle note di riunione, fino a 36 fotogrammi della registrazione dello schermo della riunione.
-
-Volti, scrittura a mano e qualsiasi altra cosa visibile in un'immagine non si possono mascherare come il testo. Codex e Ivy on this Mac ricevono solo il testo riconosciuto su questo Mac.
-
-## Archiviazione automatica
-
-Quando un'IA nel cloud archivia una nota per te, riceve la tua istruzione, il titolo dell'elemento, fino a tre etichette, il suo mese e tipo, e i nomi delle tue cartelle. Non riceve mai trascrizioni, note complete o audio.
-
-## Vedere cosa è stato inviato
-
-Analytics ha un pannello **What leaves this Mac**. Per gli ultimi 7, 30 o 90 giorni mostra:
-
-- **Cloud calls** e **Tokens sent**;
-- quante email, numeri di telefono, carte e nomi sono stati rimossi;
-- i token **By model** e **By day**;
-- **Recent calls**, con la destinazione, il workspace, il modello, le eventuali immagini inviate e il contrassegno **Names not masked**.
-
-Il pannello registra conteggi, dimensioni e destinazioni, mai il testo che è stato inviato. Vedi [Grafo e analisi](/docs/graph-and-analytics/).
+L’oscuramento nasconde degli schemi. Non rende anonimo un testo: ruoli, nomi di aziende, progetti e il racconto stesso possono ancora identificare qualcuno. Anche un modo insolito di scrivere un numero può sfuggire. Per le riunioni delicate, tieni il lavoro in «Su questo Mac» con Ivy su questo Mac.

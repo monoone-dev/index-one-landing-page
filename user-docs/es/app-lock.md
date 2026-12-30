@@ -1,61 +1,65 @@
 ---
-title: Bloqueo de la app y Touch ID
-description: Bloquea IndexOne con Touch ID o la contraseña de tu Mac, elige cuándo se bloquea, bloquéalo al compartir pantalla y protege carpetas, notas o reuniones.
-keywords: bloqueo de la app, touch id, contraseña del mac, bloquear después de, compartir pantalla, proteger, protección, bloquear todo, desbloquear, inactividad
+title: Bloquear la app y las carpetas
+description: Bloquea IndexOne con Touch ID o la contraseña de tu Mac, elige cuándo se bloquea y cifra carpetas, notas o reuniones sueltas hasta desbloquearlas.
+keywords: bloqueo de la app, touch id, contraseña del mac, protección, proteger carpeta, espacio bloqueado, pantalla compartida, inactividad, bloquear todo, clave perdida, app lock
 ---
 
-IndexOne puede pedirte Touch ID o la contraseña de tu Mac antes de abrirse, y bloquearse solo cuando te alejas o compartes tu pantalla. También puedes proteger un Workspace, una carpeta, una nota o una reunión concretos, para que su contenido siga cifrado hasta que lo desbloquees.
+Bloquea toda la app cuando te ausentes o protege una carpeta para que su contenido permanezca cifrado hasta que la abras. Ambas cosas usan Touch ID o la contraseña de tu Mac.
 
-![La página de ajustes Privacy & Security con la sección App lock arriba del todo](shot:settings-privacy "Settings › Privacy & Security")
+![La página Protección con el bloqueo de la app, el tiempo de inactividad y una lista de carpetas](shot:settings-privacy "Ajustes › Bloqueo y protección")
 
-## Bloquear toda la app
+## Bloquear la app
 
-Abre Settings › Privacy & Security › App lock.
+1. Abre Ajustes › Bloqueo y protección.
+2. En **Tras inactividad**, elige 1 minuto, 5 minutos, 15 minutos o 1 hora. **Nunca** deja el bloqueo desactivado.
+3. Confirma con Touch ID o la contraseña de tu Mac.
+4. Marca **Al cambiar de aplicación** para bloquear en cuanto salgas de IndexOne.
+5. Marca **Al compartir la pantalla** para bloquear cuando una llamada empiece a compartir tu pantalla.
 
-- **Require Touch ID or your Mac password to open IndexOne** activa el bloqueo. IndexOne te pide Touch ID o tu contraseña antes de guardarlo, para que no te quedes fuera de una app que no puedes abrir.
-- **Lock after** define cuándo se bloquea: **Immediately**, o tras **1 minute**, **5 minutes** (el valor por defecto), **15 minutes** o **1 hour** sin actividad. **Immediately** bloquea la app en cuanto cambias a otra app u ocultas la ventana.
-- **Lock when screen sharing starts** bloquea IndexOne cuando detecta Zoom, Teams, Meet, Webex, Slack u otra app para compartir pantalla. Está activado por defecto.
-- **Lock now** aparece cuando el bloqueo está activado y bloquea la app al instante.
+**Bloquear ahora** bloquea la app al instante. Con el bloqueo activado, IndexOne también arranca bloqueado. Elige **Desbloquear** para volver a entrar.
 
-Desactivar el bloqueo, elegir un tiempo más largo o desactivar **Lock when screen sharing starts** también te pide Touch ID o tu contraseña.
+La pantalla compartida se detecta a partir de las ventanas de apps como Zoom, Teams, Meet, Webex y Slack. Puede no detectarla, así que bloquea la app tú antes de enseñar algo delicado.
 
-Con el bloqueo activado, IndexOne se inicia bloqueado. Una app bloqueada solo muestra «IndexOne is locked». Elige **Unlock** y usa Touch ID o la contraseña de tu Mac.
+### Mientras la app está bloqueada
 
-Al bloquear la app, también se bloquean todas las carpetas, notas y reuniones protegidas que hubieras desbloqueado.
+- Una grabación en curso continúa.
+- Las grabaciones que esperan ir a tu cuenta se envían cuando desbloqueas.
+- Las apps conectadas a través de Mis agentes no pueden leer tus notas.
+- Las notificaciones de recordatorios ocultan su contenido.
+- Las carpetas protegidas que habías abierto se vuelven a bloquear.
 
-> [!NOTE]
-> La grabación y las apps conectadas siguen funcionando mientras IndexOne está bloqueado. Una app de IA conectada mediante el servidor MCP local aún puede leer los workspaces a los que le diste acceso. Para que las apps conectadas no vean algo, protégelo (más abajo) o desactiva su workspace en los ajustes de MCP. Consulta [MCP](/docs/mcp/).
+## Proteger una carpeta, una nota o una reunión
 
-## Proteger un Workspace, una carpeta, una nota o una reunión
+La protección funciona en **En este Mac**. En Personal y en las organizaciones, las [reglas de acceso](/docs/organizations/) deciden quién ve cada cosa.
 
-En On this Mac puedes proteger un elemento concreto:
+1. Abre el menú de una carpeta o un espacio en la barra lateral, o el menú de una nota o una reunión.
+2. Elige **Proteger…**.
+3. Activa **Pedir Touch ID o la contraseña de tu Mac**.
+4. En **Volver a bloquear tras inactividad**, elige cuánto tiempo puede permanecer abierto.
 
-- un Workspace o una carpeta: elige **Protect…** en su menú de la barra lateral;
-- una nota o una reunión: elige **Protect…** en su menú.
+También puedes elegir **Activar protección** junto a una carpeta en Ajustes › Bloqueo y protección. Proteger una carpeta abarca sus subcarpetas. Para proteger la nota de una reunión, protege la reunión.
 
-Se abre el panel lateral **Protect**. Activa **Require Touch ID or your Mac password**. A partir de ese momento, el elemento, o todo lo que hay dentro de un Workspace o una carpeta, queda cifrado y oculto para la búsqueda, Ivy y las apps conectadas hasta que lo desbloquees.
+Un elemento protegido se cifra con su propia clave. Sus vistas previas, citas y resultados de búsqueda permanecen ocultos mientras está bloqueado.
 
-**Lock again after inactivity** define cuánto tiempo permanece abierto un elemento desbloqueado sin actividad: **Never**, **1 minute**, **5 minutes**, **15 minutes** o **1 hour**. **Lock now** lo bloquea de inmediato.
+![Un espacio protegido en la barra lateral y su pantalla bloqueada con un botón para desbloquear](shot:spaces-locked "Un espacio bloqueado no muestra contenido hasta que lo desbloqueas")
 
-Algunas reglas:
+## Abrirlo y volver a bloquearlo
 
-- Una nota que pertenece a una reunión se protege a través de su reunión.
-- Una nota o una reunión dentro de una carpeta bloqueada ya está protegida por el bloqueo de esa carpeta.
-- Para quitar la protección, abre **Protection…** y desactiva el interruptor. IndexOne te pide confirmar y te pide Touch ID o tu contraseña. Todo se descifra y vuelve a ser visible.
-- Un elemento protegido no se puede eliminar ni mover hasta que le quites la protección.
+Abre el elemento y elige **Desbloquear en este Mac**. Se vuelve a bloquear pasado el tiempo que elegiste, al cerrar la ventana o salir de la app, cuando se bloquea la app o cuando se detecta la pantalla compartida.
 
-La protección está disponible en On this Mac. Los espacios personales y de organización viven en tu cuenta de IndexOne y usan en su lugar las reglas de acceso de esa cuenta. Consulta [Organizaciones](/docs/organizations/).
+Para bloquearlo todo tú, elige **Bloquear todo** en la barra lateral. Aparece mientras hay algo abierto.
 
-## Desbloquear y volver a bloquear
+Para dejar de proteger un elemento, abre **Protección…** en su menú y elige **Quitar protección**. Tienes que hacerlo antes de mover o eliminar un elemento protegido.
 
-Selecciona un elemento bloqueado y elige **Unlock**; después usa Touch ID o la contraseña de tu Mac. Un elemento permanece desbloqueado solo durante esta sesión.
+## Lo que el bloqueo no cubre
 
-La barra lateral indica cuántos elementos protegidos están desbloqueados, con **Lock all**. Al bloquear una carpeta, también se bloquea todo lo que contiene.
+- Los archivos que exportaste o compartiste antes de bloquear la carpeta. Detén aparte lo que hayas compartido.
+- Las copias de seguridad: las carpetas protegidas siempre quedan fuera, incluso mientras están abiertas. Consulta [Copias de seguridad](/docs/backups/).
+- El contenido guardado en tu cuenta. Consulta [Qué sale de tu Mac](/docs/data-flow/).
 
-Las carpetas y los elementos desbloqueados también se vuelven a bloquear solos cuando IndexOne detecta que has empezado a compartir pantalla, aunque App lock esté desactivado.
+## Si una carpeta no se abre
 
-## No es lo mismo que el candado de una nota
+La clave está en el llavero del Mac en el que protegiste la carpeta. Prueba primero a desbloquearla en Ajustes › Protección de la grabación. Si no funciona, elige **No tengo la clave** y después **¿Perdiste la clave? Restablecer esta carpeta…**.
 
-El candado del editor, que deja una nota en solo lectura, es otra cosa. No cifra nada. Para cifrar una nota, protégela como se explica arriba.
-
-Para saber cómo funciona la protección por dentro, consulta [El modelo de bloqueo](/docs/lock-model/).
+> [!WARNING]
+> **Eliminar contenido y restablecer** borra de forma permanente las notas, transcripciones, grabaciones e imágenes de esa carpeta. Solo está disponible cuando no se puede encontrar la clave.

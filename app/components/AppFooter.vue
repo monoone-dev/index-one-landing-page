@@ -2,20 +2,22 @@
 import { site } from '~/data/site'
 
 const c = useContent()
-const route = useRoute()
-const isPricing = computed(() => /\/pricing\/?$/.test(route.path))
 const to = useLocalLink()
 
-const links = computed(() => [
+const product = computed(() => [
   { label: c.value.nav.features, to: to('/features') },
   { label: c.value.nav.privacy, to: to('/privacy') },
   { label: c.value.nav.pricing, to: to('/pricing') },
+  { label: c.value.nav.download, to: site.links.download, external: true },
   { label: c.value.offer.web, to: site.links.web },
-  { label: c.value.nav.faq, to: to('/pricing#faq') },
+])
+const resources = computed(() => [
   { label: c.value.nav.docs, to: to('/docs') },
   { label: c.value.nav.changelog, to: to('/changelog') },
+  { label: c.value.offer.docs, to: to('/docs/plans-and-billing/') },
+  { label: c.value.nav.faq, to: to('/pricing#faq') },
+  { label: c.value.footer.community, to: `${site.links.discussions}/categories/q-a`, external: true },
   { label: c.value.nav.github, to: site.links.repo, external: true },
-  { label: c.value.nav.download, to: site.links.download, external: true },
 ])
 
 const docs = useLegalDocs()
@@ -27,7 +29,6 @@ const legalLinks = computed<{ label: string, to: string | ReturnType<typeof to>,
   { label: c.value.footer.withdrawal, to: docs.value.withdrawal, external: true },
   { label: c.value.footer.dpa, to: docs.value.dpa, external: true },
   { label: c.value.footer.meetingBot, to: to('/meeting-bot') },
-  { label: c.value.footer.community, to: `${site.links.discussions}/categories/q-a`, external: true },
 ])
 
 const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, authors: site.links.authors, license: site.links.license }))
@@ -36,39 +37,28 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
 <template>
   <footer class="foot">
     <div class="wrap">
-      <div class="foot__panel glass">
-      <div class="foot__inner">
-        <BrandMark :size="26" />
-        <nav class="foot__links" :aria-label="c.common.footerNav">
-          <NuxtLink v-for="link in links" :key="link.label" :to="link.to" :external="link.external">
-            {{ link.label }}
-          </NuxtLink>
+      <div class="foot__grid">
+        <BrandMark :size="28" class="foot__brand" />
+        <nav :aria-label="c.common.footerNav">
+          <p class="foot__title">{{ c.footer.product }}</p>
+          <NuxtLink v-for="link in product" :key="link.label" :to="link.to" :external="link.external">{{ link.label }}</NuxtLink>
         </nav>
-      </div>
-      <div class="foot__contacts">
+        <nav :aria-label="c.footer.resources">
+          <p class="foot__title">{{ c.footer.resources }}</p>
+          <NuxtLink v-for="link in resources" :key="link.label" :to="link.to" :external="link.external">{{ link.label }}</NuxtLink>
+        </nav>
+        <nav :aria-label="c.footer.legalNav">
+          <p class="foot__title">{{ c.footer.legalNav }}</p>
+          <NuxtLink v-for="link in legalLinks" :key="link.label" :to="link.to" :external="link.external">{{ link.label }}</NuxtLink>
+        </nav>
         <div>
-          {{ c.footer.contact }}
-          <a class="foot__mail" :href="`mailto:${site.contactEmail}`">
-            <UIcon name="i-lucide-mail" aria-hidden="true" />
-            {{ site.contactEmail }}
-          </a>
-        </div>
-        <div>
-          {{ c.footer.support }}
-          <a class="foot__mail" :href="site.links.support">
-            <UIcon name="i-lucide-circle-help" aria-hidden="true" />
-            {{ supportAddress }}
-          </a>
+          <p class="foot__title">{{ c.footer.contact }}</p>
+          <a class="foot__mail" :href="`mailto:${site.contactEmail}`">{{ site.contactEmail }}</a>
+          <p class="foot__title foot__title--next">{{ c.footer.support }}</p>
+          <a class="foot__mail" :href="site.links.support">{{ supportAddress }}</a>
         </div>
       </div>
-      <nav class="foot__docs" :aria-label="c.footer.legalNav">
-        <NuxtLink v-for="link in legalLinks" :key="link.label" :to="link.to" :external="link.external">
-          {{ link.label }}
-        </NuxtLink>
-      </nav>
-      <p class="foot__legal"><NuxtLink :to="to('/docs/plans-and-billing/')">{{ c.offer.docs }}</NuxtLink><template v-if="!isPricing"> · {{ c.offer.status }}</template></p>
       <p class="foot__legal" v-html="legal" />
-      </div>
     </div>
   </footer>
 </template>
@@ -79,131 +69,66 @@ const legal = computed(() => fill(c.value.footer.legalHtml, { year: 2026, author
 .foot {
   position: relative;
   z-index: 1;
-  padding: 48px 0 var(--gap);
+  padding: 56px 0 36px;
+  background: var(--page);
 
-  &__panel {
-    padding: 28px 24px 22px;
-    border-radius: var(--radius);
-  }
+  &__grid {
+    display: grid;
+    grid-template-columns: 1.1fr repeat(4, minmax(0, 1fr));
+    gap: 36px 28px;
 
-  &__inner {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-  }
-
-  &__links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-
-    a {
-      padding: 8px 0;
-      color: var(--text-secondary);
-      font-size: 14.5px;
-      transition: color 0.15s;
-
-      &:hover {
-        color: var(--text-primary);
-      }
-
-      @include coarse-pointer {
-        padding: 12px 4px;
-      }
+    @include below(lg) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 
-  &__contacts {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 4px 44px;
-    margin-top: 18px;
-    padding-top: 14px;
-    border-top: 1px solid var(--border);
+  &__brand {
+    align-self: start;
 
-    div {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      color: var(--text-secondary);
-      font-size: 14px;
-    }
-
-    @media (max-width: 720px) {
-      &, div {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      div {
-        gap: 0;
-      }
+    @include below(lg) {
+      grid-column: 1 / -1;
     }
   }
 
-  &__docs {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 4px 20px;
-    margin-top: 14px;
-    padding-top: 16px;
-    border-top: 1px solid var(--border);
-
-    a {
-      padding: 6px 0;
-      color: var(--text-secondary);
-      font-size: 13.5px;
-      transition: color 0.15s;
-
-      &:hover {
-        color: var(--text-primary);
-      }
-
-      @include coarse-pointer {
-        padding: 10px 4px;
-      }
-    }
-  }
-
-  &__mail {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    min-height: 44px;
+  &__title {
+    margin-bottom: 8px;
     color: var(--text-primary);
-    font-size: 15px;
-    font-weight: 550;
+    font-size: 14px;
+    font-weight: 600;
+
+    &--next {
+      margin-top: 18px;
+    }
+  }
+
+  nav a,
+  &__mail {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    padding: 5px 0;
+    color: var(--text-secondary);
+    font-size: 14.5px;
+    line-height: 1.4;
     overflow-wrap: anywhere;
 
-    :deep(svg) {
-      flex-shrink: 0;
-      color: var(--accent-text);
-      font-size: 17px;
-    }
-
-    &:hover,
-    &:active {
+    &:hover {
+      color: var(--text-primary);
       text-decoration: underline;
       text-underline-offset: 4px;
     }
 
-    &:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 3px;
+    @media (max-width: 820px), (pointer: coarse) {
+      padding: 12px 0;
     }
   }
 
   &__legal {
-    margin-top: 22px;
-    padding-top: 16px;
-    border-top: 1px solid var(--border);
+    margin-top: 44px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
     color: var(--text-muted);
     font-size: 13px;
-    text-align: center;
 
     :deep(a) {
       text-decoration: underline;

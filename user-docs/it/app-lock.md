@@ -1,61 +1,65 @@
 ---
-title: Blocco app e Touch ID
-description: Blocca IndexOne con Touch ID o la password del Mac, scegli quando si blocca, bloccalo se condividi lo schermo e proteggi cartelle, note o riunioni.
-keywords: blocco app, touch id, password del mac, blocca dopo, condivisione schermo, proteggere, protezione, blocca tutto, sblocca, inattività
+title: Bloccare l’app e le cartelle
+description: Blocca IndexOne con Touch ID o la password del Mac, scegli quando si blocca e cifra singole cartelle, note o riunioni finché non le sblocchi.
+keywords: blocco app, touch id, password del mac, protezione, proteggi cartella, spazio bloccato, condivisione schermo, inattività, blocca tutto, chiave persa, cifratura
 ---
 
-IndexOne può chiedere Touch ID o la password del Mac prima di aprirsi e bloccarsi da solo quando ti allontani o condividi lo schermo. Puoi anche proteggere un singolo Workspace, una cartella, una nota o una riunione, in modo che il contenuto resti cifrato finché non lo sblocchi.
+Blocca tutta l’app quando ti allontani, oppure proteggi una cartella perché il suo contenuto resti cifrato finché non la apri. Entrambi usano Touch ID o la password del Mac.
 
-![La pagina delle impostazioni Privacy & Security con la sezione App lock in alto](shot:settings-privacy "Settings › Privacy & Security")
+![La pagina Protezione con il blocco dell’app, il tempo di inattività e un elenco di cartelle](shot:settings-privacy "Impostazioni › Blocco e protezione")
 
-## Bloccare l'intera app
+## Bloccare l’app
 
-Apri Settings › Privacy & Security › App lock.
+1. Apri Impostazioni › Blocco e protezione.
+2. Sotto **Dopo inattività**, scegli 1 minuto, 5 minuti, 15 minuti o 1 ora. **Mai** lascia il blocco disattivato.
+3. Conferma con Touch ID o la password del Mac.
+4. Spunta **Quando cambi app** per bloccare appena esci da IndexOne.
+5. Spunta **Durante la condivisione dello schermo** per bloccare quando una call inizia a condividere lo schermo.
 
-- **Require Touch ID or your Mac password to open IndexOne** attiva il blocco. IndexOne chiede Touch ID o la password prima di salvare questa scelta, così non rischi di chiuderti fuori da un'app che non riesci più ad aprire.
-- **Lock after** stabilisce quando avviene il blocco: **Immediately**, oppure dopo **1 minute**, **5 minutes** (il valore predefinito), **15 minutes** o **1 hour** senza attività. **Immediately** blocca l'app appena passi a un'altra app o nascondi la finestra.
-- **Lock when screen sharing starts** blocca IndexOne quando rileva Zoom, Teams, Meet, Webex, Slack o un'altra app di condivisione dello schermo. È attivo per impostazione predefinita.
-- **Lock now** compare quando il blocco è attivo e blocca subito l'app.
+**Blocca ora** blocca subito l’app. Con il blocco attivo, IndexOne si avvia anche bloccato. Scegli **Sblocca** per rientrare.
 
-Anche per disattivare il blocco, scegliere un ritardo più lungo o disattivare **Lock when screen sharing starts** servono Touch ID o la password.
+La condivisione dello schermo viene rilevata dalle finestre di app come Zoom, Teams, Meet, Webex e Slack. Può non accorgersene, quindi blocca tu l’app prima di mostrare qualcosa di delicato.
 
-Con il blocco attivo, IndexOne si avvia già bloccato. Un'app bloccata mostra solo "IndexOne is locked". Scegli **Unlock**, poi usa Touch ID o la password del Mac.
+### Mentre l’app è bloccata
 
-Bloccare l'app blocca anche tutte le cartelle, le note e le riunioni protette che avevi sbloccato.
+- Una registrazione in corso continua.
+- Le registrazioni in attesa di andare sul tuo account vengono inviate dopo lo sblocco.
+- Le app collegate tramite I miei agenti non possono leggere le tue note.
+- Le notifiche dei promemoria nascondono il contenuto.
+- Le cartelle protette che avevi aperto si bloccano di nuovo.
 
-> [!NOTE]
-> La registrazione e le app collegate continuano a funzionare mentre IndexOne è bloccato. Un'app di IA collegata tramite il server MCP locale può comunque leggere i workspace a cui le hai dato accesso. Per tenere qualcosa fuori dalla portata delle app collegate, proteggilo (vedi sotto) oppure disattiva il suo workspace nelle impostazioni MCP. Vedi [MCP](/docs/mcp/).
+## Proteggere una cartella, una nota o una riunione
 
-## Proteggere un Workspace, una cartella, una nota o una riunione
+La protezione funziona in **Su questo Mac**. In Personale e nelle organizzazioni, le [regole di accesso](/docs/organizations/) decidono chi vede cosa.
 
-In On this Mac puoi proteggere un singolo elemento:
+1. Apri il menu di una cartella o di uno spazio nella barra laterale, oppure il menu di una nota o riunione.
+2. Scegli **Proteggi…**.
+3. Attiva **Richiedi Touch ID o la password del Mac**.
+4. Sotto **Blocca di nuovo dopo inattività**, scegli per quanto può restare aperto.
 
-- un Workspace o una cartella: scegli **Protect…** nel suo menu nella barra laterale;
-- una nota o una riunione: scegli **Protect…** nel suo menu.
+Puoi anche scegliere **Attiva protezione** accanto a una cartella in Impostazioni › Blocco e protezione. Proteggere una cartella protegge anche le sottocartelle. Per proteggere la nota di una riunione, proteggi la riunione.
 
-Si apre il pannello laterale **Protect**. Attiva **Require Touch ID or your Mac password**. L'elemento, o tutto il contenuto di un Workspace o di una cartella, viene cifrato e nascosto a ricerca, Ivy e app collegate finché non lo sblocchi.
+Un elemento protetto è cifrato con una propria chiave. Anteprime, citazioni e risultati di ricerca sono nascosti mentre è bloccato.
 
-**Lock again after inactivity** stabilisce per quanto tempo un elemento sbloccato resta aperto senza attività: **Never**, **1 minute**, **5 minutes**, **15 minutes** o **1 hour**. **Lock now** lo blocca subito.
+![Uno spazio protetto nella barra laterale e la sua schermata bloccata con il pulsante di sblocco](shot:spaces-locked "Uno spazio bloccato non mostra contenuti finché non lo sblocchi")
 
-Alcune regole:
+## Aprire e bloccare di nuovo
 
-- Una nota che appartiene a una riunione è protetta tramite la riunione.
-- Una nota o una riunione dentro una cartella bloccata è già protetta dal blocco di quella cartella.
-- Per togliere la protezione, apri **Protection…** e disattiva l'interruttore. IndexOne ti chiede di confermare e di usare Touch ID o la password. Tutto viene decifrato e torna visibile.
-- Un elemento protetto non si può eliminare né spostare finché non ne rimuovi la protezione.
+Apri l’elemento e scegli **Sblocca su questo Mac**. Si blocca di nuovo dopo il tempo scelto, quando chiudi la finestra o esci, quando si blocca l’app o quando viene rilevata una condivisione dello schermo.
 
-La protezione è disponibile in On this Mac. Gli spazi Personal e quelli dell'organizzazione risiedono nel tuo account IndexOne e usano invece le regole di accesso dell'account. Vedi [Organizzazioni](/docs/organizations/).
+Per bloccare tutto a mano, scegli **Blocca tutto** nella barra laterale. Compare quando qualcosa è aperto.
 
-## Sbloccare e bloccare di nuovo
+Per togliere la protezione a un elemento, apri **Protezione…** nel suo menu e scegli **Rimuovi protezione**. Devi farlo prima di spostare o eliminare un elemento protetto.
 
-Seleziona un elemento bloccato e scegli **Unlock**, poi usa Touch ID o la password del Mac. Un elemento resta sbloccato solo per la sessione in corso.
+## Cosa non copre il blocco
 
-La barra laterale mostra quanti elementi protetti sono sbloccati, con **Lock all**. Bloccare una cartella blocca anche tutto ciò che contiene.
+- I file esportati o condivisi prima di bloccare la cartella. Interrompi le condivisioni separatamente.
+- I backup: le cartelle protette vengono sempre escluse, anche se aperte. Vedi [Backup](/docs/backups/).
+- I contenuti conservati nel tuo account. Vedi [Cosa lascia il tuo Mac](/docs/data-flow/).
 
-Le cartelle e gli elementi sbloccati si bloccano di nuovo da soli anche quando IndexOne rileva l'inizio di una condivisione dello schermo, anche se App lock è disattivato.
+## Se una cartella non si apre
 
-## Non è il Lock di una nota
+La chiave è nel Portachiavi del Mac su cui hai protetto la cartella. Prova prima a sbloccarla in Impostazioni › Protezione della registrazione. Se non riesce, scegli **Non ho la chiave**, poi **Hai perso la chiave? Reimposta questa cartella…**.
 
-Il lucchetto dell'editor, che rende una nota di sola lettura, è un'altra cosa. Non cifra nulla. Per cifrare una nota, proteggila come descritto sopra.
-
-Per capire come funziona la protezione, vedi [Il modello di blocco](/docs/lock-model/).
+> [!WARNING]
+> **Elimina contenuti e reimposta** elimina definitivamente le note, le trascrizioni, le registrazioni e le immagini di quella cartella. È disponibile solo quando la chiave non si trova.

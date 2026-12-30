@@ -1,53 +1,69 @@
 ---
 title: Zadania i przypomnienia
-description: Zadania to wspólna praca w organizacji; przypomnienia to prywatne działania następcze na tym Macu, powiązane ze spotkaniami i notatkami, z których pochodzą.
-keywords: zadania, przypomnienia, status, termin, podzadania, lista kontrolna, organizacja, działania następcze, powtarzanie, smart reminders, zaległe
+description: Twórz zadania na koncie, przypisuj je w organizacji i ustawiaj prywatne przypomnienia na tym Macu lub na koncie, z powiadomieniami.
+keywords: zadania, przypomnienia, przypisywanie, termin, zadania zespołu, drzemka, powtarzanie, przypomnienie cykliczne, inteligentne przypomnienia, powiadomienia, wcześniejsze zadania, podzadania, tasks, reminders
 ---
 
-Zadania i przypomnienia to celowo dwie różne rzeczy. Zadania to wspólna praca należąca do organizacji. Przypomnienia to Twoje własne działania następcze, przechowywane w On this Mac.
+Zadania są na Twoim koncie i można je udostępniać w organizacji. Przypomnienia są prywatne, a na tym Macu możesz je ustawiać także bez konta.
 
-## Zadania
+| | Na tym Macu | Osobiste | Organizacja |
+| --- | --- | --- | --- |
+| Nowe zadania | Nie | Tak | Tak, z osobą przypisaną |
+| Przypomnienia | Tak, przechowywane na tym Macu | Tak, na Twoim koncie | Tak, widzisz je tylko Ty |
 
-Zadania znajdują się w organizacji, więc musisz być zalogowany na swoje konto IndexOne. Otwórz Browse › **Tasks**, gdy wybrana jest organizacja, aby zobaczyć pracę tej organizacji, udostępnioną członkom każdej przestrzeni.
+## Utwórz zadanie
 
-- Znajdź zadanie po nazwie, filtruj według przestrzeni i przełączaj się między **Open**, **To do**, **In progress**, **Done** i **All**.
-- Zadanie ma tytuł, opis, **Status** (To do, In progress lub Done) i termin **Due**.
-- W **Subtasks** prowadź listę kontrolną mniejszych kroków.
-- Dodawaj do zadania obrazy i łącz powiązane zadania.
-- Wybierz **New task**, aby utworzyć zadanie w przestrzeni organizacji.
+1. Przełącz się na konto osobiste lub organizację i otwórz **Zadania**.
+2. Wybierz **Nowe zadanie**.
+3. Wpisz tytuł. Dodaj termin, a w organizacji także osobę przypisaną.
+4. Otwórz **Więcej opcji**, aby dodać opis, przestrzeń, status lub prywatne przypomnienie.
+5. Wybierz **Utwórz zadanie**.
 
-Usunięte zadania trafiają do Trash organizacji. Zadanie w Trash można tylko przywrócić.
+Zadanie możesz też utworzyć ze spotkania, z wiersza transkrypcji albo z menu ⋯ notatki.
 
-![Ekran Tasks z otwartym zadaniem, pokazujący jego status In progress, termin i listę kontrolną podzadań](shot:tasks "Zadanie ze statusem, terminem i podzadaniami")
+## Praca z zadaniami
 
-> [!NOTE]
-> W On this Mac ekran Tasks pokazuje zadania z organizacji z wcześniejszych wersji IndexOne, przechowywane na tym Macu. Nowa wspólna praca należy do jednej z Twoich organizacji; zobacz [Organizacje i Personal](/docs/organizations/).
+W organizacji **Moje** pokazuje Twoje zadania, a **Zespołu** zadania wszystkich. Filtruj po statusie, przestrzeni lub osobie przypisanej i grupuj według terminu lub spotkania.
 
-## Przypomnienia
+Otwórz zadanie, aby oznaczyć je jako zrobione, edytować, przenieść do innej przestrzeni lub do kosza. Osoby z dostępem tylko do odczytu mogą czytać zadania i ustawiać własne przypomnienia, ale nie mogą zmieniać zadań.
 
-Przypomnienia są częścią On this Mac i są przechowywane na tym Macu. Organizacje i Personal nie mają przypomnień. Otwórz je z Browse › **Reminders**.
+## Ustaw przypomnienie na tym Macu
 
-![Ekran Reminders z otwartą kartą Inbox, pokazujący dwa zaległe przypomnienia, każde powiązane ze spotkaniem, z którego pochodzi](shot:reminders "Przypomnienia, każde powiązane ze spotkaniem, z którego pochodzi")
+1. W miejscu „Na tym Macu” otwórz **Zadania** i wybierz **Przypomnienie**.
+2. Wpisz tytuł i wybierz datę oraz godzinę albo skrót, na przykład **Jutro** lub **W przyszłym tygodniu**.
+3. Aby je powtarzać, wybierz okres co 1–365 dni, tygodni, miesięcy lub lat.
+4. Dodaj do 20 notatek lub spotkań jako źródła.
+5. Wybierz **Utwórz przypomnienie**.
 
-Karty:
+![Przypomnienia na tym Macu pogrupowane według terminu](shot:reminders "Przypomnienia na tym Macu")
 
-- **Inbox**: przypomnienia **Overdue** lub **Due now**. Zostają, dopóki ich nie ukończysz lub nie odrzucisz.
-- **Upcoming**: przypomnienia, których termin jeszcze nie nadszedł.
-- **Completed**: zakończone przypomnienia.
+Możesz też wybrać **Przypomnij mi** w menu ⋯ spotkania lub pod odpowiedzią Ivy.
 
-### Utwórz przypomnienie
+## Ustaw przypomnienie na koncie
 
-Wybierz **New reminder** na ekranie Reminders albo **+** na dole paska bocznego. Przypomnienie ma:
+Otwórz zakładkę **Przypomnienia** w sekcji **Zadania** albo wybierz **Przypomnij mi** przy zadaniu lub spotkaniu. Przypomnienie może zadziałać raz albo powtarzać się codziennie, co tydzień, co miesiąc lub co rok. Jego usunięcie nie usuwa zadania.
 
-- **Title** i, jeśli chcesz, **Details**,
-- **Date** i **Time**,
-- **Repeat**, co tyle dni, tygodni, miesięcy lub lat,
-- **Sources**: do 20 notatek lub spotkań, do których należy.
+## Gdy nadejdzie termin przypomnienia
 
-Każde przypomnienie zachowuje łącze do swoich źródeł, więc działanie następcze zawsze mówi, skąd pochodzi. Przypomnienia utworzone z notatki pozostają do niej przypisane i pojawiają się w skrzynce Reminders, gdy nadejdzie ich termin.
+IndexOne pokazuje kartę i liczbę obok pozycji **Zadania** na pasku bocznym. Możesz otworzyć źródło, zakończyć przypomnienie albo odłożyć je o godzinę.
 
-W notatce ze spotkania **Add to Reminders** przy zadaniu zamienia je w przypomnienie.
+Aplikacja na Maca może też powiadamiać Cię, gdy jej okno jest ukryte. IndexOne najpierw o to pyta, a potem macOS prosi o uprawnienie. Aplikacja śledzi miejsce, w którym jesteś: ten Mac, konto osobiste albo jedną organizację. Powiadomienie informuje, że masz przypomnienie.
 
-### Smart reminders
+## Zadania i sugestie ze spotkań
 
-W spotkaniu lub notatce **Smart reminders** podpowiada działania następcze na podstawie tego, co faktycznie powiedziano lub napisano. Przejrzyj każdą podpowiedź: utwórz z niej przypomnienie albo ją odrzuć. IndexOne nigdy nie tworzy podpowiedzi jako przypomnień automatycznie.
+- **Zadania** w menu ⋯ spotkania to lista tego, co wynikło z rozmowy. Odhaczaj pozycje albo wybierz **Dodaj do Przypomnień**.
+- **Inteligentne przypomnienia** proponują przypomnienia na podstawie spotkania lub notatki na tym Macu. Wybierz **Edytuj i utwórz** albo **Odrzuć**. Nic nie powstaje bez Twojego potwierdzenia.
+
+## Zadania z wcześniejszych wersji
+
+W miejscu „Na tym Macu” sekcja **Wcześniejsze zadania** przechowuje zadania utworzone w starszych wersjach aplikacji wraz z podzadaniami, linkami i załącznikami. Nowe zadania tworzy się na koncie i nie mają one podzadań.
+
+![Wcześniejsze zadania na tym Macu z otwartym zaległym zadaniem i jego podzadaniami](shot:tasks "Wcześniejsze zadania na tym Macu")
+
+> [!WARNING]
+> Usunięcia wcześniejszego zadania nie można cofnąć.
+
+## Powiązane strony
+
+- [Spotkania](/docs/meetings/)
+- [Osobiste i organizacje](/docs/organizations/)

@@ -1,60 +1,56 @@
 ---
-title: Backups and Health Check
-description: Back up everything on this Mac as plain Markdown, restore it in IndexOne on this Mac or a new one, and check that every part of IndexOne works.
-keywords: backup, backups, restore, restorable in indexone, markdown, front matter, index-one.backup, new mac, health check, permissions, models, encrypted database
+title: Backups
+description: Save a copy of your notes, transcripts and folders from this Mac, restore it in IndexOne, and move your work from On this Mac to a new Mac.
+keywords: backup, copy, restore, markdown, export, new mac, move, protected folders, archive for the web, copies and export
 ---
 
-Settings › Backups keeps a complete, readable copy of your data as plain Markdown files. Settings › Health Check shows at a glance whether everything IndexOne needs is working.
+A backup saves the notes, documents, transcripts and images from On this Mac to a folder you choose. You can read the files in any text editor or restore them in IndexOne.
 
-## Back up everything
+## Make a backup
 
-Choose **Create backup** in Settings › Backups and pick a folder. IndexOne saves an `index-one.backup` folder inside it. Each backup is a new dated folder, so earlier backups are never overwritten.
+1. Open Settings › Copies and export.
+2. Under **Save on this Mac**, choose a folder. An external disk protects you if the Mac fails.
+3. Keep the format **Markdown + structure**.
+4. Choose **Save a copy** and wait for **Backup complete**.
+5. Choose **Show in Finder** to see the files.
 
-A backup holds:
+Each backup goes into its own folder, so earlier copies are not overwritten. IndexOne does not make backups on a schedule. Make a new one before a big change or a move to another Mac.
 
-- **Meetings**: every meeting note and its full transcript.
-- **Notes**: your notes and documents, in their folder structure.
-- **Images**: every image, linked from the notes that use it.
+> [!WARNING]
+> A backup is not encrypted. Anyone who can open the folder can read it. Keep it on an encrypted disk and delete it when you no longer need it.
 
-Everything is written as plain `.md` files, with the note's YAML front matter and `[[wikilinks]]` between notes, so you can open it in any Markdown app.
+## Choose a format
 
-The trash, tasks and items shared with you are not included. Locked folders are always left out, even when you have unlocked them for this session.
+| Format | Use it to |
+| --- | --- |
+| **Markdown + structure** | Restore meetings and folders in IndexOne |
+| **Markdown only** | Keep readable text. Restoring it does not rebuild Spaces, projects or meetings |
+| **Archive for the web** | Import your work once into IndexOne in the browser |
 
-IndexOne shows progress while it runs, then the number of files and where they were saved, with **Show in Finder**. **Your backups** lists your earlier backups.
+## What a backup leaves out
 
-### Restorable in IndexOne
+- audio and screen recordings
+- protected folders, even when they are open
+- tasks and the trash
+- materials that belong to other people
 
-Leave **Restorable in IndexOne** on to make the backup restorable. It adds an `index-one-backup.json` file that records your Spaces, projects, folders, notes and meetings with their transcripts. Without it, the backup has only the `.md` files: readable in any app, but importing them brings the notes back without your workspace structure or meetings.
+To include a protected folder, remove its protection first. See [Lock the app and folders](/docs/app-lock/). To keep a recording, export its audio from the meeting before you delete anything. See [Imports and export](/docs/imports-and-export/).
 
 ## Restore a backup
 
-Open Settings › Imports and choose **Restore an IndexOne backup**. Pick the `index-one.backup` folder (the newest backup inside it is used) or one dated folder in it. You see what will happen before anything is written.
+1. Open Settings › Copies and export.
+2. Find the backup under **Copies on this Mac** and choose **Restore the copy**.
+3. Check **What this will do**.
+4. Choose **Restore**. The button shows the number of items.
 
-- A backup made with **Restorable in IndexOne** on rebuilds your exact Spaces, projects, folders and meetings, with every transcript in place. Folders that already exist here with the same name are reused, so nothing is duplicated.
-- Any other backup comes back inside a new **Restored from backup** folder: notes go into their workspace folders, meeting notes and transcripts into a **Meetings** folder, and images are re-attached. Nothing you already have is overwritten.
+If a folder with the same name exists, the restored items go into it. For a backup that is not on the list, use Settings › Import data and select its folder.
 
-See [Imports and export](/docs/imports-and-export/) for the other import sources.
+## Move to a new Mac
 
-### Moving to a new Mac
+Make a **Markdown + structure** backup on an external disk and restore it on the new Mac. [Install and update IndexOne](/docs/install-and-updates/) has every step.
 
-Your library is encrypted with a key kept on your Mac. To move to a new Mac, create a backup on the old one with **Restorable in IndexOne** on, then restore it on the new Mac from Settings › Imports. Keep the old Mac's library until you have checked the new one.
+The keys that open your library and protected folders stay in the old Mac's Keychain. Copying the app's own files to another Mac is not a replacement for a backup.
 
-If IndexOne finds an encrypted library whose key it cannot read, it does not create a new key, so no meeting becomes unreadable, and it explains these steps.
+## Copies of account content
 
-## Health Check
-
-Settings › Health Check runs when you open it, and again when you choose **Run again**. A summary at the top says whether everything important is connected, something needs your attention, or something important is not working. The checks are grouped as **Needs attention**, **Working** and **Optional**.
-
-It checks:
-
-- the encrypted database and its integrity
-- the Ivy engine keys
-- the AI provider for notes
-- the connection for other apps (the [local MCP server](/docs/mcp/))
-- your account sign-in
-- microphone access, screen and system audio recording, and calendar access
-- the speech-to-text model, the on-device Ivy model, the semantic search model and the name redaction model
-
-Installed plugins can add their own checks; the Screen recording plugin checks its permission.
-
-Most rows offer a fix. A missing permission has **Allow** or **Open System Settings**, and a missing model or setting has a button that opens the right Settings section. If the database check finds a problem, it asks you to make a backup before anything else changes.
+Personal and organizations are stored in your account, so they appear on a new Mac after you sign in. To download a copy, open Settings › Copies and export in that place and choose **Prepare on the web** under **Export from the server**. In an organization, owners and admins can do this.

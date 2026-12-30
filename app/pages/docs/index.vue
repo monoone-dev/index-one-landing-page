@@ -1,17 +1,16 @@
 <script setup lang="ts">
 import { organizationId } from '~/composables/usePageSeo'
+import { features } from '~/data/shared'
 import { absoluteUrl } from '~/data/site'
 
 const { locale, toc, pages: docsPages, t, checked } = useDocs()
 const to = useLocalLink()
 const { query, results } = useDocsSearch()
 
+const first = docsPages.value.find(p => p.slug === 'first-recording')
 const start = [
-  { slug: 'first-recording', icon: 'i-lucide-mic' },
-  { slug: 'ivy', icon: 'i-lucide-sparkles' },
-  { slug: 'organizations', icon: 'i-lucide-users' },
-  { slug: 'data-flow', icon: 'i-lucide-shield-check' },
-].map(s => ({ ...s, page: docsPages.value.find(p => p.slug === s.slug)! })).filter(s => s.page)
+  'ivy', 'data-flow', 'organizations',
+].map(slug => docsPages.value.find(p => p.slug === slug)!).filter(Boolean)
 
 usePageSeo({
   path: '/docs/',
@@ -45,7 +44,6 @@ usePageSeo({
 <template>
   <main id="main" class="docs-home">
     <header class="hero">
-      <span class="eyebrow">{{ t('eyebrow') }}</span>
       <h1>{{ t('heading') }}</h1>
       <p class="hero__lead">
         {{ t('lead') }}
@@ -85,24 +83,25 @@ usePageSeo({
         <h2 id="start-title" class="sr-only">
           {{ t('startHere') }}
         </h2>
-        <NuxtLink v-for="s in start" :key="s.slug" :to="to(`/docs/${s.slug}/`)" class="start__card island">
-          <span class="start__icon"><UIcon :name="s.icon" class="size-5" /></span>
-          <span class="start__title">{{ s.page.title }}</span>
-          <span class="start__desc">{{ s.page.description }}</span>
+        <NuxtLink v-if="first" :to="to(`/docs/${first.slug}/`)" class="first">
+          <span class="first__text">
+            <span class="start__title first__title">{{ first.title }}<UIcon name="i-lucide-arrow-right" class="size-5 shrink-0" /></span>
+            <span class="start__desc">{{ first.description }}</span>
+          </span>
+          <span class="first__stage"><ThemeImage :dark="features[0]!.shot.src" :light="features[0]!.shot.light" :width="features[0]!.shot.width" :height="features[0]!.shot.height" alt="" priority /></span>
+        </NuxtLink>
+        <NuxtLink v-for="page in start" :key="page.slug" :to="to(`/docs/${page.slug}/`)" class="start__item">
+          <span class="start__title">{{ page.title }}<UIcon name="i-lucide-arrow-right" class="size-4 shrink-0" /></span>
+          <span class="start__desc">{{ page.description }}</span>
         </NuxtLink>
       </section>
 
       <section class="groups" :aria-label="t('allPages')">
-        <div v-for="group in toc.groups" :key="group.title" class="group island">
-          <h2>
-            <UIcon :name="group.icon" class="size-5 shrink-0" />
-            {{ group.title }}
-          </h2>
+        <div v-for="group in toc.groups" :key="group.title" class="group">
+          <h2>{{ group.title }}</h2>
           <ul>
             <li v-for="page in group.pages" :key="page.slug">
-              <NuxtLink :to="to(`/docs/${page.slug}/`)">
-                {{ page.title }}
-              </NuxtLink>
+              <NuxtLink :to="to(`/docs/${page.slug}/`)">{{ page.title }}</NuxtLink>
             </li>
           </ul>
         </div>
@@ -124,7 +123,7 @@ usePageSeo({
 .docs-home {
   display: grid;
   gap: 40px;
-  max-width: 68rem;
+  max-width: 73rem;
   margin-inline: auto;
   padding: 56px 24px 80px;
 
@@ -136,14 +135,13 @@ usePageSeo({
 
 .hero {
   display: grid;
-  justify-items: center;
   gap: 12px;
-  text-align: center;
 
   h1 {
-    margin: 4px 0 0;
-    font-size: clamp(34px, 5vw, 54px);
-    line-height: 1.06;
+    margin: 0;
+    font-size: clamp(38px, 5.6vw, 80px);
+    font-weight: 640;
+    line-height: 1.02;
     letter-spacing: -0.03em;
   }
 
@@ -151,14 +149,13 @@ usePageSeo({
     max-width: 40rem;
     margin: 0;
     color: var(--text-secondary);
-    font-size: clamp(16px, 1.8vw, 18px);
+    font-size: clamp(17px, 1.42vw, 20px);
   }
 
   &__version {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
     gap: 6px 8px;
     margin: 0;
     color: var(--text-muted);
@@ -207,104 +204,144 @@ usePageSeo({
   }
 }
 
-.start {
+// The page most people need first, with the app in view.
+.first {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  grid-column: 1 / -1;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 40px;
+  color: inherit;
+  text-decoration: none;
 
-  @include below(lg) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  @include below(sm) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
   }
 
-  @include below(xs) {
-    grid-template-columns: 1fr;
-  }
-
-  &__card {
+  &__text {
     display: grid;
-    align-content: start;
-    gap: 8px;
-    padding: 20px;
-    color: inherit;
-    text-decoration: none;
-    transition: box-shadow 0.2s var(--ease), transform 0.2s var(--ease);
+    gap: 10px;
+  }
 
-    &:hover {
-      box-shadow: 0 0 0 1px var(--accent), var(--shadow-md);
-      transform: translateY(-1px);
+  .first__title {
+    font-size: clamp(26px, 2.8vw, 38px);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+
+  &__stage {
+    display: block;
+    height: 280px;
+    padding: 32px 36px 0;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #125bc4 var(--shore) center / cover;
+
+    @include below(sm) {
+      height: 190px;
+      padding: 20px 22px 0;
+    }
+
+    :deep(img) {
+      border-radius: 10px 10px 0 0;
     }
   }
 
-  &__icon {
+  &:hover .first__title {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+}
+
+// Three more pages people look for. Text on the page ground, one rule above each.
+.start {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 40px;
+
+  @include below(sm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__item {
     display: grid;
-    place-items: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
-    background: var(--accent-soft);
-    color: var(--accent-text);
+    align-content: start;
+    gap: 6px;
+    padding: 20px 0 24px;
+    border-top: 1px solid var(--border-strong);
+    color: inherit;
+    text-decoration: none;
+
+    &:hover .start__title {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
   }
 
   &__title {
-    margin-top: 4px;
-    color: var(--text-primary);
-    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--accent-text);
+    font-size: 19px;
     font-weight: 600;
+    letter-spacing: -0.01em;
   }
 
   &__desc {
     color: var(--text-secondary);
-    font-size: 14px;
+    font-size: 15.5px;
     line-height: 1.5;
   }
 }
 
-.groups {
-  columns: 3 18rem;
-  column-gap: 16px;
-}
-
+// The whole table of contents: the group on the left, its pages in reading order beside it.
 .group {
-  display: inline-grid;
-  width: 100%;
-  gap: 10px;
-  margin-bottom: 16px;
-  padding: 20px;
-  break-inside: avoid;
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 4px 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-strong);
+
+  @include below(sm) {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px 0;
+  }
 
   h2 {
-    display: flex;
-    align-items: center;
-    gap: 10px;
     margin: 0;
-    font-size: 16px;
+    padding: 5px 0;
+    font-size: 18px;
     letter-spacing: -0.01em;
-
-    .iconify {
-      color: var(--accent-text);
-    }
   }
 
   ul {
     display: grid;
-    gap: 2px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 24px;
     margin: 0;
     padding: 0;
     list-style: none;
+
+    @include below(xs) {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   a {
     display: block;
-    margin-inline: -8px;
-    padding: 5px 8px;
-    border-radius: 8px;
+    padding: 6px 0;
     color: var(--text-secondary);
-    font-size: 15px;
+    font-size: 16px;
     text-decoration: none;
 
     &:hover {
-      background: var(--surface-hover);
       color: var(--text-primary);
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
   }
 }
@@ -313,7 +350,6 @@ usePageSeo({
   display: grid;
   gap: 12px;
   width: min(100%, 46rem);
-  margin-inline: auto;
 
   &__count {
     margin: 0;
@@ -362,7 +398,6 @@ usePageSeo({
   margin: 0;
   color: var(--text-muted);
   font-size: 14px;
-  text-align: center;
 
   a {
     color: var(--accent-text);

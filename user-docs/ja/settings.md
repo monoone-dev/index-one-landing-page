@@ -1,51 +1,68 @@
 ---
-title: 設定ガイド
-description: IndexOneの設定の各セクションを、サイドバーに表示される順に紹介します。それぞれの内容と、詳しい説明へのリンクをまとめています。
-keywords: 設定, 環境設定, プランと利用状況, 請求と席, アカウントの削除, 外観, ウィンドウの透明度, surface, オーディオ, 文字起こし, ストレージ, ノート, aiモデル, ivy, コネクタ, アカウント, プライバシー, インポート, バックアップ, ヘルスチェック, 開発者, フィードバック, 情報
+title: 設定の使い方
+description: マイク、テンプレート、AI、ロック、ストレージ、アップデートなど、IndexOneの各設定がどこにあるかを紹介します。
+keywords: 設定, 環境設定, 設定を検索, 外観, 言語, テーマ, 音声, マイク, 処理, アカウント, サインアウト, アップデート, settings
 ---
 
-設定はアプリの上に開き、左のサイドバーにセクションが並びます。サイドバー上部の **Search** ボックスで、設定を名前から探せます。このページでは、サイドバーに表示される順にセクションを説明します。
+このページで、各設定の場所を確認できます。サイドバー下部の歯車から設定を開き、**設定を検索** に入力するか、一覧からページを選びます。Escを押すと1つ前に戻ります。
 
-## GeneralとAppearance
+![検索欄とグループ分けされたページがある設定の一覧](shot:settings "設定")
 
-- **General**：**Run setup again** で、初回起動時のセットアップをもう一度開きます。現在の設定は保持され、あらかじめ入力された状態になります。
-- **Appearance**：**App language**（デフォルトは System。変更するとウィンドウが再読み込みされます）、**Light & dark**（Light、Dark、System）、**Window transparency**、**Accent color**（デフォルトは Blue。Warm orange、Teal、Green、Orange、Pink も選べます）、ノートエディタの **Formatting toolbar** の位置（**Top bar** または **Dock**）です。
+一覧は、いまいる場所によって変わります。「このMac上」にのみあるページや、個人か組織にサインインしたときだけ表示されるページがあります。
 
-IndexOneの外観は、MacでもWebでも、Surface という1つだけです。以前の Studio、Paper、Minimalist の外観は、[3.16](/changelog/#v3.16.0)で廃止されました。Macのウィンドウは、サイドバーの部分が透けて見えます。Window transparency は、すりガラスの向こうにデスクトップがどのくらい透けて見えるかを設定します。0%が最もすりガラスの度合いが強い状態です。macOSで「透明度を下げる」がオンになっている場合、ウィンドウは不透明になります。
+## 会議とIvy
 
-## Capture
+| ページ | 設定する内容 |
+| --- | --- |
+| **音声と話者** | マイク、システム音声、話す言語とモデル、話者名。[会議を録音する](/docs/recording/)をご覧ください |
+| **ノートとテンプレート** | 要約のスタイル、ノートの言語、用語集、自動振り分け |
+| **処理** | テキストを作成するAI、クラウド処理、画像。[AIを選ぶ](/docs/ai-models/)をご覧ください |
+| **プラグイン** | 各プラグインの設定もある[プラグイン](/docs/plugins/)画面を開きます |
+| **Ivy のスキル** | Ivyが従える指示。[Ivy のスキル](/docs/ivy-skills/)をご覧ください |
+| **Ivy の記憶とインデックス** | Ivyが覚える内容、会議中のヒント、会議の検出、検索インデックス |
+| **接続済みサービス** | Ivyが検索できる外部の情報源。Macのみ |
+| **自分のエージェント** | ノートを読めるAIアプリ。[MCPでAIアプリを接続する](/docs/mcp/)をご覧ください |
+| **モデルの呼び出し** | このMacからのAIへの呼び出しのログ。「このMac上」のみ |
 
-- **Audio & Capture**：マイク、**Capture system audio**、**Smart speech detection**、**Keep high-fidelity masters**、**Split "Others" into individual speakers**、**Recognise speakers across meetings**、**Remove speaker echo from recordings**、**Voice trigger** です。[録音](/docs/recording/)をご覧ください。
-- **Transcription**：文字起こしの言語（Auto-detect または固定の言語）、Whisperモデル（このMac上で動作し、一度だけダウンロードされます）、任意の **Custom model file** です。
-- **Storage**：このMacで録音が使っているディスク容量、容量の上限、古い録音の自動削除、**Free up space now**、復旧できる録音です。[ストレージ](/docs/storage/)をご覧ください。
+## アカウントと場所
 
-## Notes & AI
+- **ワークスペース** には、作業できる場所が一覧表示されます。
+- **ログインと復旧** では、サインインとサインアウト、パスワードの変更、アクセスの回復を行います。サインアウトしても、「このMac上」の内容は残ります。
+- **セッションとデバイス** には、サインイン中の場所が表示されます。
+- **組織**、**メンバーとアクセス**、組織の処理設定は、組織で表示されます。変更できる内容はロールによります。[個人と組織](/docs/organizations/)をご覧ください。
+- **アカウントの閉鎖** はIndexOneアカウントを削除します。個人と組織で表示されます。
 
-- **Notes**：会議ノートの書き方と整理の仕方です。**Summary style** と独自のテンプレート、**Your typed notes** の扱い、ノートの言語、**Workspace glossary**、**Flag potentially unsupported claims**、**Automatic filing** があります。[ノート](/docs/notes/)をご覧ください。
-- **AI Models**：各ワークスペースで、誰が文字起こし、ノート、回答を作るか。Ivy on this Mac のダウンロードと、Local AI server。[ワークスペースごとのAI](/docs/ai-models/)と[ローカルAIサーバー](/docs/local-ai-server/)をご覧ください。
-- **Ivy**：アシスタントの動作と、記憶する内容です。会議中の音声アシスタントとプロアクティブなヒント、ノートアシスタント、会議をまたぐ記憶、検索インデックス、週次のVault監査、端末内のIvyをメモリに保持する時間があります。[Ivy](/docs/ivy/)をご覧ください。
-- **Connectors**：Ivyが使えるツール（Web検索、Jira、Slack、Notion、ClickUp。許可するまですべてオフ）、Claude CodeとCodex用の **AI connections**、そして **Local server for Claude** です。[Ivyにできること](/docs/ivy-tools/)と[ローカルMCPサーバー](/docs/mcp/)をご覧ください。
+## アプリとプライバシー
 
-## Plugins
+| ページ | 設定する内容 |
+| --- | --- |
+| **外観とショートカット** | テーマ、アクセントカラー、アプリの言語、透明な背景、エディターのツールバー |
+| **ロックと保護** | アプリのロックと保護フォルダー。Macのみ。[アプリとフォルダーをロックする](/docs/app-lock/)をご覧ください |
+| **録音の保護** | ロックされたフォルダーと、キーを失った場合の対処。「このMac上」のみ |
+| **コピーと書き出し** | [バックアップ](/docs/backups/)と書き出し |
+| **デバイス上** | このMacで使用している容量。Macのみ。[ストレージ](/docs/storage/)をご覧ください |
+| **ファイルと保存期間** | アカウントのファイルと録音の保存期間。個人と組織のみ |
+| **データの読み込み** | ノートやファイルの取り込み。[読み込みと書き出し](/docs/imports-and-export/)をご覧ください |
+| **ゴミ箱** | 削除した項目の復元や削除 |
 
-このグループは、作業中の場所で、設定を持つプラグイン（**Screen recording**、**Languages**、**Study notes** など）がオンになっているときだけ表示されます。各プラグインの設定は、ここのセクションになります。プラグインのインストールと削除は、Plugins画面で行います。[プラグイン](/docs/plugins/)をご覧ください。
+## プランとサポート
 
-## Organization
+- **プランと使用量** には、プランと利用状況が表示されます。アカウントの場所では、支払いと請求書も確認できます。[プランと課金](/docs/plans-and-billing/)をご覧ください。
+- **問題を報告** には、あなたの報告と、エラーレポートと使用統計のスイッチがあります。
+- **診断** は、許可、モデル、接続を確認します。[サポートを受ける](/docs/diagnostics/)をご覧ください。
+- **アップデート** には、バージョン、新しいバージョン、法的文書が表示されます。
 
-- **Plan and usage** と **Billing and seats**：プラン、その利用枠をどれだけ使ったか、組織の席数が表示されます。プランの購入と変更はWebアプリで行います。[プランと課金](/docs/plans-and-billing/)をご覧ください。
-- **Account**：サインアウト中は、サインインフォームそのものです。サインイン中は、サインインしているアカウントと **Sign out** が表示されます。廃止された共有機能の **Old shared links** もここに一覧され、停止できます。アカウントを削除するには、Web版IndexOneにサインインし、Settings › Account で **Delete account** を選びます。
-- **Organization**：スペース切り替えで組織を選んでいるときに表示されます。General（名前、AI processing、アクセス）、Members、Spaces & access、Storage のタブと、組織にインストールした各プラグインのタブがあります。[組織](/docs/organizations/)をご覧ください。
+## 見た目や言語を変える
 
-## Privacy & Data
+1. 設定 › 外観とショートカット を開きます。
+2. テーマを「ライト」「ダーク」「システム」から選びます。
+3. アクセントカラーを選びます。
+4. **アプリの言語** で言語を選ぶか、システムの初期設定のままにします。
 
-- **Cloud storage**：サインイン中に表示されます。すべてのスペースと組織を通じて、IndexOneアカウントに録音またはアップロードしたすべてのものです。[ストレージ](/docs/storage/)をご覧ください。
-- **Privacy & Security**：**App lock**、テキストが外に出る前に削除されるもの（名前のマスクを含む）、クラウド処理への同意、ノート内の画像、ロックされたフォルダ、アップデートの確認、**Send anonymous usage statistics** です。[アプリロック](/docs/app-lock/)、[秘匿処理](/docs/redaction/)、[Macから出ていくもの](/docs/data-flow/)をご覧ください。
-- **Imports**：Notion、Obsidian、Markdownファイル、Apple Notesからノートを取り込み、IndexOneのバックアップを復元し、Web版IndexOneとフォルダをやり取りします。[インポートとエクスポート](/docs/imports-and-export/)をご覧ください。
-- **Backups**：すべてをプレーンなMarkdownとして保存します。IndexOneで復元できます。[バックアップとヘルスチェック](/docs/backups/)をご覧ください。
-- **Health Check**：IndexOneに必要なものがすべて動作しているかを確認します。[バックアップとヘルスチェック](/docs/backups/#health-check)をご覧ください。
-- **Developer**：開発者モードとアプリのログです。[開発者モードと診断](/docs/diagnostics/)をご覧ください。
+アプリの言語を変えても、文字起こしやノートの言語は変わりません。[言語](/docs/languages/)をご覧ください。
 
-## Help
+**透明な背景** が効かない場合は、macOSで「透明度を下げる」がオンになっていないか確認してください。macOSの設定が優先されます。
 
-- **Feedback**：報告したバグや送ったアイデアと、そのステータス、チームからの返信です。[フィードバックを送る](/docs/feedback/)をご覧ください。
-- **About**：使用中のバージョン、**Check for updates** とアップデートのインストール、IndexOneが使っているオープンソースのモデルです。[インストールとアップデート](/docs/install-and-updates/)をご覧ください。
+## 初回セットアップをやり直す
+
+設定 › アップデート › その他 を開き、**もう一度セットアップ** を選びます。許可とモデルをもう一度確認できます。

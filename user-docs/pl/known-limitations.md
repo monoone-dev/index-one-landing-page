@@ -1,43 +1,54 @@
 ---
 title: Znane ograniczenia
-description: Czego IndexOne nie robi lub czego potrzebuje, zanim zadziała: wymagania dla Maca i macOS, długość nagrania, pamięć, konta i kontrola prywatności.
-keywords: znane ograniczenia, wymagania, apple silicon, intel, macos, limit nagrania, pamięć, offline, maskowanie nazw, limity
+description: Sprawdź wymagania i granice IndexOne, w tym wersje Maca i macOS, długość nagrań, maskowanie imion, blokady folderów i pracę offline.
+keywords: znane ograniczenia, wymagania, apple silicon, macos, limit nagrania, długość wideo, pamięć, offline, maskowanie imion, kopie zapasowe
 ---
 
-Ta strona wymienia ograniczenia IndexOne, na które możesz trafić, opisane wprost. Każde z nich jest prawdziwe dla dostarczonej aplikacji.
+Zajrzyj na tę stronę, zanim zaczniesz polegać na IndexOne w czymś ważnym, albo gdy na Twoim Macu brakuje jakiejś funkcji.
 
 ## Mac i macOS
 
-- IndexOne działa na Macach z Apple Silicon (M1 lub nowszy) z macOS 13.4 lub nowszym. Maców z procesorem Intel nie obsługujemy od wersji 3.19. Zobacz [Instalacja i aktualizacje](/docs/install-and-updates/).
-- Nagrywanie ekranu wymaga macOS 14 lub nowszego i wtyczki Screen recording. W starszych systemach ta opcja jest ukryta. Zobacz [Nagrywanie ekranu](/docs/screen-recording/).
+- IndexOne wymaga Maca z układem Apple (M1 lub nowszym) i macOS 13.4 lub nowszego. Nie działa na komputerach Mac z procesorem Intel.
+- [Nagrywanie ekranu](/docs/screen-recording/) wymaga macOS 14 lub nowszego.
+- Ivy na tym Macu potrzebuje wystarczającej pamięci. Jeśli Twój ma jej za mało, w Ustawienia › Przetwarzanie › Więcej widać komunikat **Ten Mac ma za mało pamięci dla Ivy.** Możesz tam wybrać inne AI. Zobacz [Wybierz swoje AI](/docs/ai-models/).
 
-## Nagrywanie
+## Długość nagrań
 
-- Nagranie przetwarzane na tym Macu zatrzymuje się po 4 godzinach. IndexOne ostrzega Cię, zanim dojdzie do limitu.
-- Nagranie przetwarzane na serwerach IndexOne, z Ivy on the web, zatrzymuje się po 2 godzinach.
-- Gdy pamięć Twojego konta IndexOne jest pełna, nowe przesyłane pliki i nagrania na Twoje konto są wstrzymane, dopóki nie zwolnisz miejsca. Zobacz [Pamięć](/docs/storage/).
-- Jeśli organizacja wyłączy przetwarzanie na serwerach IndexOne, nagranie zapisane w jej przestrzeni nie dostaje z serwera transkrypcji ani notatki, dopóki właściciel lub administrator nie włączy go z powrotem.
+| Co nagrywasz lub importujesz | Maksymalna długość |
+| --- | --- |
+| Nagranie w miejscu „Na tym Macu” albo w Osobistych, gdy transkrypcję tworzy Twój Mac | 4 godziny |
+| Nagranie przetwarzane na serwerach IndexOne | 2 godziny |
+| Nagranie zapisane w organizacji | 2 godziny |
+| Importowane wideo | 2 godziny |
 
-## Ivy on this Mac
+IndexOne ostrzega 10 minut przed osiągnięciem limitu nagrania. Przy dłuższym spotkaniu zakończ nagranie i rozpocznij kolejne. Mała ilość miejsca na koncie może dodatkowo skrócić ten czas.
 
-- Każdy model Ivy wymaga minimalnej ilości pamięci. Jeśli Twój Mac ma jej mniej, niż potrzebuje model, Settings › AI Models pokazuje „This Mac doesn't have enough memory for Ivy”. IndexOne wybiera model, który mieści się w pamięci Twojego Maca. Zobacz [Modele AI](/docs/ai-models/).
-- Modele są pobierane raz, zanim będą mogły działać. Do tego czasu Ivy on this Mac nie jest dostępna.
+## Prywatność
 
-## Konta i internet
+- **Imiona i nazwiska trafiają do zewnętrznego AI.** W wersji 3.42 nie można pobrać modelu maskowania imion, więc maskowanie działa tylko na komputerach Mac, które już go mają. Nawet tam może coś pominąć. Zobacz [Maskowanie i przetwarzanie w chmurze](/docs/redaction/).
+- **Obrazów nie da się zamaskować.** Jeśli zezwolisz na wysyłanie obrazów, twarze, pismo odręczne i tekst na nich trafiają w niezmienionej postaci.
+- **Treści na koncie nie są szyfrowane end-to-end.** Zobacz [Co opuszcza Twojego Maca](/docs/data-flow/).
 
-- Przestrzenie Personal i organizacji wymagają zalogowania oraz połączenia przy pierwszym ładowaniu. Potem ich kopia na tym Macu otwiera się offline, a zmiany są wysyłane, gdy znów jesteś online.
-- Ivy on the web wymaga połączenia z siecią.
-- Przeglądanie i instalowanie wtyczek oraz umiejętności Ivy wymaga konta IndexOne. Zainstalowane wtyczki działają dalej offline.
+## Blokady
 
-## Kontrola prywatności
+- Chronione foldery działają tylko w miejscu „Na tym Macu”.
+- Zablokowanie aplikacji nie zatrzymuje trwającego nagrania.
+- Udostępnianie ekranu jest wykrywane po oknach znanych aplikacji, więc można je przeoczyć.
+- Chroniony folder otwiera się tylko kluczem z Pęku kluczy danego Maca. Jeśli klucz przepadnie, zawartości nie da się odzyskać. Zobacz [Blokada aplikacji i folderów](/docs/app-lock/).
 
-- Maskowanie nazw jest wyłączone, dopóki nie pobierzesz jego modelu, i obejmuje nazwy tylko po polsku i angielsku. Nie może działać podczas nagrywania. Zobacz [Redakcja danych i przetwarzanie w chmurze](/docs/redaction/).
-- Twarzy, pisma odręcznego ani niczego innego widocznego na obrazie nie da się zamaskować. Obrazy opuszczają Maca tylko wtedy, gdy włączysz **Send note images to the AI model** albo pozwolisz Claude Code lub Codex obejrzeć obrazy importowanego wideo. W przestrzeniach Personal i organizacji Study notes i pytania o obrazy wysyłają wybrane obrazy lub klatki wideo do dostawcy AI w chmurze.
-- Gdy przetwarzanie w chmurze zostanie dozwolone, w ustawieniach nie ma przełącznika, który by to cofał. Aby przestać, wybierz Ivy on this Mac dla każdej przestrzeni.
-- Blokada aplikacji nie zatrzymuje nagrywania ani podłączonych aplikacji. Aplikacja AI podłączona przez lokalny serwer MCP może nadal czytać przestrzenie, na które zezwoliłeś, gdy aplikacja jest zablokowana. Zobacz [Blokada aplikacji i Touch ID](/docs/app-lock/).
-- Blokady i ochrona są dostępne tylko w On this Mac, nie w przestrzeniach Personal ani organizacji.
+## Kopie zapasowe
 
-## Kopie zapasowe i przeprowadzka na nowego Maca
+- Kopie nie obejmują dźwięku, nagrań ekranu, zadań, kosza ani chronionych folderów.
+- Pliki kopii nie są szyfrowane.
+- Nie ma kopii według harmonogramu. Zobacz [Kopie zapasowe](/docs/backups/).
 
-- Kopie zapasowe pomijają zablokowane foldery, nawet gdy są odblokowane na czas tej sesji. Nie obejmują też Kosza, zadań ani elementów udostępnionych Tobie. Wszystko inne jest zapisywane bez szyfrowania w wybranym przez Ciebie folderze. Zobacz [Kopie zapasowe](/docs/backups/).
-- Klucz szyfrujący Twoją bibliotekę zostaje w Pęku kluczy poprzedniego Maca. Aby przenieść się na nowego Maca, zrób kopię zapasową z włączoną opcją **Restorable in IndexOne**, a potem przywróć ją na nowym Macu w Settings › Imports.
+## Praca offline
+
+- Miejsce „Na tym Macu” działa offline po pobraniu modeli, o ile używasz Ivy na tym Macu.
+- Osobiste i organizacje potrzebują połączenia za pierwszym razem. Potem możesz otwierać kopię na Macu offline, a Twoje zmiany zostaną wysłane po powrocie do sieci.
+- Claude Code, Codex, Ivy w sieci i połączone usługi wymagają połączenia.
+
+## Osobiste i organizacje
+
+- Gdy na koncie skończy się miejsce na dane, nowe nagrania i przesyłanie na konto są wstrzymane. Zobacz [Miejsce na dane](/docs/storage/).
+- Źródła w odpowiedziach Ivy pokazują czas w nagraniu tylko w Osobistych i organizacjach. W miejscu „Na tym Macu” źródło otwiera nagranie bez czasu.

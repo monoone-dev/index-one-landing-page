@@ -1,101 +1,83 @@
 ---
 title: Co opuszcza Twojego Maca
-description: Co IndexOne trzyma na Macu, trzy małe komunikaty wysyłane domyślnie i co wychodzi tylko na Twoje życzenie, wraz ze sposobem wyłączenia każdego z nich.
-keywords: prywatność, przepływ danych, sieć, sprawdzanie aktualizacji, statystyki użycia, telemetria, logowanie, chmura, offline, co opuszcza maca
+description: Sprawdź, co IndexOne trzyma na Macu, co wysyła domyślnie i jak to wyłączyć, a co opuszcza Maca dopiero wtedy, gdy tak zdecydujesz.
+keywords: prywatność, przepływ danych, sieć, sprawdzanie aktualizacji, statystyki użycia, raporty o błędach, telemetria, przetwarzanie w chmurze, konto, offline, wywołania modeli
 ---
 
-IndexOne jest zbudowany tak, aby przede wszystkim działać na Twoim Macu. Ta strona wymienia każdy rodzaj ruchu sieciowego w IndexOne: co nigdy nie opuszcza Maca, trzy małe komunikaty wysyłane domyślnie i wszystko, co wychodzi dopiero po Twoim wyborze.
+Ta strona pomaga zdecydować, co pozwalasz IndexOne wysyłać: co zostaje na Macu, co wychodzi domyślnie, a co dopiero po Twoim wyborze.
 
+## Co zostaje na tym Macu
 
-O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+Gdy pracujesz w miejscu **Na tym Macu**, a tekst pisze **Ivy na tym Macu**, Twoje treści powstają i zostają na Twoim komputerze:
 
-## Zostaje na tym Macu
+- nagrania dźwięku i ekranu
+- transkrypcje, tworzone przez model mowy na Twoim Macu
+- notatki, zadania, przypomnienia, osoby i tematy
+- pytania do Ivy, jej odpowiedzi i indeks wyszukiwania
+- klucze szyfrowania, przechowywane w Pęku kluczy macOS
 
-Dopóki pracujesz w **On this Mac** i jako AI masz **Ivy on this Mac**, Twoja zawartość nie opuszcza Maca:
+Nie potrzebujesz do tego konta. Po pobraniu modeli działa to bez połączenia z siecią.
 
-- Dźwięk nagrań i wideo z ekranu, jeśli nagrywasz ekran.
-- Transkrypcje. Whisper transkrybuje na tym Macu.
-- Notatki, spotkania, zadania, przypomnienia oraz osoby i tematy, które IndexOne w nich znajduje.
-- Odpowiedzi od Ivy działającej na tym Macu i indeks wyszukiwania stojący za funkcją Ask.
-- Klucze szyfrujące Twoją bibliotekę i zablokowane foldery.
+## Co IndexOne wysyła domyślnie
 
-Lokalny serwer MCP, który pozwala aplikacjom AI na Twoim Macu czytać IndexOne, również działa na tym Macu. Zobacz [MCP](/docs/mcp/).
+Żadna z tych wiadomości nie zawiera spotkań, notatek, transkrypcji ani nazw plików.
 
-## Wychodzi domyślnie
-
-Trzy małe komunikaty są wysyłane bez Twojego udziału. Żaden z nich nie zawiera spotkań, notatek, transkrypcji ani nagrań, a sprawdzanie aktualizacji i statystyki użycia możesz wyłączyć. Sprawdzanie wersji kończy się razem ze sprawdzaniem aktualizacji, chyba że na tym Macu kiedykolwiek zalogowano jakieś konto.
-
-| Co | Dokąd trafia | Co wysyła | Jak to wyłączyć |
-| --- | --- | --- | --- |
-| Sprawdzanie aktualizacji | GitHub, gdzie publikowany jest IndexOne | Zapytanie o najnowszą wersję IndexOne. Bez spotkań, notatek i danych konta | Settings › Privacy & Security › Update check › **Check for updates on launch** |
-| Sprawdzanie wersji | Serwer IndexOne | Przy uruchomieniu, a potem co godzinę: pytanie, czy Twoja wersja jest nadal obsługiwana, wraz z wersją aplikacji. Bez spotkań, notatek i danych konta | Działa, dopóki **Check for updates on launch** jest włączone. Jeśli na tym Macu kiedykolwiek zalogowano jakieś konto, działa dalej mimo wyłączonego przełącznika |
-| Statystyki użycia | Serwer IndexOne | Raz dziennie: losowy identyfikator instalacji, wersja aplikacji, wersja macOS, typ procesora, język systemu i informacja, czy jesteś zalogowany | Settings › Privacy & Security › Usage statistics › **Send anonymous usage statistics** |
-
-Sprawdzanie aktualizacji działa raz przy uruchomieniu. Sprawdzanie wersji działa przy uruchomieniu, a potem co godzinę, i pyta serwer IndexOne tylko o to, czy używana przez Ciebie wersja jest nadal obsługiwana. Przy wyłączonym sprawdzaniu aktualizacji przycisk **Check for updates** w Settings › About nadal działa, bo to Ty o to prosisz. Gdy zgodzisz się na aktualizację, IndexOne pobiera ją z publicznej strony wydań na GitHubie i przed instalacją sprawdza jej podpis. Zobacz [Instalacja i aktualizacje](/docs/install-and-updates/).
-
-Statystyki użycia są wysyłane po raz pierwszy krótko po uruchomieniu, a potem najwyżej raz dziennie. Gdy przełącznik jest wyłączony, nic nie jest wysyłane.
-
-> [!NOTE]
-> Jeśli jesteś zalogowany na swoje konto IndexOne, codzienny komunikat o użyciu jest wysyłany z logowaniem Twojego konta, tak jak inne zapytania do konta. Wyłącz przełącznik, jeśli nie chcesz, aby był wysyłany.
-
-## Wychodzi tylko na Twoje życzenie
-
-Wszystko poniżej dzieje się dopiero wtedy, gdy to włączysz, zalogujesz się lub naciśniesz przycisk.
-
-| Co wybierasz | Co opuszcza Twojego Maca | Dokąd trafia |
+| Co | Co zawiera | Jak wyłączyć |
 | --- | --- | --- |
-| Logowanie | Twoje dane logowania albo logowanie przez Apple, Google lub GitHub | Serwer IndexOne |
-| Zapis w przestrzeni Personal lub organizacji | Spotkanie lub notatka, z nagraniem, transkrypcją, notatką i plikami | Twoje konto IndexOne |
-| Ivy w sieci | Nagrania i pytania, potrzebne do transkrypcji, notatki i odpowiedzi; w przypadku Study notes i pytań o obrazy także wybrane obrazy lub klatki wideo | Serwery IndexOne i jego dostawca modeli AI |
-| Claude Code lub Codex | Transkrypcje, notatki i pytania, z wcześniej usuniętymi danymi osobowymi | Anthropic (Claude Code) lub OpenAI (Codex), przez program na Twoim Macu |
-| Lokalny serwer AI na innym komputerze | Tekst spotkania, z wcześniej usuniętymi danymi osobowymi | Tylko adres, który wpisałeś i potwierdziłeś |
-| Obrazy w notatkach | Do czterech obrazów na pytanie albo do 36 klatek nagrania ekranu na notatkę | Claude Code |
-| Obrazy z importowanego wideo | Klatki wideo, odczytywane, aby umieścić w notatce do 45 zrzutów ekranu, tylko jeśli zezwolisz na to dla danego wideo | Claude Code lub Codex |
-| Konektory | Twoje zapytanie wyszukiwania, z wcześniej usuniętymi danymi osobowymi | Brave, Jira, Slack, Notion lub ClickUp |
-| Wtyczki i umiejętności Ivy | Twoja prośba o przeglądanie, instalację lub włączenie | Twoje konto IndexOne |
-| Opinie | Twoje zgłoszenie oraz zrzut ekranu, obrazy i szczegóły techniczne, które zostawisz załączone | Serwer IndexOne |
-| Raporty błędów | Tylko jeśli się zgodzisz: typ błędu, miejsce w kodzie, wersja aplikacji i systemu, szablon ekranu i losowy numer raportu. Bez spotkań, notatek, tekstu błędu, konta ani e-maila. Wyłączysz to w Settings › Privacy & Security | Serwer IndexOne |
-| Pobieranie modeli | Żądanie pobrania. Bez treści spotkań | Hugging Face |
+| Sprawdzanie aktualizacji, raz przy każdym uruchomieniu | Zapytanie do GitHub o najnowszą wersję, z nazwą i wersją aplikacji | Ustawienia › Aktualizacje › Więcej › **Sprawdzaj aktualizacje przy uruchomieniu** |
+| Sprawdzanie wersji, przy uruchomieniu, a potem co godzinę | Wersję Twojej aplikacji, wysyłaną do IndexOne, aby sprawdzić, czy jest nadal wspierana | Tym samym przełącznikiem, jeśli na tym Macu nie używano konta |
+| Statystyki użycia, najwyżej raz dziennie | Losowy identyfikator instalacji, wersję aplikacji, wersję macOS, typ procesora, język i region systemu | Ustawienia › Zgłoś problem › **Wysyłaj statystyki użycia** |
+| Pomocnicze modele mowy, gdy nagranie potrzebuje ich po raz pierwszy | Żądanie pobrania z Hugging Face | Ustawienia › Dźwięk i mówcy › **Pomijaj ciszę** i **Rozróżniaj głosy w nagraniu**, przed pierwszym nagraniem |
 
-### Przestrzenie osobiste i organizacji
+Po tym, jak na tym Macu użyto konta, sprawdzanie wersji działa nawet przy wyłączonym przełączniku. Statystyki użycia są wysyłane bez Twojego konta.
 
-Przełącznik przestrzeni na górze paska bocznego ma pozycje **On this Mac**, **Personal** i Twoje organizacje. On this Mac istnieje tylko na Twoim Macu. Przestrzenie Personal i organizacji znajdują się na Twoim koncie IndexOne, więc ich zawartość jest przechowywana na serwerach IndexOne. Zobacz [Organizacje](/docs/organizations/).
+## Co opuszcza Maca tylko za Twoim wyborem
 
-Personal i każda organizacja, do której należysz, trzymają też zaszyfrowaną kopię na tym Macu, więc otwierają się bez połączenia z siecią. Zmiany zrobione offline są wysyłane, gdy znów jesteś online. Aby wyjąć nagranie z organizacji, wybierz **Move to On this Mac** w menu spotkania; od tej chwili zostaje ono tylko na tym Macu.
+### Zgłoszenia do IndexOne
 
-### Gdzie działają przestrzenie w chmurze
+- **Raporty o błędach.** IndexOne raz pyta, czy je wysyłać. Jeśli się zgodzisz, raport zawiera typ i kod błędu, miejsce w kodzie aplikacji, wersje aplikacji i macOS, czas, rodzaj ekranu i losowy identyfikator raportu. Pomija tekst błędu, Twoje treści i konto. Zmienisz to w Ustawienia › Zgłoś problem › **Wysyłaj raporty o błędach**.
+- **Opinie.** Napisane przez Ciebie zgłoszenie trafia do IndexOne razem z obrazami i danymi technicznymi, które w nim zostawisz. IndexOne sprawdza potem, czy są odpowiedzi. Zobacz [Uzyskaj pomoc](/docs/diagnostics/).
 
-Serwery i bazę danych IndexOne hostujemy w Unii Europejskiej (AWS, Szwecja). W domyślnym trybie Ivy w chmurze tekst potrzebny do zadania trafia do Anthropic, który może go przetwarzać poza EOG. W przypadku Study notes i pytań o obrazy trafiają tam też wybrane obrazy lub klatki wideo. Szczegóły znajdziesz w [Polityce prywatności](https://app.index-one.io/legal/polityka-prywatnosci.html).
+### Twoje konto
 
-### AI w chmurze
+- **Logowanie** wysyła Twoje dane logowania do IndexOne albo korzysta z Apple, Google lub GitHub.
+- **Osobiste i organizacje** przechowują swoje treści na serwerach IndexOne: notatki, transkrypcje i nagrania. Dotyczy to także spotkań transkrybowanych na Twoim Macu. Zaszyfrowana kopia zostaje na Macu, aby można ją było otworzyć offline.
+- **Ivy w sieci** wysyła na serwery IndexOne Twoje nagrania w niezmienionej postaci i Twoje pytania. Serwery tworzą transkrypcję, notatkę i odpowiedzi z pomocą zewnętrznych dostawców AI.
+- Gdy masz zalogowane konto, IndexOne regularnie łączy się ze swoimi serwerami, aby synchronizować dane, sprawdzić plan i szukać odpowiedzi na Twoje zgłoszenia.
 
-Każda przestrzeń robocza ma jedno ustawienie AI w Settings › AI Models › AI in this workspace. **Ivy on this Mac** i Local AI server na tym Macu zachowują wszystko tutaj. Te wybory wysyłają treści poza Maca:
+> [!IMPORTANT]
+> Treści w Osobistych i organizacjach nie są szyfrowane end-to-end. IndexOne jako operator może je czytać na swoich serwerach. Blokady na Twoim Macu tego nie zmieniają.
 
-- **Ivy on the web** (Personal i organizacje): nagrania trafiają na serwery IndexOne, które tworzą transkrypcję, notatkę i odpowiedzi. W przypadku Study notes i pytań o obrazy wybrane obrazy lub klatki wideo trafiają też do dostawcy modeli AI.
-- **Claude Code** i **Codex**: nagrania są transkrybowane na tym Macu. Transkrypcja, notatki i pytania trafiają do Anthropic lub OpenAI przez program `claude` lub `codex` na Twoim Macu. Adresy e-mail, numery kart i kont bankowych oraz numery telefonów są wcześniej usuwane, a także imiona i nazwiska, jeśli włączysz ich maskowanie.
+[Polityka prywatności](https://app.index-one.io/legal/en/privacy-policy.html) wymienia dostawców, lokalizacje serwerów i okresy przechowywania danych.
 
-Claude Code i Codex pozostają wyłączone, dopóki raz nie zezwolisz na przetwarzanie w chmurze w Settings › Privacy & Security › Cloud processing. Pytanie Ivy w sieci wymaga tej samej zgody. W [Redakcji danych i przetwarzaniu w chmurze](/docs/redaction/) znajdziesz, co jest usuwane i jak zobaczyć, co wysłano.
+### AI poza tym Makiem
 
-### Local AI server
+IndexOne najpierw usuwa z tekstu adresy e-mail, numery telefonów, numery kart i numery kont bankowych. Obrazy idą w niezmienionej postaci. Imiona i nazwiska zostają, chyba że na Twoim Macu działa maskowanie imion. Zobacz [Maskowanie i przetwarzanie w chmurze](/docs/redaction/).
 
-Local AI server pod adresem `localhost` na tym Macu zachowuje wszystko tutaj. Serwer pod każdym innym adresem jest używany dopiero po potwierdzeniu przez Ciebie dokładnie tego adresu, dostaje takie samo usuwanie danych jak dostawca w chmurze, a IndexOne łączy się tylko z adresem, który wpisałeś. Zobacz [Local AI server](/docs/local-ai-server/).
+| Co włączasz | Co jest wysyłane | Dokąd trafia |
+| --- | --- | --- |
+| Claude Code | Transkrypcje, pytania i fragmenty znalezione przez Ivy | Anthropic |
+| Codex | Ten sam tekst | OpenAI |
+| Lokalny serwer AI na innym komputerze | Ten sam tekst, nigdy obrazy | Potwierdzony przez Ciebie adres |
+| **Wysyłaj obrazy z notatek do modelu AI** | Do czterech obrazów z notatek z pytaniem albo do 36 kadrów nagrania ekranu ze spotkaniem | Anthropic, przez Claude Code |
+| Obrazy z importowanego wideo | Kadry tego jednego wideo; IndexOne pyta za każdym razem | Anthropic lub OpenAI |
+| **Reguły, potem zapytaj model** w automatycznym odkładaniu | Twoją instrukcję, tytuły, nazwy folderów, miesiąc i rodzaj każdego elementu, do trzech etykiet (osoby, tematy, tagi) i pierwszy wiersz notatki bez tytułu | AI, z którego korzystasz |
 
-### Konektory
+Claude Code i Codex pozostają wyłączone, dopóki nie zezwolisz na przetwarzanie w chmurze. Aby je zatrzymać, wybierz **Wyłącz** w sekcji **Przetwarzanie w chmurze** w Ustawienia › Przetwarzanie. Lokalny serwer AI na tym Macu niczego nie wysyła na zewnątrz.
 
-Wyszukiwanie w sieci, Jira, Slack, Notion i ClickUp w Settings › Connectors są domyślnie wyłączone. Każdy z nich prosi o jednorazową zgodę, zanim cokolwiek wyśle, i wysyła tylko Twoje zapytanie wyszukiwania, wcześniej oczyszczone z danych, nigdy Twoje notatki ani transkrypcje. Ich klucze i tokeny zostają w Keychain na Twoim Macu.
+### Usługi i inne aplikacje
 
-### Wtyczki i umiejętności Ivy
+- **Połączenia z usługami** są wyłączone, dopóki nie zgodzisz się na każde z nich. Wyszukiwarka Brave, Jira, Slack i Notion dostają zapytanie z usuniętymi tymi samymi danymi. Z ClickUp IndexOne odczytuje ostatnio zaktualizowane zadania i nie wysyła zapytania.
+- **Dodane przez Ciebie serwery MCP** dostają zapytania Ivy po Twojej zgodzie.
+- **Moi agenci** pozwala aplikacjom AI na tym Macu czytać Twoje notatki. Połączenie zostaje na Macu, ale aplikacja, która czyta notatkę, może ją wysłać do swojego dostawcy. Zobacz [Połącz aplikacje AI przez MCP](/docs/mcp/).
+- **Wtyczki i umiejętności Ivy** z katalogu online są wczytywane przez Twoje konto.
+- **Modele mowy, Ivy i wyszukiwania** są pobierane z Hugging Face na Twoje polecenie.
 
-Przeglądanie, instalowanie i włączanie wtyczek oraz umiejętności Ivy wymaga Twojego konta IndexOne. Po zainstalowaniu wtyczki działają dalej, gdy Mac jest offline. Zobacz [Wtyczki](/docs/plugins/) i [Umiejętności Ivy](/docs/ivy-skills/).
+## Sprawdź, co trafiło do AI
 
-### Opinie
+1. Przełącz się na **Na tym Macu**.
+2. Otwórz Ustawienia › Wywołania modeli.
+3. Wybierz ostatnie 7, 30 lub 90 dni.
+4. W sekcji **Ostatnie wywołania** wybierz **Szczegóły**, aby zobaczyć cel, model, czas i liczbę usuniętych danych.
 
-**Send feedback** wysyła zespołowi IndexOne Twój tytuł i tekst. Twoje notatki, nagrania i transkrypcje nigdy nie są załączane. Zrzut ekranu okna, dodane przez Ciebie obrazy i szczegóły techniczne (wersja aplikacji i systemu, ekran, na którym byłeś, język i ewentualny kod błędu) są wysyłane tylko wtedy, gdy zostawisz je w zgłoszeniu. Zrzut ekranu pokazuje wszystko, co jest w oknie, więc sprawdź go przed wysłaniem. Zobacz [Opinie](/docs/feedback/).
-
-### Pobieranie modeli
-
-Modele Whisper, Ivy, wykrywania mówców, wyszukiwania semantycznego i maskowania imion i nazwisk są pobierane z Hugging Face, gdy je konfigurujesz albo gdy funkcja po raz pierwszy ich potrzebuje. Pobieranie nie wysyła żadnej treści spotkań.
-
-## Zobacz, co wysłano
-
-Analytics ma panel **What leaves this Mac**. Dla ostatnich 7, 30 lub 90 dni pokazuje wywołania chmury, wysłane tokeny, to, co usunięto przed wysłaniem, oraz każde ostatnie wywołanie z jego miejscem docelowym i modelem. Zobacz [Wykresy i analityka](/docs/graph-and-analytics/).
+Lista zapisuje wywołania, nie zawarty w nich tekst.

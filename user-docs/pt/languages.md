@@ -1,87 +1,70 @@
 ---
-title: Idiomas e tradução
-description: Escolha o idioma das suas notas, traduza a nota e a transcrição de uma reunião, traduza legendas ao vivo e use o plugin Languages e o glossário dele.
-keywords: idiomas, tradução, traduzir, idioma das notas, segundo idioma, comparar com o original, tradução ao vivo, tradução da transcrição, glossário, plugin languages, multilíngue
+title: Idiomas
+description: Defina o idioma da fala, das notas e do app, traduza uma reunião terminada ou as legendas ao vivo e ensine ao IndexOne os nomes e termos que você usa.
+keywords: idiomas, traduzir, tradução, idioma da nota, idioma falado, idioma do app, glossário, tradução ao vivo, segunda versão, plugin, languages
 ---
 
-O IndexOne pode escrever suas notas no idioma que você escolher, seja qual for o idioma da reunião, e traduzir depois a nota e a transcrição de uma reunião. O original nunca é alterado. As legendas ao vivo podem ser traduzidas enquanto você grava. O plugin Languages acrescenta uma segunda cópia de cada nota, um botão de idioma em cada reunião e um glossário.
+Você pode se reunir em um idioma, ler a nota em outro e usar o app em um terceiro. Esta página mostra onde definir cada um e como traduzir uma reunião.
 
-## O idioma das suas notas
+## Definir seus idiomas
 
-Settings › Notes › **Notes language** define o idioma em que Ivy escreve as notas:
-
-- **Auto — match the meeting**: a nota inteira, títulos incluídos, é escrita no idioma falado na reunião.
-- Um idioma: toda nota é escrita nesse idioma, seja qual for o idioma falado.
-
-Essa configuração está disponível sem o plugin. A transcrição mantém o idioma que detectou, ou o que você definiu em Settings › Transcription.
-
-Settings › Notes também tem um **Workspace glossary**: uma grafia por linha, com apelidos opcionais depois de um sinal de igual, para que os nomes saiam do mesmo jeito em todas as notas.
-
-## Traduzir uma reunião
-
-Qualquer reunião com nota ou transcrição pode ser traduzida para inglês, polonês, alemão, espanhol, francês, italiano, português, ucraniano, holandês, chinês ou japonês.
-
-1. Abra a nota ou a transcrição da reunião.
-2. Na barra de tradução, escolha um idioma e selecione **Translate**.
-3. Quando terminar, um seletor alterna entre **Original** e cada tradução.
-
-- As traduções são somente leitura. Volte para Original para editar a nota.
-- Em uma transcrição traduzida, **Show original** coloca a linha original abaixo de cada linha traduzida.
-- Quando o original muda, a tradução é marcada como **Outdated**. **Re-translate** a atualiza.
-- Cada idioma pode ser excluído individualmente com o botão de lixeira.
-- As traduções ficam guardadas com a reunião e são bloqueadas e desbloqueadas junto com a pasta dela.
-
-A tradução usa a IA escolhida para o workspace em Settings › AI Models, com as mesmas configurações de privacidade e a mesma redação (remoção de dados sensíveis) das notas.
-
-## Tradução ao vivo
-
-Durante uma gravação, abra o menu **Translate** no alto do painel Live transcript e escolha um idioma. Cada linha de legenda recebe a tradução logo abaixo. Escolha **Translate: Off** para parar.
-
-Com uma IA no próprio dispositivo, a tradução ao vivo não pode rodar junto com as legendas ao vivo. O IndexOne avisa isso, e a transcrição final é traduzida depois que você para a gravação.
-
-## O plugin Languages
-
-O plugin gratuito Languages funciona no Mac e na web, para você ou para uma organização inteira. Instale-o em **Plugins**, na barra à esquerda. Você precisa ter entrado na conta. Veja [Plugins](/docs/plugins/).
-
-As configurações dele ficam em Settings, em Plugins › Languages:
-
-| Configuração | O que faz |
+| Para mudar | Vá em |
 | --- | --- |
-| Notes language | A mesma configuração de Settings › Notes. |
-| Also write every note in | Uma segunda cópia de cada nota, escrita ao mesmo tempo em outro idioma. Escolha None para desativar. |
-| Quick languages | Os idiomas listados primeiro quando você traduz. |
-| Translate the transcript too | Cada linha da transcrição recebe a tradução, com o original ao lado. |
-| Glossary | Nomes e termos que Ivy mantém como estão ou traduz do seu jeito. |
+| O idioma que as pessoas falam | Ajustes › Som e intervenientes › **Idioma falado** |
+| O idioma em que a Ivy escreve as notas | Ajustes › Notas e modelos › **Idioma da nota** |
+| O idioma do app | Ajustes › Aspeto e atalhos |
 
-### Por gravação
+O **Idioma falado** pode detectar o idioma sozinho. Se a transcrição sair no idioma errado, escolha o seu na lista.
 
-A tela Record ganha uma linha **Note language**. Ela define o idioma da nota desta gravação e mostra o que você costuma usar.
+O **Idioma da nota** vem definido para acompanhar a reunião. Em vez disso, você pode escolher inglês, polonês, alemão, espanhol, francês, italiano, português, ucraniano ou holandês. Para mudar em uma única reunião, escolha **Mais** na tela de gravação antes de começar.
 
-### Em uma reunião
+## Traduzir uma reunião terminada
 
-O plugin acrescenta um botão de idioma à nota:
+Estes passos são para o app para Mac sem o plugin Idiomas.
 
-- **Read in** lista o original e todos os idiomas que a reunião tem, incluindo a sua segunda cópia.
-- **Translate to another language…** traduz a reunião depois. O novo idioma é acrescentado ao botão, e você também pode traduzir a transcrição.
-- **Compare with original** mostra uma tradução e o original lado a lado.
+1. Abra a reunião e escolha **⋯** › **Detalhes, tags e idiomas**.
+2. Abra a aba **Nota da Ivy** ou **Transcrição**, dependendo do que quer traduzir.
+3. Escolha um idioma e selecione **Traduzir**.
+4. Alterne entre o original e a tradução quando quiser.
 
-Um aviso acima de uma nota traduzida diz de qual idioma ela foi traduzida. Uma tradução acompanha as edições do original e se atualiza quando ele muda.
+Chinês e japonês também estão disponíveis aqui, além dos nove idiomas acima.
 
-### Glossário
+Não é possível editar uma tradução. Se você mudar o original, a tradução é marcada como **Desatualizada**. Escolha **Traduzir novamente** para atualizá-la.
 
-Use **Add term** para adicionar um nome ou termo. Para cada um, escolha mantê-lo como está (**Never translate**) ou informe a palavra a usar em um idioma. As traduções mostram "glossary applied" quando o glossário foi usado.
+Quem traduz é a IA que você escolheu para o lugar. Se for o Claude Code ou o Codex, o texto sai do seu Mac. Veja [Escolha sua IA](/docs/ai-models/).
+
+## Traduzir legendas ao vivo
+
+1. Inicie uma gravação no seu Mac.
+2. Escolha **⋯** › **Mostrar todas as legendas**.
+3. Abra o menu **Traduzir: desligado** e escolha um idioma.
+
+O lugar precisa usar o Claude Code ou o Codex, e as legendas são enviadas a ele durante a reunião. Isso não funciona quando o lugar usa um modelo no seu Mac, como a Ivy neste Mac. Nesse caso, o IndexOne traduz a transcrição final depois que você para de gravar.
+
+## Ensinar suas palavras ao IndexOne
+
+Nomes e termos de produto costumam ser ouvidos errado. Adicione-os ao glossário:
+
+1. Abra Ajustes › Notas e modelos.
+2. Em **Glossário**, escolha **Adicionar palavra**.
+3. Digite a grafia correta. Adicione, separadas por vírgulas, outras formas que você vê nas transcrições. Por exemplo, a palavra “Kestrel” com as outras formas “Kestral, Castrel”.
+
+## Ter todas as notas em dois idiomas
+
+O plugin gratuito Idiomas adiciona uma segunda versão a cada nota, por exemplo em polonês ao lado do inglês. Funciona em Pessoal e nas organizações, no Mac e na web. Não está disponível em Neste Mac.
+
+1. Escolha **Plugins** na barra lateral, abra **Idiomas** e instale.
+2. Nos ajustes do plugin, defina **Idioma da nota** e **Segunda versão**.
+3. Ative **Incluir a transcrição** se quiser a transcrição traduzida também.
+
+Em uma reunião, use o botão de idioma para mudar o que você lê, para **Traduzir para outro idioma…** ou para **Comparar com o original**. A tradução é atualizada quando você edita o original.
+
+Para mudar os idiomas de uma única gravação, escolha **Mais** na tela de gravação.
+
+### Manter os termos consistentes
+
+Em **Meu glossário**, escolha **Adicionar termo**. Marque o termo como **Nunca traduzir** ou informe a palavra a usar em cada idioma.
 
 ### Em uma organização
 
-Proprietários e administradores definem os idiomas de toda a organização nas configurações dela:
-
-- **Notes language** substitui a configuração pessoal dos membros dentro da organização. Os membros veem "Notes in (language) — set by (organization)" nas próprias configurações.
-- **Also write every note in** acrescenta uma segunda cópia para toda a organização.
-- **Members can translate for themselves** define se os membros podem adicionar as próprias traduções.
-- A organização pode manter um glossário próprio, usado junto com o seu.
-
-## Páginas relacionadas
-
-- [Gravação e transcrição](/docs/recording/)
-- [Modelos de IA](/docs/ai-models/)
-- [Redação](/docs/redaction/)
+Um administrador define o idioma padrão das notas, a segunda versão, **Quem pode traduzir** e o **Glossário da equipe**. O glossário da equipe é somado ao seu.

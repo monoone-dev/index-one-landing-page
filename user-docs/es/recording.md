@@ -1,91 +1,101 @@
 ---
-title: Grabación y transcripción
-description: Cómo IndexOne graba tu micrófono y, con la captura del audio del sistema activada y el permiso de macOS concedido, el otro lado de una llamada, transcribe en tu Mac con Whisper en modo local o en los servidores de IndexOne en modo servidor, muestra subtítulos en directo y recupera una grabación fallida.
-keywords: grabación, transcripción, whisper, subtítulos en directo, audio del sistema, micrófono, me others, procesar más tarde, recuperar grabación, generar nota de nuevo, límite de cuatro horas, eco, altavoces
+title: Grabar una reunión
+description: Inicia, controla y termina una grabación en tu Mac o en la web, elige el sonido y el destino, procésala más tarde y recupera una interrumpida.
+keywords: grabación, grabar una reunión, micrófono, audio del sistema, subtítulos en directo, barra flotante, procesar más tarde, cola, recuperar, interlocutores, límite, recording, live captions
 ---
 
-IndexOne graba tu micrófono y, con la captura del audio del sistema activada y el permiso de macOS concedido, el otro lado de la llamada, convierte ambos en una única transcripción y después hace que Ivy escriba la nota. En el modo local, IndexOne transcribe la grabación en tu Mac con Whisper. En el modo de procesamiento en servidores (Ivy on the web), la transcripción se genera en los servidores de IndexOne. Esta página explica qué ocurre mientras grabas, qué ajustes influyen y qué hacer cuando una grabación no se convierte en nota.
+Graba una llamada o una conversación en la sala e IndexOne la convierte en una transcripción y una nota. Esta página explica cómo empezar, qué puedes hacer durante la reunión y qué ocurre después.
 
-![Una grabación en curso con Ivy respondiendo a una pregunta junto a la transcripción en directo](shot:record-ivy "Grabando, con la transcripción en directo a la derecha y Ask Ivy abierto sobre la nota")
+## Iniciar una grabación
 
-## Dos flujos, una transcripción
+1. Elige **Grabar una reunión** en la barra lateral.
+2. Mira la línea que hay bajo el título. Muestra el micrófono, si se graba a los demás participantes y dónde se guardará la reunión. Selecciónala para cambiar cualquiera de estos datos.
+3. Avisa a todos de que vas a grabar. Después marca **Los participantes saben que se graba y quién tendrá acceso.**
+4. Elige **Empezar a grabar**.
 
-IndexOne graba dos fuentes por separado:
+En esta pantalla marcas la casilla en cada grabación. La barra flotante, la barra de menús y `⌘R` en otras páginas empiezan sin ella, así que avisa a los demás antes de usarlas. La primera vez que grabas, IndexOne también te pide confirmar que se lo harás saber.
 
-- **Me**: tu micrófono. Elige cuál en Settings › Audio & Capture › Microphone. "System default" sigue la entrada de macOS; un dispositivo elegido vuelve al predeterminado si lo desconectas.
-- **Others**: el sonido de la llamada en tu Mac, de Zoom, Meet, Teams o cualquier otra aplicación. Actívalo o desactívalo con **Capture system audio** en Settings › Audio & Capture. La primera vez, macOS te pide que permitas a IndexOne en Screen & System Audio Recording.
+![La pantalla Grabar una reunión con la casilla de confirmación, el botón Empezar a grabar y la sección Más](shot:record-setup "Comprueba el sonido y el destino antes de empezar")
 
-Cada flujo se transcribe por separado y los dos se combinan por tiempo en una única transcripción Me / Others.
+## Preparar esta grabación
 
-> [!TIP]
-> Usa auriculares cuando captures el audio del sistema. Con altavoces, las voces de los demás participantes también llegan a tu micrófono. Si grabas con altavoces, **Remove speaker echo from recordings** en Settings › Audio & Capture elimina sus voces de la pista de tu micrófono después de cada grabación, en tu Mac.
+Elige **Más** en la pantalla de grabación para cambiar:
 
-## Iniciar y detener
+- **Sonido:** el micrófono, y **Audio del sistema** o **Desactivado** para los demás participantes.
+- **Guardado:** el lugar y la carpeta. Elige **Cambiar** para escoger otros.
+- **Procesamiento:** quién escribe la nota. La elección depende del lugar donde guardas. Consulta [Elige tu IA](/docs/ai-models/).
+- **Nombre de la reunión:** opcional.
+- **Notas de Ivy:** el idioma de la nota. Consulta [Idiomas](/docs/languages/).
 
-Inicia una grabación desde la pantalla Record, la barra de grabación flotante o el icono de IndexOne en la barra de menús. La barra se puede sacar de la ventana principal, de modo que se queda encima de tu llamada.
+Para grabar también la imagen, añade el complemento [Grabación de pantalla](/docs/screen-recording/).
 
-Antes de empezar, la fila **Saves to** de la pantalla Record muestra adónde va la grabación (On this Mac, Personal o un espacio de una organización), una insignia que indica dónde se generan la transcripción y la nota, y cuánto tiempo puedes grabar. La primera vez que grabas, IndexOne te recuerda que avises a todos los asistentes de que se está grabando. Consulta [Organizaciones](/docs/organizations/) para grabar en un espacio.
+### Grabar a los demás participantes
 
-Cuando detienes la grabación, eliges:
+IndexOne graba tu micrófono como **Yo** y el sonido de tu Mac como **Otros**. Lo segundo requiere el permiso **Grabación de pantalla y audio del sistema** de macOS. Si falta, elige **Permitir acceso en macOS** en la pantalla de grabación.
 
-- **Stop and create the note now**: IndexOne termina la transcripción e Ivy escribe la nota.
-- **Process later**: la grabación espera en este Mac en la Processing queue (Browse › Processing queue). Usa **Process now** para una grabación o **Process all** para todas. No se escribe ni se envía nada hasta que la procesas.
+Ponte auriculares. Sin ellos, tu micrófono recoge también las otras voces.
 
-Puedes seguir trabajando mientras se transcribe una grabación larga.
+## Durante la reunión
 
-> [!NOTE]
-> En el espacio «En este Mac» (On this Mac), una sola grabación está limitada a 4 horas. Una grabación procesada en los servidores de IndexOne se detiene a las 2 horas, y una guardada en una organización, a las 2 horas de forma predeterminada. IndexOne te avisa unos minutos antes del límite, y después detiene la grabación y escribe la nota. Cuando grabas en tu cuenta, el tiempo restante también puede estar limitado por tu almacenamiento.
+Una barra roja en la parte superior muestra el tiempo, **Micrófono** para silenciarte y **Finalizar**. Sigue ahí cuando abres otras páginas. **Volver a la grabación** te lleva de vuelta.
 
-### Inicio con manos libres
+En la página de la grabación puedes:
 
-Con **Voice trigger** activado (Settings › Audio & Capture), di "start recording" y IndexOne empieza. Escucha con tu modelo Whisper mientras está inactivo, en tu Mac.
+- escribir en **Mis notas**,
+- elegir **Añadir marcador** para anotar la hora actual en tus notas,
+- elegir **Preguntar a Ivy** para preguntar sobre lo que se lleva de reunión,
+- leer los **Subtítulos en directo**. Para ver el texto completo, elige **⋯** › **Mostrar todos los subtítulos**.
 
-## Transcripción
+![La página de grabación con la barra roja arriba, subtítulos en directo y un campo para tus propias notas](shot:record-ivy "Escribe notas y pregunta a Ivy mientras grabas")
 
-En el modo local, IndexOne transcribe la grabación en tu Mac con Whisper. En el modo de procesamiento en servidores (Ivy on the web), la transcripción se genera en los servidores de IndexOne. Para la transcripción en tu Mac, en Settings › Transcription:
+En el Mac no hay pausa. Silencia el micrófono o termina la grabación. Silenciarte no detiene el sonido de los demás participantes.
 
-- **Language**: Auto-detect, o fuerza un idioma. Forzarlo ayuda cuando hablas sobre todo un idioma, porque la detección automática puede fallar en clips cortos.
-- **Model**: IndexOne recomienda un tamaño para tu Mac y lo descarga una vez. **Show every size** muestra los demás. Los modelos más grandes son más precisos y más lentos.
-- **Custom model file**: indica a IndexOne tu propio archivo de modelo Whisper en su lugar.
+En esta página no hay subtítulos, notas ni el botón Preguntar a Ivy cuando la grabación se procesa en los servidores de IndexOne. La transcripción la tienes después de la reunión.
 
-Extras opcionales en Settings › Audio & Capture:
+## Usar la barra flotante
 
-- **Smart speech detection** omite los silencios para obtener transcripciones más limpias y rápidas. Recomendado.
-- **Keep high-fidelity masters** conserva un archivo aparte de calidad completa para tu micrófono y otro para el audio del sistema. Aproximadamente duplica el espacio en disco que usa una reunión. Expórtalos desde el menú More de la reunión con **Export master (mic)…** y **Export master (system)…**.
-- **Split "Others" into individual speakers** etiqueta a las personas del otro lado como Speaker 1, 2, 3. Es experimental, necesita audio del sistema y descarga unos 40 MB de modelos la primera vez.
-- **Recognise speakers across meetings** reconoce al mismo interlocutor en reuniones posteriores, en tu Mac. Es experimental y opcional, y guarda una huella de voz de los participantes remotos. **Forget** elimina una, **Forget all** las elimina todas.
+Pulsa `⌘⇧R` en cualquier app para mostrar u ocultar una pequeña barra de grabación que se queda por encima de la llamada. Tiene el cronómetro, el micrófono y **Finalizar**. El icono de IndexOne en la barra de menús también puede iniciar y detener una grabación.
 
-## Subtítulos en directo
+## Terminar
 
-Mientras grabas, el panel **Live transcript** muestra subtítulos a medida que la gente habla. Proceden de un pequeño modelo de subtítulos en el dispositivo que IndexOne descarga junto con tu modelo de transcripción; IndexOne nunca ejecuta un modelo grande en directo, para que tu Mac no se caliente. El estado del panel indica qué voces puede seguir, por ejemplo **Me + Others** o **Me only**.
+Elige **Finalizar**. IndexOne guarda la grabación, escribe la transcripción y después la nota. Elige **Abrir la reunión guardada** para ir a ella. Si no has elegido una carpeta, una reunión grabada en este Mac está en Bandeja de entrada › Reuniones. Consulta [Reuniones](/docs/meetings/).
 
-Los subtítulos son solo una vista previa. La transcripción guardada se genera a partir de la grabación completa cuando la detienes. Si los subtítulos se detienen, se pausan para que tu Mac se enfríe o se ocultan porque una carpeta está bloqueada, la grabación en sí continúa. **Restart captions** lo intenta de nuevo.
+### Procesarla más tarde
 
-El panel también puede traducir los subtítulos a medida que llegan. Elige un idioma en el menú **Translate**, en la parte superior del panel. Consulta [Idiomas y traducción](/docs/languages/).
+Si quieres hacer el procesamiento en otro momento, elige **⋯** › **Procesar más tarde** en lugar de **Finalizar**. En la barra flotante, abre la flecha junto a **Finalizar** y elige **Terminar · procesar después**.
 
-Ivy puede responder preguntas durante la reunión. Consulta [Conoce a Ivy](/docs/ivy/#ivy-while-you-record).
+La grabación espera en tu Mac. Para procesarla, abre **Actividad** y después **Abrir cola de procesamiento**. Selecciona las grabaciones y elige **Iniciar**. **Quitar de la cola** deja la grabación en Reuniones.
 
-## Cuando la captura falla
+Esta opción no está disponible para las grabaciones que se procesan en los servidores de IndexOne.
 
-IndexOne te lo indica en pantalla en lugar de continuar en silencio:
+## Límites de duración en el Mac
 
-- Si el audio del sistema se detiene de forma inesperada, IndexOne lo dice y mantiene la grabación de tu micrófono, para que sepas que puede faltar el otro lado.
-- Si un problema de dispositivo o de almacenamiento detiene el audio, IndexOne conserva lo grabado y escribe la nota a partir de eso.
-- Una grabación sin voz muestra "Nothing to send — no speech was recorded" y se queda en este Mac.
+| Dónde se guarda o se procesa | Grabación más larga |
+| --- | --- |
+| En este Mac | 4 horas |
+| Procesada en los servidores de IndexOne | 2 horas |
+| Una organización | 2 horas |
 
-### Una grabación que no se convirtió en nota
+IndexOne te avisa 10 minutos antes del límite. Después se detiene y crea la nota. Si queda poco almacenamiento en tu cuenta, el tiempo puede ser menor.
 
-Tu audio no se elimina cuando algo falla. Solo se elimina después de que se ha creado una nota.
+## Cambiar los valores predeterminados
 
-- **Transcribe again**: la transcripción no terminó, pero la grabación sigue en el disco. Ejecútala de nuevo para obtener la transcripción y la nota.
-- **Recover recording**: la reunión terminó con un error pero conserva su audio. IndexOne lo transcribe y escribe la nota. Si vuelve a fallar, muestra el motivo, y **Copy error** lo copia para un informe.
-- **Generate note again**: la transcripción está lista pero la nota falló. Esto escribe la nota a partir de la transcripción guardada sin volver a transcribir la grabación.
+Ve a Ajustes › Sonido e interlocutores.
 
-**Settings › Storage › Recordings to recover** enumera las grabaciones conservadas que no tienen reunión. **Recover** convierte una en una reunión con transcripción y nota. **Export as WAV** guarda una copia en tu carpeta Descargas y nunca modifica el original. La lista aparece solo cuando hay algo que recuperar.
+- **Comprobar** prueba el micrófono y el audio del sistema.
+- **Idioma hablado** y **Modelo en el Mac** controlan la transcripción.
+- **Distinguir las voces en la grabación** separa a los demás interlocutores. Está activado de forma predeterminada.
+- **Recordar las voces entre reuniones** es experimental y está desactivado de forma predeterminada. Guarda en tu Mac huellas de voz de otras personas. **Olvidar todas las voces** las elimina.
+- **Empezar al detectar voz** inicia una grabación cuando dices «start recording». Está desactivado de forma predeterminada y escucha en tu Mac.
+- **Conservar una copia de alta calidad** guarda un sonido mejor y duplica aproximadamente el tamaño del audio.
 
-## Páginas relacionadas
+## Grabar en el navegador
 
-- [Tu primera grabación](/docs/first-recording/)
-- [El plugin Screen recording](/docs/screen-recording/)
-- [Almacenamiento](/docs/storage/): límites del espacio que usan las grabaciones.
-- [Atajos](/docs/shortcuts/)
+IndexOne en la web también puede grabar, y ahí puedes pausar y reanudar. Para incluir el sonido de tu ordenador, usa Chrome o Edge. Las grabaciones largas se dividen en partes cada 2 horas.
+
+## Si algo sale mal
+
+- **«El micrófono está bloqueado»:** elige **Permitir acceso en macOS**.
+- **«El micrófono no está conectado»:** elige **Elegir otro**.
+- **El almacenamiento está lleno:** libera espacio o guarda esta grabación en tu Mac.
+- **La app se cerró durante la grabación:** abre **Actividad** y busca **Grabaciones por recuperar**. Elige **Recuperar…**, o **Guardar WAV** para conservar solo el sonido.

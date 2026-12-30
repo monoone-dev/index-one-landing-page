@@ -1,40 +1,55 @@
 ---
-title: Entwicklermodus und Diagnose
-description: Schalten Sie den Entwicklermodus ein, um das App-Protokoll von IndexOne zu lesen und zu filtern, und speichern Sie ein Diagnosepaket, wenn Sie ein Problem untersuchen möchten.
-keywords: Entwicklermodus, Protokolle, App-Protokoll, Diagnosepaket, Debug, Absturz, Fehlersuche, Aufbewahrung, vorherige Sitzung, im Finder zeigen, developer mode, logs
+title: Hilfe erhalten
+description: Prüfen, was mit IndexOne auf dem Mac nicht stimmt, eine Meldung ans Team senden, die Antwort verfolgen und Logs für den Support sichern.
+keywords: hilfe, support, problem melden, feedback, fehler, idee, diagnose, tontest, berechtigungen, entwicklermodus, logs, diagnosepaket
 ---
 
-Der Entwicklermodus ist standardmäßig aus. Schalten Sie ihn ein, wenn etwas schiefgelaufen ist und Sie sehen möchten, was die App tatsächlich getan hat. Er ändert nichts daran, wie IndexOne aufnimmt, transkribiert oder Notizen schreibt.
+Wenn etwas nicht funktioniert, beginnen Sie mit der **Diagnose**. Löst das das Problem nicht, senden Sie eine Meldung aus der App und verfolgen dort die Antwort.
 
-## Entwicklermodus einschalten
+## Prüfen, was nicht stimmt
 
-Schalten Sie in Settings › Developer **Developer mode** ein. In der Seitenleiste erscheint eine Gruppe **Developer mode** mit dem App-Protokoll. Alternativ wählen Sie in der Zeile **Logs** derselben Seite **Open logs**.
+1. Öffnen Sie Einstellungen › Diagnose.
+2. Wählen Sie **Erneut prüfen**.
+3. Sehen Sie sich die Zeilen zu Mikrofon und Bildschirmaufnahme an sowie jedes andere dort aufgeführte Problem.
+4. Wählen Sie neben einem Problem **Beheben**.
+5. Führen Sie den **Tontest** aus, wenn eine Aufnahme stumm ist.
 
-## Das App-Protokoll
+Öffnen Sie **Mehr** für die vollständige Liste der Prüfungen, gruppiert in **Braucht Aufmerksamkeit**, **In Arbeit** und **Optional**. Ein Eintrag unter **Optional**, etwa ein nicht verbundener Kalender, ist kein Fehler.
 
-Das Protokoll ist eine lesbare Liste dessen, was IndexOne während des Betriebs getan hat: Phasen, Zahlen und Fehler. Es enthält IDs und Phasennamen, nie den Text Ihrer Notizen, den Text von Transkripten, Titel oder Schlüssel.
+## Eine Meldung senden
 
-- Wechseln Sie zwischen der Sitzung **Current** und der Sitzung **Previous**. IndexOne behält das Protokoll der vorherigen Sitzung, damit sich ein Absturz nach dem Neustart nachlesen lässt, einschließlich der letzten Worte eines abgestürzten Durchlaufs.
-- Filtern Sie nach Stufe (**All**, **Errors**, **Warnings**, **Info**, **Debug**) oder nach Nachrichtentext.
-- Klicken Sie auf eine Zeile, um den ganzen Eintrag zu sehen, mit Zeit, Stufe, Ziel, Nachricht und Rohtext, sowie **Copy entry**.
-- Nutzen Sie **Auto-refresh**, **Refresh**, **Copy**, **Reveal in Finder** oder **Clear**.
+1. Wählen Sie die Sprechblase unten in der Seitenleiste.
+2. Wählen Sie **Fehler**, **Idee** oder **Sonstiges**.
+3. Geben Sie einen Titel ein und beschreiben Sie, was passiert ist. Bei einem Fehler schreiben Sie, was Sie getan und was Sie erwartet haben.
+4. Fügen Sie bis zu drei Bilder hinzu, wenn sie helfen. Bei einem Fehler können Sie **Screenshot dieses Fensters** anhängen.
+5. Prüfen Sie **Technische Details mitsenden**. Das Formular führt jedes auf: App- und macOS-Version, der Bildschirm, Ihre Sprache, die ID des Orts, an dem Sie sind, und ein eventueller Fehlercode.
+6. Wählen Sie **Senden**.
 
-## Wie lange das Protokoll aufbewahrt wird
+Sie brauchen kein Konto. Sind Sie abgemeldet, geben Sie Ihre E-Mail-Adresse an, wenn IndexOne Ihnen schreiben können soll. Schlägt das Senden fehl, bleibt Ihre Meldung erhalten, und Sie können es erneut versuchen.
 
-Das Protokoll liegt nur auf diesem Mac. Die Protokollansicht zeigt die letzten 24 Stunden. Ältere Einträge bleiben nur in der Protokolldatei. Die Datei selbst verwirft Einträge, die älter als sieben Tage sind, und wird nie größer als 16 MB, je nachdem, welche Grenze zuerst erreicht wird. Eine lange oder gesprächige Sitzung kann also die Festplatte nicht füllen.
+> [!IMPORTANT]
+> Sehen Sie sich einen Screenshot an, bevor Sie ihn senden. Er zeigt alles im Fenster, auch Meeting-Text und Namen.
 
-## Das Diagnosepaket
+## Die Antwort verfolgen
 
-**Save diagnostics bundle** auf der Protokollseite schreibt eine Textdatei neben die Protokolle. **Reveal in Finder** öffnet diesen Ordner. Sie enthält:
+Unter Einstellungen › Problem melden sehen Sie Ihre Meldungen und deren Nummern. Wählen Sie **Details**, um die Antwort zu lesen und den aktuellen Stand zu sehen, von **Eingegangen** bis zu einem Ergebnis wie **Gelöst** oder **Nicht geplant**. Ein Punkt an der Sprechblase bedeutet, dass es etwas Neues gibt.
 
-- die App-Version, das Betriebssystem und die Chip-Architektur
-- die Protokolleinstellungen
-- die Dateinamen der Sprachmodelle auf dem Datenträger
-- die Protokolleinträge der aktuellen und der vorherigen Sitzung
+Dieselbe Seite enthält die Schalter für Fehlerberichte und Nutzungsstatistiken. Beide erklärt [Was Ihren Mac verlässt](/docs/data-flow/).
 
-Es liest nur Protokolle und Modelldateinamen, nie Ihre Notizen, Aufnahmen oder Transkripte. Es kann trotzdem Dateipfade von Ihrem Mac enthalten, und diese können Ihren macOS-Benutzernamen enthalten.
+Bei Fragen zu Ihrem Konto oder einer Zahlung schreiben Sie an [support@index-one.io](mailto:support@index-one.io).
 
-> [!WARNING]
-> Hängen Sie das Diagnosepaket nicht an ein öffentliches Issue oder eine öffentliche Diskussion an. Beschreiben Sie dort das Problem oder nutzen Sie [Send feedback](/docs/feedback/). Braucht das Team das Paket, fragt es privat danach.
+## Logs für den Support sichern
 
-Die Datei bleibt auf Ihrem Mac. Sie verlässt ihn nur, wenn Sie sie senden.
+Logs brauchen Sie nur, wenn der Support danach fragt oder wenn Sie selbst einem Problem nachgehen wollen.
+
+1. Öffnen Sie Einstellungen › Diagnose und schalten Sie unter **Werkzeuge** den **Entwicklermodus** ein.
+2. Wählen Sie **Logs öffnen**.
+3. Wählen Sie **Aktuell** oder **Vorherige**. **Vorherige** umfasst die Zeit vor dem letzten Neustart.
+4. Grenzen Sie die Liste nach Stufe ein oder tippen Sie in **Meldungen filtern**.
+5. Öffnen Sie das Aktionsmenü der Logs und wählen Sie **Diagnosepaket sichern**.
+
+Der Entwicklermodus fügt außerdem unter **Auf diesem Mac** den Eintrag **Logs** in der Seitenleiste hinzu. Er ändert nicht, wie IndexOne aufnimmt oder Notizen schreibt.
+
+Das Paket enthält App- und macOS-Version, den Chip, die Namen Ihrer Modelldateien und die Logs beider Sitzungen. Es wird auf Ihrem Mac gespeichert und nirgendwohin gesendet. Logs können Dateipfade mit Ihrem Mac-Benutzernamen enthalten. Lesen Sie das Paket also, bevor Sie es weitergeben.
+
+Die Logdatei auf Ihrem Mac kann Einträge von bis zu sieben Tagen enthalten. **Leeren** im selben Menü leert sie.

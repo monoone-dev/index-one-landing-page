@@ -1,67 +1,67 @@
 ---
-title: Tarife und Abrechnung
-description: Vergleichen Sie die Cloud-Kontingente von Free, Personal und Team, die Abrechnung der Transkription, den Speicher und den Export in IndexOne.
-keywords: preise, tarife, abrechnung, asr, speicher, kündigung, export, aufbewahrung
+title: Pläne und Abrechnung
+description: Die Pläne Free, Personal und Team vergleichen, die Zählung der Nutzung verstehen und einen Plan kaufen, ändern, kündigen oder widerrufen.
+keywords: preise, pläne, abrechnung, free, personal, team, plätze, ivy-einheiten, transkription, speicher, umsatzsteuer, kündigen, widerrufen, erstattung, rechnung, pricing
 ---
 
-Die folgenden Cloud-Tarife entsprechen dem Katalog **2026-11-15.v1**. Tarif kaufen und Abo verwalten können Sie nach der Anmeldung in der [Web-App](https://app.index-one.io/). Die Zahlung läuft über Stripe Checkout. Lokale Aufnahme, Transkription, Ivy, Vault-Werkzeuge, MCP und Export auf dem Mac bleiben ohne Tarifkontingent kostenlos, vorbehaltlich der Hardwaregrenzen.
+Alles, was Sie unter **Auf diesem Mac** tun, ist kostenlos, ohne Konto und ohne Planlimits. Pläne decken ab, was für **Persönlich** und Organisationen auf IndexOne-Servern läuft. Der Betreiber kann dort gespeicherte Inhalte lesen; siehe [Was Ihren Mac verlässt](/docs/data-flow/).
 
-## Monatliche Tarife in PLN
+## Die Pläne vergleichen
 
-| | Free | Personal | Team |
+| Pro Monat | Free | Personal | Team |
 | --- | --- | --- | --- |
-| Monatspreis | 0 PLN | 49 PLN inklusive Steuer | 75 PLN ohne Steuer pro Platz, mindestens 2 |
-| Einfache Cloud-Notizen, Bearbeiten, Suche, Sync, Lesen und Export | Enthalten | Enthalten | Enthalten, vorbehaltlich der Zugriffsrechte |
-| Cloud-Ivy | 200.000 Einheiten/Monat | 1,2 Millionen Einheiten/Monat | 2,5 Millionen Einheiten/Platz/Monat |
-| Abgerechnete Cloud-Transkription | 2 Stunden pro Kalendermonat | 10 Stunden pro Abrechnungszeitraum im schnellen Modus, danach im sparsamen Modus | 15 Stunden pro Platz und Abrechnungszeitraum im schnellen Modus, danach im sparsamen Modus |
-| Cloud-Speicher | 1 GB | 20 GB | 50 GB × bezahlte Plätze, gemeinsam |
-| Google-Meet-Bot | — | — | Enthalten |
-| Bildschirmaufnahmen in der Cloud | — | Enthalten | Enthalten |
+| Preis | 0 PLN | 49 PLN, inkl. USt. | 75 PLN pro Platz, zzgl. USt., ab 2 Plätzen |
+| Ivy-Einheiten | 200.000 | 1.200.000 | 2.500.000 pro Platz |
+| Cloud-Transkription | 2 Stunden | 10 Stunden schnell, dann Sparmodus | 15 Stunden pro Platz schnell, dann Sparmodus |
+| Cloud-Speicher | 1 GB | 20 GB | 50 GB pro Platz, gemeinsam |
+| Cloud-Audio aufbewahren | 7, 14 oder 30 Tage | bis zu 90 Tage | bis zu 90 Tage |
+| Bildschirmaufnahmen in der Cloud | Nein | Ja | Ja |
+| Google-Meet-Bot | Nein | Nein | Ja |
 
-Team beginnt bei 150 PLN netto pro Monat. Bei einem beispielhaften Mehrwertsteuersatz von 23 % sind das 92,25 PLN pro Platz und 184,50 PLN für zwei. Die für Sie geltende Steuer kann abweichen. Die Anwendung muss vor jedem Kauf Plätze, Steuer und den Endbetrag anzeigen. Zum Start werden keine Jahrestarife, keine anderen Währungen und keine kostenpflichtigen Zusatzoptionen angeboten; Preise, die die Website in EUR oder USD zeigt, sind Näherungswerte, und Bezahlung und Rechnungen laufen in PLN. Die Bildschirmaufnahme auf einem Mac ist kostenlos. Zum Speichern von Bildschirmaufnahmen in der Cloud brauchen Sie Personal oder Team.
+Sie zahlen in PLN; Preise in EUR und USD sind Näherungswerte. Der Plan Personal deckt Ihren eigenen Ort ab. Jede Organisation hat ihren eigenen Plan, den ihr Inhaber kauft.
 
-Ivy-Einheiten messen ein Verarbeitungsbudget, keine rohen Modell-Tokens und keine garantierte Zahl von Antworten. Team teilt das Kontingent jedes Platzes in 2,25 Millionen interaktive Einheiten und 250.000 Einheiten für einen gemeinsamen Automatisierungspool. ASR gilt pro Platz. Das Wechseln eines Platzes setzt das verbrauchte Kontingent nicht zurück. Das Free-Kontingent erneuert sich zu Beginn jedes Kalendermonats in UTC. Personal- und Team-Kontingente erneuern sich zu Beginn jedes Abrechnungszeitraums. GB bedeutet eine Milliarde Byte.
+## Wie die Nutzung gezählt wird
 
-## Cloud-Transkription in bezahlten Tarifen
+- **Ivy-Einheiten** messen die Arbeit, die Ivy auf IndexOne-Servern leistet. Von den Team-Einheiten fließen 250.000 pro Platz in einen gemeinsamen Topf für Automatisierungen.
+- Die **Transkription** zählt für jede Aufnahme mindestens 20 Minuten, danach die tatsächliche Länge.
+- Der **Sparmodus** ist eine langsamere Warteschlange für Aufnahmen, die nicht mehr in die schnellen Stunden passen. Er kostet nichts zusätzlich, bis zu einer Fair-Use-Grenze von 150 Stunden pro Abrechnungszeitraum (pro Platz bei Team). Darüber hinaus werden keine neuen Aufnahmen angenommen, bis sich das Kontingent erneuert.
+- Der **Speicher** schließt den Papierkorb ein. Leeren Sie ihn, um Platz zurückzugewinnen. 1 GB sind eine Milliarde Bytes.
 
-Personal und Team enthalten Cloud-Transkription. Bei starker Nutzung können neue Aufnahmen in eine langsamere Warteschlange kommen. Grenzen und Regeln zur fairen Nutzung stehen in den [Nutzungsbedingungen](https://app.index-one.io/legal/en/terms.html). Die Transkription auf dem Gerät, auf Ihrem Mac, unterliegt keinen Tarifkontingenten.
+Kostenlose Kontingente erneuern sich am ersten Tag jedes Monats (UTC). Bezahlte Kontingente erneuern sich mit jedem Abrechnungszeitraum.
 
-Aufnahmen, die nicht in das verbleibende Kontingent des schnellen Modus passen, können in die langsamere Warteschlange des sparsamen Modus kommen. Passt eine Aufnahme nicht in das verbleibende Kontingent des sparsamen Modus, nimmt der Dienst sie nicht zur Transkription an. Sie können sie nach der Erneuerung des Kontingents erneut einreichen. Die Nutzungsbedingungen legen fest, wie die Nutzung gezählt wird und wie groß jedes Kontingent ist.
+## Ihre Nutzung prüfen
 
-## Kaufen und Ihren Tarif prüfen
+Die Karte im unteren Teil der Seitenleiste zeigt Ihre Ivy-Einheiten und den Speicher. Mehr finden Sie unter Einstellungen › Plan und Nutzung.
 
-Beim Kauf akzeptieren Sie die Bedingungen, die Datenschutzerklärung und die Widerrufsbelehrung. Ein bezahlter Tarif erscheint als Abzeichen an Ihrem Konto. Von einem Personal-Abo können Sie innerhalb von 14 Tagen in den Abrechnungseinstellungen zurücktreten. Der Bildschirm Plugins zeigt, welche Plugins Ihr Tarif enthält.
+## Einen Plan kaufen oder ändern
 
-In der Mac-App zeigt eine Karte unten in der Seitenleiste Ihre Tariflimits als zwei Ringe: Ivy-Einheiten und Cloud-Speicher. Ein Free-Konto sieht dort sein monatliches Ivy-Kontingent.
+Pläne kaufen Sie in der [Web-App](https://app.index-one.io/). Die Mac-App öffnet sie für Sie.
 
-## Jeden Monat kostenlos
+1. Wechseln Sie zu **Persönlich** oder zu der Organisation, für die der Plan ist.
+2. Öffnen Sie Einstellungen › Tarif und Zahlungen und wählen Sie einen Plan.
+3. Bei Team legen Sie die Zahl der Plätze fest.
+4. Prüfen Sie die Summe mit Steuer, akzeptieren Sie die Bedingungen und wählen Sie **Weiter zur Zahlung**. Sie bezahlen über Stripe.
 
-Jedes kostenlose persönliche Konto erhält pro Kalendermonat (UTC) 200.000 Ivy-Einheiten und 2 Stunden Cloud-Transkription, ohne Karte. Organisationen erhalten kein eigenes kostenloses Kontingent. Gewöhnliche Notizen, Bearbeiten, Suche, Sync, Lesen und Export bleiben innerhalb der Speichergrenzen kostenlos.
+Nur der Inhaber kann kaufen. Neue Plätze gelten sofort, und Sie zahlen für den Rest des Zeitraums. Weniger Plätze gelten ab dem nächsten Zeitraum.
 
-## Mindestgebühr der Transkription
+## Team-Plätze zuweisen
 
-Jede einzelne Cloud-ASR-Aufnahme beziehungsweise jeder einzelne Auftrag wird mit mindestens **20 Minuten** abgerechnet, danach mit der tatsächlichen Dauer in Sekunden. Eine Aufnahme von 2 Minuten verbraucht 20 Minuten, eine von 21 Minuten verbraucht 21. Dreißig einzelne Dateien von je 2 Minuten verbrauchen die zehn Stunden im schnellen Modus von Personal auf, sechs davon die zwei Stunden von Free.
+Inhaber und Admins weisen Plätze in Einstellungen › Plätze und Rechnungen zu. Eine Person ohne Platz kann weiterhin lesen und bearbeiten, worauf sie Zugriff hat, aber die kostenpflichtigen Cloud-Funktionen von Ivy nicht nutzen.
 
-Wiederholungen desselben Auftrags berechnen die Mindestgebühr nicht erneut. Eine bewusste erneute Verarbeitung mit einem anderen Modell ist ein neuer Auftrag, der eine Bestätigung erfordert. Lokale Transkription und das Hochladen eines fertigen Transkripts verbrauchen kein Cloud-ASR.
+## Kündigen oder widerrufen
 
-## Personal, Organisationen und Berechtigungen
+Öffnen Sie in der Web-App Einstellungen › Rechnungen und Verlängerung oder in einer Organisation Einstellungen › Plätze und Rechnungen.
 
-Ein persönlicher Tarif und der Tarif jeder Organisation haben getrennte Zahler und Guthaben. Personal kauft keinen Organisationsplatz. Der Kauf eines Platzes gewährt keinen Zugriff auf eingeschränkte Spaces. Inhaber genehmigen Käufe. Ein Administrator kann bereits gekaufte Plätze zuweisen, ohne die Rechnung zu erhöhen. Nicht zugewiesene vertraglich vereinbarte Plätze sind weiterhin bezahlte Plätze. Verringerungen gelten ab dem nächsten Zeitraum, Einladungen kaufen nicht automatisch Plätze.
+- **Verlängerung ausschalten** kündigt. Der Plan bleibt bis zum Ende des bezahlten Zeitraums aktiv.
+- **Vom Vertrag zurücktreten** wird bei einem Personal-Plan angezeigt. Verbraucher können innerhalb von 14 Tagen nach dem Kauf widerrufen und erhalten eine Erstattung. Haben Sie verlangt, dass der Plan sofort beginnt, bezahlen Sie die genutzten Tage. Siehe die [Nutzungsbedingungen](https://app.index-one.io/legal/en/terms.html).
 
-Ohne bezahlten Platz können Mitglieder und Gäste im Rahmen der bestehenden Zugriffsrechte lesen oder bearbeiten, aber keine kostenpflichtige KI oder kein ASR starten. Organisationsautomatisierungen nutzen ihren gemeinsamen Pool, ASR nutzt diesen Pool nie. Beim Verlassen einer Organisation endet der Zugriff, und ihre Inhalte bleiben bei der Organisation, nicht im privaten Konto der ausscheidenden Person.
+Das Ende eines Plans löscht Ihre Inhalte nicht. Über dem Speicherlimit von Free können Sie nichts mehr hinzufügen, aber mindestens 90 Tage lang lesen, exportieren und löschen. Eine fehlgeschlagene Verlängerungszahlung wird 14 Tage lang erneut versucht, und der Plan bleibt währenddessen aktiv.
 
-Bis zu zwei kostenlose Organisationen mit je fünf aktiven Mitgliedern teilen sich das Speicherkontingent des Gründerkontos. Eine weitere Organisation fügt weder Speicher noch Kontingent hinzu. Übertragungen von Patenschaften erfordern eine ausdrückliche Annahme und ausreichend Kontingent. Team gibt der Organisation einen eigenen gemeinsamen Speicher, ohne ihre Daten zu kopieren.
+> [!IMPORTANT]
+> Cloud-Audio wird gelöscht, wenn seine Frist abgelaufen ist, standardmäßig nach 30 Tagen. Exportieren Sie Aufnahmen, die Sie behalten wollen. Notizen und Transkripte bleiben.
 
-## Aufbewahrung, Kündigung und Export
+## Kostenlose Organisationen
 
-Cloud-Audio wird standardmäßig 30 Tage aufbewahrt. Free kann 7, 14 oder 30 Tage wählen, bezahlte Tarife erlauben auch 90. Exportieren Sie Audio, bevor die Aufbewahrungsfrist abläuft. Notizen und Transkripte werden durch Änderungen der Abrechnung nicht gelöscht. Der Papierkorb gilt 30 Tage und zählt zum Speicher.
+Ein Konto kann bis zu zwei kostenlose Organisationen mit je bis zu fünf Mitgliedern haben. Sie teilen sich den Speicher des Kontos, das sie erstellt hat.
 
-Eine Kündigung erhält die bezahlten Rechte bis zum Ende des bezahlten Zeitraums. Eine fehlgeschlagene Verlängerung hat nach dem Abrechnungsvertrag eine Nachfrist von 14 Tagen. Überschreitet der Speicher nach einem Wechsel in einen niedrigeren Tarif das Limit, wird weiteres Wachstum eingeschränkt, während Lesen, Export und Löschen verfügbar bleiben, mit 90 Tagen Schutz nach dem Wechsel. Die Abrechnung löscht Inhalte nicht automatisch. Bereits angenommene Arbeiten und Entwürfe müssen erhalten bleiben.
-
-Käufe, Rechnungen, die Zahlungsmethode und die Kündigung verwalten Sie in der Web-App, die Stripe Checkout und das Stripe-Kundenportal öffnet. Stripe zeigt vor der Zahlung den Endpreis inklusive Steuer. Ein SLA wird nicht zugesagt. Für Hilfe zu Ihrem Konto oder zur Abrechnung schreiben Sie an [support@index-one.io](mailto:support@index-one.io). Für allgemeine Fragen nutzen Sie die [öffentlichen Diskussionen](https://github.com/monoone-dev/index-one-landing-page/discussions), ohne persönliche Meeting-Inhalte zu posten.
-
-## Plattformen und Datenschutz
-
-Die ausgelieferte Mac-Anwendung unterstützt einen lokalen Vault ohne Konto. Konto-Workspaces speichern Inhalte in der Cloud. Das Web nutzt Konto-Workspaces. Die Verfügbarkeit von nativem iOS erfordert einen eigenen veröffentlichten Vertriebskanal. Diese Seite bewirbt keinen verfügbaren iOS-Download und keinen Kaufkanal für iOS.
-
-Standard-Cloud-Inhalte sind für die Verarbeitung für den Betreiber lesbar und nicht Ende-zu-Ende-verschlüsselt. Lokale Verschlüsselung und Ordnersperren auf einem Mac ändern die Vertrauensgrenze der Cloud nicht. Musterschwärzung ist keine vollständige Anonymisierung. Siehe [Datenfluss](/docs/data-flow/) und [Schwärzung](/docs/redaction/).
+Bei Fragen zu einer Zahlung schreiben Sie an [support@index-one.io](mailto:support@index-one.io).

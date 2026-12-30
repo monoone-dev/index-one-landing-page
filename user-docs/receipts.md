@@ -1,38 +1,50 @@
 ---
-title: Receipts
-description: Receipts link claims in a meeting note to their likely source in the transcript, with the time and, when available, a speaker label and audio clarity.
-keywords: receipts, citations, sources, claims, audio, speaker, timestamp, confidence, grounded, unsupported claims, trust
+title: Check a note against its source
+description: Use receipts to find the moment in a recording behind a line in a meeting note, and see which lines IndexOne could not match to the transcript.
+keywords: receipts, sources, citations, check a note, claims, transcript, timestamp, speaker, audio clear, audio unclear, unverified, trust
 ---
 
-A note is only useful if you can trust it. Receipts let you check: claims in a meeting note that can be traced to a specific part of the transcript get a receipt. On Mac, when the recording is available, select an entry in the **Receipts** card below the note. IndexOne opens the **Audio** tab and highlights the likely passage in the transcript. A speaker label appears when available.
+A receipt links a line in a meeting note to the part of the recording it most likely came from. Use receipts to check a decision, a number or a name before you pass it on.
 
-![A meeting note with a Receipts list of claims, with recording times and visible speaker labels](shot:detail-receipts "Receipts with recording times and visible speaker labels")
+Receipts are in the Mac app, for meetings kept in **On this Mac**.
 
-## Where receipts appear
+## Open the source of a line
 
-Below a meeting's note, the **Receipts** card lists every claim IndexOne could match to the audio, with a count. Each row shows:
+1. Open a meeting and choose the **Ivy note** tab.
+2. Open the **⋯** menu at the top right and choose **Details, tags and languages**. Receipts stay hidden until you do this.
+3. Scroll to the **Receipts** card below the note.
+4. Select a receipt. IndexOne switches to the **Transcript** tab, moves the player to that moment and highlights the passage.
+5. Press play to hear it.
 
-- the claim, shortened to one line,
-- a speaker label, such as **Me** or **Others**, when available,
-- the time in the recording.
+![A meeting page with details shown and a Receipts card listing three claims, each with a speaker label and a time](shot:detail-receipts "The Receipts card sits below the note once details are shown")
 
-On Mac, when the recording is available, select an entry in the **Receipts** card below the note. IndexOne opens the **Audio** tab and highlights the likely passage in the transcript. A speaker label appears when available. For a meeting with a screen recording, that tab is called **Recording**.
+## Read a receipt
 
-## Reading a receipt
+Each row shows a shortened version of the claim, who said it and the time in the recording. **Me** is your microphone. **Others** is the sound from the other participants.
 
-Hover over a receipt to see its details, for example "Likely source · 3:34 · Others". When IndexOne knows how well the speech was recognized there, it adds **audio: clear** or **audio: unclear**. An unclear source is worth a listen before you rely on the claim.
+Hold the pointer over a receipt to see more, for example "Likely source · 3:51 · Me · audio: clear". When the label says **audio: unclear**, the speech was hard to recognize there. Listen to that part before you rely on the claim.
 
-A receipt points to the *likely* source: the part of the transcript that best matches the claim. A line in the note with no receipt was not matched to a single moment, for example because it sums up several parts of the meeting. That is a signal to check it, not proof that it is wrong.
+A receipt shows the likely source, chosen because its words match the claim best. It does not prove that the claim is right.
 
-## Receipts elsewhere
+## Lines without a receipt
 
-- **People and projects.** A person's or project's details in the graph include a change history. Each entry links to its source meeting. See [Graph, people and analytics](/docs/graph-and-analytics/).
-- **Ask Ivy.** Answers list their **Sources**, the meetings and notes they came from. See [Meet Ivy](/docs/ivy/).
+Some lines have no receipt because IndexOne could not match them to one passage. This often happens when a line sums up several parts of the meeting. Search the transcript for a word from the line, or ask Ivy where it came from.
 
-## Flag unsupported claims
+## Mark claims without a source
 
-For a second check, turn on **Flag potentially unsupported claims** in Settings › Notes. After writing a note, IndexOne compares it with the meeting's transcript and marks lines that may need review. The check runs on your Mac and adds no cloud request. Its thresholds are conservative and not yet calibrated, so a marker is not proof that a claim is true or false.
+IndexOne can also mark weak lines inside the note. After a note is written, it compares the words of each claim with the transcript. The comparison runs on your Mac.
 
-## Receipts and locked folders
+- **unverified** means that no passage matched well enough.
+- **unverified (low audio confidence)** means that the closest passage was hard to hear.
 
-Receipts follow the meeting they belong to. When a meeting is in a locked folder, its note, transcript and audio, and so its receipts, stay hidden until you unlock the folder. See [The lock model](/docs/lock-model/).
+The mark is added under the line. The line itself is never deleted, so you decide whether to keep, correct or remove it.
+
+This check is on by default. To change it, go to Settings › Notes and templates and use **Mark claims without a source**.
+
+## When there are no receipts
+
+- The meeting is locked. Its note, transcript and audio stay hidden while it is locked. See [Lock the app and folders](/docs/app-lock/).
+- The meeting belongs to Personal or an organization, or you are using IndexOne on the web.
+- The meeting has no note yet. See [Meetings](/docs/meetings/).
+
+Answers from Ivy list their own sources. See [Ask Ivy](/docs/ivy/).

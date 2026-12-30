@@ -2,7 +2,7 @@
 import type { FeatureId } from '~~/i18n/content/types'
 import { ivyFeatureIds, type Screenshot } from '~/data/shared'
 
-const props = withDefaults(defineProps<{ featureId: FeatureId, shot: Screenshot, flip?: boolean, heading?: 'h2' | 'h3' }>(), { heading: 'h3' })
+const props = withDefaults(defineProps<{ featureId: FeatureId, shot: Screenshot, look?: number, flip?: boolean, ground?: 'shore' | 'soft', heading?: 'h2' | 'h3' }>(), { heading: 'h3', ground: 'soft' })
 const c = useContent()
 const feature = computed(() => c.value.features.items[props.featureId])
 const isIvy = computed(() => ivyFeatureIds.includes(props.featureId))
@@ -11,20 +11,14 @@ const isIvy = computed(() => ivyFeatureIds.includes(props.featureId))
 <template>
   <article :id="featureId" v-reveal class="feature" :class="{ 'feature--flip': flip }" :aria-labelledby="`feature-${featureId}`">
     <div class="feature__text">
-      <span class="feature__eyebrow">
-        <BrandIcon v-if="isIvy" name="ivy" :size="featureId === 'ivy' ? 44 : 28" />
-        <span class="eyebrow">{{ feature.eyebrow }}</span>
-      </span>
+      <BrandIcon v-if="isIvy" name="ivy" :size="40" class="feature__ivy" />
       <component :is="heading" :id="`feature-${featureId}`" class="feature__title">{{ feature.title }}</component>
       <p v-html="feature.body" />
       <ul class="feature__points">
-        <li v-for="point in feature.points" :key="point">
-          <UIcon name="i-lucide-check" class="feature__check" />
-          <span v-html="point" />
-        </li>
+        <li v-for="point in feature.points" :key="point" v-html="point" />
       </ul>
     </div>
-    <ScreenShot :shot="shot" :alt="feature.alt" />
+    <FeatureStage :shot="shot" :look="look" :alt="feature.alt" :ground="ground" />
   </article>
 </template>
 
@@ -33,74 +27,60 @@ const isIvy = computed(() => ivyFeatureIds.includes(props.featureId))
 
 .feature {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 56px;
+  grid-template-columns: minmax(0, 4.4fr) minmax(0, 7.6fr);
+  gap: clamp(32px, 5vw, 72px);
   align-items: center;
 
   & + & {
-    margin-top: 96px;
+    margin-top: clamp(72px, 8vw, 120px);
+  }
 
-    @include below(lg) {
-      margin-top: 72px;
+  &--flip {
+    grid-template-columns: minmax(0, 7.6fr) minmax(0, 4.4fr);
+
+    .feature__text {
+      order: 2;
     }
   }
 
-  &--flip &__text {
-    order: 2;
-  }
-
   @include below(lg) {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
 
-    &--flip .feature__text {
+    .feature__text {
       order: 0;
     }
   }
 
-  &__eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+  &__ivy {
+    margin-bottom: 14px;
   }
 
-  &__text {
-    .feature__title {
-      margin: 14px 0 16px;
-      font-size: clamp(24px, 3vw, 32px);
-      line-height: 1.12;
-    }
+  &__title {
+    font-size: clamp(28px, 2.9vw, 42px);
+    font-weight: 640;
+    line-height: 1.08;
+  }
 
-    > p {
-      margin-bottom: 20px;
-      color: var(--text-secondary);
-      font-size: 16.5px;
-    }
+  &__text > p {
+    margin: 16px 0 20px;
+    color: var(--text-secondary);
+    font-size: clamp(17px, 1.3vw, 18px);
+    line-height: 1.5;
   }
 
   &__points {
-    display: flex;
-    flex-direction: column;
-    gap: 11px;
     margin: 0;
     padding: 0;
     list-style: none;
 
     li {
-      display: flex;
-      gap: 11px;
-      align-items: flex-start;
+      padding: 11px 0;
+      border-top: 1px solid var(--rule);
       color: var(--text-secondary);
-      font-size: 15px;
+      font-size: 16px;
+      line-height: 1.42;
     }
-  }
-
-  &__check {
-    flex: none;
-    width: 19px;
-    height: 19px;
-    margin-top: 2px;
-    color: var(--text-muted);
   }
 }
 </style>

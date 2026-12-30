@@ -3,11 +3,7 @@ import { plans } from '~/data/shared'
 import catalog from '~/data/billing-catalog.v1.json'
 import type { PlanId } from '~~/i18n/content/types'
 
-const props = withDefaults(defineProps<{
-  level?: 1 | 2
-  /** The home page shows the cards and the tax note; /pricing adds the comparison and plan details. */
-  compact?: boolean
-}>(), { level: 2, compact: false })
+const props = withDefaults(defineProps<{ level?: 1 | 2 }>(), { level: 2 })
 
 const sub = computed(() => props.level === 1 ? 'h2' : 'h3')
 const c = useContent()
@@ -16,21 +12,6 @@ const { locale } = useI18n()
 const legal = useLegalDocs()
 const { currency: visitorCurrency, choose: chooseCurrency } = useCurrency()
 
-// Every amount, allowance and seat minimum comes from the billing catalog. A plan missing from it
-// must stop the build, never render as a price of zero.
-function offerOf(id: PlanId) {
-  const offer = catalog.offers.find(o => o.id === id)
-  if (!offer) throw new Error(`billing-catalog.v1.json has no offer "${id}"`)
-  return offer
-}
-// The catalog prices in PLN and lists the other currencies beside it; a missing one stops the build.
-function priceOf(id: PlanId, code: string) {
-  const { price } = offerOf(id)
-  if (code === price.currency) return price.amountMinor
-  const other = price.otherCurrencies.find(p => p.currency === code)
-  if (!other) throw new Error(`billing-catalog.v1.json has no ${code} price for "${id}"`)
-  return other.amountMinor
-}
 const currency = (code: string) => new Intl.NumberFormat(locale.value, { style: 'currency', currency: code, maximumFractionDigits: 0 })
 const quantity = (n: number) => new Intl.NumberFormat(locale.value).format(n)
 const gigabytes = (bytes: number) => quantity(bytes / 1e9)
@@ -102,13 +83,13 @@ const rows = computed(() => {
 </script>
 
 <template>
-  <section id="pricing" class="section pricing" :class="{ 'pricing--compact': compact }" aria-labelledby="pricing-title">
+  <section id="pricing" class="section pricing" aria-labelledby="pricing-title">
     <div class="wrap">
-      <SectionHead id="pricing-title" :level="level" :eyebrow="c.pricing.eyebrow" :title="c.pricing.title">{{ c.pricing.lead }}</SectionHead>
+      <SectionHead id="pricing-title" :level="level" :title="c.pricing.title">{{ c.pricing.lead }}</SectionHead>
 
       <p class="peek">
         <span class="peek__row">
-          <span class="peek__plan"><UIcon name="i-lucide-sparkles" />{{ peek.copy.name }}</span>
+          <span class="peek__plan">{{ peek.copy.name }}</span>
           <span class="peek__price"><b><template v-if="peek.approximate">≈&nbsp;</template>{{ peek.price.map(part => part.value).join('') }}</b> {{ peek.period }}</span>
         </span>
         <span class="peek__row">
@@ -129,10 +110,10 @@ const rows = computed(() => {
       </div>
 
       <ul class="plans">
-        <li v-for="plan in cards" :id="`plan-card-${plan.id}`" :key="plan.id" v-reveal class="plan island" :class="{ 'plan--featured framed': plan.featured }">
+        <li v-for="plan in cards" :id="`plan-card-${plan.id}`" :key="plan.id" v-reveal class="plan island" :class="{ 'plan--featured': plan.featured, 'plan--free': plan.id === 'free' }">
           <div class="plan__head">
             <component :is="sub" :id="`plan-${plan.id}`" class="plan__name">{{ plan.copy.name }}</component>
-            <span v-if="plan.featured" class="plan__badge"><UIcon name="i-lucide-sparkles" />{{ c.pricing.recommended }}</span>
+            <span v-if="plan.featured" class="plan__badge">{{ c.pricing.recommended }}</span>
           </div>
           <p class="plan__for">{{ plan.copy.audience }}</p>
           <p class="plan__price">
@@ -151,9 +132,10 @@ const rows = computed(() => {
             :to="plan.available ? plan.href : to('/docs/plans-and-billing/')"
             :external="plan.available"
             block
+            class="plan__cta"
             size="xl"
-            :color="plan.featured ? 'primary' : 'neutral'"
-            :variant="plan.featured ? 'solid' : 'outline'"
+            :color="plan.id === 'team' ? 'neutral' : 'primary'"
+            :variant="plan.id === 'team' ? 'outline' : 'solid'"
             :icon="plan.id === 'free' ? 'i-lucide-arrow-down-to-line' : undefined"
             :trailing-icon="plan.id === 'free' ? undefined : 'i-lucide-arrow-up-right'"
             :label="plan.copy.cta"
@@ -171,58 +153,49 @@ const rows = computed(() => {
       <p class="pricing__note">{{ billing }}</p>
       <p class="pricing__note">
         {{ note }}
-        <NuxtLink v-if="compact" :to="to('/pricing#comparison')" class="pricing__more">{{ c.pricing.compareLink }}<UIcon name="i-lucide-arrow-right" /></NuxtLink>
       </p>
 
-      <template v-if="!compact">
-        <span id="compare" />
-        <div id="comparison" class="comparison island">
-          <table>
-            <caption>{{ c.offer.comparison }}</caption>
-            <thead>
-              <tr>
-                <th scope="col">{{ c.offer.feature }}</th>
-                <th v-for="plan in cards" :key="plan.id" scope="col">{{ plan.copy.name }}</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="row in rows" :key="row.label">
-                <th scope="row">{{ row.label }}</th>
-                <td v-for="(value, i) in row.values" :key="i">{{ value }}</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+      <span id="compare" />
+      <div id="comparison" class="comparison">
+        <table>
+          <caption>{{ c.offer.comparison }}</caption>
+          <thead>
+            <tr>
+              <th scope="col">{{ c.offer.feature }}</th>
+              <th v-for="plan in cards" :key="plan.id" scope="col">{{ plan.copy.name }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="row in rows" :key="row.label">
+              <th scope="row">{{ row.label }}</th>
+              <td v-for="(value, i) in row.values" :key="i">{{ value }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-        <aside class="details island" aria-labelledby="plan-details-title">
-          <h2 id="plan-details-title" class="details__title"><UIcon name="i-lucide-info" />{{ c.offer.detailsTitle }}</h2>
-          <p>{{ c.offer.details }}</p>
-          <details class="details__more">
-            <summary>{{ c.offer.more }}</summary>
-            <p>{{ c.offer.after }}</p>
-            <p>{{ c.offer.team }}</p>
-            <p>{{ c.offer.lifecycle }}</p>
-            <p>{{ c.offer.unit }}</p>
-          </details>
-          <p class="details__links">
-            <NuxtLink :to="to('/privacy')">{{ c.nav.privacy }}</NuxtLink>
-            <NuxtLink :to="to('/docs/plans-and-billing/')">{{ c.offer.docs }}</NuxtLink>
-            <NuxtLink :to="legal.terms" external>{{ c.footer.terms }}</NuxtLink>
-          </p>
-        </aside>
-      </template>
+      <aside class="details island" aria-labelledby="plan-details-title">
+        <h2 id="plan-details-title" class="details__title"><UIcon name="i-lucide-info" />{{ c.offer.detailsTitle }}</h2>
+        <p>{{ c.offer.details }}</p>
+        <details class="details__more">
+          <summary>{{ c.offer.more }}</summary>
+          <p>{{ c.offer.after }}</p>
+          <p>{{ c.offer.team }}</p>
+          <p>{{ c.offer.lifecycle }}</p>
+          <p>{{ c.offer.unit }}</p>
+        </details>
+        <p class="details__links">
+          <NuxtLink :to="to('/privacy')">{{ c.nav.privacy }}</NuxtLink>
+          <NuxtLink :to="to('/docs/plans-and-billing/')">{{ c.offer.docs }}</NuxtLink>
+          <NuxtLink :to="legal.terms" external>{{ c.footer.terms }}</NuxtLink>
+        </p>
+      </aside>
     </div>
   </section>
 </template>
 
 <style lang="scss" scoped>
 @use '~/assets/scss/mixins' as *;
-
-.pricing--compact {
-  :deep(.section-head) {
-    margin-bottom: 40px;
-  }
-}
 
 .currency-switch {
   display: flex;
@@ -231,8 +204,8 @@ const rows = computed(() => {
   margin: 0 auto 1.5rem;
   padding: 0.25rem;
   width: fit-content;
-  border: 1px solid var(--ui-border);
   border-radius: 999px;
+  background: var(--soft);
 
   &__btn {
     padding: 0.3rem 0.9rem;
@@ -258,9 +231,8 @@ const rows = computed(() => {
     max-width: 520px;
     margin: -8px auto 20px;
     padding: 14px 16px;
-    border: 1px solid var(--accent-ring);
     border-radius: 16px;
-    background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--surface-raised);
+    background: var(--wash);
     color: var(--text-secondary);
     font-size: 14px;
   }
@@ -317,9 +289,9 @@ const rows = computed(() => {
 
 .plans {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
-  gap: 24px;
+  gap: 16px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -336,17 +308,54 @@ const rows = computed(() => {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: 28px;
+  padding: clamp(24px, 2.4vw, 36px);
 
   @include below(sm) {
     padding: 24px;
   }
 
   &--featured {
-    background:
-      linear-gradient(180deg, color-mix(in oklch, var(--accent) 7%, transparent), transparent 55%),
-      var(--surface-raised);
-    box-shadow: 0 0 0 1px var(--accent-ring), 0 0 0 var(--gap) var(--glass-frame), var(--pop);
+    background: var(--wash);
+  }
+
+  // Free is where everyone starts: a wide row of its own above the two cloud plans.
+  &--free {
+    @media (min-width: 941px) {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3.4fr);
+      grid-template-rows: auto auto 1fr;
+      column-gap: 48px;
+      align-items: start;
+
+      .plan__name { font-size: 30px; }
+
+      .plan__price {
+        grid-column: 1;
+        margin: 22px 0 0;
+        padding: 0;
+        border: 0;
+      }
+
+      .plan__points {
+        grid-row: 1 / 4;
+        grid-column: 2;
+        margin: 4px 0 0;
+      }
+
+      .plan__cta {
+        grid-row: 1 / 3;
+        grid-column: 3;
+        align-self: center;
+      }
+
+      .plan__trust {
+        grid-row: 3;
+        grid-column: 3;
+        justify-self: center;
+        margin: 0;
+      }
+    }
   }
 
   &__head {
@@ -457,14 +466,8 @@ const rows = computed(() => {
     height: 20px;
     margin-top: 1px;
     border-radius: 50%;
-    background: var(--safe-soft);
-    color: var(--safe-text);
-    font-size: 13px;
-  }
-
-  &--featured &__check {
-    background: var(--accent-soft);
     color: var(--accent-text);
+    font-size: 17px;
   }
 
   &__trust {
@@ -508,27 +511,30 @@ const rows = computed(() => {
 
 .comparison {
   overflow-x: auto;
-  margin-top: 48px;
+  margin-top: clamp(72px, 8vw, 110px);
 }
 
 table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 14.5px;
+  font-size: 16px;
 }
 
 caption {
-  padding: 24px;
+  padding: 0 0 28px;
   color: var(--text-primary);
-  font-size: 22px;
-  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.2vw, 44px);
+  font-weight: 640;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
   text-align: left;
 }
 
 th,
 td {
-  padding: 16px 24px;
-  border-top: 1px solid var(--border);
+  padding: 18px 24px;
+  border-top: 1px solid var(--rule);
   text-align: left;
 }
 
@@ -550,16 +556,19 @@ td {
   color: var(--text-secondary);
 }
 
+tbody th {
+  padding-left: 0;
+}
+
 tbody td:nth-child(3) {
   background: color-mix(in oklch, var(--accent) 5%, transparent);
 }
 
 .details {
   margin-top: 24px;
-  padding: 24px 28px;
-  border-left: 3px solid var(--accent);
+  padding: clamp(24px, 3vw, 40px);
   color: var(--text-secondary);
-  font-size: 14.5px;
+  font-size: 15.5px;
 
   &__title {
     display: flex;
@@ -612,8 +621,7 @@ tbody td:nth-child(3) {
   }
 
   caption {
-    padding: 20px;
-    font-size: 20px;
+    padding: 0 0 18px;
   }
 
   tr {

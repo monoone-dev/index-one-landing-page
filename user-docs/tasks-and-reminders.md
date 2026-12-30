@@ -1,53 +1,69 @@
 ---
 title: Tasks and reminders
-description: Tasks are shared work inside an organization; reminders are private follow-ups on this Mac, linked to the meetings and notes they came from.
-keywords: tasks, reminders, status, due date, subtasks, checklist, organization, follow-up, repeat, smart reminders, overdue
+description: Create tasks in your account, assign them in an organization, and set private reminders on this Mac or in your account, with notifications.
+keywords: tasks, reminders, assign, due date, team tasks, action items, snooze, repeat, recurring reminder, smart reminders, notifications, earlier tasks, subtasks
 ---
 
-Tasks and reminders are two different things on purpose. Tasks are shared work that belongs to an organization. Reminders are your own follow-ups, kept in On this Mac.
+Tasks live in your account and can be shared with an organization. Reminders are private to you, and you can also set them on this Mac without an account.
 
-## Tasks
+| | On this Mac | Personal | Organization |
+| --- | --- | --- | --- |
+| New tasks | No | Yes | Yes, with an assignee |
+| Reminders | Yes, stored on this Mac | Yes, in your account | Yes, only you see them |
 
-Tasks live in an organization, so they need you to be signed in to your IndexOne account. Open Browse › **Tasks** while an organization is selected to see the work of that organization, shared with the members of each space.
+## Create a task
 
-- Find a task by name, filter by space, and switch between **Open**, **To do**, **In progress**, **Done** and **All**.
-- A task has a title, a description, a **Status** (To do, In progress or Done) and a **Due** date.
-- Under **Subtasks**, keep a checklist of smaller steps.
-- Add images to a task, and link related tasks.
-- Choose **New task** to create one in a space of the organization.
+1. Switch to your personal account or an organization and open **Tasks**.
+2. Choose **New task**.
+3. Enter a title. Add a due date and, in an organization, an assignee.
+4. Open **More options** for a description, Space, status or private reminder.
+5. Choose **Create task**.
 
-Deleted tasks go to the organization's Trash. A task in the Trash can only be restored.
+You can also create a task from a meeting, from a line of its transcript, or from a note's ⋯ menu.
 
-![The Tasks screen with a task open, showing its status In progress, a due date and a checklist of subtasks](shot:tasks "A task with its status, due date and subtasks")
+## Work through tasks
 
-> [!NOTE]
-> In On this Mac, Tasks shows the tasks from the organizations of earlier IndexOne versions, kept on this Mac. New shared work belongs in one of your organizations; see [Organizations and Personal](/docs/organizations/).
+In an organization, **Mine** shows your tasks and **Team** shows everyone's. Filter by status, Space or assignee, and group by due date or by meeting.
 
-## Reminders
+Open a task to mark it as done, edit it, move it to another Space or move it to the trash. People with view-only access can read tasks and set their own reminders, but can't change the tasks.
 
-Reminders are part of On this Mac and are stored on this Mac. Organizations and Personal don't have reminders. Open them from Browse › **Reminders**.
+## Set a reminder on this Mac
 
-![The Reminders screen with the Inbox tab open, showing two overdue reminders, each linked to the meeting it came from](shot:reminders "Reminders, each linked to the meeting it came from")
+1. In On this Mac, open **Tasks** and choose **Reminder**.
+2. Enter a title and pick a date and time, or a shortcut such as **Tomorrow** or **Next week**.
+3. To repeat it, choose every 1 to 365 days, weeks, months or years.
+4. Add up to 20 notes or meetings as sources.
+5. Choose **Create reminder**.
 
-The tabs:
+![Reminders on this Mac grouped by when they are due](shot:reminders "Reminders on this Mac")
 
-- **Inbox**: reminders that are **Overdue** or **Due now**. They stay until you complete or dismiss them.
-- **Upcoming**: reminders that are not due yet.
-- **Completed**: finished reminders.
+You can also choose **Remind me** in a meeting's ⋯ menu or below an answer from Ivy.
 
-### Create a reminder
+## Set a reminder in your account
 
-Choose **New reminder** on the Reminders screen, or **+** at the bottom of the sidebar. A reminder has:
+Open the **Reminders** tab in **Tasks**, or choose **Remind me** on a task or meeting. A reminder can go off once or repeat daily, weekly, monthly or yearly. Deleting it leaves the task in place.
 
-- a **Title** and, if you like, **Details**,
-- a **Date** and **Time**,
-- **Repeat**, every so many days, weeks, months or years,
-- **Sources**: up to 20 notes or meetings it belongs to.
+## When a reminder is due
 
-Each reminder keeps a link back to its sources, so a follow-up always says where it came from. Reminders you create from a note stay attached to that note and show up in your Reminders inbox when they come due.
+IndexOne shows a card and a count next to **Tasks** in the sidebar. You can open the source, finish the reminder or snooze it for an hour.
 
-From a meeting note, **Add to Reminders** on an action item turns it into a reminder.
+The Mac app can also notify you while its window is hidden. IndexOne asks about this first, and then macOS asks for permission. The app watches the place you are in: this Mac, your personal account or one organization. A notification says that you have a reminder.
 
-### Smart reminders
+## Use action items and suggestions
 
-On a meeting or a note, **Smart reminders** suggests follow-ups from what was actually said or written. Review each suggestion: create it as a reminder, or dismiss it. IndexOne never creates suggestions as reminders automatically.
+- **Action items** in a meeting's ⋯ menu lists what came out of the conversation. Tick items off or choose **Add to Reminders**.
+- **Smart reminders** suggests reminders from a meeting or note on this Mac. Choose **Edit & create** or **Dismiss**. Nothing is created until you confirm.
+
+## Tasks from earlier versions
+
+In On this Mac, **Earlier tasks** keeps tasks made in older versions of the app, with their subtasks, links and attachments. New tasks are created in an account and don't have subtasks.
+
+![Earlier tasks on this Mac, with one overdue task open and its subtasks](shot:tasks "Earlier tasks on this Mac")
+
+> [!WARNING]
+> Deleting an earlier task can't be undone.
+
+## Related pages
+
+- [Meetings](/docs/meetings/)
+- [Personal and organizations](/docs/organizations/)

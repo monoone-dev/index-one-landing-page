@@ -1,59 +1,53 @@
 ---
 title: Plugin
-description: Sfoglia e installa i plugin di IndexOne dalla schermata Plugins, scegli dove funziona ciascuno e trova le impostazioni di ogni plugin in Settings.
-keywords: plugin, schermata plugins, installare, disinstallare, registrazione dello schermo, lingue, study notes, bot per riunioni, organizzazione, amministratori, personal, on this mac, scopri, installati
+description: Aggiungi la registrazione dello schermo, altre lingue per le note, note di studio o un bot Google Meet e scegli dove funziona ciascun plugin.
+keywords: plugin, installare, disinstallare, catalogo, installazioni, registrazione dello schermo, lingue, note di studio, bot per riunioni, organizzazione
 ---
 
-I plugin aggiungono funzioni a IndexOne, per te o per un'intera organizzazione. Hanno una schermata propria, che si apre dalla barra a sinistra, e ciascuno funziona solo nei luoghi in cui lo installi.
+I plugin aggiungono funzioni a IndexOne. Installi ciascuno nei luoghi in cui lo vuoi: «Su questo Mac», Personale o un’organizzazione.
 
-## La schermata Plugins
+## Installare un plugin
 
-Aprila con il pulsante **Plugins** in basso nella barra a sinistra. Ha due viste:
+1. Fai clic su **Plugin** nella barra laterale. La scheda **Catalogo** elenca cosa puoi aggiungere.
+2. Apri un plugin. **Informazioni** spiega cosa fa, a cosa può accedere e come vengono elaborati i tuoi contenuti.
+3. Apri **Installazioni** e scegli **Installa** accanto a un luogo.
+4. Conferma l’installazione.
 
-- **Discover** elenca tutto ciò che puoi installare, con un filtro per tutti i plugin o per le skill di Ivy e categorie come Recording, AI & notes, Integrations e For teams. Apri un plugin per leggere cosa fa, vedere le sue schermate, cosa cambia in IndexOne, i suoi permessi e cosa succede se lo disinstalli.
-- **Installed** elenca i plugin che hai, con il luogo in cui ciascuno è installato.
+Il plugin funziona solo nei luoghi che hai scelto. Per aggiungerne un altro in seguito, torna in **Installazioni**.
 
-La pagina di un plugin mostra anche dove è installato, da chi e quando, con un link per gestirlo.
+In un’organizzazione solo proprietari e amministratori possono installare plugin, che poi funzionano per tutti. Se non puoi aggiungerne uno, **Chi può aggiungerlo?** ti dice chi può.
 
-I plugin sono passati da Settings a questa schermata nella [3.18](/changelog/#v3.18.0). I vecchi link ai plugin in Settings aprono la nuova schermata.
+## Plugin disponibili
 
-Le skill di Ivy sono elencate nella stessa schermata. Vedi [Ivy skills](/docs/ivy-skills/).
-
-## Devi aver effettuato l'accesso
-
-I plugin richiedono il tuo account IndexOne. Se non hai effettuato l'accesso, la schermata Plugins ti chiede di farlo. I plugin si attivano non appena accedi, e una volta installati continuano a funzionare quando il Mac è offline.
-
-Se IndexOne non riesce a confermare un plugin con il tuo account, mostra "Couldn't turn on this plugin." con un pulsante **Try again**. Controlla la connessione e riprova.
-
-## Scegliere dove funziona un plugin
-
-Quando installi un plugin, IndexOne ti chiede dove deve funzionare:
-
-- **On this Mac**
-- **Personal**
-- una delle tue **organizzazioni**
-
-Un plugin funziona solo dove è installato, e ogni luogo ha le proprie impostazioni. La schermata Record usa i plugin del luogo in cui registri, e una riunione usa i plugin del luogo in cui si trova. Più tardi puoi aggiungere un plugin ad altri luoghi. Quando cambi organizzazione, i plugin e le impostazioni di quella precedente scompaiono subito.
-
-Solo i proprietari e gli amministratori di un'organizzazione possono installare o modificare i plugin di quell'organizzazione. Gli altri membri vedono "Only admins can install for an organization". Un plugin che funziona anche per una singola persona può comunque essere installato nei tuoi luoghi.
-
-## I plugin
-
-Sono quattro. Installare un plugin è gratuito; la tabella indica quando una funzione richiede un piano.
-
-| Plugin | Dove | Cosa fa |
+| Plugin | Cosa fa | Dove si installa |
 | --- | --- | --- |
-| Screen recording | Per te o per un'organizzazione, su Mac e sul web | Registra lo schermo insieme a una riunione e aggiunge alla nota dei fotogrammi tratti dalla registrazione. Finché non è installato, i controlli della registrazione dello schermo sono nascosti. Su Mac, voce + schermo richiede macOS 14 o successivo ed è gratuito; salvare le registrazioni dello schermo nel cloud richiede Personal o Team. Vedi [Screen recording](/docs/screen-recording/). |
-| Languages | Per te o per un'organizzazione, su Mac e sul web | Scrive le note nella lingua che scegli, aggiunge una seconda lingua, traduce le riunioni in un secondo momento e mantiene un glossario. Incluso in ogni piano. Vedi [Languages](/docs/languages/). |
-| Study notes | Per te, per un'organizzazione o in On this Mac, su Mac e sul web | Trasforma una registrazione o un video importato in una nota di studio con capitoli, domande di ripasso, diagrammi e screenshot con didascalia. Incluso in ogni piano; nel cloud usa le tue unità Ivy. Ha una propria sezione in Settings. |
-| Meeting bot | Solo organizzazioni. Funziona su IndexOne sul web | Entra in una chiamata Google Meet come partecipante per registrarla e trascriverla per l'organizzazione. Incluso in Team. |
+| **Registrazione schermo** | Registra lo schermo con la riunione e aggiunge alla nota le schermate principali. Vedi [Registrazione dello schermo](/docs/screen-recording/). | Su questo Mac, Personale, organizzazioni |
+| **Lingue** | Scrive le note nella lingua che scegli e traduce le riunioni. Vedi [Lingue](/docs/languages/). | Personale, organizzazioni |
+| **Note di studio** | Trasforma una lezione o un tutorial registrato in una nota con capitoli, diagrammi e domande di verifica. Sul Mac parte da un video. | Su questo Mac, Personale, organizzazioni |
+| **Bot per riunioni** | Entra nelle call di Google Meet per registrarle per il team. | Organizzazioni, solo nell’app web |
 
-## Le impostazioni dei plugin restano in Settings
+L’installazione è gratuita, ma due funzioni richiedono un piano a pagamento. Salvare le registrazioni dello schermo nel cloud richiede Personal o Team, e il Bot per riunioni richiede Team. Le note di studio create nel cloud consumano la tua quota di Ivy. Vedi [Piani e fatturazione](/docs/plans-and-billing/).
 
-Le impostazioni di un plugin si trovano in Settings, non nella schermata Plugins. Quando un plugin con impostazioni è attivo, Settings ottiene un gruppo **Plugins** con una sezione che porta il suo nome, come Screen recording, Languages o Study notes. Ogni sezione appartiene al luogo in cui stai lavorando.
+## Usare i plugin senza account
 
-Le impostazioni dei plugin di un'organizzazione sono una scheda in Settings › Organization, gestita da proprietari e amministratori.
+I plugin che funzionano in «Su questo Mac» sono elencati sotto **Disponibili senza account**: Registrazione schermo e Note di studio. Accedi per vedere gli altri e per installare plugin in Personale o in un’organizzazione.
+
+## Cambiare le impostazioni di un plugin
+
+Apri **Plugin** › **Installati**, che elenca ogni installazione per luogo, e scegli **Impostazioni** accanto al plugin. I plugin con impostazioni hanno anche una riga sotto **Plugin** nella barra laterale.
+
+Le impostazioni sono separate per ogni luogo. In un’organizzazione le gestiscono proprietari e amministratori.
 
 ## Disinstallare un plugin
 
-Apri il plugin nella schermata Plugins e scegli **Uninstall**. La sua pagina ti dice prima cosa succede se lo disinstalli in quel luogo.
+1. Apri **Plugin** › **Installati**.
+2. Trova il plugin sotto il luogo da cui vuoi rimuoverlo e apri **Impostazioni**.
+3. Scegli **Disinstalla**. IndexOne mostra cosa cambierà, e tu confermi.
+
+Le registrazioni e le note di studio che hai già restano. Se reinstalli il plugin, le impostazioni ritornano.
+
+## Se un plugin non si attiva
+
+«Impossibile attivare il plugin» significa che IndexOne non è riuscito a confermarlo con il tuo account. Controlla la connessione e scegli **Riprova**.
+
+Per le skill che cambiano come Ivy scrive e risponde, vedi [Skill di Ivy](/docs/ivy-skills/).

@@ -1,62 +1,62 @@
 ---
-title: Workspaces e pastas
-description: Como o On this Mac é organizado: o seletor de espaços, a Inbox, a árvore de Workspaces, o menu Browse, o arquivamento manual ou por regra, a Lixeira e o bloqueio.
-keywords: workspaces, pastas, barra lateral, inbox, browse, seletor de espaços, smart organize, arquivamento automático, lixeira, bloqueio, proteger
+title: Espaços e pastas
+description: Crie espaços e pastas no seu Mac, mova notas e reuniões para eles, deixe a Ivy organizar sua biblioteca e recupere itens excluídos.
+keywords: espaços, workspaces, pastas, barra lateral, caixa de entrada, seletor de lugar, mover, organizar, organização inteligente, arquivamento automático, lixeira, restaurar, spaces
 ---
 
-O On this Mac guarda tudo o que você grava e escreve em uma única árvore de workspaces e pastas. Esta página explica a barra lateral, como os itens são arquivados, a Lixeira e como bloquear um workspace.
+Espaços e pastas mantêm em ordem as reuniões, notas e projetos no seu Mac. Esta página mostra como criá-los, arquivar coisas neles e recuperar algo que você excluiu.
 
-![A barra lateral com o seletor de espaços em On this Mac, a Inbox com três reuniões e a árvore de Workspaces com Product, Engineering, Clients e um workspace bloqueado](shot:hero-spaces "A barra lateral do On this Mac")
+![Uma pasta chamada Project Atlas com seis reuniões e três outras notas, ao lado da barra lateral com a Caixa de entrada e a lista de espaços](shot:hero-spaces "Uma pasta em um espaço neste Mac")
 
-## O seletor de espaços
+## Escolher onde você trabalha
 
-O menu acima da barra lateral mostra onde você está trabalhando: **On this Mac**, **Personal** ou uma das suas organizações. Clique nele para abrir o painel. Ele mostra o lugar atual com uma linha curta sobre onde ficam as notas dele, os outros lugares para os quais você pode mudar e, quando você está logado, **New organization** e **Join organization**. Sem login, ele oferece **Sign in to open your workspaces**.
+O seletor no topo da barra lateral mostra o lugar em que você está: **Neste Mac**, **Pessoal** ou uma organização. Clique nele para ir a outro. Cada lugar tem os próprios espaços, notas e reuniões.
 
-Esta página trata do On this Mac. Personal e as organizações têm os próprios espaços e pastas: veja [Organizações e Personal](/docs/organizations/).
+Neste Mac não exige conta. O resto desta página trata dele. Para os outros lugares, veja [Pessoal e organizações](/docs/organizations/).
 
-## A barra lateral
+## Criar um espaço ou uma pasta
 
-- **Inbox** guarda o que você ainda não arquivou, como uma gravação nova. Arraste um item para a Inbox para desarquivá-lo.
-- **Workspaces** é a sua árvore. Um workspace guarda pastas, e as pastas podem guardar pastas. Uma pasta guarda suas gravações, notas, tarefas e projetos lado a lado, então a nota de uma reunião fica junto do trabalho a que pertence. Use **+** ao lado de Workspaces para criar um workspace ou uma pasta.
-- Os ícones são coloridos por tipo, então espaços, reuniões e notas são fáceis de distinguir.
-- Na parte de baixo: **Capture** abre a tela Record, o botão de nota cria uma **Quick note** e **+** cria uma nova nota, projeto ou lembrete. Quando alguns itens protegidos estão desbloqueados, o rodapé mostra quantos, com **Lock all**. Com login, um cartão ali também mostra os limites do seu plano; veja [Planos e cobrança](/docs/plans-and-billing/).
+Um espaço é o nível mais alto, por exemplo um por cliente. Ele contém pastas, e pastas podem conter outras pastas.
 
-A barra estreita no extremo esquerdo tem **Search** (`⌘K`), **Smart organize** e **Browse** no topo, e **Ask Ivy**, **Plugins**, **Send feedback**, **Settings** e a sua conta embaixo. Quando você recolhe a barra lateral, Capture e Quick note passam para essa barra.
+1. Clique em **Espaços** na barra lateral e depois em **Novo espaço**.
+2. Dê um nome e crie.
+3. Abra o espaço e escolha **Adicionar** › **Nova pasta**. Dentro de uma pasta, o mesmo menu tem **Nova subpasta**.
 
-## O menu Browse
+**Adicionar** também inicia uma gravação ou uma nota nova no lugar aberto. A página de um espaço ou pasta lista os materiais dele, com as abas **Todos**, **Reuniões** e **Notas**, um campo de busca e a alternância entre lista e árvore.
 
-**Browse** lista tudo por tipo, em todas as pastas:
+Para renomear ou excluir um espaço ou uma pasta, abra o menu ⋯ dele. Excluir um espaço ou pasta mantém os itens que estavam dentro e os move para fora. Exclua antes as pastas internas.
 
-| Grupo | Itens |
-| --- | --- |
-| Work | Meetings, Processing queue, Notes, Tasks, Projects, Reminders |
-| Intelligence | Ivy |
-| Insights | Analytics, Graph, People |
-| Storage | Trash |
+## Arquivar uma nota ou reunião
 
-## Arquivar
+Tudo o que não tem pasta espera na **Caixa de entrada**, abaixo de Espaços na barra lateral. Para arquivar, arraste o item para um espaço ou pasta, ou escolha **Mover…** no menu dele. Arraste um item de volta à Caixa de entrada para tirá-lo da pasta.
 
-Arraste um item para onde ele pertence ou use **Move…** no menu dele.
+## Deixar a Ivy organizar sua biblioteca
 
-**Smart organize** (na barra estreita) reorganiza a biblioteca inteira a partir de uma instrução em suas próprias palavras. Ele planeja a mudança, criando, renomeando e movendo pastas, workspaces e projetos, e mostra cada passo em uma prévia. Só o que você aceita é aplicado, e **Undo reorganization** desfaz tudo. Um plano nunca exclui um projeto. Se a sua IA para On this Mac for o Claude Code ou o Codex, o Smart organize pede uma vez a permissão para enviar a ela títulos, rótulos e nomes de pastas.
+A Ivy pode sugerir uma estrutura para tudo o que há neste Mac. Nada é movido até você confirmar.
 
-Depois que você aplica um plano, as pastas dele viram regras para os novos itens. **Automatic filing** em Settings › Notes arquiva as novas notas e gravações que ainda não têm pasta:
+1. Na barra lateral, abra **Mais** › **Organização**.
+2. Descreva a ordem que você quer, por exemplo “um espaço por cliente e depois uma pasta por projeto”.
+3. Escolha **Preparar prévia** e confira o que seria movido.
+4. Escolha **Rever e mover** e confirme.
 
-- **Filing**: **Off**, **Trial** (mostra o que teria arquivado, sem mover nada) ou **On**.
-- **When the rules can't place an item**: **Rules only** deixa o item onde está, e nada é enviado a lugar nenhum. **Rules, then ask the model** pergunta à sua IA onde o item deve ficar.
+**Desfazer reorganização** coloca tudo de volta. Pastas bloqueadas ficam fora do plano, e um plano nunca exclui um projeto. Se o Claude Code ou o Codex escreve o texto em Neste Mac, os títulos, os rótulos e os nomes das pastas vão para ele.
 
-Tudo o que você mesmo coloca em uma pasta nunca é movido.
+## Arquivar itens novos automaticamente
 
-## A Lixeira
+Depois que você aplica um plano, as pastas dele viram regras para itens novos. Abra Ajustes › Notas e modelos › Mais e encontre **Arquivamento automático**:
 
-Os itens excluídos vão primeiro para Browse › **Trash**. **Restore** devolve um item, **Delete for good** o remove e **Empty Trash** remove tudo. Os itens são mantidos por 30 dias por padrão; você pode escolher 7, 14, 30, 60 ou 90 dias. Os itens de uma pasta bloqueada só podem ser vistos ou restaurados depois que você a desbloqueia.
+- **Desativado** deixa os itens novos na Caixa de entrada.
+- **Teste** mostra para onde os itens iriam e não move nada.
+- **Ativado** arquiva notas e gravações novas que ainda não têm pasta.
 
-## Bloquear um workspace
+Quando as regras não conseguem definir o lugar de um item, **Só regras** o deixa onde está e não envia nada a lugar nenhum. **Regras e depois perguntar ao modelo** consulta a IA que você escolheu para Neste Mac. Itens que você mesmo arquivou nunca são movidos.
 
-Escolha **Protect…** em um workspace, pasta, nota ou reunião para bloqueá-lo com Touch ID ou a senha do Mac. Tudo o que está dentro é criptografado e oculto da busca, da Ivy e dos apps conectados até você desbloquear. Um workspace bloqueado mostra só o nome na barra lateral, porque você precisa do nome para desbloqueá-lo: sem contagens e sem itens. As pastas bloqueadas ficam sempre neste Mac.
+## Recuperar algo da lixeira
 
-Os itens desbloqueados voltam a se bloquear depois de um período de inatividade, ou todos de uma vez com **Lock all**. Veja [O que um bloqueio protege](/docs/lock-model/) e [Bloqueio do app](/docs/app-lock/).
+Abra **Mais** › **Lixeira**. **Restaurar** devolve um item, e **Apagar de vez** o remove. **Esvaziar a lixeira** remove tudo o que não está em uma pasta bloqueada.
 
-## Notas compartilhadas antigas
+Os itens ficam por 30 dias, a menos que você escolha outro período no topo da página: 7, 14, 30, 60 ou 90 dias. Desbloqueie uma pasta bloqueada para ver e restaurar o que foi excluído dela.
 
-Se você usava o compartilhamento com criptografia de ponta a ponta de versões anteriores, tudo o que foi compartilhado com você, e toda organização criptografada antiga neste Mac, está em **On this Mac › Shared**. Veja [Organizações e Personal](/docs/organizations/#what-happened-to-old-shared-notes).
+## Bloquear um espaço
+
+Escolha **Proteger…** no menu de um espaço, pasta, nota ou reunião. Para abri-lo de novo, use **Desbloquear neste Mac**. [Bloquear o app e as pastas](/docs/app-lock/) explica o que um bloqueio protege.

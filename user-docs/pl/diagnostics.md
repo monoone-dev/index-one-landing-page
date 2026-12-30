@@ -1,40 +1,55 @@
 ---
-title: Tryb dewelopera i diagnostyka
-description: Włącz tryb dewelopera, aby czytać dziennik aplikacji IndexOne, filtrować go i zapisać pakiet diagnostyczny, gdy chcesz zbadać problem.
-keywords: tryb dewelopera, dzienniki, dziennik aplikacji, pakiet diagnostyczny, debugowanie, awaria, rozwiązywanie problemów, przechowywanie, poprzednia sesja, pokaż w finderze
+title: Uzyskaj pomoc
+description: Sprawdź, co nie działa w IndexOne na Macu, wyślij zgłoszenie do zespołu, śledź odpowiedź i zapisz logi, gdy poprosi o nie pomoc techniczna.
+keywords: pomoc, wsparcie, zgłoś problem, opinia, błąd, pomysł, diagnostyka, próba dźwięku, uprawnienia, tryb deweloperski, logi, pakiet diagnostyczny, diagnostics, logs
 ---
 
-Tryb dewelopera jest domyślnie wyłączony. Włącz go, gdy coś poszło nie tak i chcesz zobaczyć, co aplikacja faktycznie zrobiła. Nie zmienia on niczego w tym, jak IndexOne nagrywa, transkrybuje i tworzy notatki.
+Gdy coś nie działa, zacznij od Diagnostyki. Jeśli to nie pomoże, wyślij zgłoszenie z aplikacji i śledź tam odpowiedź.
 
-## Włącz tryb dewelopera
+## Sprawdź, co nie działa
 
-W Settings › Developer włącz **Developer mode**. Na pasku bocznym pojawi się grupa **Developer mode** z dziennikiem aplikacji. Możesz też wybrać **Open logs** w wierszu **Logs** tej samej strony.
+1. Otwórz Ustawienia › Diagnostyka.
+2. Wybierz **Sprawdź ponownie**.
+3. Przejrzyj wiersze mikrofonu i nagrywania ekranu oraz wszystkie inne wymienione tam problemy.
+4. Wybierz **Napraw** obok problemu.
+5. Jeśli nagranie jest nieme, uruchom test **Próba dźwięku**.
 
-## Dziennik aplikacji
+Otwórz **Więcej**, aby zobaczyć pełną listę sprawdzeń w grupach **Wymaga uwagi**, **Działa** i **Opcjonalne**. Pozycja w grupie „Opcjonalne”, na przykład niepodłączony kalendarz, nie jest usterką.
 
-Dziennik to czytelna lista tego, co IndexOne robił podczas działania: etapy, liczby i błędy. Zawiera identyfikatory i nazwy etapów, nigdy tekst Twoich notatek, tekst transkrypcji, tytuły ani klucze.
+## Wyślij zgłoszenie
 
-- Przełączaj się między sesją **Current** a **Previous**. IndexOne zachowuje dziennik poprzedniej sesji, aby po ponownym uruchomieniu można było odczytać awarię, łącznie z ostatnimi słowami przebiegu, który się zawiesił.
-- Filtruj według poziomu (**All**, **Errors**, **Warnings**, **Info**, **Debug**) albo według tekstu komunikatu.
-- Kliknij wiersz, aby zobaczyć cały wpis z czasem, poziomem, celem, komunikatem i surowym tekstem, oraz przycisk **Copy entry**.
-- Użyj **Auto-refresh**, **Refresh**, **Copy**, **Reveal in Finder** lub **Clear**.
+1. Wybierz dymek u dołu paska bocznego.
+2. Wskaż **Błąd**, **Pomysł** lub **Inne**.
+3. Dodaj tytuł i opisz, co się stało. Przy błędzie opisz swoje kroki i oczekiwany efekt.
+4. Dodaj do trzech obrazów, jeśli pomogą. Przy błędzie możesz załączyć **Zrzut tego okna**.
+5. Sprawdź **Dołącz dane techniczne**. Formularz wymienia każdą z nich: wersję aplikacji i macOS, ekran, Twój język, identyfikator miejsca, w którym jesteś, i ewentualny kod błędu.
+6. Wybierz **Wyślij**.
 
-## Jak długo dziennik jest przechowywany
+Nie potrzebujesz konta. Bez zalogowania dodaj adres e-mail, jeśli chcesz, żeby IndexOne mógł do Ciebie napisać. Jeśli wysyłanie się nie uda, zgłoszenie zostaje zachowane i możesz spróbować ponownie.
 
-Dziennik znajduje się tylko na tym Macu. Przeglądarka dziennika pokazuje ostatnie 24 godziny; starsze wpisy zostają tylko w pliku dziennika. Sam plik usuwa wpisy starsze niż siedem dni i nigdy nie rośnie powyżej 16 MB, zależnie od tego, który limit zadziała wcześniej, więc długa lub gadatliwa sesja nie zapełni dysku.
+> [!IMPORTANT]
+> Obejrzyj zrzut ekranu przed wysłaniem. Widać na nim wszystko, co jest w oknie, w tym tekst ze spotkań i nazwiska.
 
-## Pakiet diagnostyczny
+## Śledź odpowiedź
 
-**Save diagnostics bundle** na stronie dziennika zapisuje jeden plik tekstowy obok dzienników; **Reveal in Finder** otwiera ten folder. Zawiera on:
+Otwórz Ustawienia › Zgłoś problem, aby zobaczyć swoje zgłoszenia i ich numery. Wybierz **Szczegóły**, aby przeczytać odpowiedź i zobaczyć bieżący etap, od **Przyjęte** po wynik, na przykład **Rozwiązane** lub **Nie planujemy**. Kropka na dymku oznacza, że jest coś nowego.
 
-- wersję aplikacji, system operacyjny i architekturę chipa
-- ustawienia dziennika
-- nazwy plików modeli mowy zapisanych na dysku
-- wpisy dziennika bieżącej i poprzedniej sesji
+Na tej samej stronie są przełączniki raportów o błędach i statystyk użycia. Oba wyjaśnia [Co opuszcza Twojego Maca](/docs/data-flow/).
 
-Odczytuje tylko dzienniki i nazwy plików modeli, nigdy Twoje notatki, nagrania ani transkrypcje. Może jednak zawierać ścieżki plików z Twojego Maca, a te mogą zawierać Twoją nazwę użytkownika macOS.
+W sprawie konta lub płatności napisz na [support@index-one.io](mailto:support@index-one.io).
 
-> [!WARNING]
-> Nie dołączaj pakietu diagnostycznego do publicznego zgłoszenia ani dyskusji. Opisz tam problem albo użyj [Send feedback](/docs/feedback/). Jeśli zespół będzie potrzebować pakietu, poprosi o niego prywatnie.
+## Zapisz logi dla pomocy technicznej
 
-Plik zostaje na Twoim Macu. Opuszcza go tylko wtedy, gdy zdecydujesz się go wysłać.
+Logi są potrzebne tylko wtedy, gdy poprosi o nie pomoc techniczna albo gdy chcesz samodzielnie przyjrzeć się problemowi.
+
+1. Otwórz Ustawienia › Diagnostyka i w sekcji **Narzędzia** włącz **Tryb deweloperski**.
+2. Wybierz **Otwórz logi**.
+3. Wskaż **Bieżąca** lub **Poprzednia**. Poprzednia obejmuje czas przed ostatnim uruchomieniem.
+4. Zawęź listę według poziomu albo wpisz coś w polu **Filtruj komunikaty**.
+5. Otwórz menu działań na logach i wybierz **Zapisz pakiet diagnostyczny**.
+
+Tryb deweloperski dodaje też **Logi** na pasku bocznym w miejscu „Na tym Macu”. Nie zmienia sposobu, w jaki IndexOne nagrywa i pisze notatki.
+
+Pakiet zawiera wersje aplikacji i macOS, układ, nazwy plików modeli i logi z obu sesji. Jest zapisywany na Macu i nigdzie nie jest wysyłany. Logi mogą zawierać ścieżki plików z Twoją nazwą użytkownika na Macu, więc przeczytaj pakiet, zanim go udostępnisz.
+
+Plik logów na Macu może przechowywać wpisy z maksymalnie siedmiu dni. **Wyczyść** w tym samym menu go czyści.

@@ -1,67 +1,67 @@
 ---
 title: Plans and billing
-description: Compare the Free, Personal and Team cloud allowances, transcription billing, storage and export in IndexOne.
-keywords: pricing, plans, billing, ASR, storage, cancellation, export, retention
+description: Compare the Free, Personal and Team plans, see how usage is counted, and learn how to buy, change, cancel or withdraw from a plan.
+keywords: pricing, plans, billing, free, personal, team, seats, ivy units, transcription, storage, vat, cancel, withdraw, refund, invoice
 ---
 
-The cloud plans below follow catalog **2026-11-15.v1**. Buy a plan and manage your subscription in the [web app](https://app.index-one.io/) after signing in; payment runs through Stripe Checkout. Local Mac recording, transcription, Ivy, vault tools, MCP and export remain free without a plan quota, subject to hardware limits.
+Everything you do in On this Mac is free, with no account and no plan limits. Plans cover what runs on IndexOne servers for Personal and organizations. The operator can read content stored there; see [What leaves your Mac](/docs/data-flow/).
 
-## Monthly plans in PLN
+## Compare the plans
 
-| | Free | Personal | Team |
+| Per month | Free | Personal | Team |
 | --- | --- | --- | --- |
-| Monthly price | 0 PLN | 49 PLN including tax | 75 PLN excluding tax per seat, minimum 2 |
-| Basic cloud notes, editing, search, sync, reading and export | Included | Included | Included, subject to access rights |
-| Cloud Ivy | 200,000 units/month | 1.2 million units/month | 2.5 million units/seat/month |
-| Billed cloud transcription | 2 hours per calendar month | 10 hours per billing period in fast mode, then economy mode | 15 hours per seat per billing period in fast mode, then economy mode |
-| Cloud storage | 1 GB | 20 GB | 50 GB × paid seats, shared |
-| Google Meet bot | — | — | Included |
-| Screen recordings in the cloud | — | Included | Included |
+| Price | 0 PLN | 49 PLN, VAT included | 75 PLN per seat, before VAT, from 2 seats |
+| Ivy units | 200,000 | 1,200,000 | 2,500,000 per seat |
+| Cloud transcription | 2 hours | 10 hours fast, then economy | 15 hours per seat fast, then economy |
+| Cloud storage | 1 GB | 20 GB | 50 GB per seat, shared |
+| Keep cloud audio for | 7, 14 or 30 days | up to 90 days | up to 90 days |
+| Screen recordings in the cloud | No | Yes | Yes |
+| Google Meet bot | No | No | Yes |
 
-Team starts at 150 PLN net per month. At an illustrative 23% VAT rate, this is 92.25 PLN per seat and 184.50 PLN for two. Your applicable tax can differ. The application must show seats, tax and the final total before any purchase. No annual plans, other currencies or paid add-ons are offered at launch; prices the website shows in EUR or USD are approximate, and checkout and invoices are in PLN. Recording the screen on a Mac is free; saving screen recordings to the cloud needs Personal or Team.
+You pay in PLN; EUR and USD prices are approximate. Personal covers your own place. Each organization has its own plan, bought by its owner.
 
-Ivy units measure a processing budget, not raw model tokens or a guaranteed number of answers. Team splits each seat's grant into 2.25 million interactive units and 250,000 units for a shared automation pool. ASR is per seat. Rotating a seat does not reset its spent allowance. The Free allowance renews at the start of each calendar month in UTC. Personal and Team allowances renew at the start of each billing period. GB means one billion bytes.
+## How usage is counted
 
-## Cloud transcription on paid plans
+- **Ivy units** measure the work Ivy does on IndexOne servers. Of the Team units, 250,000 per seat go to a shared pool for automations.
+- **Transcription** counts at least 20 minutes for each recording, then its actual length.
+- **Economy mode** is a slower queue for recordings that no longer fit in the fast hours. It costs nothing extra, up to a fair-use limit of 150 hours per billing period (per seat on Team). Beyond that, new recordings aren't accepted until the allowance renews.
+- **Storage** includes the Trash, so empty it to get space back. 1 GB is one billion bytes.
 
-Personal and Team include cloud transcription. With heavy use, new recordings may go into a slower queue. Limits and fair-use rules are set out in the [Terms of Service](https://app.index-one.io/legal/en/terms.html). On-device transcription on your Mac is not subject to plan quotas.
+Free allowances renew on the first day of each month (UTC). Paid allowances renew with each billing period.
 
-Recordings that do not fit in the remaining fast allowance may go into the slower economy queue. When a recording does not fit in the remaining economy allowance, the service does not accept it for transcription. You can submit it again after the allowance renews. The Terms of Service set out how use is counted and how large each allowance is.
+## Check your usage
 
-## Buying and checking your plan
+The card near the bottom of the sidebar shows your Ivy units and storage. For more, open Settings › Plan and usage.
 
-When you buy, you accept the terms, the privacy policy and the withdrawal notice. A paid plan shows as a badge on your account. You can withdraw from a Personal subscription within 14 days in the billing settings. The Plugins screen shows which plugins your plan includes.
+## Buy or change a plan
 
-In the Mac app, a card at the bottom of the sidebar shows your plan limits as two rings: Ivy units and cloud storage. A Free account sees its monthly Ivy allowance there.
+You buy plans in the [web app](https://app.index-one.io/). The Mac app opens it for you.
 
-## Free every month
+1. Go to Personal or to the organization the plan is for.
+2. Open Settings › Plan and payments and choose a plan.
+3. For Team, set the number of seats.
+4. Check the total with tax, accept the terms and choose **Continue to payment**. You pay on Stripe.
 
-Every free personal account gets 200,000 Ivy units and 2 hours of cloud transcription each calendar month (UTC), without a card. Organizations do not receive a separate free allowance. Ordinary notes, editing, search, sync, reading and export remain Free within storage limits.
+Only the owner can buy. New seats work at once, and you pay for the rest of the period. Fewer seats apply from the next period.
 
-## Minimum transcription charge
+## Assign Team seats
 
-Each distinct cloud ASR recording/job bills at least **20 minutes**, then actual duration in seconds. A 2-minute recording uses 20 minutes; a 21-minute recording uses 21. Thirty separate 2-minute files use up the ten fast-mode hours of Personal; six use up the two hours of Free.
+Owners and admins assign seats in Settings › Seats and invoices. A person without a seat can still read and edit what they have access to, but can't use the paid cloud features of Ivy.
 
-Retries of the same job do not bill the minimum again. Deliberately reprocessing with another model is a new job requiring confirmation. Local transcription and uploading a completed transcript do not consume cloud ASR.
+## Cancel or withdraw
 
-## Personal, organizations and permissions
+Open Settings › Invoices and renewal, or Settings › Seats and invoices in an organization, in the web app.
 
-A personal plan and every organization's plan have separate payers and balances. Personal does not buy an organization seat. Buying a seat does not grant access to restricted spaces. Owners authorize purchases; an administrator can assign already purchased seats without increasing the bill. Unassigned contracted seats are still paid seats. Reductions apply next period; invitations do not automatically buy seats.
+- **Turn off renewal** cancels. The plan stays active until the end of the period you paid for.
+- **Withdraw from the contract** is shown for a Personal plan. Consumers can withdraw within 14 days of buying and get a refund. If you asked the plan to start at once, you pay for the days you used. See the [Terms of Service](https://app.index-one.io/legal/en/terms.html).
 
-Without a paid seat, members and guests can read or edit as permitted by existing access rights, but cannot start paid AI or ASR. Organization automations use their shared pool; ASR never uses that pool. On leaving an organization, access ends and its content stays with the organization, not the departing person's private account.
+Ending a plan doesn't delete your content. Over the Free storage limit you can't add more, but can read, export and delete for at least 90 days. A failed renewal payment is retried for 14 days, and the plan stays active meanwhile.
 
-Up to two free organizations with five active members each share the founder's account storage allowance; creating another organization adds no storage or allowance. Sponsorship transfers require explicit acceptance and enough quota. Team gives the organization its separate shared storage without copying its data.
+> [!IMPORTANT]
+> Cloud audio is deleted when its time is up, 30 days by default. Export recordings you want to keep. Notes and transcripts stay.
 
-## Retention, cancellation and export
+## Free organizations
 
-Cloud audio defaults to 30 days. Free may choose 7, 14 or 30 days; paid plans also allow 90. Export audio before retention expires. Notes and transcripts are not deleted by billing changes. Trash lasts 30 days and counts toward storage.
+An account can have up to two free organizations with up to five members each. They share the storage of the account that created them.
 
-Canceling preserves paid rights until the paid period ends. A failed renewal has a 14-day grace period under the billing contract. After downgrade, exceeding storage restricts new growth while reading, export and deletion remain available, with 90 days of downgrade protection. Billing does not automatically delete content. Existing accepted work and drafts must be preserved.
-
-Purchases, invoices, the payment method and cancellation are managed in the web app, which opens Stripe Checkout and the Stripe customer portal. Stripe shows the final price with tax before you pay. No SLA is promised. For help with your account or billing, write to [support@index-one.io](mailto:support@index-one.io). For general questions, use the [public discussions](https://github.com/monoone-dev/index-one-landing-page/discussions) without posting personal meeting content.
-
-## Platforms and privacy
-
-The shipped Mac application supports a local vault without an account. Account workspaces store content in the cloud. Web uses account workspaces; native iOS availability requires its own released distribution channel. This page does not advertise an available iOS download or purchase channel.
-
-Standard cloud content is readable by the operator for processing and is not end-to-end encrypted. Local encryption and folder locks on a Mac do not change the cloud's trust boundary. Pattern masking is not complete anonymization. See [data flow](/docs/data-flow/) and [redaction](/docs/redaction/).
+For help with a payment, write to [support@index-one.io](mailto:support@index-one.io).

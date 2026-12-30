@@ -1,77 +1,73 @@
 ---
-title: Installation und Updates
-description: Laden Sie das IndexOne-DMG herunter und prüfen Sie es, installieren Sie es, bleiben Sie per In-App-Update aktuell und ziehen Sie ohne Verluste auf einen neuen Mac um.
-keywords: Installation, Download, DMG, SHA256, Prüfsumme, Update, Software-Update, Intel, Apple Silicon, neuer Mac, Umzug, wiederherstellen, Murmur
+title: IndexOne installieren und aktualisieren
+description: IndexOne auf dem Mac installieren, den Download prüfen, die App aktuell halten und Notizen und Meetings vom alten auf einen neuen Mac übertragen.
+keywords: installieren, download, dmg, prüfsumme, update, version prüfen, neustart, pflichtupdate, neuer mac, umzug, backup, wiederherstellen, apple silicon
 ---
 
-IndexOne wird als signiertes DMG geliefert und aktualisiert sich ab Version 3.8 selbst in der App. Diese Seite behandelt die erste Installation, Updates und den Umzug auf einen neuen Mac.
+Diese Seite zeigt, wie Sie IndexOne installieren, aktuell halten und Ihre Arbeit auf einen neuen Mac übertragen. Sie brauchen einen Mac mit Apple-Chip (M1 oder neuer) und macOS 13.4 oder neuer. Für Macs mit Intel-Prozessor gibt es keine Version.
 
-## Download
+## Installieren
 
-Laden Sie das neueste DMG und `SHA256SUMS.txt` von der [neuesten Version](https://github.com/monoone-dev/index-one-landing-page/releases/latest) herunter. Das DMG ist von Apple signiert und notarisiert.
+1. Laden Sie die `.dmg`-Datei aus dem [neuesten Release](https://github.com/monoone-dev/index-one-landing-page/releases/latest) herunter.
+2. Öffnen Sie die Datei und ziehen Sie IndexOne in Ihren Ordner **Programme**.
+3. Öffnen Sie IndexOne aus dem Ordner **Programme**.
+4. Folgen Sie der Einrichtung. Siehe [Ihre erste Aufnahme](/docs/first-recording/).
 
-IndexOne läuft auf Macs mit Apple Silicon (M1 oder neuer) und macOS 13.4 oder neuer.
+### Den Download prüfen
 
-### Download prüfen
+Dieser Schritt ist optional. Jedes Release enthält eine Datei namens `SHA256SUMS.txt`. Speichern Sie sie im selben Ordner wie die `.dmg`, öffnen Sie Terminal in diesem Ordner und führen Sie aus:
 
-Legen Sie das DMG und `SHA256SUMS.txt` in denselben Ordner, öffnen Sie Terminal in diesem Ordner und führen Sie aus:
-
+```bash
+shasum -a 256 --ignore-missing -c SHA256SUMS.txt
 ```
-shasum -a 256 -c SHA256SUMS.txt
-```
 
-Die Zeile für das DMG muss auf `OK` enden. Ist das nicht der Fall, löschen Sie die Datei und laden Sie sie erneut herunter.
+Die Zeile für die `.dmg` sollte mit `OK` enden. Wenn nicht, löschen Sie die Datei und laden Sie sie erneut herunter.
 
-## Installation
+## Aktualisieren
 
-1. Öffnen Sie das DMG. Es öffnet sich als Installationsfenster.
-2. Ziehen Sie IndexOne auf Applications.
-3. Öffnen Sie IndexOne aus Applications.
+1. Öffnen Sie Einstellungen › Updates.
+2. Wählen Sie **Version prüfen**.
+3. Wenn es eine neuere Version gibt, wählen Sie **Herunterladen**. IndexOne prüft die Signatur der Datei.
+4. Wählen Sie **Update installieren**.
+5. Wählen Sie **Jetzt neu starten**, wenn Sie bereit sind.
 
-Der erste Start zeigt eine kurze Einrichtung. Sie wählen das Sprachmodell und die KI für On this Mac und können die Modelle von Ivy auf dem Gerät einschalten. [Ihre erste Aufnahme](/docs/first-recording/) führt Sie durch die Schritte.
+Beenden Sie vorher jede Aufnahme und Verarbeitung. Solange eine läuft, installiert IndexOne nichts und startet nicht neu. Was sich geändert hat, lesen Sie über **Was ist neu?** auf derselben Seite.
 
-## Updates
+### Beim Start prüfen
 
-Ab 3.8 aktualisiert sich IndexOne in der App. Sie müssen nicht mehr jede Version von Hand herunterladen.
+Öffnen Sie Einstellungen › Updates › **Mehr** und nutzen Sie **Beim Start nach Updates suchen**. Ist die Option an, fragt IndexOne bei jedem Start einmal bei GitHub nach, ob es eine neue Version gibt. Die Anfrage nennt die App und ihre Version. Sie enthält keine Ihrer Inhalte.
 
-- **Settings › About › Software update** hat **Check for updates**. Gibt es eine neue Version, sagt es das, mit einem Link zu den Versionshinweisen.
-- **Download** lädt das Update und prüft seine Signatur. Wenn „Signature verified. Ready to install.“ erscheint, wählen Sie **Install update**.
-- Wenn das Update installiert ist, wählen Sie **Restart now** oder starten Sie später neu.
+### Wenn IndexOne ein Update verlangt
 
-IndexOne sagt Ihnen auch, wenn ein Update empfohlen oder erforderlich ist.
+Manchmal meldet ein Streifen am oberen Rand, dass eine neue Version verfügbar ist. Wählen Sie **Aktualisieren und neu starten**, um alles in einem Schritt zu erledigen.
 
-Beenden Sie zuerst jede Aufnahme und Verarbeitung. IndexOne installiert und startet nicht neu, solange eine läuft.
+Wenn Ihre Version nicht mehr mit IndexOne funktioniert, sehen Sie **IndexOne aktualisieren, um fortzufahren**. Wählen Sie auch dort **Aktualisieren und neu starten**. Ihre Notizen bleiben auf Ihrem Mac. Eine laufende Aufnahme wird nicht unterbrochen: Die Meldung wartet, bis Sie sie beenden.
 
-IndexOne fragt außerdem einmal beim Start bei GitHub nach, ob es eine neuere Version gibt. Die Anfrage sendet keine Notizen, Meetings oder etwas, das Sie geschrieben haben, nennt aber die App und die Version, die Sie nutzen. Schalten Sie das mit **Check for updates on launch** in Settings › Privacy & Security aus. **Check for updates** in Settings › About funktioniert in beiden Fällen weiter.
-
-> [!NOTE]
-> Wenn Sie eine ältere Version als 3.8 nutzen, laden Sie das aktuelle DMG einmal von Hand herunter. Spätere Versionen kommen dann in der App.
-
-### Intel-Macs
-
-Ab 3.19 läuft IndexOne nur noch auf Apple Silicon (M1 oder neuer). Intel-Macs werden nicht mehr unterstützt. Version 3.18.0 war die letzte Version, die auf Intel-Macs lief. Das In-App-Update bietet neue Versionen nur auf einem unterstützten Mac an.
-
-### Update von Murmur
-
-Vor 3.0 hieß IndexOne Murmur. Wenn Sie noch Murmur.app haben, wird IndexOne daneben installiert und öffnet dieselbe Bibliothek: Notizen, Aufnahmen, Ordner, Einstellungen und Schlüssel im Schlüsselbund bleiben, wo sie sind. Die beiden Apps können nicht gleichzeitig laufen. Sobald IndexOne gestartet ist, können Sie Murmur.app löschen.
-
-Eine ältere Bibliothek braucht möglicherweise außerdem eine einmalige **Ivy engine migration**. IndexOne zeigt dann einen Hinweis an, und die Migration finden Sie auch in Settings › About.
+Wenn das Update fehlschlägt, laden Sie die neueste Version herunter und installieren Sie sie über die alte.
 
 ## Auf einen neuen Mac umziehen
 
-Was mit umzieht, hängt davon ab, wo Ihre Arbeit liegt.
+Arbeit in **Persönlich** und in Organisationen liegt in Ihrem Konto. Melden Sie sich auf dem neuen Mac an, um sie zu sehen. Für Arbeit unter **Auf diesem Mac** erstellen Sie eine Kopie und stellen sie wieder her.
 
-- **Personal und Organisationen** liegen in Ihrem IndexOne-Konto. Melden Sie sich auf dem neuen Mac an, dann öffnen sie sich dort, mit einer frischen Kopie auf diesem Mac.
-- **On this Mac** liegt nur auf Ihrem bisherigen Mac. Ziehen Sie mit einem wiederherstellbaren Backup um.
+Auf dem alten Mac:
 
-So ziehen Sie On this Mac um:
+1. Öffnen Sie Einstellungen › Kopien und Export.
+2. Wählen Sie einen Ordner, den Sie auf den neuen Mac bringen können, zum Beispiel auf einer externen Festplatte.
+3. Stellen Sie als Format **Markdown + Struktur** ein. Die anderen Formate können Ihre Ordner nicht wiederherstellen.
+4. Wählen Sie **Kopie speichern**.
 
-1. Öffnen Sie auf Ihrem bisherigen Mac Settings › Backups und erstellen Sie ein Backup mit eingeschaltetem **Restorable in IndexOne**.
-2. Kopieren Sie den Ordner `index-one.backup` auf den neuen Mac.
-3. Öffnen Sie auf dem neuen Mac Settings › Imports › IndexOne backup und wählen Sie diesen Ordner. Ein wiederherstellbares Backup baut Ihre Spaces, Projekte, Ordner, Notizen und Meetings so auf, wie sie waren.
-4. Behalten Sie die Bibliothek Ihres bisherigen Macs, bis Sie geprüft haben, dass alles angekommen ist.
+Auf dem neuen Mac:
+
+1. Installieren Sie IndexOne und durchlaufen Sie die Einrichtung.
+2. Öffnen Sie Einstellungen › Daten importieren und wählen Sie **IndexOne-Backup**.
+3. Wählen Sie **Auswählen und scannen** und suchen Sie den Ordner mit der Kopie aus.
+4. Prüfen Sie die Zusammenfassung und starten Sie dann die Wiederherstellung.
 
 > [!WARNING]
-> Ein Backup lässt gesperrte Ordner, den Papierkorb, Aufgaben und mit Ihnen geteilte Elemente aus. Entfernen Sie die Sperre eines Ordners vor dem Backup, wenn er mit umziehen soll. Siehe [Backups](/docs/backups/).
+> Die Kopie enthält keine Ton- und Bildschirmaufnahmen, keine Aufgaben, keinen Papierkorb und keine geschützten Ordner. Exportieren Sie vorher die Aufnahmen, die Sie behalten wollen, und entfernen Sie den Schutz von den Ordnern, die Sie mitnehmen möchten. Prüfen Sie den neuen Mac, bevor Sie den alten löschen.
 
-Findet IndexOne eine verschlüsselte Bibliothek, deren Schlüssel es nicht lesen kann, was meist nach dem Kopieren einer Bibliothek auf einen neuen Mac passiert, weigert es sich, einen neuen Schlüssel zu erstellen. So wird kein Meeting unlesbar. Stellen Sie stattdessen wie oben aus einem Backup wieder her.
+Mehr über Kopien und Formate steht unter [Backups](/docs/backups/).
+
+## Die Einrichtung erneut durchlaufen
+
+Um die Einrichtung vom ersten Start noch einmal durchzugehen, öffnen Sie Einstellungen › Updates › **Mehr** und wählen Sie **Einrichtung erneut starten**.

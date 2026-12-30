@@ -1,124 +1,87 @@
 ---
-title: Organisations et Personal
-description: Connectez-vous pour utiliser Personal et les organisations : créer ou rejoindre, inviter, travailler en espaces, enregistrer et travailler hors ligne.
-keywords: organisations, personal, compte, connexion, invitation, rôles, espaces, dossiers, enregistrer dans une organisation, envoi, pas encore envoyé, hors ligne, copie en conflit, traitement ia, notes partagées
+title: Personnel et organisations
+description: Connectez-vous pour utiliser Personnel et les organisations, créez-en ou rejoignez-en une, invitez, gérez les accès et travaillez hors ligne.
+keywords: organisations, personnel, compte, connexion, inviter, membres, rôles, espaces, accès, pas encore envoyé, hors ligne, copie de conflit, serveur
 ---
 
-Personal et les organisations sont les emplacements qui vivent dans votre compte IndexOne. Personal est réservé à vous seul ; une organisation est partagée avec une équipe. Ce sont les mêmes que ceux que vous voyez dans IndexOne sur le web, et tous deux s’ouvrent sur votre Mac avec les mêmes écrans que On this Mac.
+Avec un compte IndexOne, vous obtenez Personnel, un lieu réservé à vous, et les organisations, que vous partagez avec une équipe. Les deux s’ouvrent dans l’app Mac et dans l’[app web](https://app.index-one.io/).
 
+Leur contenu est stocké sur les serveurs d’IndexOne. [Ce qui quitte votre Mac](/docs/data-flow/) explique qui peut le lire.
 
-Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
+## Se connecter sur votre Mac
 
-## Se connecter
+1. Cliquez sur le sélecteur en haut de la barre latérale.
+2. Choisissez **Connectez-vous pour ouvrir vos espaces de travail**.
+3. Connectez-vous, ou choisissez **Créer un compte**.
 
-On this Mac ne demande aucun compte. Pour utiliser Personal et les organisations, connectez-vous à un compte IndexOne dans Settings › Account, ou choisissez **Sign in to open your workspaces** dans le sélecteur d’espaces. Tout le monde peut créer un compte avec une adresse e-mail.
+Le sélecteur liste alors « Sur ce Mac », Personnel et vos organisations. La déconnexion ne touche pas à ce que vous gardez dans « Sur ce Mac ».
 
-Une fois connecté, Settings › Account affiche le compte avec **Sign out**. Vos notes dans On this Mac restent sur ce Mac quand vous vous déconnectez.
+## Créer une organisation
 
-## Personal et les organisations
+1. Dans le sélecteur, choisissez **Nouvelle organisation**.
+2. Saisissez un nom et acceptez l’accord de traitement des données pour l’organisation.
+3. Choisissez **Créer l’organisation**.
 
-Après la connexion, le sélecteur d’espaces liste **On this Mac**, **Personal** et chaque organisation dont vous faites partie.
+Votre lieu Personnel reste séparé. [Offres et facturation](/docs/plans-and-billing/) explique ce que comprend une organisation gratuite.
 
-- **Personal** (« Just you ») est l’espace personnel de votre compte. Vous seul le voyez.
-- Une **organisation** contient des **espaces**. Chaque espace est ouvert à toutes les personnes de l’organisation ou seulement à celles que vous ajoutez. Les membres voient les espaces qu’ils peuvent ouvrir, les mêmes que sur le web.
+## Rejoindre une organisation
 
-Le contenu de Personal et des organisations est stocké dans votre compte IndexOne, avec une copie chiffrée sur votre Mac. Qui produit les transcriptions, les notes et les réponses à cet endroit est un choix distinct ; voir [Traitement par l’IA](#ai-processing) plus bas.
+Choisissez **Rejoindre une organisation** dans le sélecteur. Les invitations envoyées à l’adresse e-mail de votre compte y sont listées. Choisissez **Accepter l’invitation**. Si la vôtre manque, choisissez **Actualiser les invitations** et vérifiez qu’elle a été envoyée à l’adresse avec laquelle vous êtes connecté.
 
-## Créer ou rejoindre une organisation
+## Inviter des personnes
 
-Ouvrez le sélecteur d’espaces :
+Les propriétaires et les administrateurs peuvent inviter.
 
-- **New organization** crée une organisation d’entreprise. Votre espace Personal reste séparé.
-- **Join organization** accepte une invitation envoyée à l’adresse avec laquelle vous vous êtes connecté. Collez l’e-mail d’invitation, ou saisissez l’identifiant de l’organisation et celui de l’invitation.
+1. Allez dans l’organisation et ouvrez Réglages › Membres et accès.
+2. Choisissez **Inviter** et saisissez l’e-mail de la personne.
+3. Choisissez un rôle. Sous **Accès au Space**, indiquez les espaces qu’elle peut ouvrir. Un invité en a besoin d’au moins un.
+4. Choisissez **Envoyer l’invitation**.
 
-## Membres, rôles et invitations
-
-Les propriétaires et les administrateurs invitent des personnes dans Settings › Organization › **Members** : saisissez une adresse e-mail, choisissez un rôle et, sous **Space access**, les espaces que la personne peut ouvrir, puis **Send invitation**.
-
-| Rôle | Ce que cela signifie |
+| Rôle | Ce qu’il permet |
 | --- | --- |
-| Owner | Gère l’organisation, ses membres et ses propriétaires. |
-| Admin | Gère les membres et les espaces. |
-| Member | Voit tous les espaces ouverts à l’organisation. |
-| Guest | Ne voit que les espaces que vous choisissez. Un invité a besoin d’au moins un espace. |
+| **Propriétaire** | Gère l’organisation, ses membres et ses propriétaires |
+| **Administrateur** | Gère les personnes et les espaces |
+| **Membre** | Voit tous les espaces ouverts à l’organisation |
+| **Invité** | Ne voit que les espaces que vous choisissez |
 
-Les propriétaires peuvent attribuer tous les rôles ; les administrateurs peuvent inviter des membres et des invités. Dans un espace, une personne est **Viewer**, **Editor** ou **Owner**. Les rôles d’organisation ne contournent pas un espace réservé aux personnes que vous ajoutez. Quand quelqu’un part, l’organisation conserve tous les espaces et toutes les notes.
+Les propriétaires peuvent attribuer tous les rôles. Les administrateurs peuvent inviter des membres et des invités. **Modifier l’accès** et **Retirer** se trouvent à côté de chaque personne sur la même page. Quand quelqu’un part, l’organisation garde tous les espaces et toutes les notes.
 
-## Espaces et dossiers
+## Décider qui ouvre un espace
 
-Les espaces d’une organisation apparaissent dans l’arborescence de la barre latérale. Depuis la 3.18, un espace peut contenir des dossiers, et des dossiers dans des dossiers, comme les dossiers de ce Mac :
+Les propriétaires et les administrateurs le règlent à la création d’un espace :
 
-- Créez, renommez, déplacez et supprimez des dossiers depuis l’arborescence de l’espace.
-- Créez une note directement dans un dossier, ou déplacez une note vers un autre dossier du même espace.
-- Si vous ne pouvez que consulter un espace, vous voyez ses dossiers mais vous ne pouvez pas les modifier.
+1. Dans Réglages › Membres et accès, choisissez **Espaces**.
+2. Sous **Nouveau Space**, saisissez un nom.
+3. Dans **Qui le voit**, choisissez **Toute l’organisation** ou **Seulement les personnes que vous ajoutez**.
+4. Choisissez **Créer le Space**.
 
-Les propriétaires et les administrateurs créent des espaces avec **+** à côté de l’arborescence de la barre latérale, ou dans Settings › Organization › **Spaces & access**. Là, **Who sees it** rend un espace ouvert à toutes les personnes de l’organisation ou seulement à celles que vous ajoutez.
+Pour donner l’accès à une personne, sélectionnez l’espace dans la liste, choisissez le membre et choisissez **Lecteur**, **Éditeur** ou **Propriétaire**. Les membres peuvent lire un espace ouvert à tous. Pour y modifier quelque chose, il leur faut le rôle Éditeur ou Propriétaire.
 
-Une organisation a des notes, des réunions, l’enregistrement, Ask Ivy, des tâches, la recherche et une corbeille. Elle n’a pas de projets, de rappels, de page Ivy, de statistiques, de graphe, de personnes ni de file de traitement ; ces éléments restent dans le menu Browse et l’indiquent. Une nouvelle note dans une organisation y est créée.
+Les propriétaires et les administrateurs n’entrent pas automatiquement dans un espace réservé à des personnes choisies. Les dossiers héritent de l’accès de l’espace où ils se trouvent.
 
-## Enregistrer dans une organisation
+## Enregistrer pour une organisation
 
-Sur l’écran Record, la ligne **Saves to** choisit la destination : On this Mac, Personal, ou un espace d’une de vos organisations. Le menu liste chaque organisation avec une ligne par espace. Une organisation sans espace dans lequel vous pouvez enregistrer est grisée et en indique la raison.
+Choisissez le lieu et l’espace avant de démarrer un [enregistrement](/docs/recording/). Quand la réunion est prête, votre Mac l’y envoie. Son état indique où elle en est :
 
-L’endroit où la transcription et la note sont produites dépend du choix d’IA de cet emplacement dans Settings › AI Models, et le badge de traitement de la ligne Saves to l’indique :
+- **Envoi…** signifie qu’elle est en route.
+- **Pas encore envoyé** signifie qu’elle attend. IndexOne réessaie de lui-même quand c’est possible. Sinon, la réunion en donne la raison, par exemple un stockage plein, et propose **Envoyer maintenant** si cela peut aider.
 
-- **Ivy on this Mac** : l’enregistrement, la transcription et la note sont produits sur votre Mac. Puis l’enregistrement, sa transcription et sa note sont envoyés à l’espace ; aucune IA externe n’intervient.
-- **Ivy on the web** : l’enregistrement va dans l’espace, et les serveurs d’IndexOne produisent la transcription, la note et les réponses.
-- **Claude Code** ou **Codex** : transcrit sur votre Mac ; le texte masqué est confié à cet outil, qui rédige la note.
-
-### L’envoi et le sens des statuts
-
-Un enregistrement sauvegardé dans Personal ou dans une organisation apparaît tout de suite dans son espace : pendant qu’il s’enregistre, pendant que votre Mac le traite et pendant son envoi. Vous pouvez l’ouvrir avant son arrivée ; la note, la transcription et l’audio viennent de votre Mac jusqu’à ce que l’espace les ait. Il n’est jamais listé deux fois.
-
-Chaque enregistrement affiche un seul statut :
-
-- **Sending…** : IndexOne est en train de l’envoyer. Rien à faire.
-- **Not sent yet** : il attend votre intervention. La réunion et sa page en indiquent la raison, et **Send now** apparaît quand un nouvel envoi peut aider.
-
-La plupart des enregistrements sont renvoyés tout seuls une fois le problème résolu, par exemple quand vous êtes de nouveau en ligne, que vous vous reconnectez ou que vous déverrouillez l’application. Quand votre stockage est plein, libérez de l’espace et l’enregistrement est envoyé. Le sélecteur affiche un nombre à côté d’une organisation qui a des enregistrements en attente de votre intervention.
-
-Une fois qu’un enregistrement est arrivé, la copie sur votre Mac est supprimée ; il ne reste rien sur votre Mac en dehors de la copie de l’espace.
-
-Pour sortir un enregistrement de son organisation, choisissez **Move to On this Mac** dans le menu de la réunion. Il reste alors uniquement sur ce Mac. Un enregistrement que vous ne pouvez pas ouvrir dans son organisation, par exemple parce que vous vous êtes déconnecté, reste sous On this Mac avec son statut : il ne disparaît donc jamais.
+Une fois que le serveur confirme qu’il a l’enregistrement, l’original sur votre Mac est supprimé. Pour garder un enregistrement encore en attente, choisissez **Déplacer vers « Sur ce Mac »** dans son menu de la liste Réunions. Il quitte alors l’organisation.
 
 ## Travailler hors ligne
 
-Personal et chaque organisation dont vous faites partie conservent une copie chiffrée sur votre Mac, et s’ouvrent donc sans connexion au réseau. Le sélecteur indique la fraîcheur de la copie : « Up to date », « Syncing… » ou « Offline, showing your copy from » suivi d’une heure.
+Votre Mac garde une copie chiffrée de Personnel et de vos organisations, que vous pouvez ainsi ouvrir sans connexion. Le sélecteur indique la fraîcheur de la copie et le nombre de vos modifications en attente d’envoi.
 
-- Les modifications faites hors ligne sont mises en file d’attente, et le sélecteur indique combien de changements attendent. Elles sont envoyées quand vous êtes de nouveau en ligne.
-- Si quelqu’un a modifié la même note entre-temps, les deux versions sont conservées : la sienne dans la note, la vôtre dans une note marquée « (conflict copy) » juste à côté.
-- Si des modifications ne peuvent pas du tout être envoyées, IndexOne les garde dans On this Mac, une note par emplacement, et vous indique où.
+Si quelqu’un modifie la même note pendant que vous êtes hors ligne, les deux versions sont conservées. La vôtre devient une note distincte avec « (conflict copy) » dans le titre.
 
-Les enregistrements que vous écoutez restent sur votre Mac. Pour garder disponibles hors ligne tous les enregistrements d’un emplacement, activez **Keep recordings on this Mac** dans Settings › AI Models quand cet emplacement est sélectionné.
+Pour disposer aussi des enregistrements hors ligne, allez dans ce lieu, ouvrez Réglages › Sur l’appareil et activez **Télécharger les prochains enregistrements**.
 
-## Traitement par l’IA
+## Activer ou désactiver le traitement sur le serveur
 
-Chaque emplacement a un réglage d’IA dans Settings › AI Models, sous **AI in this workspace**. Pour Personal et les organisations, les choix sont Ivy on this Mac, Ivy on the web, Claude Code et Codex (et un Local AI server, si vous en avez configuré un). Il sert à la transcription, aux notes, à Ask et aux autres fonctions d’IA de cet emplacement. Voir [Modèles d’IA](/docs/ai-models/).
+Les propriétaires et les administrateurs peuvent empêcher les serveurs d’IndexOne de produire des transcriptions et des résumés, de lire des documents et de répondre en tant qu’Ivy. Ouvrez Réglages › Traitement dans l’organisation et utilisez **Désactiver** ou **Activer**. Le choix vaut pour tous les espaces, nouveaux compris.
 
-Une organisation a aussi **AI processing for this organization**, un seul réglage pour tous les espaces, y compris les nouveaux. Les propriétaires et les administrateurs le modifient dans Settings › Organization › General. Quand il est désactivé, rien de l’organisation n’est traité sur les serveurs d’IndexOne : un enregistrement placé là avec Ivy on the web n’obtient ni transcription ni note, et le badge indique **Server processing is off**. Les enregistrements traités sur un Mac continuent de fonctionner.
+Les fichiers restent stockés, et le traitement sur le Mac de chacun continue de fonctionner. Tant que l’option est désactivée, le serveur ne crée ni transcriptions ni notes à partir des nouveaux enregistrements. Pour choisir l’IA de l’organisation sur votre Mac, consultez [Choisir votre IA](/docs/ai-models/).
 
-## Réglages de l’organisation
+## Ce qui ne fonctionne que sur ce Mac
 
-Quand une organisation est sélectionnée, Settings › **Organization** (ou **Settings** et **People** dans le sélecteur d’espaces) ouvre ses réglages. Les onglets :
-
-| Onglet | Ce qu’il contient |
-| --- | --- |
-| General | Le nom de l’organisation (les propriétaires et les administrateurs la renomment), AI processing et **Refresh access** |
-| Members | Les invitations, les membres et leurs rôles |
-| Spaces & access | Les espaces et qui peut ouvrir chacun |
-| Storage | L’espace de stockage utilisé par l’organisation ; les propriétaires et les administrateurs voient aussi qui a téléversé quoi |
-
-Chaque plugin installé dans l’organisation ajoute son propre onglet. Voir [Plugins](/docs/plugins/).
-
-Utilisez **Refresh access** quand quelqu’un modifie ce que vous pouvez voir.
-
-> [!NOTE]
-> Les applications d’IA connectées via le serveur MCP local ne peuvent lire une organisation qu’après que vous l’avez activée dans les réglages du serveur MCP. Les organisations sont désactivées tant que vous ne le faites pas. Voir [Serveur MCP](/docs/mcp/).
-
-## Ce que sont devenues les anciennes notes partagées
-
-Avant la 3.15, IndexOne proposait un partage chiffré de bout en bout avec des personnes, des liens de partage et ses propres organisations chiffrées. Ces fonctions sont retirées.
-
-- Tout ce qui avait été partagé avec vous, et chaque ancienne organisation chiffrée sur ce Mac, a été déplacé dans **On this Mac › Shared** : dossiers, notes, réunions, transcriptions, enregistrements et fichiers. IndexOne vous indique une seule fois où ils sont allés, et combien d’enregistrements n’ont pas pu être conservés, le cas échéant.
-- Settings › Account liste vos anciens liens de partage sous **Old shared links**. Toute personne qui possède l’un de ces liens peut ouvrir la note jusqu’à ce que vous choisissiez **Stop sharing** ou que le lien expire.
-- Les tâches des anciennes organisations restent sur ce Mac. Voir [Tâches et rappels](/docs/tasks-and-reminders/).
+Les projets, les briefs et les statistiques n’existent que dans « Sur ce Mac ». Passez dans ce lieu pour les utiliser.
