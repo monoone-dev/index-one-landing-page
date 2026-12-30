@@ -1,78 +1,72 @@
 ---
-title: Das Plugin Screen recording
-description: Nehmen Sie Ihren Bildschirm zusammen mit einem Meeting auf, wählen Sie Bildschirm, Fenster oder App, spielen Sie ihn synchron zum Transkript ab und legen Sie Schlüsselbilder in die Notiz.
-keywords: Bildschirmaufnahme, Plugin, Stimme und Bildschirm, Quellenauswahl, IndexOne ausblenden, Tab Recording, Player, Video speichern, Bildschirme in KI-Notizen, Einzelbilder, Auflösung, Bildrate, macOS 14, screen recording
+title: Bildschirmaufnahme
+description: Das Plugin Bildschirmaufnahme speichert das Bild zum Ton eines Meetings. Quelle wählen, Bild ausblenden und Standbilder in Notizen nutzen.
+keywords: bildschirmaufnahme, video, plugin, audio und video, fenster, app, ganzer bildschirm, bild ausblenden, standbilder, videoqualität, video sichern, mp4, screen recording
 ---
 
-Das kostenlose Plugin Screen recording nimmt Ihren Bildschirm zusammen mit Ihrer Stimme auf. Das Video wird synchron zum Transkript abgespielt, und einige Schlüsselbilder können in die Notiz kommen. Bis Sie das Plugin installieren, sind die Bedienelemente für die Bildschirmaufnahme ausgeblendet. Die Bildschirmaufnahme auf einem Mac ist kostenlos; zum Speichern von Bildschirmaufnahmen in der Cloud brauchen Sie Personal oder Team.
+Das kostenlose Plugin **Bildschirmaufnahme** speichert zum Ton eines Meetings ein Bild Ihres Bildschirms. Nutzen Sie es, wenn Folien oder eine Demo so wichtig sind wie die Worte.
 
-## Installieren
+Auf dem Mac brauchen Sie macOS 14 oder neuer. Das Plugin funktioniert unter **Auf diesem Mac** ohne Konto, in **Persönlich** und in Organisationen.
 
-1. Melden Sie sich in Ihrem IndexOne-Konto an. Plugins brauchen ein Konto. Einmal installiert, arbeiten sie weiter, wenn Ihr Mac offline ist.
-2. Öffnen Sie **Plugins** in der linken Leiste und wählen Sie **Screen recording**.
-3. Wählen Sie **Install** und bestimmen Sie, wo es wirken soll: On this Mac, Personal oder eine Organisation. Das Plugin wirkt nur an den Orten, an denen Sie es installieren, und jeder Ort hat eigene Einstellungen. Nur die Admins einer Organisation können es für diese Organisation installieren.
+## Das Plugin hinzufügen
 
-Wie Plugins allgemein funktionieren, lesen Sie unter [Plugins](/docs/plugins/).
+1. Wählen Sie **Plugins** in der Seitenleiste und öffnen Sie **Bildschirmaufnahme**.
+2. Wählen Sie **Installieren** und den Ort, an dem Sie es nutzen wollen.
+3. Bestätigen Sie die Installation.
 
-> [!NOTE]
-> Die Bildschirmaufnahme auf dem Mac braucht macOS 14 oder neuer. Unter macOS 13 zeigt die Option „Voice + screen needs macOS 14 or later.“ Beim ersten Mal bittet macOS Sie, IndexOne unter Screen & System Audio Recording zu erlauben. Die Quellenauswahl hat eine Schaltfläche, die die richtige Stelle in den Systemeinstellungen öffnet.
+In einer Organisation installiert es ein Inhaber oder Administrator für alle.
 
-## Nur Stimme oder Stimme + Bildschirm
+## Den Bildschirm aufnehmen
 
-Wählen Sie auf dem Bildschirm Record und in der Aufnahmeleiste, was aufgenommen wird:
+1. Wählen Sie **Meeting aufnehmen**.
+2. Wechseln Sie von **Nur Audio** zu **Audio und Video**.
+3. Wählen Sie **Quelle wählen**. Wenn macOS noch keine Berechtigung erteilt hat, wählen Sie zuerst **Zugriff in macOS erlauben**.
+4. Wählen Sie einen Tab: **Ganzer Bildschirm**, **Fenster** oder **App**. Markieren Sie, was aufgenommen werden soll, und wählen Sie **Auswählen**.
+5. Kreuzen Sie das Feld zu den Teilnehmenden an und wählen Sie **Aufnahme starten**.
 
-- **Voice**: Ihr Mikrofon und das Systemaudio, wie gewohnt.
-- **Voice + screen**: dasselbe, plus der Bildschirm.
+Die schwebende Leiste bietet dieselbe Wahl, dort heißt sie **Stimme** und **Stimme + Bildschirm**.
 
-Den Standard für neue Aufnahmen legen Sie in den Einstellungen des Plugins fest.
+Auf dem Tab **Ganzer Bildschirm** hält **IndexOne in Aufnahmen ausblenden** die Fenster der App aus dem Bild. Die schwebende Leiste wird nie aufgezeichnet.
 
-## Eine Quelle wählen
+### Im Browser
 
-Bei Voice + screen öffnet sich eine Quellenauswahl. Ihre Tabs listen Ihre Bildschirme (**Entire screen**), einzelne Fenster (**Window**) von jedem Schreibtisch und Apps (**App**) auf, mit Live-Vorschaubildern und einem Suchfeld. Sie merkt sich die zuletzt genutzte Quelle.
+IndexOne im Web kann den Bildschirm ebenfalls aufnehmen. Wählen Sie **Im Browser wählen** und suchen Sie im Fenster, das Ihr Browser öffnet, aus, was Sie freigeben. Um den freigegebenen Ton mit aufzunehmen, nutzen Sie Chrome oder Edge.
 
-Ein Fenster, das minimiert, verborgen oder auf einem anderen Schreibtisch ist, wird entsprechend gekennzeichnet. Kann macOS es nicht erfassen, nimmt IndexOne nur Ihre Stimme auf und sagt es Ihnen.
+## Das Bild ausblenden oder wechseln
 
-Während Sie aufnehmen, können Sie:
+Während der Aufnahme:
 
-- **Hide screen**: das Bild eine Weile nicht aufnehmen. Ihre Stimme wird weiter aufgenommen.
-- **Change source**: zu einem anderen Bildschirm, Fenster oder einer anderen App wechseln. Ihre Stimme wird ohne Unterbrechung weiter aufgenommen.
+- **Bild ausblenden** zeigt Ihren Bildschirm nicht mehr in der Aufnahme. **Bild fortsetzen** holt es zurück.
+- **⋯** › **Bildquelle ändern** wechselt zu einem anderen Fenster, einer anderen App oder einem anderen Bildschirm.
 
-### IndexOne aus Aufnahmen ausblenden
+> [!WARNING]
+> Das Ausblenden des Bildes stoppt den Ton nicht. Um nicht zu hören zu sein, schalten Sie das Mikrofon stumm.
 
-Wenn Sie einen ganzen Bildschirm aufnehmen, bestimmt **Hide IndexOne from recordings** (im Tab Entire screen der Auswahl und in den Einstellungen des Plugins), ob das IndexOne-Hauptfenster im Video erscheint. Es ist standardmäßig an. Schalten Sie es aus, wenn Sie IndexOne selbst aufnehmen möchten. Die Aufnahmeleiste und andere Einblendungen von IndexOne werden nie aufgenommen. Der Schalter wirkt sofort, auch während einer Aufnahme.
+Kann IndexOne das gewählte Fenster nicht erfassen, nimmt es nur den Ton auf und sagt Ihnen Bescheid.
 
-## Abspielen
+## Das Video ansehen und sichern
 
-Ein Meeting mit Bildschirmaufnahme hat einen Tab **Recording**. Der Player spielt das Bildschirmvideo synchron zum Audio ab, und die Zeitleiste hat eine Spur **Screen**: Klicken Sie darauf, um zu einem Moment zu springen. Schraffierte Teile der Spur zeigen, wo der Bildschirm verborgen war und nur Ihre Stimme aufgenommen wurde.
+Öffnen Sie das Meeting. Das Video läuft im selben Player wie der Ton, neben dem Transkript. Auf dem Mac wählen Sie **⋯** › **Bildschirmaufnahme** für eine größere Ansicht. Bei Meetings auf diesem Mac gibt es dort auch **Video sichern**, und über **⋯** › **Exportieren** speichern Sie eine MP4-Datei mit Ton. Siehe [Meetings](/docs/meetings/).
 
-Sie können den Player andocken, zu einem kleinen Mini-Player verkleinern, als Bild-im-Bild oder im Vollbild zeigen oder schließen.
+## Standbilder in Notizen nutzen
 
-Um eine Kopie zu behalten, wählen Sie im Menü More des Meetings **Save video…**. Es speichert das Bildschirmvideo zusammen mit dem Audio des Meetings.
+IndexOne kann Standbilder aus dem Video in die Notiz einfügen. Schalten Sie das mit **Bilder hinzufügen** in den Einstellungen des Plugins ein oder aus. Es ist standardmäßig an. In einer Organisation gilt eine Regel für alle.
 
-## Bildschirme in Ihren Notizen
+Bilder in eine Notiz einzufügen und sie an eine KI zu senden sind getrennte Entscheidungen. Auf dem Mac öffnen Sie Einstellungen › Verarbeitung und suchen **Notizbilder an das KI-Modell senden**. Ist die Option aus, werden keine Standbilder aus Ihren Meetings als Bilder an eine KI gesendet. Ist sie an, gehen bis zu 36 Standbilder pro Meeting mit dem Transkript an Claude Code. Codex und Ivy auf diesem Mac erhalten nur den in den Bildern erkannten Text. Bei einem importierten Video entscheiden Sie separat.
 
-Hat ein Meeting eine Bildschirmaufnahme, wählt IndexOne die Momente aus, in denen der Bildschirm wichtig war, und fügt einige Einzelbilder daraus als Bilder in die Notiz ein.
+**Ausgewählte Bilder an Ivy senden** in den Plugin-Einstellungen auf dem Mac ändert dieselbe Erlaubnis.
 
-Der Schalter heißt **Screens in AI notes** und liegt in den Einstellungen des Plugins unter **All your devices**. Er ist standardmäßig an und wird in Ihrem Konto gespeichert.
+IndexOne kann Gesichter, Handschrift oder anderes in einem Bild nicht so verbergen, wie es eine E-Mail-Adresse im Text verbirgt. Siehe [Was Ihren Mac verlässt](/docs/data-flow/).
 
-> [!NOTE]
-> Auf Ihrem Mac wird der Text in jedem Einzelbild gelesen und als Text verwendet. Die Bilder selbst gehen nur dann an die KI, wenn Sie **Allow sending images** wählen, und nur Claude Code erhält sie, bis zu 36 Einzelbilder pro Meeting-Notiz. Codex und Ivy on this Mac erhalten den erkannten Text. Gesichter, Handschrift und alles andere, was auf einem Bild sichtbar ist, lassen sich nicht wie Text maskieren. Jedes Senden wird in Analytics unter What leaves this Mac aufgelistet. Siehe [Schwärzung](/docs/redaction/).
+## Die Einstellungen ändern
 
-## Einstellungen
+Wählen Sie **Plugins**, öffnen Sie **Bildschirmaufnahme** und gehen Sie zu den Einstellungen.
 
-Öffnen Sie Settings und wählen Sie unter Plugins **Screen recording**. Die Einstellungen unter **This Mac** bleiben auf diesem Gerät:
+- **Videoqualität:** 1080p oder 720p, mit 15 oder 30 Bildern pro Sekunde. Standard ist 1080p mit 15.
+- **IndexOne-Fenster ausblenden:** standardmäßig an.
+- **Bildquelle merken:** bietet Ihre letzte Wahl erneut an.
+- **Standardmodus:** Start nur mit Stimme oder mit Stimme und Bildschirm.
 
-| Einstellung | Optionen |
-| --- | --- |
-| Default mode | Voice oder Voice + screen |
-| Quality | 1080p oder 720p, jeweils mit der Größe pro Stunde |
-| Frame rate | 15 fps oder 30 fps, jeweils mit der Größe pro Stunde |
-| Hide IndexOne from recordings | An oder aus |
+Video braucht viel mehr Platz als Ton. Wie Sie altes Video automatisch entfernen, steht unter [Speicher](/docs/storage/).
 
-Die Seite zeigt außerdem, wie viele Stunden Bildschirm ungefähr in Ihren freien Speicher passen und ob macOS IndexOne erlaubt, Ihren Bildschirm aufzunehmen.
-
-## Speicher und gesperrte Ordner
-
-Bildschirmvideos bleiben wie Audio auf Ihrem Mac. In einem gesperrten Ordner werden sie zusammen mit der Zeitleiste der Fenstertitel verschlüsselt.
-
-Bildschirmvideo zählt zum Speicherlimit in Settings › Storage. Wenn IndexOne dort Platz freigibt, entfernt es zuerst das Bildschirmvideo der ältesten Aufnahmen und danach ihr Audio. Notizen und Transkripte bleiben erhalten, und das Meeting sagt, dass das Video zum Platzsparen entfernt wurde. Siehe [Speicher](/docs/storage/).
+Wenn Sie das Plugin deinstallieren, können Sie vorhandene Aufnahmen weiter ansehen.

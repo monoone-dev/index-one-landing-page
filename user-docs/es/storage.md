@@ -1,49 +1,61 @@
 ---
 title: Almacenamiento
-description: Cuánto espacio ocupan tus grabaciones en este Mac y en tu cuenta de IndexOne, cuánto tiempo se conservan los archivos de grabación y qué pasa cuando el almacenamiento se llena.
-keywords: almacenamiento, espacio en disco, límite de almacenamiento, liberar espacio, grabaciones por recuperar, almacenamiento en la nube, retención, conservar archivos de grabación, almacenamiento de la organización, almacenamiento lleno, conservar grabaciones en este mac
+description: Mira cuánto ocupan las grabaciones en tu Mac y en tu cuenta, libera espacio, fija un límite y elige cuánto tiempo se conservan los archivos.
+keywords: almacenamiento, espacio en disco, límite, liberar espacio, eliminar grabaciones, recuperar grabación, conservación, almacenamiento lleno, organización, storage, retention
 ---
 
-IndexOne tiene dos tipos de almacenamiento. Settings › Storage trata del disco de este Mac. Settings › Cloud storage trata de lo que guardas en tu cuenta de IndexOne. Ninguno de los dos elimina nunca notas ni transcripciones; solo cuentan los archivos de grabación y otros archivos.
+Las grabaciones son lo que más espacio ocupa en IndexOne. Esta página te ayuda a quitar archivos que ya no necesitas, en tu Mac y en tu cuenta, conservando las notas y las transcripciones.
 
+## Liberar espacio en este Mac
 
-Para los planes y las cuotas en la nube, consulta [Planes y facturación](/docs/plans-and-billing/). El contenido estándar de la nube se almacena y procesa en servidores legibles por el operador, sin cifrado de extremo a extremo. Los bloqueos locales del Mac no cambian ese límite. El enmascaramiento por patrones no es una anonimización completa.
+1. Abre Ajustes › En el dispositivo.
+2. En **Limpieza manual**, marca **Eliminar del Mac** junto a cada grabación que quieras quitar, o elige **Seleccionar disponibles**.
+3. Elige **Liberar** en la parte inferior. El botón muestra cuánto espacio recuperas.
+4. Confirma con **Eliminar grabaciones**.
 
-## Almacenamiento en este Mac
+> [!WARNING]
+> Los archivos de grabación eliminados no se pueden recuperar. Las notas y las transcripciones se quedan.
 
-Settings › Storage muestra cuánto disco usan tus grabaciones, dividido en audio y vídeo de pantalla, con **Reveal in Finder**.
+## Fijar un límite
 
-- **Storage limit (GB)**: el máximo de disco que pueden usar tus grabaciones. Déjalo en blanco para no tener límite. Solo cuentan el audio y el vídeo de pantalla; las notas y las transcripciones siempre se conservan.
-- **Automatically delete old recordings**: cuando superas el límite, IndexOne elimina primero el vídeo de pantalla de las grabaciones más antiguas y después su audio. Tus notas y transcripciones nunca se eliminan, y las grabaciones de carpetas bloqueadas nunca se tocan.
-- **Free up space now**: elimina de inmediato el vídeo de pantalla de las grabaciones más antiguas, y después el audio, hasta ajustarse a tu límite, tras tu confirmación. Necesita un límite y no se puede deshacer.
+En la parte superior de la misma página, elige **Sin límite** o un límite de 1 a 100 GB. El límite no elimina nada por sí solo.
 
-Cuando trabajas en Personal o en una organización, la página también tiene **This workspace on this Mac**. Activa **Keep recordings on this Mac** para descargar todas las grabaciones de ese espacio de trabajo cuando haya sitio, de modo que se reproduzcan sin conexión. Al desactivarlo se conserva lo que ya está aquí. Las grabaciones que reproduces se conservan en este Mac en cualquier caso.
+Para que IndexOne limpie por ti, abre **Más** y activa **Eliminar automáticamente las grabaciones antiguas**. Cuando superas el límite, elimina primero las grabaciones de pantalla más antiguas y después el audio más antiguo. Antes de guardar el cambio, ves qué archivos se irían ahora y lo confirmas con **Eliminar y guardar**.
 
-## Grabaciones por recuperar
+Las carpetas protegidas no cuentan para el límite y nunca se limpian.
 
-Si una grabación no se pudo convertir en una reunión, se conserva su audio original. **Recordings to recover**, en la parte superior de Settings › Storage, enumera estas grabaciones. Para cada una puedes:
+**Más** tiene también **Liberar espacio**, que aplica tu límite una vez, y **Mostrar en el Finder**.
 
-- **Recover** la grabación, para que IndexOne la transcriba y escriba la nota.
-- **Export as WAV**, que guarda el audio en Descargas. Exportar nunca modifica el original.
+## Recuperar una grabación interrumpida
 
-Una recuperación fallida nunca elimina ni modifica tu audio. Solo se elimina después de que se ha creado una nota.
+Si una grabación se cortó, **Grabaciones por recuperar** aparece en la parte superior de Ajustes › En el dispositivo y en Actividad.
 
-## Almacenamiento en la nube de tu cuenta
+- **Recuperar** la convierte en una reunión.
+- **Exportar como WAV** guarda el sonido como archivo.
 
-Mientras has iniciado sesión, Settings › Cloud storage muestra todo lo que has grabado o subido a IndexOne, en todos los espacios y organizaciones. Los archivos que solo están en tu Mac no cuentan.
+El audio original se conserva en ambos casos.
 
-- Cuánto de tu almacenamiento usas, por categoría (grabaciones, archivos subidos, adjuntos, archivos compartidos y papelera) y por organización.
-- **Your files**, ordenados por tamaño o por fecha, de mayor a menor o de más reciente a más antiguo. Selecciona archivos y elige **Delete files**, o vacía la papelera en un solo paso. Eliminar archivos nunca elimina notas ni transcripciones; la nota muestra que el archivo se eliminó, cuándo y quién lo hizo.
-- **Keep recording files**: cuánto tiempo se conservan los archivos de grabación. Pasado ese tiempo se eliminan automáticamente; las transcripciones, las notas y los adjuntos se quedan. Acortarlo se aplica también a las grabaciones existentes, e IndexOne muestra qué se elimina antes de que confirmes. Una retención más larga viene con los planes de pago. En los espacios de trabajo en la nube también puedes elegir si conservar o no los archivos originales de grabación.
+## Gestionar los archivos de tu cuenta
 
-## Almacenamiento de la organización
+Esta parte se aplica a Personal y a las organizaciones.
 
-Elige una organización en el selector de espacios y abre Settings › Organization › Storage. Muestra cuánto almacenamiento usa la organización y cuánto subiste tú. Los propietarios y administradores también ven **Who uploaded what**, ordenado por tamaño o por nombre. Los archivos que subes a una organización cuentan para tu almacenamiento.
+1. Cambia a Personal o a la organización.
+2. Abre Ajustes › Archivos y conservación.
+3. Filtra por lugar o tipo y ordena por **Más recientes** o **Más grandes**.
+4. Elimina los archivos que ya no necesites.
 
-## Cuando el almacenamiento se llena
+Eliminar aquí un archivo no quita la nota ni la transcripción. Los archivos de la papelera siguen ocupando espacio hasta que se vacía.
 
-- Al 95 %, IndexOne te avisa de que tu almacenamiento está casi lleno.
-- Si superas tu límite, no puedes subir archivos nuevos. La grabación de audio sigue funcionando hasta que se agota la reserva.
-- Cuando tu almacenamiento está lleno, las nuevas grabaciones y subidas a tu cuenta se pausan hasta que liberes espacio. Tus notas y transcripciones se quedan.
+En estos lugares, **Conservar las grabaciones en este Mac**, en Ajustes › En el dispositivo, decide si también queda en tu ordenador una copia de cada grabación.
 
-Estos mensajes ofrecen **Free up space**, para que puedas eliminar archivos que ya no necesitas. Cuando grabas en Personal o en una organización, la pantalla Record también te avisa antes de que se llene tu almacenamiento; consulta [Grabación](/docs/recording/).
+## Elegir cuánto tiempo se conservan las grabaciones
+
+**Conservar los archivos de grabación**, en Ajustes › Archivos y conservación, define cuánto tiempo permanecen las grabaciones en tu cuenta. Los plazos más largos requieren un plan de pago. Si acortas el plazo, IndexOne muestra antes qué se eliminará. También puedes marcar una grabación concreta para conservarla.
+
+En una organización, los propietarios y administradores definen este plazo para todos. También ven **Quién subió qué**. Los demás miembros ven el total y su propia parte.
+
+## Cuando el almacenamiento de la cuenta está lleno
+
+IndexOne te avisa cuando has usado el 95 % de tu almacenamiento. Cuando se llena, las grabaciones nuevas y las subidas a la cuenta quedan en pausa. Sigues pudiendo leer, exportar y eliminar lo que hay.
+
+Elige **Liberar espacio** en el mensaje para quitar archivos, o consulta [Planes y facturación](/docs/plans-and-billing/) para ver el almacenamiento de cada plan. Grabar en «En este Mac» no usa el almacenamiento de la cuenta.

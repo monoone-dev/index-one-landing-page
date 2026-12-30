@@ -1,49 +1,61 @@
 ---
 title: Armazenamento
-description: Quanto espaço suas gravações ocupam neste Mac e na sua conta IndexOne, por quanto tempo os arquivos de gravação são mantidos e o que acontece quando o armazenamento enche.
-keywords: armazenamento, espaço em disco, limite de armazenamento, liberar espaço, gravações a recuperar, armazenamento na nuvem, retenção, manter arquivos de gravação, armazenamento da organização, armazenamento cheio, keep recordings on this mac
+description: Veja quanto espaço as gravações usam no Mac e na conta, libere espaço, defina um limite e escolha por quanto tempo os arquivos são mantidos.
+keywords: armazenamento, espaço em disco, limite, liberar espaço, excluir gravações, recuperar gravação, retenção, manter arquivos de gravação, armazenamento cheio, organização, storage
 ---
 
-O IndexOne tem dois tipos de armazenamento. Settings › Storage trata do disco deste Mac. Settings › Cloud storage trata do que você guarda na sua conta IndexOne. Notas e transcrições nunca são excluídas por nenhum dos dois; só contam os arquivos de gravação e outros arquivos.
+As gravações são o que mais ocupa espaço no IndexOne. Esta página ajuda você a remover arquivos de que não precisa mais, no Mac e na conta, mantendo as notas e transcrições.
 
+## Liberar espaço neste Mac
 
-Para os planos e as cotas na nuvem, veja [Planos e cobrança](/docs/plans-and-billing/). O conteúdo padrão na nuvem é armazenado e processado em servidores legíveis pelo operador, sem criptografia de ponta a ponta. Os bloqueios locais do Mac não mudam esse limite. O mascaramento por padrões não é anonimização completa.
+1. Abra Ajustes › No dispositivo.
+2. Em **Limpeza manual**, marque **Excluir do Mac** ao lado de cada gravação que quer remover, ou escolha **Selecionar disponíveis**.
+3. Escolha **Liberar** embaixo. O botão mostra quanto espaço você recupera.
+4. Confirme com **Excluir gravações**.
 
-## Armazenamento neste Mac
+> [!WARNING]
+> Arquivos de gravação excluídos não podem ser recuperados. Notas e transcrições ficam.
 
-Settings › Storage mostra quanto disco suas gravações usam, dividido em áudio e vídeo de tela, com **Reveal in Finder**.
+## Definir um limite
 
-- **Storage limit (GB)**: o máximo de disco que suas gravações podem usar. Deixe em branco para não ter limite. Só contam o áudio e o vídeo de tela; notas e transcrições são sempre mantidas.
-- **Automatically delete old recordings**: quando você passa do limite, o IndexOne exclui primeiro o vídeo de tela das gravações mais antigas e depois o áudio delas. Suas notas e transcrições nunca são excluídas, e gravações em pastas bloqueadas nunca são tocadas.
-- **Free up space now**: exclui o vídeo de tela das gravações mais antigas e depois o áudio, até chegar ao seu limite, na hora, depois que você confirma. Exige um limite e não pode ser desfeito.
+No topo da mesma página, escolha **Sem limite** ou um limite de 1 a 100 GB. O limite sozinho não apaga nada.
 
-Quando você trabalha em Personal ou em uma organização, a página também tem **This workspace on this Mac**. Ative **Keep recordings on this Mac** para baixar todas as gravações desse workspace quando houver espaço, para que sejam reproduzidas sem conexão. Desativar mantém o que já está aqui. As gravações que você reproduz ficam neste Mac de qualquer forma.
+Para o IndexOne limpar por você, abra **Mais** e ative **Apagar gravações antigas automaticamente**. Quando você passa do limite, ele remove primeiro as gravações de tela mais antigas e depois os áudios mais antigos. Antes de salvar a mudança, você vê quais arquivos seriam removidos agora e confirma com **Excluir e salvar**.
 
-## Gravações a recuperar
+Pastas protegidas não contam para o limite e nunca são limpas.
 
-Se uma gravação não pôde ser transformada em reunião, o áudio original dela é mantido. **Recordings to recover**, no alto de Settings › Storage, lista essas gravações. Para cada uma, você pode:
+**Mais** também tem **Liberar espaço**, que aplica o seu limite uma vez, e **Mostrar no Finder**.
 
-- **Recover**: o IndexOne a transcreve e escreve a nota.
-- **Export as WAV**: salva o áudio em Downloads. Exportar nunca altera o original.
+## Recuperar uma gravação interrompida
 
-Uma recuperação que falha nunca exclui nem altera o seu áudio. Ele só é removido depois que uma nota é feita.
+Se uma gravação foi interrompida, **Gravações a recuperar** aparece no topo de Ajustes › No dispositivo e em Atividade.
 
-## Armazenamento na nuvem da sua conta
+- **Recuperar** a transforma em uma reunião.
+- **Exportar como WAV** salva o som como arquivo.
 
-Enquanto você está com a conta aberta, Settings › Cloud storage mostra tudo o que você gravou ou enviou ao IndexOne, em todos os espaços e organizações. Arquivos que existem só no seu Mac não contam.
+Nos dois casos, o áudio original é mantido.
 
-- Quanto do seu armazenamento você usa, por categoria (gravações, arquivos enviados, anexos, arquivos compartilhados e lixeira) e por organização.
-- **Your files**, ordenados do maior ao menor ou do mais novo ao mais antigo. Selecione arquivos e escolha **Delete files**, ou esvazie a lixeira em uma só etapa. Excluir arquivos nunca exclui notas nem transcrições; a nota mostra que o arquivo foi excluído, quando e por quem.
-- **Keep recording files**: por quanto tempo os arquivos de gravação são mantidos. Passado esse tempo, eles são excluídos automaticamente; transcrições, notas e anexos permanecem. Reduzir o prazo vale também para as gravações existentes, e o IndexOne mostra o que será excluído antes de você confirmar. Uma retenção mais longa vem com os planos pagos. Nos workspaces na nuvem, você também pode escolher se quer manter os arquivos originais de gravação.
+## Gerenciar arquivos na sua conta
 
-## Armazenamento da organização
+Esta parte vale para Pessoal e organizações.
 
-Escolha uma organização no seletor de espaços e abra Settings › Organization › Storage. Ele mostra quanto armazenamento a organização usa e quanto disso foi enviado por você. Proprietários e administradores também veem **Who uploaded what**, ordenado por tamanho ou nome. Os arquivos que você envia a uma organização contam no seu armazenamento.
+1. Mude para Pessoal ou para a organização.
+2. Abra Ajustes › Ficheiros e retenção.
+3. Filtre por lugar ou tipo e ordene por **Mais recentes** ou **Maiores**.
+4. Exclua os arquivos de que não precisa mais.
 
-## Quando o armazenamento enche
+Excluir um arquivo aqui não remove a nota nem a transcrição. Arquivos na lixeira continuam ocupando espaço até ela ser esvaziada.
 
-- Aos 95%, o IndexOne avisa que o seu armazenamento está quase cheio.
-- Acima do limite, você não pode enviar novos arquivos. A gravação de áudio continua funcionando até a reserva acabar.
-- Quando o armazenamento está cheio, novas gravações e envios para a sua conta ficam em pausa até você liberar espaço. Suas notas e transcrições permanecem.
+Nesses lugares, **Guardar as gravações neste Mac**, em Ajustes › No dispositivo, decide se uma cópia de cada gravação também fica no seu computador.
 
-Essas mensagens oferecem **Free up space**, para você excluir os arquivos de que não precisa mais. Quando você grava em Personal ou em uma organização, a tela Record também avisa antes de o armazenamento encher. Veja [Gravação](/docs/recording/).
+## Escolher por quanto tempo as gravações são mantidas
+
+**Manter arquivos de gravação**, em Ajustes › Ficheiros e retenção, define por quanto tempo as gravações ficam na sua conta. Períodos mais longos exigem um plano pago. Se você encurtar o período, o IndexOne mostra antes o que será excluído. Você também pode marcar uma gravação específica para ser mantida.
+
+Em uma organização, proprietários e administradores definem esse período para todos. Eles também veem **Quem enviou o quê**. Os outros membros veem o total e a própria parte.
+
+## Quando o armazenamento da conta está cheio
+
+O IndexOne avisa quando você usa 95% do armazenamento. Quando ele fica cheio, novas gravações e envios para a conta são pausados. Você ainda pode ler, exportar e excluir o que está lá.
+
+Escolha **Liberar espaço** na mensagem para remover arquivos, ou veja [Planos e cobrança](/docs/plans-and-billing/) para conhecer o armazenamento de cada plano. Gravar em Neste Mac não usa o armazenamento da conta.

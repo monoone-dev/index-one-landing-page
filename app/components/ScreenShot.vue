@@ -23,7 +23,6 @@ defineProps<{ shot: Screenshot, alt: string }>()
   overflow: hidden;
   border-radius: var(--radius);
   background: var(--surface-solid);
-  // Surface's glass frame: an island gap of frosted white around the window.
-  box-shadow: 0 0 0 var(--gap) var(--glass-frame), var(--pop);
+  box-shadow: 0 0 0 1px var(--border), 0 14px 44px -8px rgb(7 21 52 / 0.24);
 }
 </style>

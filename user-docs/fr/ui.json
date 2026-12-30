@@ -1,14 +1,20 @@
 {
   "groups": [
     "Premiers pas",
-    "Organiser votre travail",
-    "Enregistrement et notes",
-    "Ivy",
-    "IA et intégrations",
-    "Réglages et aide",
-    "Confidentialité et sécurité"
+    "Réunions",
+    "Notes et tâches",
+    "Demander à Ivy",
+    "Espaces et équipes",
+    "IA et connexions",
+    "Confidentialité et sécurité",
+    "Réglages et aide"
   ],
-  "callouts": { "note": "Remarque", "tip": "Astuce", "warning": "Attention", "important": "Important" },
+  "callouts": {
+    "note": "Remarque",
+    "tip": "Astuce",
+    "warning": "Attention",
+    "important": "Important"
+  },
   "docs": "Documentation",
   "docsSuffix": "Documentation IndexOne",
   "docsName": "Documentation IndexOne",
@@ -26,12 +32,11 @@
   "checked": "Vérifié avec IndexOne {version}, publié le {date}.",
   "helpLead": "Il manque quelque chose ou une information est dépassée ?",
   "helpLink": "Dites-le-nous dans GitHub Discussions",
-  "helpTail": "ou envoyez un signalement depuis IndexOne avec Send feedback.",
+  "helpTail": "ou choisissez la bulle de dialogue en bas de la barre latérale d’IndexOne.",
   "homeTitle": "Documentation IndexOne : enregistrement, Ivy, organisations et confidentialité",
   "homeDescription": "Comment enregistrer et transcrire vos réunions, interroger Ivy, travailler en organisation, choisir votre IA et protéger vos données dans IndexOne {version} pour macOS.",
-  "eyebrow": "Documentation",
   "heading": "Comment fonctionne IndexOne",
-  "lead": "Enregistrez et transcrivez vos réunions sur votre Mac, posez vos questions à Ivy, travaillez avec votre équipe en organisations et choisissez quelle IA tourne où. La documentation décrit l’application telle qu’elle est livrée.",
+  "lead": "Enregistrez une réunion, retrouvez-la plus tard, interrogez Ivy à son sujet et décidez de ce qui quitte votre Mac.",
   "releaseNotes": "Notes de version",
   "searchPlaceholder": "Rechercher dans la documentation : essayez « organisation », « Ollama » ou « Touch ID »",
   "startHere": "Commencer ici",

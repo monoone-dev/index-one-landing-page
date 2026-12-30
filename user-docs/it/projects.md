@@ -1,58 +1,66 @@
 ---
 title: Progetti
-description: Riunisci note, registrazioni, documenti e persone in una pagina di progetto, leggila con cinque prospettive e interroga il progetto.
-keywords: progetti, dashboard, board, tessere, prospettive, brief, panoramica, impegni, fonti, persone, risposta viva, registro delle promesse, interroga un progetto
+description: Raccogli riunioni, note, documenti e promesse aperte in una pagina, disponili come preferisci e chiedi a Ivy del materiale del progetto.
+keywords: progetti, pagina del progetto, nuovo progetto, aggiungi materiale, promesse, persona, domanda per ivy, cambia disposizione, stacca, chiedi del progetto
 ---
 
-Un progetto riunisce in un'unica pagina le cose che ti interessano e poi te le fa leggere con la prospettiva che ti serve. Prima della 3.1, i progetti si chiamavano dashboard o board.
-
-I progetti fanno parte di On this Mac. Organizzazioni e Personal non hanno progetti.
+Un progetto è una pagina che riunisce registrazioni, note e documenti su un argomento. I progetti funzionano nell’app per Mac, in «Su questo Mac».
 
 ## Creare un progetto
 
-- Scegli **+** in fondo alla barra laterale, poi **New project**.
-- Oppure apri Browse › **Projects** e scegli **New project**.
+1. Nella barra laterale, apri **Altro** e scegli **Progetti**.
+2. Scegli **Nuovo progetto**, inserisci un nome e scegli **Salva**.
+3. Nella pagina del progetto, scegli **Aggiungi**.
+4. Cerca una nota, una registrazione o un documento e selezionalo.
 
-Un progetto sta nell'albero dei Workspaces come un elemento simile a una cartella, così puoi archiviarlo accanto al lavoro a cui appartiene.
+Puoi iniziare anche da **Crea** nella barra laterale.
 
-## Tessere
+![La pagina di un progetto con una domanda per Ivy, un elenco di promesse, una riunione e un documento](shot:dashboard "Un progetto su questo Mac")
 
-Scegli **Compose** su un progetto per organizzarlo. **Add tile** apre la tavolozza, e puoi trascinare le tessere, oppure usare Move earlier e Move later, per riordinarle. Scegli **Done** quando hai finito. Ci sono sette tipi di tessera:
+Aggiungere materiale non lo sposta. Una nota o una registrazione resta nella sua cartella.
 
-| Tessera | Cosa mostra |
-| --- | --- |
-| Note | Una nota della tua libreria, con le prime righe. |
-| Recording | Una riunione registrata: quando si è svolta, quanto è durata e il suo audio. |
-| Document | Un PDF, una presentazione o un documento che hai importato. |
-| Person | Quanto spesso la incontri e cosa ti deve ancora. |
-| Promise ledger | Chi si è impegnato a fare cosa e se è stato fatto in tempo. |
-| Reminders | I tuoi promemoria aperti, dal più vicino. |
-| Living answer | Una domanda salvata con la sua ultima risposta. |
+## Aggiungere una vista
 
-Le tessere Note, Recording, Document e Person sono materiale: ciò che il progetto può leggere. Le tessere Promise ledger, Reminders e Living answer sono viste ricavate da quel materiale; non aggiungono nulla di nuovo che Ask possa leggere.
+**Aggiungi** offre anche blocchi che si compilano da soli a partire da riunioni e note:
 
-## Risposte vive
+- **Persona** mostra ciò che si sa di qualcuno.
+- **Promesse** elenca gli impegni presi nelle riunioni, con chi li ha presi e la scadenza.
+- **Promemoria** mostra i promemoria di questo Mac.
+- **Domanda per Ivy** tiene sulla pagina una domanda e la relativa risposta.
 
-Una risposta viva è una domanda a cui il progetto continua a rispondere, per esempio "What still blocks the release?". La tessera mostra la risposta e quando è stata data. **Re-answer** chiede di nuovo, in base a ciò che il progetto può leggere ora.
+## Tenere aggiornata una risposta
 
-Se una fonte da cui la risposta attingeva non si può più leggere, per esempio perché hai bloccato la sua cartella, la tessera trattiene la risposta invece di mostrarne una basata su materiale che non puoi più vedere.
+Un blocco **Domanda per Ivy** mostra la risposta e quando è stata scritta. Non cambia da solo. Scegli **Aggiorna** per chiedere di nuovo, oppure **Rispondi ora** se non c’è ancora una risposta.
 
-## Cinque prospettive
+Se la risposta può aver usato materiale ora bloccato, IndexOne la nasconde finché non lo sblocchi.
 
-Le schede in cima a un progetto leggono le stesse tessere in modi diversi. Nessuna prospettiva conserva una seconda copia di qualcosa.
+## Chiedere di tutto il progetto
 
-![La prospettiva Brief di un progetto con una risposta in cache, una scheda Needs attention, una scheda Recent evidence e la riga del limite del progetto](shot:dashboard "La prospettiva Brief di un progetto")
+1. Sotto **Chiedi del progetto**, controlla quali fonti sono elencate.
+2. Scegli **Chiedi a Ivy**.
+3. Scrivi la domanda e inviala.
 
-- **Brief**: la lettura di sintesi. La risposta viva fissata, ciò che **Needs attention** (per esempio una promessa in ritardo) e le **Recent evidence** su cui si è basato il progetto.
-- **Overview**: le tessere stesse.
-- **Commitments**: ogni promessa e promemoria che il progetto riesce a risolvere, con ciò che è ancora aperto.
-- **Sources**: il materiale che il progetto può leggere, separato dalle viste ricavate da esso.
-- **People**: le persone del progetto.
+Ivy usa le fonti del progetto. Gli elementi bloccati restano esclusi, e la pagina ti dice quanti sono. La risposta è scritta dall’AI impostata in Impostazioni › Elaborazione; vedi [Chiedi a Ivy](/docs/ivy/).
 
-In fondo, la riga **Project boundary** dice quante fonti leggibili ha il progetto e quante viste ricavate. Gli elementi in una cartella bloccata sono contati come sigillati e lasciati fuori. In questo modo puoi distinguere "niente da segnalare" da "il progetto non riesce a vedere il materiale".
+## Disporre la pagina
 
-## Interrogare un progetto
+1. Scegli **Cambia disposizione**.
+2. Trascina un blocco, oppure usa i pulsanti che lo spostano prima o dopo.
+3. Per togliere un blocco dalla pagina, scegli **Stacca**. La registrazione, la nota o il documento restano dove sono.
+4. Scegli **Fine**.
 
-Scegli **Ask** per aprire **Ask this project**. La risposta usa solo ciò che c'è nel progetto, mai il resto della tua libreria. Alcune domande suggerite ti aiutano a iniziare, come "What needs attention?" o "Which commitments are still open?".
+## Rinominare, fissare o eliminare un progetto
 
-Ask usa l'IA che hai scelto per On this Mac in Settings › AI Models. Vedi [Ivy](/docs/ivy/) e [Modelli di IA](/docs/ai-models/).
+Apri ⋯ nella pagina del progetto per rinominarlo o fissarlo. **Elimina progetto** rimuove la pagina e la sua disposizione. Registrazioni e note restano su questo Mac.
+
+## Limiti
+
+- I progetti non sono disponibili nel tuo account personale né nelle organizzazioni. Per lavorare lì su materiale condiviso, usa uno spazio; vedi [Spazi e cartelle](/docs/workspaces/).
+- Un progetto non è condiviso con altre persone.
+- I progetti non sono inclusi nell’esportazione per il web. Vedi [Importazioni ed esportazione](/docs/imports-and-export/).
+
+## Pagine correlate
+
+- [Note](/docs/notes/)
+- [Attività e promemoria](/docs/tasks-and-reminders/)
+- [Cosa può usare e ricordare Ivy](/docs/ivy-tools/), compresi i brief pianificati

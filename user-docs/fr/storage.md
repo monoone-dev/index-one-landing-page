@@ -1,49 +1,61 @@
 ---
 title: Stockage
-description: L’espace pris par vos enregistrements sur ce Mac et dans votre compte IndexOne, la durée de conservation des fichiers et le stockage plein.
-keywords: stockage, espace disque, limite de stockage, libérer de l’espace, enregistrements à récupérer, stockage cloud, conservation, garder les fichiers d’enregistrement, stockage de l’organisation, stockage plein, keep recordings on this mac
+description: Voyez l’espace pris par les enregistrements sur votre Mac et dans votre compte, libérez-en, fixez une limite et une durée de conservation.
+keywords: stockage, espace disque, limite de stockage, libérer de l’espace, supprimer les enregistrements, récupérer, conservation, stockage plein, organisation
 ---
 
-IndexOne a deux types de stockage. Settings › Storage concerne le disque de ce Mac. Settings › Cloud storage concerne ce que vous conservez dans votre compte IndexOne. Ni l’un ni l’autre ne supprime jamais les notes et les transcriptions ; seuls les fichiers d’enregistrement et les autres fichiers comptent.
+Les enregistrements prennent le plus de place dans IndexOne. Cette page vous aide à supprimer les fichiers dont vous n’avez plus besoin, sur votre Mac et dans votre compte, en gardant les notes et les transcriptions.
 
+## Libérer de l’espace sur ce Mac
 
-Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
+1. Ouvrez Réglages › Sur l’appareil.
+2. Sous **Nettoyage manuel**, cochez **Supprimer du Mac** à côté de chaque enregistrement à retirer, ou choisissez **Sélectionner les disponibles**.
+3. Choisissez **Libérer** en bas. Le bouton indique l’espace récupéré.
+4. Confirmez avec **Supprimer les enregistrements**.
 
-## Stockage sur ce Mac
+> [!WARNING]
+> Les fichiers d’enregistrement supprimés sont irrécupérables. Les notes et les transcriptions restent.
 
-Settings › Storage indique l’espace disque que vos enregistrements utilisent, réparti entre l’audio et la vidéo de l’écran, avec **Reveal in Finder**.
+## Fixer une limite
 
-- **Storage limit (GB)** : l’espace disque maximal que vos enregistrements peuvent utiliser. Laissez le champ vide pour ne mettre aucune limite. Seuls l’audio et la vidéo de l’écran comptent ; les notes et les transcriptions sont toujours conservées.
-- **Automatically delete old recordings** : quand vous dépassez la limite, IndexOne supprime d’abord la vidéo de l’écran des plus anciens enregistrements, puis leur audio. Vos notes et vos transcriptions ne sont jamais supprimées, et les enregistrements des dossiers verrouillés ne sont jamais touchés.
-- **Free up space now** : supprime sur-le-champ la vidéo de l’écran des plus anciens enregistrements, puis l’audio, jusqu’à votre limite, après votre confirmation. Il faut une limite, et l’action est irréversible.
+En haut de la même page, choisissez **Sans limite** ou une limite de 1 à 100 Go. La limite ne supprime rien par elle-même.
 
-Quand vous travaillez dans Personal ou une organisation, la page propose aussi **This workspace on this Mac**. Activez **Keep recordings on this Mac** pour télécharger chaque enregistrement de cet espace de travail quand il y a de la place, afin qu’il se lise sans connexion. Le désactiver conserve ce qui est déjà là. Les enregistrements que vous écoutez sont de toute façon conservés sur ce Mac.
+Pour qu’IndexOne fasse le ménage à votre place, ouvrez **Plus** et activez **Supprimer automatiquement les anciens enregistrements**. Quand vous dépassez la limite, il retire d’abord les plus anciens enregistrements d’écran, puis le plus ancien audio. Avant l’enregistrement du réglage, vous voyez les fichiers qui seraient supprimés maintenant et confirmez avec **Supprimer et enregistrer**.
 
-## Enregistrements à récupérer
+Les dossiers protégés ne comptent pas dans la limite et ne sont jamais nettoyés.
 
-Si un enregistrement n’a pas pu devenir une réunion, son audio d’origine est conservé. **Recordings to recover**, en haut de Settings › Storage, liste ces enregistrements. Pour chacun, vous pouvez :
+**Plus** propose aussi **Libérer de l’espace**, qui applique votre limite une fois, et **Afficher dans le Finder**.
 
-- Le **Recover**, pour qu’IndexOne le transcrive et rédige la note.
-- **Export as WAV**, qui enregistre l’audio dans Téléchargements. L’export ne modifie jamais l’original.
+## Récupérer un enregistrement interrompu
 
-Une récupération échouée ne supprime ni ne modifie jamais votre audio. Il n’est supprimé qu’une fois la note créée.
+Si un enregistrement a été coupé, **Enregistrements à récupérer** apparaît en haut de Réglages › Sur l’appareil et dans Activité.
 
-## Stockage cloud dans votre compte
+- **Récupérer** en fait une réunion.
+- **Exporter en WAV** enregistre le son dans un fichier.
 
-Quand vous êtes connecté, Settings › Cloud storage montre tout ce que vous avez enregistré ou téléversé dans IndexOne, dans tous les espaces et toutes les organisations. Les fichiers qui n’existent que sur votre Mac ne comptent pas.
+L’audio d’origine est conservé dans les deux cas.
 
-- La part de votre stockage que vous utilisez, par catégorie (enregistrements, fichiers téléversés, pièces jointes, fichiers partagés et corbeille) et par organisation.
-- **Your files**, triés du plus volumineux ou du plus récent. Sélectionnez des fichiers et choisissez **Delete files**, ou videz la corbeille en une seule étape. Supprimer des fichiers ne supprime jamais les notes ni les transcriptions ; la note indique que le fichier a été supprimé, quand et par qui.
-- **Keep recording files** : la durée de conservation des fichiers d’enregistrement. Passé ce délai, ils sont supprimés automatiquement ; les transcriptions, les notes et les pièces jointes restent. Raccourcir ce délai s’applique aussi aux enregistrements existants, et IndexOne montre ce qui sera supprimé avant que vous ne confirmiez. Une conservation plus longue est incluse avec les forfaits payants. Dans les espaces de travail cloud, vous pouvez aussi choisir de conserver ou non les fichiers d’enregistrement originaux.
+## Gérer les fichiers de votre compte
 
-## Stockage d’une organisation
+Cette partie concerne Personnel et les organisations.
 
-Choisissez une organisation dans le sélecteur d’espaces, puis ouvrez Settings › Organization › Storage. Il indique l’espace utilisé par l’organisation et la part que vous avez téléversée. Les propriétaires et les administrateurs voient aussi **Who uploaded what**, trié par taille ou par nom. Les fichiers que vous téléversez dans une organisation comptent dans votre stockage.
+1. Passez à Personnel ou à l’organisation.
+2. Ouvrez Réglages › Fichiers et conservation.
+3. Filtrez par lieu ou par type, et triez par **Plus récents** ou **Plus volumineux**.
+4. Supprimez les fichiers dont vous n’avez plus besoin.
 
-## Quand le stockage se remplit
+Supprimer un fichier ici ne retire ni la note ni la transcription. Les fichiers dans la corbeille occupent encore de la place tant qu’elle n’est pas vidée.
 
-- À 95 %, IndexOne vous prévient que votre stockage est presque plein.
-- Au-delà de votre limite, vous ne pouvez plus téléverser de nouveaux fichiers. L’enregistrement audio fonctionne encore jusqu’à épuisement de la réserve.
-- Quand votre stockage est plein, les nouveaux enregistrements et téléversements vers votre compte sont suspendus jusqu’à ce que vous libériez de l’espace. Vos notes et vos transcriptions restent.
+Dans ces lieux, **Garder les enregistrements sur ce Mac**, dans Réglages › Sur l’appareil, décide si une copie de chaque enregistrement reste aussi sur votre ordinateur.
 
-Ces messages proposent **Free up space**, pour supprimer les fichiers dont vous n’avez plus besoin. Quand vous enregistrez dans Personal ou une organisation, l’écran Record vous prévient aussi avant que votre stockage ne se remplisse ; voir [Enregistrement](/docs/recording/).
+## Choisir la durée de conservation
+
+**Conserver les fichiers d’enregistrement**, dans Réglages › Fichiers et conservation, fixe la durée pendant laquelle les enregistrements restent dans votre compte. Les durées plus longues demandent une offre payante. Si vous raccourcissez la durée, IndexOne montre d’abord ce qui sera supprimé. Vous pouvez aussi marquer un enregistrement à conserver.
+
+Dans une organisation, les propriétaires et les administrateurs fixent cette durée pour tout le monde. Ils voient aussi **Qui a importé quoi**. Les autres membres voient le total et leur propre part.
+
+## Quand le stockage du compte est plein
+
+IndexOne vous avertit quand vous avez utilisé 95 % de votre stockage. Une fois plein, les nouveaux enregistrements et les envois vers le compte sont suspendus. Vous pouvez toujours lire, exporter et supprimer ce qui s’y trouve.
+
+Choisissez **Libérer de l’espace** dans le message pour supprimer des fichiers, ou consultez [Offres et facturation](/docs/plans-and-billing/) pour le stockage de chaque offre. Enregistrer dans « Sur ce Mac » n’utilise pas le stockage du compte.

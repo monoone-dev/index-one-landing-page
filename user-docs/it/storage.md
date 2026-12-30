@@ -1,49 +1,61 @@
 ---
-title: Archiviazione
-description: Quanto spazio occupano le registrazioni su questo Mac e nel tuo account IndexOne, per quanto tempo si conservano i file di registrazione e cosa succede quando lo spazio è pieno.
-keywords: archiviazione, spazio su disco, limite di archiviazione, liberare spazio, registrazioni da recuperare, archiviazione cloud, conservazione, conserva i file di registrazione, archiviazione dell'organizzazione, spazio pieno, keep recordings on this mac
+title: Spazio di archiviazione
+description: Vedi quanto spazio usano le registrazioni su Mac e nell’account, libera spazio, imposta un limite e scegli per quanto conservare i file.
+keywords: archiviazione, spazio su disco, limite di spazio, libera spazio, elimina registrazioni, recupera registrazione, conservazione, spazio pieno, storage
 ---
 
-IndexOne ha due tipi di archiviazione. Settings › Storage riguarda il disco di questo Mac. Settings › Cloud storage riguarda ciò che conservi nel tuo account IndexOne. Note e trascrizioni non vengono mai eliminate da nessuna delle due: contano solo i file di registrazione e gli altri file.
+Le registrazioni occupano la maggior parte dello spazio in IndexOne. Questa pagina ti aiuta a rimuovere i file che non ti servono più, sul Mac e nel tuo account, conservando note e trascrizioni.
 
+## Liberare spazio su questo Mac
 
-Per i piani e le quote cloud, vedi [Plans and billing](/docs/plans-and-billing/). I contenuti cloud standard sono archiviati ed elaborati su server leggibili dall'operatore, non cifrati end-to-end. I blocchi locali del Mac non cambiano questo limite. Il mascheramento dei modelli di testo non è un'anonimizzazione completa.
+1. Apri Impostazioni › Sul dispositivo.
+2. Sotto **Pulizia manuale**, spunta **Elimina dal Mac** accanto a ogni registrazione da rimuovere, oppure scegli **Seleziona disponibili**.
+3. Scegli **Libera** in basso. Il pulsante mostra quanto spazio recuperi.
+4. Conferma con **Elimina registrazioni**.
 
-## Archiviazione su questo Mac
+> [!WARNING]
+> I file di registrazione eliminati non si possono recuperare. Note e trascrizioni restano.
 
-Settings › Storage mostra quanto disco usano le tue registrazioni, diviso in audio e video dello schermo, con **Reveal in Finder**.
+## Impostare un limite
 
-- **Storage limit (GB)**: il massimo di disco che le tue registrazioni possono usare. Lascialo vuoto per nessun limite. Contano solo audio e video dello schermo. Note e trascrizioni vengono sempre conservate.
-- **Automatically delete old recordings**: quando superi il limite, IndexOne elimina prima il video dello schermo delle registrazioni più vecchie, poi il loro audio. Le tue note e trascrizioni non vengono mai eliminate, e le registrazioni nelle cartelle bloccate non vengono mai toccate.
-- **Free up space now**: elimina subito il video dello schermo delle registrazioni più vecchie, poi l'audio, fino a rientrare nel tuo limite, dopo la tua conferma. Richiede un limite e non si può annullare.
+In cima alla stessa pagina scegli **Senza limite** o un limite da 1 a 100 GB. Il limite non elimina nulla da solo.
 
-Quando lavori in Personal o in un'organizzazione, la pagina ha anche **This workspace on this Mac**. Attiva **Keep recordings on this Mac** per scaricare ogni registrazione di quel workspace quando c'è spazio, così si riproduce senza connessione. Disattivarlo conserva ciò che è già qui. Le registrazioni che riproduci restano comunque su questo Mac.
+Per far fare la pulizia a IndexOne, apri **Altro** e attiva **Elimina automaticamente le vecchie registrazioni**. Quando superi il limite, rimuove prima le registrazioni dello schermo più vecchie, poi l’audio più vecchio. Prima di salvare la modifica vedi quali file verrebbero rimossi subito e confermi con **Elimina e salva**.
 
-## Registrazioni da recuperare
+Le cartelle protette non contano nel limite e non vengono mai ripulite.
 
-Se una registrazione non ha potuto essere trasformata in una riunione, il suo audio originale viene conservato. **Recordings to recover**, in cima a Settings › Storage, elenca queste registrazioni. Per ciascuna puoi:
+**Altro** contiene anche **Libera spazio**, che applica il limite una volta, e **Mostra nel Finder**.
 
-- **Recover**, così IndexOne la trascrive e scrive la nota.
-- **Export as WAV**, che salva l'audio in Download. L'esportazione non modifica mai l'originale.
+## Recuperare una registrazione interrotta
 
-Un recupero non riuscito non elimina né modifica mai il tuo audio. Viene rimosso solo dopo che è stata creata una nota.
+Se una registrazione è stata troncata, **Registrazioni da recuperare** compare in cima a Impostazioni › Sul dispositivo e in Attività.
 
-## Archiviazione cloud nel tuo account
+- **Recupera** la trasforma in una riunione.
+- **Esporta come WAV** salva l’audio come file.
 
-Mentre sei connesso, Settings › Cloud storage mostra tutto ciò che hai registrato o caricato su IndexOne, in ogni spazio e organizzazione. I file che esistono solo sul tuo Mac non contano.
+L’audio originale viene conservato in entrambi i casi.
 
-- Quanto del tuo spazio usi, per categoria (registrazioni, file caricati, allegati, file condivisi e cestino) e per organizzazione.
-- **Your files**, ordinati dal più grande o dal più recente. Seleziona i file e scegli **Delete files**, oppure svuota il cestino in un solo passaggio. Eliminare i file non elimina mai note o trascrizioni: la nota mostra che il file è stato eliminato, quando e da chi.
-- **Keep recording files**: per quanto tempo si conservano i file di registrazione. Dopo quel tempo vengono eliminati automaticamente. Trascrizioni, note e allegati restano. Accorciarlo si applica anche alle registrazioni esistenti, e IndexOne mostra cosa viene eliminato prima che tu confermi. Una conservazione più lunga è inclusa nei piani a pagamento. Nei workspace cloud puoi anche scegliere se conservare o no i file originali delle registrazioni.
+## Gestire i file nel tuo account
 
-## Archiviazione dell'organizzazione
+Questa parte riguarda Personale e le organizzazioni.
 
-Scegli un'organizzazione nel selettore degli spazi, poi apri Settings › Organization › Storage. Mostra quanto spazio usa l'organizzazione e quanto ne hai caricato tu. Proprietari e amministratori vedono anche **Who uploaded what**, ordinato per dimensione o nome. I file che carichi in un'organizzazione contano per il tuo spazio.
+1. Passa a Personale o all’organizzazione.
+2. Apri Impostazioni › File e conservazione.
+3. Filtra per luogo o tipo e ordina per **Più recenti** o **Più grandi**.
+4. Elimina i file che non ti servono più.
 
-## Quando lo spazio si riempie
+Eliminare un file qui non rimuove la nota né la trascrizione. I file nel cestino occupano ancora spazio finché non viene svuotato.
 
-- Al 95%, IndexOne ti avvisa che il tuo spazio è quasi pieno.
-- Oltre il limite, non puoi caricare nuovi file. La registrazione audio funziona ancora finché non si esaurisce la riserva.
-- Quando il tuo spazio è pieno, le nuove registrazioni e i caricamenti nel tuo account si fermano finché non liberi spazio. Le tue note e trascrizioni restano.
+In questi luoghi, **Conserva le registrazioni su questo Mac** in Impostazioni › Sul dispositivo decide se sul computer resta anche una copia di ogni registrazione.
 
-Questi messaggi propongono **Free up space**, così puoi eliminare i file che non ti servono più. Quando registri in Personal o in un'organizzazione, la schermata Record ti avvisa anche prima che il tuo spazio si riempia. Vedi [Recording](/docs/recording/).
+## Scegliere per quanto conservare le registrazioni
+
+**Conserva i file delle registrazioni** in Impostazioni › File e conservazione imposta per quanto restano nel tuo account. I periodi più lunghi richiedono un piano a pagamento. Se accorci il periodo, IndexOne mostra prima cosa verrà eliminato. Puoi anche segnare una singola registrazione perché venga conservata.
+
+In un’organizzazione, proprietari e amministratori impostano il periodo per tutti. Vedono anche **Chi ha caricato cosa**. Gli altri membri vedono il totale e la propria quota.
+
+## Quando lo spazio dell’account è pieno
+
+IndexOne ti avvisa quando hai usato il 95% dello spazio. Quando è pieno, le nuove registrazioni e i caricamenti sull’account vengono sospesi. Puoi ancora leggere, esportare ed eliminare ciò che c’è.
+
+Scegli **Libera spazio** nel messaggio per rimuovere file, oppure vedi [Piani e fatturazione](/docs/plans-and-billing/) per lo spazio incluso in ogni piano. Registrare in «Su questo Mac» non usa lo spazio dell’account.

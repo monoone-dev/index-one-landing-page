@@ -1,47 +1,60 @@
 ---
 title: Bienvenue dans IndexOne
-description: Ce qu’est IndexOne, où vivent vos notes (On this Mac, Personal, organisations), ce qui reste en local et le Mac nécessaire pour l’utiliser.
-keywords: bienvenue, présentation, premiers pas, local d’abord, on this mac, personal, organisations, configuration requise, apple silicon
+description: Ce que fait IndexOne, où sont conservées vos réunions et vos notes, la configuration requise sur Mac et les pages de la documentation à lire en premier.
+keywords: bienvenue, présentation, premiers pas, sur ce mac, personnel, organisation, configuration requise, apple silicon, web, barre latérale, ivy, welcome
 ---
 
-IndexOne enregistre vos réunions, les transcrit et rédige une note claire pour chacune. Dès l’installation, tout cela se passe sur votre Mac, et vos notes peuvent quitter l’application en Markdown simple quand vous le voulez.
+IndexOne enregistre vos réunions, les transcrit et rédige une note pour chacune. Cette page explique où votre travail est conservé, comment l’app est organisée et par où commencer.
 
+## Premiers pas
 
-Pour les forfaits et les quotas cloud, voir [Forfaits et facturation](/docs/plans-and-billing/). Le contenu cloud standard est stocké et traité sur des serveurs lisibles par l’opérateur, sans chiffrement de bout en bout. Les verrous locaux du Mac ne changent pas cette limite. Le masquage par motifs n’est pas une anonymisation complète.
+1. Vérifiez que votre Mac est équipé d’une puce Apple silicon (M1 ou plus récente) et de macOS 13.4 ou ultérieur.
+2. [Installez IndexOne](/docs/install-and-updates/).
+3. Suivez la configuration et [enregistrez votre première réunion](/docs/first-recording/).
 
-## Trois endroits où vit votre travail
+Vous pouvez utiliser IndexOne sur Mac sans compte.
 
-Le sélecteur d’espaces, en haut de la barre latérale, choisit l’endroit où vous travaillez. Il existe trois types d’endroits, et chacun indique en une courte ligne où se trouvent ses notes.
+## Où votre travail est conservé
 
-| Endroit | Qui le voit | Où il est stocké |
+Le sélecteur en haut de la barre latérale indique le lieu dans lequel vous travaillez. Sélectionnez-le pour en changer.
+
+| Lieu | Qui peut le voir | Où il est conservé |
 | --- | --- | --- |
-| **On this Mac** | Vous seul | Dans une bibliothèque chiffrée sur ce Mac. Aucun compte nécessaire. |
-| **Personal** | Vous seul | Dans votre compte IndexOne, avec une copie chiffrée sur ce Mac. |
-| Une **organisation** | Les membres de chaque espace | Dans l’organisation de votre compte IndexOne, avec une copie chiffrée sur ce Mac. |
+| **Sur ce Mac** | Vous | Sur votre Mac. Aucun compte nécessaire. |
+| **Personnel** | Vous | Dans votre compte IndexOne |
+| Une organisation | Ses membres, selon leurs accès | Dans le compte de l’organisation |
 
-On this Mac est votre point de départ. Il fonctionne sans compte et sans connexion au réseau. Personal et les organisations apparaissent une fois que vous êtes connecté à un compte IndexOne. Leur contenu est stocké dans le compte : les autres membres d’une organisation, et IndexOne sur le web, voient donc les mêmes espaces que vous. La copie sur votre Mac leur permet aussi de s’ouvrir hors ligne. Voir [Organisations et Personal](/docs/organizations/).
+Personnel et les organisations apparaissent une fois que vous êtes connecté. Vous pouvez aussi les ouvrir dans IndexOne sur le web. L’app web n’affiche pas ce que vous gardez dans « Sur ce Mac ».
 
-## Le local d’abord
+Chaque lieu a ses propres réunions, notes et réglage d’IA. Pour comprendre les dossiers et les espaces d’un lieu, consultez [Espaces et dossiers](/docs/workspaces/). Pour travailler avec d’autres personnes, consultez [Personnel et organisations](/docs/organizations/).
 
-- **On this Mac reste sur ce Mac.** L’enregistrement et la transcription se font sur votre Mac. Par défaut, Ivy, l’assistant d’IA, rédige aussi les notes et les réponses avec un modèle sur votre Mac (Ivy on this Mac).
-- **L’IA dans le cloud est un choix.** Chaque endroit a un réglage d’IA dans Settings › AI Models. Claude Code, Codex et, pour Personal et les organisations, Ivy on the web sont facultatifs. Avant que du texte n’aille vers Claude Code ou Codex, IndexOne retire les e-mails, les numéros de téléphone et les numéros de carte, et peut masquer les noms. Voir [Modèles d’IA](/docs/ai-models/).
-- **Un seul stockage.** Dans On this Mac, une base de données chiffrée contient votre bibliothèque. L’application et le serveur MCP local lisent le même stockage : il n’y a donc jamais de seconde copie qui diverge.
-- **À vous, pour toujours.** Une réunion peut être copiée ou enregistrée en Markdown ou en PDF, et une sauvegarde écrit vos notes et vos transcriptions en fichiers `.md` simples.
+## Ce qui quitte votre Mac
 
-> [!NOTE]
-> Certaines choses utilisent bien le réseau. IndexOne cherche une nouvelle version sur GitHub au lancement et envoie un petit message d’usage par jour (sans notes, enregistrements ni noms ; anonyme seulement tant que vous êtes déconnecté), et les deux peuvent être désactivés dans Settings › Privacy & Security. Le contenu de Personal et des organisations vit dans votre compte IndexOne. Les plugins et les compétences Ivy exigent que vous soyez connecté, et un signalement que vous envoyez va à l’équipe IndexOne. [Circulation des données](/docs/data-flow/) liste tout ce qui quitte votre Mac.
+Dans « Sur ce Mac », IndexOne crée la transcription sur votre Mac. La suite dépend de l’IA que vous choisissez :
 
-## Configuration requise
+- **Ivy sur ce Mac** rédige les notes et les réponses sur votre Mac. Rien ne va à une IA externe.
+- **Claude Code** et **Codex** reçoivent du texte de vos réunions et de vos notes. IndexOne supprime d’abord les adresses e-mail, les numéros de téléphone, les numéros de carte et les numéros de compte bancaire.
 
-- Un Mac Apple Silicon (M1 ou ultérieur). Les Mac Intel ne sont pas pris en charge à partir de la 3.19.
-- macOS 13.4 ou plus récent.
-- De l’espace disque pour le modèle de parole que vous choisissez et pour vos enregistrements.
+Le travail dans Personnel et dans les organisations est stocké dans un compte : il quitte donc votre Mac. L’app Mac envoie aussi des statistiques d’utilisation une fois par jour. Elles ne contiennent jamais vos réunions, vos notes ni vos enregistrements. Vous pouvez les désactiver dans Réglages › Signaler un problème. [Ce qui quitte votre Mac](/docs/data-flow/) en donne la liste complète.
 
-## Où aller ensuite
+## Se repérer
 
-- [Votre premier enregistrement](/docs/first-recording/) : du lancement à une note terminée.
-- [Espaces de travail et dossiers](/docs/workspaces/) : comment On this Mac est organisé.
-- [Organisations et Personal](/docs/organizations/) : se connecter, partager le travail avec une équipe.
-- [Ivy](/docs/ivy/) : posez des questions sur vos réunions et vos notes.
-- [Modèles d’IA](/docs/ai-models/) : choisissez qui rédige vos transcriptions, vos notes et vos réponses.
-- [Circulation des données](/docs/data-flow/) : ce qui reste sur votre Mac et ce qui en sort.
+![La fenêtre d’IndexOne avec la barre latérale à gauche et un dossier ouvert qui liste ses réunions et ses notes](shot:hero-spaces "La barre latérale mène à tout ce que contient le lieu ouvert")
+
+- **Rechercher** cherche dans vos réunions et vos notes. Appuyez sur `⌘K` pour l’ouvrir.
+- **Réunions**, **Notes** et **Tâches** listent le contenu de ce lieu.
+- **Demander à Ivy** ouvre une conversation avec Ivy, l’assistant qui répond à partir de vos réunions et de vos notes.
+- **Espaces** contient vos dossiers et vos projets. Les nouveaux enregistrements arrivent dans la **Boîte de réception**.
+- **Extensions** ajoute des fonctions comme l’enregistrement de l’écran.
+- **Plus** regroupe les pages moins souvent utiles, comme les projets, les personnes et les statistiques.
+- **Enregistrer une réunion** ouvre l’écran d’enregistrement.
+- **Activité** montre ce qui est en cours de traitement et ce qui demande votre attention.
+- La roue dentée ouvre les [Réglages](/docs/settings/).
+
+## Et ensuite
+
+- [Enregistrer une réunion](/docs/recording/) traite du son, des sous-titres et des durées maximales.
+- [Réunions](/docs/meetings/) montre comment lire, corriger et exporter une réunion.
+- [Demander à Ivy](/docs/ivy/) explique ce que vous pouvez demander.
+- [Importation et export](/docs/imports-and-export/) récupère les notes d’autres apps.
+- [Obtenir de l’aide](/docs/diagnostics/) : la page à consulter quand quelque chose ne fonctionne pas.

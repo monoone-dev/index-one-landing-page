@@ -1,53 +1,69 @@
 ---
 title: Attività e promemoria
-description: Le attività sono lavoro condiviso in un'organizzazione; i promemoria sono azioni private su questo Mac, collegate alle riunioni e alle note d'origine.
-keywords: attività, promemoria, stato, scadenza, sottoattività, checklist, organizzazione, azione successiva, ripetizione, promemoria intelligenti, in ritardo
+description: Crea attività nel tuo account, assegnale in un’organizzazione e imposta promemoria privati su questo Mac o nel tuo account, con notifiche.
+keywords: attività, promemoria, assegnare, scadenza, attività del team, azioni da fare, posticipa, ripeti, promemoria intelligenti, notifiche, sottoattività, task
 ---
 
-Attività e promemoria sono due cose diverse, di proposito. Le attività sono lavoro condiviso che appartiene a un'organizzazione. I promemoria sono le tue azioni successive personali, conservate in On this Mac.
+Le attività vivono nel tuo account e si possono condividere con un’organizzazione. I promemoria sono privati, e puoi impostarli anche su questo Mac senza un account.
 
-## Attività
+| | Su questo Mac | Personale | Organizzazione |
+| --- | --- | --- | --- |
+| Nuove attività | No | Sì | Sì, con un assegnatario |
+| Promemoria | Sì, conservati su questo Mac | Sì, nel tuo account | Sì, li vedi solo tu |
 
-Le attività vivono in un'organizzazione, quindi devi aver fatto l'accesso al tuo account IndexOne. Apri Browse › **Tasks** mentre è selezionata un'organizzazione per vedere il lavoro di quell'organizzazione, condiviso con i membri di ciascuno spazio.
+## Creare un’attività
 
-- Trova un'attività per nome, filtra per spazio e passa tra **Open**, **To do**, **In progress**, **Done** e **All**.
-- Un'attività ha un titolo, una descrizione, uno **Status** (To do, In progress o Done) e una data **Due**.
-- In **Subtasks**, tieni una checklist di passaggi più piccoli.
-- Aggiungi immagini a un'attività e collega le attività correlate.
-- Scegli **New task** per crearne una in uno spazio dell'organizzazione.
+1. Passa al tuo account personale o a un’organizzazione e apri **Attività**.
+2. Scegli **Nuova attività**.
+3. Inserisci un titolo. Aggiungi una scadenza e, in un’organizzazione, un assegnatario.
+4. Apri **Altre opzioni** per descrizione, spazio, stato o promemoria privato.
+5. Scegli **Crea attività**.
 
-Le attività eliminate vanno nel Cestino dell'organizzazione. Un'attività nel Cestino si può solo ripristinare.
+Puoi creare un’attività anche da una riunione, da una riga della sua trascrizione o dal menu ⋯ di una nota.
 
-![La schermata Tasks con un'attività aperta, che mostra lo stato In progress, una data di scadenza e una checklist di sottoattività](shot:tasks "Un'attività con il suo stato, la scadenza e le sottoattività")
+## Gestire le attività
 
-> [!NOTE]
-> In On this Mac, Tasks mostra le attività delle organizzazioni delle versioni precedenti di IndexOne, conservate su questo Mac. Il nuovo lavoro condiviso appartiene a una delle tue organizzazioni; vedi [Organizzazioni e Personal](/docs/organizations/).
+In un’organizzazione, **Mie** mostra le tue attività e **Del team** quelle di tutti. Filtra per stato, spazio o assegnatario e raggruppa per scadenza o per riunione.
 
-## Promemoria
+Apri un’attività per segnarla come completata, modificarla, spostarla in un altro spazio o nel cestino. Chi ha accesso in sola lettura può leggere le attività e impostare i propri promemoria, ma non modificarle.
 
-I promemoria fanno parte di On this Mac e sono archiviati su questo Mac. Organizzazioni e Personal non hanno promemoria. Aprili da Browse › **Reminders**.
+## Impostare un promemoria su questo Mac
 
-![La schermata Reminders con la scheda Inbox aperta, che mostra due promemoria in ritardo, ciascuno collegato alla riunione da cui nasce](shot:reminders "Promemoria, ciascuno collegato alla riunione da cui nasce")
+1. In «Su questo Mac», apri **Attività** e scegli **Promemoria**.
+2. Inserisci un titolo e scegli data e ora, oppure una scorciatoia come **Domani** o **Settimana prossima**.
+3. Per ripeterlo, scegli ogni quanto: da 1 a 365 giorni, settimane, mesi o anni.
+4. Aggiungi come fonti fino a 20 note o riunioni.
+5. Scegli **Crea promemoria**.
 
-Le schede:
+![Promemoria su questo Mac raggruppati per scadenza](shot:reminders "Promemoria su questo Mac")
 
-- **Inbox**: i promemoria **Overdue** o **Due now**. Restano finché non li completi o li scarti.
-- **Upcoming**: i promemoria non ancora in scadenza.
-- **Completed**: i promemoria conclusi.
+Puoi scegliere **Ricordamelo** anche nel menu ⋯ di una riunione o sotto una risposta di Ivy.
 
-### Creare un promemoria
+## Impostare un promemoria nel tuo account
 
-Scegli **New reminder** nella schermata Reminders, oppure **+** in fondo alla barra laterale. Un promemoria ha:
+Apri la scheda **Promemoria** in **Attività**, oppure scegli **Ricordamelo** su un’attività o una riunione. Un promemoria può scattare una volta o ripetersi ogni giorno, settimana, mese o anno. Eliminandolo, l’attività resta.
 
-- un **Title** e, se vuoi, dei **Details**,
-- una **Date** e un **Time**,
-- **Repeat**, ogni tot giorni, settimane, mesi o anni,
-- **Sources**: fino a 20 note o riunioni a cui appartiene.
+## Quando un promemoria scade
 
-Ogni promemoria conserva un link alle sue fonti, così un'azione successiva dice sempre da dove viene. I promemoria che crei da una nota restano collegati a quella nota e compaiono nella tua Inbox dei promemoria quando scadono.
+IndexOne mostra una scheda e un contatore accanto ad **Attività** nella barra laterale. Puoi aprire la fonte, completare il promemoria o posticiparlo di un’ora.
 
-Da una nota di riunione, **Add to Reminders** su un'azione da fare la trasforma in un promemoria.
+L’app per Mac può anche avvisarti mentre la finestra è nascosta. IndexOne te lo chiede prima, poi macOS chiede il permesso. L’app controlla il luogo in cui ti trovi: questo Mac, il tuo account personale o un’organizzazione. La notifica dice che hai un promemoria.
 
-### Promemoria intelligenti
+## Usare azioni da fare e suggerimenti
 
-In una riunione o in una nota, **Smart reminders** suggerisce azioni successive in base a ciò che è stato davvero detto o scritto. Esamina ogni suggerimento: crealo come promemoria, oppure scartalo. IndexOne non crea mai i suggerimenti come promemoria in automatico.
+- **Azioni da fare**, nel menu ⋯ di una riunione, elenca ciò che è emerso dalla conversazione. Spunta le voci o scegli **Aggiungi a Promemoria**.
+- **Promemoria intelligenti** suggerisce promemoria da una riunione o nota su questo Mac. Scegli **Modifica e crea** o **Ignora**. Non viene creato nulla finché non confermi.
+
+## Attività di versioni precedenti
+
+In «Su questo Mac», **Attività precedenti** conserva le attività create nelle versioni più vecchie dell’app, con sottoattività, link e allegati. Le nuove attività si creano in un account e non hanno sottoattività.
+
+![Attività precedenti su questo Mac, con una scaduta aperta e le sue sottoattività](shot:tasks "Attività precedenti su questo Mac")
+
+> [!WARNING]
+> L’eliminazione di un’attività precedente non si può annullare.
+
+## Pagine correlate
+
+- [Riunioni](/docs/meetings/)
+- [Personale e organizzazioni](/docs/organizations/)

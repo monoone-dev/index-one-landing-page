@@ -1,49 +1,61 @@
 ---
-title: Pamięć
-description: Ile miejsca zajmują Twoje nagrania na tym Macu i na koncie IndexOne, jak długo przechowywane są pliki nagrań i co się dzieje, gdy pamięć jest pełna.
-keywords: pamięć, miejsce na dysku, limit pamięci, zwolnienie miejsca, nagrania do odzyskania, pamięć w chmurze, przechowywanie, zachowaj pliki nagrań, pamięć organizacji, pamięć pełna, keep recordings on this mac
+title: Miejsce na dane
+description: Sprawdź, ile miejsca zajmują nagrania na Macu i na koncie, zwalniaj miejsce, ustaw limit i wybierz, jak długo przechowywać pliki nagrań.
+keywords: miejsce na dane, dysk, limit miejsca, zwalnianie miejsca, usuwanie nagrań, odzyskiwanie nagrania, przechowywanie, przechowywanie nagrań, brak miejsca, miejsce organizacji, storage, retention
 ---
 
-IndexOne ma dwa rodzaje pamięci. Settings › Storage dotyczy dysku tego Maca. Settings › Cloud storage dotyczy tego, co przechowujesz na koncie IndexOne. Żaden z nich nigdy nie usuwa notatek ani transkrypcji. Liczą się tylko pliki nagrań i inne pliki.
+Najwięcej miejsca w IndexOne zajmują nagrania. Ta strona pomaga usunąć pliki, których już nie potrzebujesz, na Macu i na koncie, zachowując notatki i transkrypcje.
 
+## Zwolnij miejsce na tym Macu
 
-O planach chmurowych i limitach przeczytasz w [Plany i rozliczenia](/docs/plans-and-billing/). Standardowa zawartość w chmurze jest przechowywana i przetwarzana na serwerach, które operator może odczytać, bez szyfrowania end-to-end. Lokalne blokady na Macu tego nie zmieniają. Maskowanie wzorców nie jest pełną anonimizacją.
+1. Otwórz Ustawienia › Na urządzeniu.
+2. W sekcji **Czyszczenie ręczne** zaznacz **Usuń z Maca** przy każdym nagraniu, które chcesz usunąć, albo wybierz **Zaznacz dostępne**.
+3. Wybierz **Zwolnij** u dołu. Przycisk pokazuje, ile miejsca odzyskasz.
+4. Potwierdź przyciskiem **Usuń nagrania**.
 
-## Pamięć na tym Macu
+> [!WARNING]
+> Usuniętych plików nagrań nie da się odzyskać. Notatki i transkrypcje zostają.
 
-Settings › Storage pokazuje, ile dysku zajmują Twoje nagrania, z podziałem na dźwięk i wideo z ekranu, z przyciskiem **Reveal in Finder**.
+## Ustaw limit
 
-- **Storage limit (GB)**: maksymalna ilość dysku, jaką mogą zająć Twoje nagrania. Zostaw puste, aby nie mieć limitu. Liczą się tylko dźwięk i wideo z ekranu. Notatki i transkrypcje są zawsze zachowywane.
-- **Automatically delete old recordings**: gdy przekroczysz limit, IndexOne usuwa najpierw wideo z ekranu najstarszych nagrań, a potem ich dźwięk. Twoje notatki i transkrypcje nigdy nie są usuwane, a nagrań w zablokowanych folderach nic nie dotyka.
-- **Free up space now**: po Twoim potwierdzeniu od razu usuwa wideo z ekranu najstarszych nagrań, a potem dźwięk, aż do Twojego limitu. Wymaga ustawionego limitu i nie można tego cofnąć.
+U góry tej samej strony wybierz **Bez limitu** albo limit od 1 do 100 GB. Sam limit niczego nie usuwa.
 
-Gdy pracujesz w Personal lub w organizacji, strona ma też sekcję **This workspace on this Mac**. Włącz **Keep recordings on this Mac**, aby pobrać każde nagranie tej przestrzeni, gdy jest na to miejsce, dzięki czemu odtwarza się bez połączenia. Wyłączenie zachowuje to, co już tu jest. Nagrania, które odtwarzasz, i tak są przechowywane na tym Macu.
+Aby IndexOne sprzątał za Ciebie, otwórz **Więcej** i włącz **Automatycznie usuwaj stare nagrania**. Po przekroczeniu limitu usuwa najpierw najstarsze nagrania ekranu, a potem najstarsze audio. Zanim zmiana zostanie zapisana, widzisz, które pliki zostałyby usunięte teraz, i potwierdzasz przyciskiem **Usuń i zapisz**.
 
-## Nagrania do odzyskania
+Chronione foldery nie liczą się do limitu i nigdy nie są czyszczone.
 
-Jeśli nagrania nie dało się zamienić w spotkanie, jego oryginalny dźwięk jest zachowany. **Recordings to recover** na górze Settings › Storage wymienia te nagrania. Dla każdego możesz:
+**Więcej** ma też **Zwolnij miejsce**, które jednorazowo stosuje Twój limit, oraz **Pokaż w Finderze**.
 
-- **Recover**, aby IndexOne go transkrybował i napisał notatkę.
-- **Export as WAV**, co zapisuje dźwięk w folderze Pobrane. Eksport nigdy nie zmienia oryginału.
+## Odzyskaj przerwane nagranie
 
-Nieudane odzyskiwanie nigdy nie usuwa ani nie zmienia Twojego dźwięku. Jest on usuwany dopiero po utworzeniu notatki.
+Jeśli nagranie zostało przerwane, u góry Ustawienia › Na urządzeniu i w Aktywności pojawia się sekcja **Nagrania do odzyskania**.
 
-## Pamięć w chmurze na Twoim koncie
+- **Odzyskaj** zamienia je w spotkanie.
+- **Eksportuj jako WAV** zapisuje dźwięk jako plik.
 
-Gdy jesteś zalogowany, Settings › Cloud storage pokazuje wszystko, co nagrałeś lub przesłałeś do IndexOne, w każdej przestrzeni i organizacji. Pliki, które są tylko na Twoim Macu, się nie liczą.
+W obu przypadkach oryginalne audio zostaje.
 
-- Ile Twojej pamięci używasz, według kategorii (nagrania, przesłane pliki, załączniki, pliki udostępnione i kosz) oraz według organizacji.
-- **Your files**, posortowane od największych lub najnowszych. Zaznacz pliki i wybierz **Delete files** albo opróżnij kosz jednym krokiem. Usunięcie plików nigdy nie usuwa notatek ani transkrypcji. Notatka pokazuje, że plik usunięto, kiedy i kto to zrobił.
-- **Keep recording files**: jak długo przechowywane są pliki nagrań. Po tym czasie są usuwane automatycznie, a transkrypcje, notatki i załączniki zostają. Skrócenie tego czasu dotyczy także istniejących nagrań, a IndexOne pokazuje, co zostanie usunięte, zanim potwierdzisz. Dłuższe przechowywanie dają plany płatne. W przestrzeniach w chmurze możesz też wybrać, czy w ogóle zachowywać oryginalne pliki nagrań.
+## Zarządzaj plikami na koncie
 
-## Pamięć organizacji
+Ta część dotyczy Osobistych i organizacji.
 
-Wybierz organizację w przełączniku przestrzeni, a potem otwórz Settings › Organization › Storage. Pokazuje, ile pamięci używa organizacja i ile z tego Ty przesłałeś. Właściciele i administratorzy widzą też **Who uploaded what**, posortowane według rozmiaru lub nazwy. Pliki, które przesyłasz do organizacji, wliczają się do Twojej pamięci.
+1. Przełącz się na Osobiste lub organizację.
+2. Otwórz Ustawienia › Pliki i przechowywanie.
+3. Filtruj po miejscu lub typie i sortuj: **Najnowsze** albo **Największe**.
+4. Usuń pliki, których już nie potrzebujesz.
 
-## Gdy pamięć się zapełni
+Usunięcie pliku tutaj nie usuwa notatki ani transkrypcji. Pliki w koszu nadal zajmują miejsce, dopóki kosz nie zostanie opróżniony.
 
-- Przy 95% IndexOne informuje Cię, że pamięć jest prawie pełna.
-- Po przekroczeniu limitu nie możesz przesyłać nowych plików. Nagrywanie dźwięku nadal działa, dopóki nie skończy się rezerwa.
-- Gdy Twoja pamięć jest pełna, nowe nagrania i przesyłane pliki na Twoje konto są wstrzymane, dopóki nie zwolnisz miejsca. Twoje notatki i transkrypcje zostają.
+W tych miejscach opcja **Zachowuj nagrania na tym Macu** w Ustawienia › Na urządzeniu decyduje, czy kopia każdego nagrania zostaje też na Twoim komputerze.
 
-Te komunikaty oferują **Free up space**, abyś mógł usunąć pliki, których już nie potrzebujesz. Gdy nagrywasz do Personal lub organizacji, ekran nagrywania ostrzega Cię też, zanim pamięć się zapełni. Zobacz [Nagrywanie](/docs/recording/).
+## Wybierz, jak długo przechowywać nagrania
+
+**Przechowywanie nagrań** w Ustawienia › Pliki i przechowywanie określa, jak długo nagrania zostają na koncie. Dłuższe okresy wymagają płatnego planu. Jeśli skrócisz okres, IndexOne najpierw pokaże, co zostanie usunięte. Możesz też oznaczyć pojedyncze nagranie do zachowania.
+
+W organizacji ten okres ustawiają dla wszystkich właściciele i administratorzy. Widzą też sekcję **Kto co wrzucił**. Pozostali członkowie widzą sumę i swój udział.
+
+## Gdy na koncie skończy się miejsce na dane
+
+IndexOne ostrzega, gdy wykorzystasz 95% miejsca na dane. Gdy się zapełni, nowe nagrania i przesyłanie plików na konto są wstrzymane. Nadal możesz czytać, eksportować i usuwać to, co tam jest.
+
+Wybierz **Zwolnij miejsce** w komunikacie, aby usunąć pliki, albo sprawdź miejsce w poszczególnych planach na stronie [Plany i płatności](/docs/plans-and-billing/). Nagrywanie w miejscu „Na tym Macu” nie zajmuje miejsca na koncie.

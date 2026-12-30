@@ -1,53 +1,67 @@
 ---
 title: Scorciatoie da tastiera
-description: Le scorciatoie da tastiera di IndexOne, dall'unica scorciatoia globale per la barra del registratore all'editor di note, Ask Ivy e le anteprime dei file.
-keywords: scorciatoie da tastiera, scorciatoia globale, barra del registratore, ricerca rapida, nuova nota, grassetto, corsivo, barrato, lista di controllo, titolo, menu barra, ask ivy, cmd j, esc, anteprima file
+description: Scorciatoie di IndexOne su Mac per registrazione, ricerca, schede, editor delle note, menu e anteprime dei file, più una che vale in ogni app.
+keywords: scorciatoie da tastiera, tasti, comandi, registrazione, ricerca, nuova nota, barra mobile, editor, markdown, menu slash, chiedi a ivy, hotkey
 ---
 
-IndexOne mantiene le sue scorciatoie brevi e prevedibili. Una sola funziona da qualsiasi punto del tuo Mac. Le altre funzionano nella finestra di IndexOne. Dove una tabella indica ⌘, funziona anche il tasto Control.
+Usa questi tasti per registrare, cercare e scrivere senza prendere il mouse. Funzionano tutti nell’app per Mac. Solo uno funziona mentre sei in un’altra app.
 
-## Globali
+## In qualsiasi app
 
-| Scorciatoia | Cosa fa |
+| Tasti | Cosa succede |
 | --- | --- |
-| ⌘⇧R | Mostra o nasconde la barra mobile del registratore, da qualsiasi app. Si trova anche nel menu della barra dei menu come **Recorder bar**. |
+| `⌘⇧R` | Mostra o nasconde la barra di registrazione mobile |
 
-È l'unica scorciatoia che IndexOne registra a livello di sistema.
+Puoi aprire la barra anche dall’icona di IndexOne nella barra dei menu, con **Recorder bar**. Vedi [Registrare una riunione](/docs/recording/).
 
-## Nell'app
+## Nella finestra di IndexOne
 
-| Scorciatoia | Cosa fa |
+| Tasti | Cosa succede |
 | --- | --- |
-| ⌘K | Apre o chiude la ricerca rapida, con una modalità Search e una Ask Ivy |
-| ⌘N o ⌘T | Crea una nuova nota. In On this Mac apre il pannello di creazione con Note selezionato. In Personal o in un'organizzazione apre subito una nota vuota. |
-| ⌘W | Chiude la scheda corrente |
-| Esc | Chiude la ricerca rapida, Settings o qualsiasi cosa sia aperta |
-| ⌘R | Nella schermata Record: avvia una registrazione, oppure la ferma e crea la nota |
-| ⌘↩ | Nel selettore di spostamento: conferma la destinazione. In Smart organize: genera l'anteprima. |
+| `⌘R` | Avvia una registrazione, oppure ferma quella in corso e crea la nota |
+| `⌘K` | Apre o chiude la ricerca |
+| `⌘N` o `⌘T` | Inizia una nuova nota |
+| `⌘W` | Chiude la scheda corrente |
+| `Esc` | Chiude la ricerca o un pannello aperto |
 
-## Nell'editor di note
+Nella schermata di registrazione, `⌘R` avvia una registrazione solo dopo che hai spuntato la casella che conferma che i partecipanti ne sono informati.
 
-| Scorciatoia | Cosa fa |
+## In una nota
+
+| Tasti | Cosa succede |
 | --- | --- |
-| ⌘B | Grassetto |
-| ⌘I | Corsivo |
-| ⌘⇧X | Barrato |
-| ⌘⇧9 | Elemento di lista di controllo |
-| ⌘1, ⌘2, ⌘3 | Titolo di livello 1, 2 o 3 |
-| / all'inizio di una riga | Apre il menu slash, che include una voce Ask Ivy |
-| ↑ e ↓, poi ↩ o Tab | Si muovono nel menu slash o nel selettore dei link, poi inseriscono |
-| [[ | Apre il selettore dei link, per collegare un'altra nota |
-| Esc | Chiude il menu slash, il selettore dei link o il fumetto di selezione |
-| ⌘V | Incolla nella nota uno screenshot, un'immagine o un altro file |
+| `⌘B` | Grassetto |
+| `⌘I` | Corsivo |
+| `⌘⇧X` | Barrato |
+| `⌘1`, `⌘2`, `⌘3` | Titolo 1, 2 o 3 |
+| `⌘⇧9` | Lista di controllo |
+| `⌘V` | Incolla testo, o un’immagine che hai copiato |
+| `⌘J` | Chiede a Ivy del testo selezionato |
+| `Return` | Continua l’elenco corrente |
 
-## Ask Ivy su una selezione
+`⌘J` funziona anche sul testo che selezioni nella nota di una riunione.
 
-Seleziona un passaggio in una nota o nella nota di una riunione, e accanto compare un pulsante Ask Ivy. Premi ⌘J per aprirlo dalla tastiera. Porta alle azioni del menu Ivy, che puoi ridurre in Settings › Ivy. Vedi [Notes](/docs/notes/).
+### Aprire un menu digitando
 
-## Anteprime dei file
+- Digita `/` all’inizio di una riga per aprire l’elenco dei blocchi che puoi inserire.
+- Digita `[[` per collegare un’altra nota.
 
-| Scorciatoia | Cosa fa |
+In entrambi i menu usa `↑` e `↓` per spostarti, `Return` o `Tab` per scegliere ed `Esc` per chiudere. Vedi [Note](/docs/notes/).
+
+## In un’anteprima file
+
+| Tasti | Cosa succede |
 | --- | --- |
-| ← e → | File precedente o successivo |
-| ⌘F | Cerca in un documento |
-| Esc | Chiude l'anteprima |
+| `←` e `→` | File precedente o successivo |
+| `⌘F` | Cerca testo nel file |
+| `Esc` | Chiude l’anteprima |
+
+## Quando sposti qualcosa
+
+Nella finestra in cui scegli una nuova posizione per una nota o una riunione, premi `⌘↩` per confermare la destinazione selezionata.
+
+## Se una scorciatoia non fa nulla
+
+- Prima fai clic dentro la finestra di IndexOne. Tranne `⌘⇧R`, le scorciatoie funzionano solo lì.
+- Se `⌘⇧R` non fa nulla, forse un’altra app usa gli stessi tasti. Apri la barra dall’icona nella barra dei menu.
+- Se `⌘N` non fa nulla, le note potrebbero non essere disponibili nel luogo aperto. Passa a un altro luogo in cima alla barra laterale.

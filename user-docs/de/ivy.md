@@ -1,70 +1,67 @@
 ---
-title: Lernen Sie Ivy kennen
-description: Ivy ist der KI-Assistent von IndexOne. Fragen Sie ihn zu Ihren Meetings und Notizen, sehen Sie die Quellen jeder Antwort und nutzen Sie ihn während einer Aufnahme.
-keywords: Ivy, Ask Ivy, Assistent, Fragen, Quellen, Gesprächsverlauf, angepinnte Notizen, Bereich, Spaces, Modell, Qwen, Kontextfenster, live, während Meetings, Weckphrase, proaktive Hinweise, ivy
+title: Ivy fragen
+description: Ivy zu Meetings und Notizen befragen, Quellen auswählen, die Quelle einer Antwort öffnen und während der Aufnahme Fragen stellen.
+keywords: ivy, ivy fragen, assistent, frage, quellen, verlauf, quelle auswählen, zum meeting fragen, während der aufnahme, hinweise, sprachassistent, namensmaskierung, verarbeitung
 ---
 
-Ivy ist der KI-Assistent in IndexOne. Er schreibt Ihre Meeting-Notizen, beantwortet Fragen zu allem, was Sie aufgenommen und geschrieben haben, und arbeitet im Notiz-Editor. Jede Antwort stützt sich auf Ihre eigenen Meetings und Notizen und zeigt, woher sie stammt.
+Ivy ist die KI-Assistentin in IndexOne. Sie schreibt Ihre Meeting-Notizen und beantwortet Fragen zu dem, was Sie aufgenommen und geschrieben haben.
 
-![Ask Ivy mit einer Antwort, ihren Quellen und dem Gesprächsverlauf rechts](shot:ask "Ask Ivy: die Antwort, ihre Quellen und Ihre früheren Gespräche nebeneinander")
+## Eine Frage stellen
 
-## Welche KI Ivy antreibt
+1. Wählen Sie **Ivy fragen** in der Seitenleiste.
+2. Um die Antwort einzugrenzen, wählen Sie **Quelle auswählen** und markieren Meetings, Notizen, Dokumente oder ein Projekt. Ohne Quelle durchsucht Ivy alles, was sie hier lesen kann.
+3. Tippen Sie Ihre Frage und wählen Sie **Senden**.
+4. Öffnen Sie unter **Quellen** ein Meeting oder eine Notiz, um die Antwort zu prüfen.
 
-Jeder Ort (On this Mac, Personal oder eine Organisation) hat in Settings › AI Models eine KI-Einstellung. Sie gilt für Notizen, Ask, Übersetzung und alles andere, was Ivy dort tut:
+![Ivy fragen mit einer Antwort, ihren Quellen, einer vorgeschlagenen Folgefrage und dem Fragefeld](shot:ask "Eine Antwort mit ihren Quellen")
 
-- **Ivy on this Mac**: ein Modell, das auf Ihrem Mac läuft. Nichts verlässt ihn. Das ist der Standard.
-- **Ivy on the web**: Für Personal und Organisationen läuft Ivy auf dem Server von IndexOne.
-- **Claude Code** oder **Codex**: Ihr eigenes Cloud-KI-Werkzeug. Der Text wird auf Ihrem Mac geschwärzt, bevor er hinausgeht.
-- **Local AI server**: ein Modell, das Sie selbst betreiben, zum Beispiel in Ollama oder LM Studio.
+Ivy kann Fehler machen. Prüfen Sie Wichtiges an der Quelle. In Ihrem Konto kann eine Quelle auch den Zeitpunkt in der Aufnahme zeigen. Auf diesem Mac öffnet sie das Meeting ohne Zeitangabe.
 
-Settings › AI Models zeigt genau, welches Modell Notizen und Antworten schreibt, zum Beispiel „Notes and answers: Qwen3 4B Instruct 2507 · Q4_K_M · 32K context“: das Modell, seine Quantisierung und wie viel Text es auf einmal lesen kann. Ist Ivy on this Mac noch nicht geladen oder hat Ihr Mac nicht genug Arbeitsspeicher dafür, sagt IndexOne das und bietet eine andere Wahl an. Siehe [KI-Modelle](/docs/ai-models/) und [Local AI server](/docs/local-ai-server/).
+In einem Konto wählen Sie **Alle verfügbaren Quellen** oder einen Space. Ivy liest nur, was Sie öffnen können, und ein gesperrter Ordner bleibt außen vor, bis Sie ihn entsperren.
 
-## Ask Ivy
+## An eine Antwort anknüpfen
 
-**Ask Ivy** in der linken Leiste öffnet einen Chat im Vollbild über Ihre gesamte Bibliothek. Fragen Sie nach Entscheidungen, Zuständigen, Folgeaufgaben oder allem anderen in Ihren Meetings und Notizen.
+- Unter einer Antwort, die auf einem Meeting beruht, erstellt **Erinnere mich** eine Erinnerung auf diesem Mac. In einem Konto heißt die Schaltfläche **Aufgabe erstellen**.
+- **Neue Unterhaltung** beginnt neu, ohne die früheren Fragen.
+- **Verlauf** findet eine frühere Unterhaltung über ihre Frage oder Quelle. Dort können Sie Unterhaltungen löschen; Ihre Meetings, Notizen und Aufgaben bleiben.
 
-- **Eine KI antwortet.** Das Nachrichtenfeld weist darauf hin, dass die Antworten von einem KI-System stammen. Prüfen Sie alles Wichtige also anhand der Quellen.
-- **Quellen.** Unter jeder Antwort listet **Sources** die verwendeten Meetings und Notizen mit ihren Daten auf. Klicken Sie auf eine, um sie zu öffnen.
-- **Verlauf.** Ihre Gespräche stehen neben dem Chat, die neuesten zuerst, mit **New chat** und einem Suchfeld. Ziehen Sie am Rand des Verlaufs, um die Größe zu ändern. Die Breite wird auf diesem Mac gemerkt.
-- **Bereich.** Mit **Sources** im Fragefeld (**Scope to a note or meeting…**) pinnen Sie eine Notiz oder ein Meeting an, damit Ivy nur daraus antwortet.
-- **Spaces.** Wo Sie mehrere Spaces öffnen können, wählen Sie **All workspaces** oder einen Space. Wenn Ivy Inhalte aus Personal oder einer Organisation liest, sagt jede Antwort, aus welchem Space sie stammt.
+Die letzten Unterhaltungen erscheinen auch unter **Ivy fragen** in der Seitenleiste.
 
-Ask liest nur, was Sie öffnen können. Inhalte in einem gesperrten Ordner bleiben aus den Antworten heraus, bis Sie entsperren.
+## Zu einem Meeting oder einer Notiz fragen
 
-### Wenn eine angepinnte Notiz leer ist
+Öffnen Sie ein Meeting oder eine Notiz und wählen Sie **Ivy fragen**. Die Frage beginnt mit diesem Element als Quelle. Wie Sie markierten Text in einer Notiz ändern, steht unter [Notizen](/docs/notes/).
 
-Sind alle angepinnten Notizen leer, durchsucht Ivy Ihre anderen Notizen wie bei einer normalen Frage, mit denselben gesperrten Ordnern und derselben Ordnerauswahl. Passt nichts, sagt Ivy, dass die angepinnte Notiz leer ist. Fragen Sie aus einer geteilten Notiz, die leer oder für Sie nicht mehr verfügbar ist, sagt Ivy das, statt aus Ihren eigenen Notizen zu antworten.
+## Während der Aufnahme fragen
 
-### Zu einem Meeting oder einer Notiz fragen
+1. Wählen Sie während einer Aufnahme **Ivy fragen**.
+2. Tippen Sie eine Frage zum Gespräch und wählen Sie **Fragen**.
+3. Um die Antwort zu behalten, wählen Sie **Antwort zur Notiz hinzufügen**.
 
-Ein Meeting hat eine eigene Schaltfläche **Ask Ivy**. Sie antwortet zu diesem Meeting und allem, was dazugehört, mit Quellen, und schlägt Fragen vor wie „What did we decide?“ oder „Draft a follow-up message“. **Add to note** fügt eine Antwort direkt in die Notiz des Meetings ein. Eine Notiz hat auf dieselbe Weise **Ask about this note**.
+![Ivy fragen während einer Aufnahme: ein Fragefeld, eine Antwort mit zwei Quellen und die Schaltfläche zum Hinzufügen der Antwort zur Notiz](shot:record-ivy "Ivy während einer Aufnahme fragen")
 
-### In einer Organisation fragen
+Die Aufnahme läuft weiter, während Sie fragen. Im Web öffnet **Zum Space fragen** eine breitere Suche in einem eigenen Tab. In der Mac-App bearbeitet Ivy während einer Aufnahme zwei Anfragen gleichzeitig. Laufen beide, warten Sie, bis eine fertig ist.
 
-In Personal und Organisationen durchsucht Ask die Spaces, die Sie öffnen können, und Gespräche werden gespeichert, damit Sie darauf zurückkommen können. Mit Ivy on the web läuft Ivy in der Cloud und fragt zuerst nach Ihrer Erlaubnis zur Cloud-Verarbeitung. Solange IndexOne eine Organisation auf diesem Mac noch vorbereitet, sagt Ask das und zeigt den Fortschritt. Siehe [Organisationen](/docs/organizations/).
+Kreuzen Sie auf derselben Seite **Vor Widersprüchen warnen** an, um eine Karte zu erhalten, wenn Ivy einen bemerkt.
 
-## Ivy während der Aufnahme
+Die Namensmaskierung pausiert, während Sie aufnehmen. Ist sie an und würde Ihre Frage an eine Cloud-KI gehen, sendet Ivy nichts und lässt Sie **Ohne Namensmaskierung senden** oder **Nach der Aufnahme fragen** wählen.
 
-Ivy arbeitet während einer Aufnahme weiter:
+## Hilfe während Meetings erhalten
 
-- **Während des Meetings fragen.** Die Schaltfläche **Ask Ivy** auf dem Bildschirm Record fragt zum bisherigen Meeting und allem, was dazugehört. Eine Antwort lässt sich in Ihre Notiz übernehmen.
-- **Zwei gleichzeitig.** Damit das Transkript aktuell bleibt, bearbeitet Ivy während einer Aufnahme höchstens zwei Anfragen. Stellen Sie eine dritte, bittet es Sie, es gleich noch einmal zu versuchen.
-- **Pausierte Arbeit.** Manche Arbeit auf dem Gerät, etwa die Namensmaskierung, pausiert während der Aufnahme, damit die Transkription schnell bleibt. Würde eine Frage an eine Cloud-KI sie brauchen, hält Ivy an, bevor es etwas sendet, und bietet für diese eine Frage **Send without name masking** oder **Ask after the recording** an. Nichts wird ohne Ihre Entscheidung ungemaskiert gesendet.
+Diese Optionen finden Sie in der Mac-App unter Einstellungen › Ivys Gedächtnis und Index:
 
-Settings › Ivy › Live during meetings hat zwei weitere Optionen:
+- **Hinweise in Meetings** zeigt während der Aufnahme kurze Karten. Jede können Sie verwerfen.
+- **Sprachassistent im Meeting** unter **Mehr** horcht auf Ihr Aktivierungswort und beantwortet Ihre Fragen mit Quellen. Er ist standardmäßig aus und funktioniert nur mit Ivy auf diesem Mac.
 
-- **In-meeting voice assistant**: Ivy lauscht auf Ihre Weckphrase und beantwortet fundierte Fragen live, mit Quellen. Er ist standardmäßig aus und funktioniert nur mit Ivy on this Mac. Nichts verlässt Ihren Mac.
-- **Proactive Ivy hints**: Während Sie aufnehmen, zeigt Ivy eine Erinnerungskarte, die Sie schließen können, wenn das Gespräch ein früheres Meeting, eine offene Zusage oder eine bekannte Tatsache berührt. Das läuft komplett auf Ihrem Mac und zeigt höchstens eine Karte alle zwei Minuten.
+## Wählen, wo Ivy läuft
 
-Das Live-Transkript markiert außerdem mögliche Fragen der Gegenseite, damit Sie sie beantworten können, bevor der Moment vorbei ist.
+Einstellungen › Verarbeitung legt die KI für jeden Ort fest. Mit Ivy auf diesem Mac bleiben Fragen und Quellen auf Ihrem Mac, abgesehen von Suchen in Diensten, die Sie [selbst verbunden haben](/docs/ivy-tools/). Bei einer Cloud-KI können die Frage, Passagen Ihrer Quellen und frühere Nachrichten der Unterhaltung dorthin gesendet werden.
 
-## Ivy in Ihren Notizen
+Die Zeile unter dem Fragefeld sagt, wo die aktuelle Frage verarbeitet wird. Nach einer Antwort öffnet das Einstellungssymbol neben Ivys Namen **Über diese Antwort**, mit Quelle und Verarbeitung.
 
-Markieren Sie Text in einer Notiz. **Ask Ivy** (⌘J) bietet neunzehn Aktionen an, von Refine bis Draft follow-up. Siehe [Notizen und der Editor](/docs/notes/#the-ivy-command-menu).
+Die Auswahlmöglichkeiten stehen unter [Ihre KI wählen](/docs/ai-models/), und was jede erhält, unter [Was Ihren Mac verlässt](/docs/data-flow/).
 
-## Mehr zu Ivy
+## Verwandte Seiten
 
-- [Was Ivy kann](/docs/ivy-tools/): die Meeting-Werkzeuge, Connectors, das Gedächtnis, Briefs und das Vault-Audit.
-- [Ivy-Skills](/docs/ivy-skills/): bestimmen, wie Ivy Notizen und Antworten schreibt.
-- [Receipts](/docs/receipts/): wie Aussagen in Notizen auf die Aufnahme zurückverweisen.
-- [Schwärzung](/docs/redaction/): was entfernt wird, bevor Text Ihren Mac verlässt.
+- [Was Ivy nutzen und sich merken kann](/docs/ivy-tools/)
+- [Ivy-Skills](/docs/ivy-skills/)
+- [Eine Notiz an der Quelle prüfen](/docs/receipts/)

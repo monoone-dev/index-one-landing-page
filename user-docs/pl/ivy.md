@@ -1,70 +1,67 @@
 ---
-title: Poznaj Ivy
-description: Ivy to asystent AI w IndexOne. Pytaj o swoje spotkania i notatki, zobacz źródła każdej odpowiedzi i korzystaj z niego podczas nagrywania.
-keywords: ivy, ask ivy, asystent, pytania, źródła, historia rozmów, przypięte notatki, zakres, przestrzenie, model, qwen, okno kontekstu, na żywo, podczas spotkań, fraza wywołująca, podpowiedzi proaktywne
+title: Zapytaj Ivy
+description: Pytaj Ivy o spotkania i notatki, wybieraj, z jakich źródeł korzysta, otwieraj źródło odpowiedzi i zadawaj pytania w trakcie nagrywania.
+keywords: ivy, zapytaj ivy, asystent, pytanie, źródła, historia rozmów, wybierz źródło, pytanie o spotkanie, podczas nagrywania, podpowiedzi, asystent głosowy, maskowanie imion
 ---
 
-Ivy to asystent AI w IndexOne. Pisze notatki ze spotkań, odpowiada na pytania o wszystko, co nagrałeś i napisałeś, i pracuje w edytorze notatek. Każda odpowiedź opiera się na Twoich spotkaniach i notatkach i pokazuje, skąd pochodzi.
+Ivy to asystent AI w IndexOne. Pisze notatki ze spotkań i odpowiada na pytania o to, co masz nagrane i zapisane.
 
-![Ask Ivy z odpowiedzią, jej źródłami Sources i historią rozmów po prawej](shot:ask "Ask Ivy: odpowiedź, jej źródła i Twoje wcześniejsze rozmowy obok siebie")
+## Zadaj pytanie
 
-## Jakie AI uruchamia Ivy
+1. Wybierz **Zapytaj Ivy** na pasku bocznym.
+2. Aby zawęzić odpowiedź, wybierz **Wybierz źródło** i wskaż spotkania, notatki, dokumenty lub projekt. Bez źródła Ivy przeszukuje wszystko, co może tu przeczytać.
+3. Wpisz pytanie i wybierz **Wyślij**.
+4. Otwórz spotkanie lub notatkę z sekcji **Źródła**, aby sprawdzić odpowiedź.
 
-Każde miejsce (On this Mac, Personal lub organizacja) ma jedno ustawienie AI w Settings › AI Models. Jest ono używane do notatek, Ask, tłumaczeń i wszystkiego innego, co Ivy tam robi:
+![Zapytaj Ivy z odpowiedzią, jej źródłami, sugerowanym kolejnym pytaniem i polem na pytanie](shot:ask "Odpowiedź ze źródłami")
 
-- **Ivy on this Mac**: model działający na Twoim Macu. Nic go nie opuszcza. To ustawienie domyślne.
-- **Ivy on the web**: dla Personal i organizacji, Ivy działa na serwerze IndexOne.
-- **Claude Code** lub **Codex**: Twoje własne narzędzie AI w chmurze. Tekst jest oczyszczany z danych wrażliwych na Twoim Macu, zanim zostanie wysłany.
-- **Local AI server**: model, który uruchamiasz sam, na przykład w Ollama lub LM Studio.
+Ivy może się mylić, więc wszystko, co ważne, sprawdzaj w źródle. Na koncie źródło może też pokazywać czas w nagraniu. W miejscu „Na tym Macu” otwiera spotkanie bez czasu.
 
-Settings › AI Models pokazuje dokładnie, który model pisze notatki i odpowiedzi, na przykład „Notes and answers: Qwen3 4B Instruct 2507 · Q4_K_M · 32K context”: model, jego kwantyzację i to, ile tekstu może przeczytać naraz. Jeśli Ivy on this Mac nie jest jeszcze pobrany albo Twój Mac nie ma dość pamięci, IndexOne mówi o tym i proponuje inny wybór. Zobacz [Modele AI](/docs/ai-models/) i [Local AI server](/docs/local-ai-server/).
+Na koncie wybierasz **Wszystkie dostępne źródła** albo jedną przestrzeń. Ivy czyta tylko to, co możesz otworzyć, a zablokowany folder jest pomijany, dopóki go nie odblokujesz.
 
-## Ask Ivy
+## Dopytaj
 
-**Ask Ivy** na lewym pasku otwiera czat na całą stronę, obejmujący całą Twoją bibliotekę. Pytaj o decyzje, osoby odpowiedzialne, dalsze kroki lub cokolwiek innego w swoich spotkaniach i notatkach.
+- Pod odpowiedzią opartą na spotkaniu **Przypomnij mi** tworzy przypomnienie na tym Macu. Na koncie ten przycisk to **Utwórz zadanie**.
+- **Nowa rozmowa** zaczyna od nowa, bez wcześniejszych pytań.
+- **Historia** pozwala znaleźć wcześniejszą rozmowę po pytaniu lub źródle. Możesz tam usuwać rozmowy; spotkania, notatki i zadania zostają.
 
-- **Odpowiada AI.** Pole wiadomości przypomina, że odpowiedzi pochodzą z systemu AI, więc ważne rzeczy sprawdzaj w źródłach.
-- **Sources.** Pod każdą odpowiedzią lista **Sources** pokazuje spotkania i notatki, z których skorzystano, wraz z datami. Kliknij jedną z nich, aby ją otworzyć.
-- **Historia.** Twoje rozmowy są wymienione obok czatu, od najnowszej, z przyciskiem **New chat** i polem wyszukiwania. Przeciągnij krawędź historii, aby zmienić jej szerokość; szerokość jest zapamiętywana na tym Macu.
-- **Zakres.** Użyj **Sources** w polu pytania (**Scope to a note or meeting…**), aby przypiąć notatkę lub spotkanie, tak by Ivy odpowiadał tylko na ich podstawie.
-- **Przestrzenie.** Tam, gdzie możesz otworzyć kilka przestrzeni, wybierz **All workspaces** albo jedną przestrzeń. Gdy Ivy czyta treści z Personal lub organizacji, każda odpowiedź podaje, z której przestrzeni pochodzi.
+Ostatnie rozmowy widać też pod **Zapytaj Ivy** na pasku bocznym.
 
-Ask czyta tylko to, co możesz otworzyć. Treści z zablokowanego folderu nie trafiają do odpowiedzi, dopóki go nie odblokujesz.
+## Zapytaj o jedno spotkanie lub notatkę
 
-### Gdy przypięta notatka jest pusta
+Otwórz spotkanie lub notatkę i wybierz **Zapytaj Ivy**. Pytanie od razu ma ten element jako źródło. O zmienianiu zaznaczonego tekstu w notatce przeczytasz w [Notatki](/docs/notes/).
 
-Jeśli każda przypięta przez Ciebie notatka jest pusta, Ivy przeszukuje Twoje pozostałe notatki tak jak przy zwykłym pytaniu, z tymi samymi zablokowanymi folderami i wyborem folderu. Jeśli nic nie pasuje, mówi, że przypięta notatka jest pusta. Jeśli pytasz z udostępnionej notatki, która jest pusta lub nie jest już dla Ciebie dostępna, Ivy mówi o tym, zamiast odpowiadać na podstawie Twoich notatek.
+## Pytaj w trakcie nagrywania
 
-### Pytanie o jedno spotkanie lub notatkę
+1. Podczas nagrywania wybierz **Zapytaj Ivy**.
+2. Wpisz pytanie o rozmowę i wybierz **Zapytaj**.
+3. Aby zachować odpowiedź, wybierz **Dodaj odpowiedź do notatki**.
 
-Spotkanie ma własny przycisk **Ask Ivy**. Odpowiada on na pytania o to spotkanie i wszystko, co z nim związane, ze źródłami, i podpowiada pytania, takie jak „What did we decide?” lub „Draft a follow-up message”. **Add to note** wstawia odpowiedź prosto do notatki spotkania. Notatka ma w taki sam sposób przycisk **Ask about this note**.
+![Zapytaj Ivy w trakcie nagrywania: pole na pytanie, odpowiedź z dwoma źródłami i przycisk dodania odpowiedzi do notatki](shot:record-ivy "Zapytaj Ivy w trakcie nagrywania")
 
-### Pytanie w organizacji
+Nagrywanie trwa, gdy pytasz. W przeglądarce **Zapytaj o przestrzeń** otwiera szersze wyszukiwanie w osobnej karcie. W aplikacji na Maca Ivy obsługuje w trakcie nagrywania dwa zapytania naraz. Jeśli oba trwają, poczekaj, aż któreś się skończy.
 
-W Personal i organizacjach Ask przeszukuje przestrzenie, które możesz otworzyć, a rozmowy są zapisywane, więc możesz do nich wrócić. Przy Ivy on the web Ivy działa w chmurze i najpierw prosi o Twoją zgodę na przetwarzanie w chmurze. Gdy IndexOne wciąż przygotowuje organizację na tym Macu, Ask o tym informuje i pokazuje postęp. Zobacz [Organizacje](/docs/organizations/).
+Zaznacz **Ostrzegaj o sprzecznościach** na tej samej stronie, aby dostawać kartę, gdy Ivy zauważy sprzeczność.
 
-## Ivy podczas nagrywania
+Maskowanie imion jest wstrzymane podczas nagrywania. Jeśli jest włączone, a pytanie miałoby trafić do AI w chmurze, Ivy niczego nie wysyła i pozwala wybrać **Wyślij bez maskowania imion** lub **Zapytaj po nagraniu**.
 
-Ivy działa dalej podczas nagrywania:
+## Pomoc w trakcie spotkań
 
-- **Pytaj w trakcie spotkania.** Przycisk **Ask Ivy** na ekranie Record pyta o spotkanie do tej pory i wszystko, co z nim związane. Odpowiedź można dodać do notatki.
-- **Dwa naraz.** Aby transkrypcja była na bieżąco, Ivy obsługuje podczas nagrywania najwyżej dwa zapytania. Jeśli zadasz trzecie, poprosi, byś spróbował za chwilę.
-- **Wstrzymana praca.** Część pracy na urządzeniu, na przykład maskowanie imion i nazwisk, jest wstrzymywana na czas nagrywania, aby transkrypcja pozostała szybka. Jeśli pytanie do AI w chmurze by tego wymagało, Ivy zatrzymuje się przed wysłaniem czegokolwiek i oferuje **Send without name masking** dla tego jednego pytania albo **Ask after the recording**. Nic nie jest wysyłane bez maskowania bez Twojego wyboru.
+Te opcje są w Ustawienia › Pamięć i indeks Ivy, w aplikacji na Maca:
 
-Settings › Ivy › Live during meetings ma jeszcze dwie opcje:
+- **Podpowiedzi na spotkaniach** pokazują krótkie karty w trakcie nagrywania. Każdą możesz odrzucić.
+- **Asystent głosowy na spotkaniach**, w sekcji **Więcej**, nasłuchuje Twojego hasła wywoławczego i odpowiada na pytania, podając źródła. Domyślnie jest wyłączony i działa tylko z Ivy na tym Macu.
 
-- **In-meeting voice assistant**: Ivy nasłuchuje Twojej frazy wywołującej i odpowiada na pytania na żywo, na podstawie Twoich danych, ze źródłami. Jest domyślnie wyłączony i działa tylko z Ivy on this Mac; nic nie opuszcza Twojego Maca.
-- **Proactive Ivy hints**: podczas nagrywania Ivy pokazuje kartę przypomnienia, którą możesz odrzucić, gdy rozmowa dotyka dawnego spotkania, otwartego zobowiązania lub znanego faktu. Działa w całości na Twoim Macu i pokazuje najwyżej jedną kartę na dwie minuty.
+## Wybierz, gdzie działa Ivy
 
-Transkrypcja na żywo oznacza też możliwe pytania drugiej strony, abyś mógł na nie odpowiedzieć, zanim chwila minie.
+Ustawienia › Przetwarzanie określają AI dla każdego miejsca. Z Ivy na tym Macu pytania i źródła zostają na Twoim Macu, z wyjątkiem wyszukiwań w usługach [podłączonych przez Ciebie](/docs/ivy-tools/). W przypadku AI w chmurze można do niego wysłać pytanie, fragmenty źródeł i wcześniejsze wiadomości z rozmowy.
 
-## Ivy w Twoich notatkach
+Wiersz pod polem pytania informuje, gdzie jest przetwarzane bieżące pytanie. Po odpowiedzi ikona ustawień obok imienia Ivy otwiera **O tej odpowiedzi** z jej źródłem i sposobem przetwarzania.
 
-Zaznacz tekst w notatce, a **Ask Ivy** (⌘J) zaproponuje dziewiętnaście działań, od Refine do Draft follow-up. Zobacz [Notatki i edytor](/docs/notes/#the-ivy-command-menu).
+Możliwości opisuje strona [Wybierz swoje AI](/docs/ai-models/), a to, co otrzymuje każda z nich, [Co opuszcza Twojego Maca](/docs/data-flow/).
 
-## Więcej o Ivy
+## Powiązane strony
 
-- [Co potrafi Ivy](/docs/ivy-tools/): narzędzia do spotkań, konektory, pamięć, podsumowania i audyt zbioru notatek.
-- [Umiejętności Ivy](/docs/ivy-skills/): kształtują sposób, w jaki Ivy pisze notatki i odpowiada.
-- [Paragony](/docs/receipts/): jak twierdzenia w notatkach prowadzą z powrotem do nagrania.
-- [Redakcja danych](/docs/redaction/): co jest usuwane, zanim tekst opuści Twojego Maca.
+- [Z czego Ivy korzysta i co pamięta](/docs/ivy-tools/)
+- [Umiejętności Ivy](/docs/ivy-skills/)
+- [Porównaj notatkę ze źródłem](/docs/receipts/)

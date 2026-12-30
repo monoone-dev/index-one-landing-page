@@ -1,78 +1,72 @@
 ---
-title: Le plugin Screen recording
-description: Enregistrez votre écran avec une réunion, choisissez un écran, une fenêtre ou une app, relisez-le avec la transcription et ajoutez des images à la note.
-keywords: enregistrement d'écran, screen recording, plugin, voix et écran, sélecteur de source, masquer indexone, onglet recording, lecteur, enregistrer la vidéo, écrans dans les notes d'ia, images, résolution, fréquence d'images, macos 14
+title: Enregistrement de l’écran
+description: Ajoutez le plugin Enregistrement de l’écran pour garder l’image avec le son d’une réunion, choisir ce qui est filmé et utiliser des images.
+keywords: enregistrement de l’écran, vidéo, plugin, audio et vidéo, fenêtre, app, écran entier, masquer l’image, images, qualité vidéo, mp4, screen recording
 ---
 
-Le plugin gratuit Screen recording enregistre votre écran en même temps que votre voix. La vidéo se lit en synchronisation avec la transcription, et quelques images clés peuvent être ajoutées à la note. Tant que vous n'avez pas installé le plugin, les commandes d'enregistrement d'écran sont masquées. L'enregistrement de l'écran sur un Mac est gratuit ; sauvegarder des enregistrements d'écran dans le cloud nécessite Personal ou Team.
+Le plugin gratuit Enregistrement de l’écran garde l’image de votre écran avec le son d’une réunion. Utilisez-le quand les diapositives ou une démo comptent autant que les paroles.
 
-## L'installer
+Sur Mac, il faut macOS 14 ou ultérieur. Le plugin fonctionne dans « Sur ce Mac » sans compte, dans Personnel et dans les organisations.
 
-1. Connectez-vous à votre compte IndexOne. Les plugins demandent un compte ; une fois installés, ils continuent de fonctionner quand votre Mac est hors ligne.
-2. Ouvrez **Plugins** dans la barre de gauche et choisissez **Screen recording**.
-3. Choisissez **Install** et indiquez où il doit fonctionner : On this Mac, Personal ou une organisation. Le plugin ne fonctionne que dans les espaces où vous l'installez, et chaque espace a ses propres réglages. Seuls les administrateurs d'une organisation peuvent l'installer pour elle.
+## Ajouter le plugin
 
-Voir [Plugins](/docs/plugins/) pour le fonctionnement général des plugins.
+1. Choisissez **Extensions** dans la barre latérale et ouvrez **Enregistrement de l’écran**.
+2. Choisissez **Installer** et le lieu où vous voulez l’utiliser.
+3. Confirmez l’installation.
 
-> [!NOTE]
-> Enregistrer votre écran sur le Mac demande macOS 14 ou plus récent. Sur macOS 13, l'option affiche « Voice + screen needs macOS 14 or later. » La première fois, macOS vous demande d'autoriser IndexOne sous Screen & System Audio Recording ; le sélecteur de source a un bouton qui ouvre le bon endroit dans System Settings.
+Dans une organisation, un propriétaire ou un administrateur l’installe pour tout le monde.
 
-## Voix seule ou voix + écran
+## Enregistrer l’écran
 
-Sur l'écran Record et dans la barre d'enregistrement, choisissez ce qu'il faut enregistrer :
+1. Choisissez **Enregistrer une réunion**.
+2. Passez de **Audio seul** à **Audio et vidéo**.
+3. Choisissez **Choisir la source**. Si macOS n’a pas encore donné l’autorisation, choisissez d’abord **Autoriser l’accès dans macOS**.
+4. Choisissez un onglet : **Écran entier**, **Fenêtre** ou **App**. Sélectionnez ce qu’il faut enregistrer et choisissez **Choisir**.
+5. Cochez la case concernant les participants et choisissez **Démarrer l’enregistrement**.
 
-- **Voice** : votre microphone et l'audio du système, comme d'habitude.
-- **Voice + screen** : la même chose, plus l'écran.
+La barre flottante propose le même choix, sous les noms **Voix** et **Voix + écran**.
 
-Le choix par défaut pour les nouveaux enregistrements se règle dans les réglages du plugin.
+Dans l’onglet **Écran entier**, **Masquer IndexOne dans les enregistrements** exclut de l’image les fenêtres de l’app. La barre flottante n’est jamais enregistrée.
 
-## Choisir une source
+### Dans le navigateur
 
-Avec Voice + screen, un sélecteur de source s'ouvre. Ses onglets listent vos écrans (**Entire screen**), des fenêtres seules (**Window**) de tous les bureaux, et des apps (**App**), avec des vignettes en direct et un champ de recherche. Il mémorise la dernière source utilisée.
+IndexOne sur le web peut aussi enregistrer l’écran. Choisissez **Choisir dans le navigateur** et indiquez ce qu’il faut partager dans la fenêtre qu’ouvre votre navigateur. Pour inclure le son partagé, utilisez Chrome ou Edge.
 
-Une fenêtre réduite, masquée ou placée sur un autre bureau est signalée comme telle. Si macOS ne peut pas la capturer, IndexOne enregistre votre voix seule et vous le dit.
+## Masquer ou changer l’image
 
-Pendant l'enregistrement, vous pouvez :
+Pendant l’enregistrement :
 
-- **Hide screen** : arrêter un moment d'enregistrer l'image. Votre voix continue d'être enregistrée.
-- **Change source** : passer à un autre écran, une autre fenêtre ou une autre app. Votre voix continue d'être enregistrée sans coupure.
+- **Masquer l’image** cesse de montrer votre écran dans l’enregistrement. **Reprendre l’image** le réaffiche.
+- **⋯** › **Changer la source de l’image** passe à une autre fenêtre, app ou écran.
 
-### Masquer IndexOne dans les enregistrements
+> [!WARNING]
+> Masquer l’image n’arrête pas le son. Pour ne pas vous faire entendre, coupez le micro.
 
-Quand vous enregistrez un écran entier, **Hide IndexOne from recordings** (dans l'onglet Entire screen du sélecteur et dans les réglages du plugin) décide si la fenêtre principale d'IndexOne apparaît dans la vidéo. Ce réglage est activé par défaut. Désactivez-le si vous voulez enregistrer IndexOne lui-même. La barre d'enregistrement et les autres surcouches d'IndexOne ne sont jamais enregistrées. Le réglage prend effet immédiatement, y compris pendant un enregistrement.
+Si IndexOne ne peut pas capturer la fenêtre choisie, il n’enregistre que le son et vous le signale.
 
-## La relire
+## Regarder et enregistrer la vidéo
 
-Une réunion avec un enregistrement d'écran a un onglet **Recording**. Le lecteur joue la vidéo de l'écran en synchronisation avec l'audio, et la chronologie a une piste **Screen** : cliquez dessus pour aller à un moment précis. Les parties hachurées de la piste montrent où l'écran était masqué et où seule votre voix a été enregistrée.
+Ouvrez la réunion. La vidéo est lue dans le même lecteur que le son, à côté de la transcription. Sur Mac, choisissez **⋯** › **Enregistrement de l’écran** pour une vue plus grande. Pour les réunions conservées sur ce Mac, **Enregistrer la vidéo** s’y trouve aussi, et vous pouvez utiliser **⋯** › **Exporter** pour enregistrer un fichier MP4 avec le son. Consultez [Réunions](/docs/meetings/).
 
-Vous pouvez ancrer le lecteur, le réduire en mini-lecteur, l'afficher en image dans l'image ou en plein écran, ou le fermer.
+## Utiliser des images dans les notes
 
-Pour garder une copie, choisissez **Save video…** dans le menu More de la réunion. Il enregistre la vidéo de l'écran avec l'audio de la réunion.
+IndexOne peut ajouter à la note des images fixes tirées de la vidéo. Activez ou désactivez cette option avec **Ajouter des images** dans les réglages du plugin. Elle est activée par défaut. Dans une organisation, une seule règle s’applique à tout le monde.
 
-## Les écrans dans vos notes
+Ajouter des images à une note et les envoyer à une IA sont deux choix distincts. Sur Mac, ouvrez Réglages › Traitement et trouvez **Envoyer les images des notes au modèle d’IA**. Quand l’option est désactivée, les images de vos réunions ne sont pas envoyées à une IA sous forme d’images. Quand elle est activée, jusqu’à 36 images par réunion sont envoyées à Claude Code avec la transcription. Codex et Ivy sur ce Mac ne reçoivent que le texte reconnu dans les images. Pour une vidéo importée, vous choisissez séparément.
 
-Quand une réunion a un enregistrement d'écran, IndexOne choisit les moments où l'écran comptait et ajoute à la note quelques images tirées de ces moments.
+**Envoyer des images choisies à Ivy**, dans les réglages du plugin sur Mac, modifie la même autorisation.
 
-L'interrupteur est **Screens in AI notes**, dans les réglages du plugin, sous **All your devices**. Il est activé par défaut et enregistré dans votre compte.
+IndexOne ne peut pas masquer les visages, l’écriture manuscrite ou tout autre élément d’une image comme il masque une adresse e-mail dans un texte. Consultez [Ce qui quitte votre Mac](/docs/data-flow/).
 
-> [!NOTE]
-> Sur votre Mac, le texte de chaque image est lu et utilisé comme texte. Les images elles-mêmes ne vont à l'IA que si vous choisissez **Allow sending images**, et seul Claude Code les reçoit, jusqu'à 36 images par note de réunion. Codex et Ivy on this Mac reçoivent le texte reconnu. Les visages, l'écriture manuscrite et tout ce qui est visible dans une image ne peuvent pas être masqués comme du texte. Chaque envoi est listé sous What leaves this Mac dans Analytics. Voir [Masquage](/docs/redaction/).
+## Modifier les réglages
 
-## Réglages
+Choisissez **Extensions**, ouvrez **Enregistrement de l’écran** et allez dans ses réglages.
 
-Ouvrez Settings et choisissez **Screen recording** sous Plugins. Les réglages **This Mac** restent sur cet appareil :
+- **Qualité vidéo :** 1080p ou 720p, à 15 ou 30 images par seconde. La valeur par défaut est 1080p à 15.
+- **Masquer les fenêtres d’IndexOne :** activé par défaut.
+- **Mémoriser la source de l’image :** propose à nouveau votre dernier choix.
+- **Mode par défaut :** démarrer avec la voix, ou avec la voix et l’écran.
 
-| Réglage | Options |
-| --- | --- |
-| Default mode | Voice ou Voice + screen |
-| Quality | 1080p ou 720p, chacun avec sa taille par heure |
-| Frame rate | 15 fps ou 30 fps, chacun avec sa taille par heure |
-| Hide IndexOne from recordings | Activé ou désactivé |
+La vidéo prend bien plus de place que le son. Pour supprimer automatiquement les anciennes vidéos, consultez [Stockage](/docs/storage/).
 
-La page indique aussi environ combien d'heures d'écran tiennent dans votre espace libre, et si macOS autorise IndexOne à enregistrer votre écran.
-
-## Stockage et dossiers verrouillés
-
-Les vidéos d'écran restent sur votre Mac, comme l'audio. Dans un dossier verrouillé, elles sont chiffrées avec la chronologie des titres de fenêtres.
-
-La vidéo d'écran compte dans la limite de stockage de Settings › Storage. Quand IndexOne y libère de l'espace, il supprime d'abord la vidéo d'écran des enregistrements les plus anciens, puis leur audio. Les notes et les transcriptions sont conservées, et la réunion indique que la vidéo a été supprimée pour économiser de l'espace. Voir [Stockage](/docs/storage/).
+Si vous désinstallez le plugin, vous pouvez toujours regarder les enregistrements que vous avez déjà.

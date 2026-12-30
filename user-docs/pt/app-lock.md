@@ -1,61 +1,65 @@
 ---
-title: Bloqueio do app e Touch ID
-description: Bloqueie o IndexOne com Touch ID ou a senha do Mac, escolha quando ele bloqueia, bloqueie ao compartilhar a tela e proteja pastas, notas ou reuniões.
-keywords: bloqueio do app, touch id, senha do mac, bloquear após, compartilhamento de tela, proteger, proteção, bloquear tudo, desbloquear, inatividade, app lock
+title: Bloquear o app e as pastas
+description: Bloqueie o IndexOne com Touch ID ou a senha do Mac, escolha quando bloquear e criptografe pastas, notas ou reuniões até você desbloqueá-las.
+keywords: bloqueio do app, touch id, senha do mac, proteção, proteger pasta, espaço bloqueado, compartilhamento de tela, inatividade, bloquear tudo, chave perdida, criptografia
 ---
 
-O IndexOne pode pedir Touch ID ou a senha do Mac antes de abrir e se bloquear sozinho quando você se afasta ou compartilha a tela. Você também pode proteger um único Workspace, pasta, nota ou reunião, para que o conteúdo fique criptografado até você desbloquear.
+Bloqueie o app inteiro quando se afastar, ou proteja uma pasta para que o conteúdo continue criptografado até você abri-la. Os dois usam Touch ID ou a senha do Mac.
 
-![A página de ajustes Privacy & Security com a seção App lock no topo](shot:settings-privacy "Settings › Privacy & Security")
+![A página Proteção com o bloqueio do app, o tempo de inatividade e uma lista de pastas](shot:settings-privacy "Ajustes › Bloqueio e proteção")
 
-## Bloquear o app inteiro
+## Bloquear o app
 
-Abra Settings › Privacy & Security › App lock.
+1. Abra Ajustes › Bloqueio e proteção.
+2. Em **Após inatividade**, escolha 1 minuto, 5 minutos, 15 minutos ou 1 hora. **Nunca** mantém o bloqueio desativado.
+3. Confirme com Touch ID ou a senha do Mac.
+4. Marque **Ao trocar de app** para bloquear assim que sair do IndexOne.
+5. Marque **Durante o compartilhamento de tela** para bloquear quando uma chamada começar a compartilhar sua tela.
 
-- **Require Touch ID or your Mac password to open IndexOne** ativa o bloqueio. O IndexOne pede Touch ID ou a senha antes de salvar essa opção, para você não ficar trancado fora de um app que não consegue abrir.
-- **Lock after** define quando o bloqueio acontece: **Immediately**, ou depois de **1 minute**, **5 minutes** (o padrão), **15 minutes** ou **1 hour** sem atividade. **Immediately** bloqueia assim que você troca para outro app ou oculta a janela.
-- **Lock when screen sharing starts** bloqueia o IndexOne quando ele detecta Zoom, Teams, Meet, Webex, Slack ou outro app de compartilhamento de tela. Essa opção vem ativada por padrão.
-- **Lock now** aparece quando o bloqueio está ativado e bloqueia o app na hora.
+**Bloquear agora** bloqueia o app imediatamente. Com o bloqueio ativado, o IndexOne também abre bloqueado. Escolha **Desbloquear** para voltar.
 
-Desativar o bloqueio, escolher um tempo maior ou desativar **Lock when screen sharing starts** também exige Touch ID ou a senha.
+O compartilhamento de tela é detectado pelas janelas de apps como Zoom, Teams, Meet, Webex e Slack. Um compartilhamento pode passar despercebido, então bloqueie o app você mesmo antes de mostrar algo sensível.
 
-Com o bloqueio ativado, o IndexOne sempre abre bloqueado. Um app bloqueado mostra apenas "IndexOne is locked". Escolha **Unlock** e use o Touch ID ou a senha do Mac.
+### Enquanto o app está bloqueado
 
-Bloquear o app também bloqueia todas as pastas, notas e reuniões protegidas que você tinha desbloqueado.
+- Uma gravação em andamento continua.
+- Gravações que aguardam envio à sua conta são enviadas depois que você desbloqueia.
+- Apps ligados por meio de Os meus agentes não conseguem ler suas notas.
+- As notificações de lembretes ocultam o conteúdo.
+- Pastas protegidas que você tinha aberto são bloqueadas de novo.
 
-> [!NOTE]
-> A gravação e os apps conectados continuam funcionando com o IndexOne bloqueado. Um app de IA conectado pelo servidor MCP local ainda pode ler os workspaces que você permitiu. Para manter algo longe dos apps conectados, proteja o item (veja abaixo) ou desative o workspace nos ajustes de MCP. Veja [MCP](/docs/mcp/).
+## Proteger uma pasta, nota ou reunião
 
-## Proteger um Workspace, pasta, nota ou reunião
+A proteção funciona em **Neste Mac**. Em Pessoal e nas organizações, as [regras de acesso](/docs/organizations/) decidem quem vê o quê.
 
-Em On this Mac, você pode proteger um item individual:
+1. Abra o menu de uma pasta ou de um espaço na barra lateral, ou o menu de uma nota ou reunião.
+2. Escolha **Proteger…**.
+3. Ative **Exigir Touch ID ou a senha do Mac**.
+4. Em **Bloquear de novo após inatividade**, escolha por quanto tempo pode ficar aberto.
 
-- um Workspace ou uma pasta: escolha **Protect…** no menu dele na barra lateral;
-- uma nota ou reunião: escolha **Protect…** no menu dela.
+Você também pode escolher **Ativar proteção** ao lado de uma pasta em Ajustes › Bloqueio e proteção. Proteger uma pasta inclui as subpastas. Para proteger a nota de uma reunião, proteja a reunião.
 
-O painel lateral **Protect** abre. Ative **Require Touch ID or your Mac password**. O item, ou tudo o que está dentro de um Workspace ou pasta, fica então criptografado e oculto da busca, da Ivy e dos apps conectados até você desbloquear.
+Um item protegido é criptografado com uma chave própria. As prévias, citações e resultados de busca dele ficam ocultos enquanto está bloqueado.
 
-**Lock again after inactivity** define por quanto tempo um item desbloqueado fica aberto sem atividade: **Never**, **1 minute**, **5 minutes**, **15 minutes** ou **1 hour**. **Lock now** bloqueia o item imediatamente.
+![Um espaço protegido na barra lateral e a tela bloqueada dele com um botão de desbloqueio](shot:spaces-locked "Um espaço bloqueado não mostra conteúdo até você desbloqueá-lo")
 
-Algumas regras:
+## Abrir e bloquear de novo
 
-- Uma nota que pertence a uma reunião é protegida pela reunião.
-- Uma nota ou reunião dentro de uma pasta bloqueada já está protegida pelo bloqueio da pasta.
-- Para remover a proteção, abra **Protection…** e desligue a chave. O IndexOne pede que você confirme e pede Touch ID ou a senha. Tudo é descriptografado e volta a ficar visível.
-- Um item protegido não pode ser excluído nem movido até você remover a proteção.
+Abra o item e escolha **Desbloquear neste Mac**. Ele volta a bloquear após o tempo que você escolheu, quando você fecha a janela ou encerra o app, quando o app é bloqueado ou quando um compartilhamento de tela é detectado.
 
-A proteção está disponível em On this Mac. Os espaços Personal e de organização ficam na sua conta IndexOne e usam as regras de acesso dessa conta. Veja [Organizações](/docs/organizations/).
+Para bloquear tudo você mesmo, escolha **Bloquear tudo** na barra lateral. A opção aparece enquanto há algo aberto.
 
-## Desbloquear e bloquear de novo
+Para deixar de proteger um item, abra **Proteção…** no menu dele e escolha **Remover proteção**. Você precisa fazer isso antes de mover ou excluir um item protegido.
 
-Selecione um item bloqueado e escolha **Unlock**, depois use o Touch ID ou a senha do Mac. O item fica desbloqueado apenas nesta sessão.
+## O que o bloqueio não cobre
 
-A barra lateral mostra quantos itens protegidos estão desbloqueados, com o botão **Lock all**. Bloquear uma pasta também bloqueia tudo o que está dentro dela.
+- Arquivos que você exportou ou compartilhou antes de bloquear a pasta. Interrompa os compartilhamentos separadamente.
+- Backups. Pastas protegidas sempre ficam de fora, mesmo abertas. Veja [Backups](/docs/backups/).
+- O conteúdo guardado na sua conta. Veja [O que sai do seu Mac](/docs/data-flow/).
 
-Pastas e itens desbloqueados também voltam a se bloquear sozinhos quando o IndexOne detecta que o compartilhamento de tela começou, mesmo com o App lock desativado.
+## Se uma pasta não abrir
 
-## Diferente do Lock de uma nota
+A chave está no Keychain do Mac em que você protegeu a pasta. Tente primeiro desbloqueá-la em Ajustes › Proteção da gravação. Se não funcionar, escolha **Não tenho a chave** e depois **Perdeu a chave? Redefinir esta pasta…**.
 
-O bloqueio do editor, que deixa uma nota somente para leitura, é outra coisa. Ele não criptografa nada. Para criptografar uma nota, proteja-a como descrito acima.
-
-Para saber como a proteção funciona por baixo, veja [O modelo de bloqueio](/docs/lock-model/).
+> [!WARNING]
+> **Excluir conteúdo e redefinir** apaga permanentemente as notas, transcrições, gravações e imagens daquela pasta. A opção só está disponível quando a chave não pode ser encontrada.

@@ -1,67 +1,67 @@
 ---
 title: Piani e fatturazione
-description: Confronta le quote cloud dei piani Free, Personal e Team, la fatturazione della trascrizione, lo spazio di archiviazione e l'esportazione in IndexOne.
-keywords: prezzi, piani, fatturazione, ASR, archiviazione, disdetta, esportazione, conservazione
+description: Confronta i piani Free, Personal e Team, scopri come si conta l’utilizzo e come acquistare, cambiare, annullare o recedere da un piano.
+keywords: prezzi, piani, fatturazione, free, personal, team, postazioni, unità ivy, trascrizione, spazio, iva, annullamento, recesso, rimborso, fattura
 ---
 
-I piani cloud qui sotto seguono il catalogo **2026-11-15.v1**. Acquista un piano e gestisci il tuo abbonamento nella [app web](https://app.index-one.io/) dopo aver effettuato l'accesso. Il pagamento passa da Stripe Checkout. Registrazione, trascrizione, Ivy, strumenti del vault, MCP ed esportazione in locale sul Mac restano gratuiti senza quota di piano, nei limiti dell'hardware.
+Tutto ciò che fai in «Su questo Mac» è gratuito, senza account e senza limiti di piano. I piani coprono ciò che gira sui server di IndexOne per Personale e le organizzazioni. Il gestore del servizio può leggere i contenuti conservati lì; vedi [Cosa lascia il tuo Mac](/docs/data-flow/).
 
-## Piani mensili in PLN
+## Confrontare i piani
 
-| | Free | Personal | Team |
+| Al mese | Free | Personal | Team |
 | --- | --- | --- | --- |
-| Prezzo mensile | 0 PLN | 49 PLN IVA inclusa | 75 PLN IVA esclusa per postazione, minimo 2 |
-| Note cloud di base, modifica, ricerca, sincronizzazione, lettura ed esportazione | Inclusi | Inclusi | Inclusi, secondo i diritti di accesso |
-| Ivy cloud | 200.000 unità/mese | 1,2 milioni di unità/mese | 2,5 milioni di unità/postazione/mese |
-| Trascrizione cloud fatturata | 2 ore per mese di calendario | 10 ore per periodo di fatturazione in modalità fast, poi modalità economy | 15 ore per postazione per periodo di fatturazione in modalità fast, poi modalità economy |
-| Archiviazione cloud | 1 GB | 20 GB | 50 GB × postazioni a pagamento, condivisi |
-| Bot di Google Meet | — | — | Incluso |
-| Registrazioni dello schermo nel cloud | — | Incluse | Incluse |
+| Prezzo | 0 PLN | 49 PLN, IVA inclusa | 75 PLN a postazione, IVA esclusa, da 2 postazioni |
+| Unità Ivy | 200.000 | 1.200.000 | 2.500.000 a postazione |
+| Trascrizione cloud | 2 ore | 10 ore veloci, poi modalità economica | 15 ore veloci a postazione, poi modalità economica |
+| Spazio cloud | 1 GB | 20 GB | 50 GB a postazione, condivisi |
+| Conservazione dell’audio cloud | 7, 14 o 30 giorni | fino a 90 giorni | fino a 90 giorni |
+| Registrazioni dello schermo nel cloud | No | Sì | Sì |
+| Bot Google Meet | No | No | Sì |
 
-Team parte da 150 PLN netti al mese. Con un'aliquota IVA illustrativa del 23%, sono 92,25 PLN per postazione e 184,50 PLN per due. L'imposta applicabile a te può essere diversa. L'applicazione deve mostrare postazioni, imposta e totale finale prima di qualsiasi acquisto. Al lancio non sono offerti piani annuali, altre valute né componenti aggiuntivi a pagamento; i prezzi che il sito mostra in EUR o USD sono indicativi, mentre pagamento e fatture sono in PLN. Registrare lo schermo su un Mac è gratuito. Salvare le registrazioni dello schermo nel cloud richiede Personal o Team.
+Paghi in PLN; i prezzi in EUR e USD sono indicativi. Personal copre il tuo spazio. Ogni organizzazione ha il proprio piano, acquistato dal proprietario.
 
-Le unità di Ivy misurano un budget di elaborazione, non i token grezzi del modello né un numero garantito di risposte. Team divide la quota di ogni postazione in 2,25 milioni di unità interattive e 250.000 unità per un pool di automazione condiviso. La trascrizione automatica (ASR) è per postazione. Cambiare l'assegnazione di una postazione non azzera la quota già consumata. La quota Free si rinnova all'inizio di ogni mese di calendario in UTC. Le quote Personal e Team si rinnovano all'inizio di ogni periodo di fatturazione. GB indica un miliardo di byte.
+## Come si conta l’utilizzo
 
-## Trascrizione cloud nei piani a pagamento
+- Le **unità Ivy** misurano il lavoro di Ivy sui server di IndexOne. Delle unità Team, 250.000 a postazione vanno in un fondo comune per le automazioni.
+- La **trascrizione** conta almeno 20 minuti per ogni registrazione, poi la durata effettiva.
+- La **modalità economica** è una coda più lenta per le registrazioni che non rientrano più nelle ore veloci. Non costa nulla in più, fino a un limite di uso equo di 150 ore per periodo di fatturazione (a postazione in Team). Oltre, le nuove registrazioni non vengono accettate finché la quota non si rinnova.
+- Lo **spazio** include il Cestino, quindi svuotalo per recuperare spazio. 1 GB è un miliardo di byte.
 
-Personal e Team includono la trascrizione cloud. Con un uso intenso, le nuove registrazioni possono finire in una coda più lenta. Limiti e regole di uso corretto sono indicati nei [Terms of Service](https://app.index-one.io/legal/en/terms.html). La trascrizione sul dispositivo, sul tuo Mac, non è soggetta alle quote del piano.
+Le quote Free si rinnovano il primo giorno di ogni mese (UTC). Le quote a pagamento si rinnovano a ogni periodo di fatturazione.
 
-Le registrazioni che non rientrano nella quota fast rimanente possono finire nella coda economy, più lenta. Quando una registrazione non rientra nella quota economy rimanente, il servizio non la accetta per la trascrizione. Puoi inviarla di nuovo dopo il rinnovo della quota. I Terms of Service indicano come viene contato l'uso e quanto è grande ogni quota.
+## Controllare l’utilizzo
 
-## Acquistare e controllare il tuo piano
+La scheda in fondo alla barra laterale mostra le unità Ivy e lo spazio. Per saperne di più, apri Impostazioni › Piano e utilizzo.
 
-Quando acquisti, accetti i termini, l'informativa sulla privacy e l'informativa sul recesso. Un piano a pagamento compare come etichetta sul tuo account. Puoi recedere da un abbonamento Personal entro 14 giorni nelle impostazioni di fatturazione. La schermata Plugins mostra quali plugin sono inclusi nel tuo piano.
+## Acquistare o cambiare piano
 
-Nell'app per Mac, una scheda in fondo alla barra laterale mostra i limiti del tuo piano come due anelli: unità Ivy e spazio cloud. Un account Free vi vede la sua quota mensile di Ivy.
+I piani si acquistano nell’[app web](https://app.index-one.io/). L’app per Mac la apre per te.
 
-## Gratis ogni mese
+1. Vai in Personale o nell’organizzazione a cui è destinato il piano.
+2. Apri Impostazioni › Piano e pagamenti e scegli un piano.
+3. Per Team, imposta il numero di postazioni.
+4. Controlla il totale con le imposte, accetta le condizioni e scegli **Vai al pagamento**. Paghi su Stripe.
 
-Ogni account personale gratuito riceve ogni mese di calendario (UTC) 200.000 unità di Ivy e 2 ore di trascrizione cloud, senza carta. Le organizzazioni non ricevono una quota gratuita separata. Note ordinarie, modifica, ricerca, sincronizzazione, lettura ed esportazione restano Free entro i limiti di archiviazione.
+Solo il proprietario può acquistare. Le nuove postazioni funzionano subito, e paghi per il resto del periodo. La riduzione delle postazioni vale dal periodo successivo.
 
-## Addebito minimo della trascrizione
+## Assegnare le postazioni Team
 
-Ogni registrazione o attività di ASR cloud distinta viene fatturata per almeno **20 minuti**, poi per la durata effettiva in secondi. Una registrazione di 2 minuti consuma 20 minuti. Una di 21 minuti ne consuma 21. Trenta file separati da 2 minuti esauriscono le dieci ore in modalità fast di Personal. Sei esauriscono le due ore di Free.
+Proprietari e amministratori assegnano le postazioni in Impostazioni › Postazioni e fatture. Chi non ha una postazione può comunque leggere e modificare ciò a cui ha accesso, ma non usare le funzioni cloud a pagamento di Ivy.
 
-I nuovi tentativi della stessa attività non fatturano di nuovo il minimo. Rielaborare di proposito con un altro modello è una nuova attività che richiede conferma. La trascrizione locale e il caricamento di una trascrizione già completata non consumano ASR cloud.
+## Annullare o recedere
 
-## Personal, organizzazioni e permessi
+Nell’app web, apri Impostazioni › Fatture e rinnovo, oppure Impostazioni › Postazioni e fatture in un’organizzazione.
 
-Un piano personale e il piano di ogni organizzazione hanno pagatori e saldi separati. Personal non acquista una postazione in un'organizzazione. Acquistare una postazione non dà accesso a spazi riservati. I proprietari autorizzano gli acquisti. Un amministratore può assegnare postazioni già acquistate senza aumentare il conto. Le postazioni contrattualizzate non assegnate sono comunque postazioni a pagamento. Le riduzioni si applicano al periodo successivo. Gli inviti non acquistano automaticamente postazioni.
+- **Disattiva il rinnovo** annulla il piano. Resta attivo fino alla fine del periodo pagato.
+- **Recedi dal contratto** è mostrato per un piano Personal. I consumatori possono recedere entro 14 giorni dall’acquisto e ottenere un rimborso. Se hai chiesto che il piano partisse subito, paghi i giorni usati. Vedi i [Termini di servizio](https://app.index-one.io/legal/en/terms.html).
 
-Senza una postazione a pagamento, membri e ospiti possono leggere o modificare secondo i diritti di accesso esistenti, ma non possono avviare IA o ASR a pagamento. Le automazioni dell'organizzazione usano il loro pool condiviso. L'ASR non usa mai quel pool. Quando si lascia un'organizzazione, l'accesso termina e i contenuti restano all'organizzazione, non all'account privato di chi se ne va.
+La fine di un piano non elimina i tuoi contenuti. Oltre il limite di spazio Free non puoi aggiungerne altri, ma puoi leggere, esportare ed eliminare per almeno 90 giorni. Un pagamento di rinnovo non riuscito viene ritentato per 14 giorni, e intanto il piano resta attivo.
 
-Fino a due organizzazioni gratuite con cinque membri attivi ciascuna condividono la quota di archiviazione dell'account del fondatore. Crearne un'altra non aggiunge archiviazione né quote. I trasferimenti di sponsorizzazione richiedono accettazione esplicita e quota sufficiente. Team dà all'organizzazione la sua archiviazione condivisa separata, senza copiare i suoi dati.
+> [!IMPORTANT]
+> L’audio nel cloud viene eliminato alla scadenza, per impostazione predefinita dopo 30 giorni. Esporta le registrazioni che vuoi conservare. Note e trascrizioni restano.
 
-## Conservazione, disdetta ed esportazione
+## Organizzazioni gratuite
 
-L'audio nel cloud è conservato per 30 giorni per impostazione predefinita. Free può scegliere 7, 14 o 30 giorni. I piani a pagamento consentono anche 90. Esporta l'audio prima che scada la conservazione. Note e trascrizioni non vengono eliminate dalle modifiche di fatturazione. Il Cestino dura 30 giorni e conta per lo spazio di archiviazione.
+Un account può avere fino a due organizzazioni gratuite con massimo cinque membri ciascuna. Condividono lo spazio dell’account che le ha create.
 
-La disdetta mantiene i diritti a pagamento fino alla fine del periodo pagato. Un rinnovo non riuscito ha un periodo di tolleranza di 14 giorni secondo il contratto di fatturazione. Dopo un passaggio a un piano inferiore, superare lo spazio di archiviazione limita la nuova crescita, mentre lettura, esportazione ed eliminazione restano disponibili, con 90 giorni di protezione dopo il passaggio. La fatturazione non elimina automaticamente i contenuti. Il lavoro già accettato e le bozze devono essere conservati.
-
-Acquisti, fatture, metodo di pagamento e disdetta si gestiscono nell'app web, che apre Stripe Checkout e il portale clienti di Stripe. Stripe mostra il prezzo finale con le imposte prima del pagamento. Non viene promesso alcun SLA. Per assistenza sul tuo account o sulla fatturazione, scrivi a [support@index-one.io](mailto:support@index-one.io). Per domande generali, usa le [discussioni pubbliche](https://github.com/monoone-dev/index-one-landing-page/discussions) senza pubblicare contenuti personali delle riunioni.
-
-## Piattaforme e privacy
-
-L'applicazione per Mac rilasciata supporta un vault locale senza account. I workspace dell'account archiviano i contenuti nel cloud. Il web usa i workspace dell'account. La disponibilità di iOS nativo richiede un proprio canale di distribuzione rilasciato. Questa pagina non pubblicizza un download o un canale di acquisto iOS disponibile.
-
-I contenuti cloud standard sono leggibili dall'operatore per l'elaborazione e non sono cifrati end-to-end. La cifratura locale e i blocchi delle cartelle su un Mac non cambiano il limite di fiducia del cloud. Il mascheramento dei modelli di testo non è un'anonimizzazione completa. Vedi [data flow](/docs/data-flow/) e [redaction](/docs/redaction/).
+Per assistenza su un pagamento, scrivi a [support@index-one.io](mailto:support@index-one.io).

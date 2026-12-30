@@ -1,29 +1,22 @@
 ---
-title: Lokalny serwer MCP i aplikacje AI
-description: Pozwól Claude i innym aplikacjom AI czytać Twoje spotkania: serwer MCP tylko do odczytu na Macu i zdalny dla przestrzeni w chmurze, z osobistym tokenem.
-keywords: mcp, serwer lokalny, zdalny mcp, token mcp, claude desktop, claude code, aplikacje ai, konfiguracja, token bearer, tylko do odczytu, przestrzenie robocze, organizacje, przewodnik dla agenta, pakiet umiejętności, vault skills
+title: Połącz aplikacje AI przez MCP
+description: Pozwól Claude, Codex lub innej aplikacji AI czytać spotkania i notatki z IndexOne przez serwer na Macu albo token dla przestrzeni w chmurze.
+keywords: mcp, moi agenci, lokalny serwer mcp, zdalny mcp, claude desktop, claude code, codex, cursor, token, bearer, zakres odczytu, dostęp agentów
 ---
 
-IndexOne może uruchomić na Twoim Macu mały serwer, który pozwala aplikacjom AI, takim jak Claude Desktop i Claude Code, czytać Twoje spotkania i notatki. Korzysta z MCP, czyli Model Context Protocol. Serwer jest tylko do odczytu, nasłuchuje wyłącznie na tym Macu i jest wyłączony, dopóki go nie włączysz.
+Claude, Codex, Cursor i inne aplikacje obsługujące MCP mogą przeszukiwać i czytać Twoje spotkania i notatki w IndexOne. Niczego nie mogą zmienić. Do tego, co jest na Macu, użyj lokalnego serwera, a do Osobistych i organizacji w chmurze tokena.
 
-## Czym jest ten serwer
+## Połącz aplikację na Macu
 
-- **Tylko lokalnie.** Nasłuchuje pod adresem `127.0.0.1:8765`. Nic na nim nie jest dostępne z internetu, a żądania kierowane do jakiejkolwiek innej nazwy hosta są odrzucane.
-- **Tylko do odczytu.** Aplikacja AI może przeszukiwać i czytać Twoje spotkania, ale nigdy ich zapisywać ani zmieniać.
-- **Chroniony kluczem.** Każde żądanie musi zawierać prywatny klucz z Twojej konfiguracji.
-- **O dalszym losie danych decyduje podłączona aplikacja.** Serwer odpowiada tylko na tym Macu, ale aplikacja AI, która czyta Twoje spotkania, może wysłać przeczytane treści do własnego modelu w chmurze. Podłączaj tylko aplikacje, którym powierzasz te treści.
-- **Szanuje blokady.** Spotkania w zablokowanym folderze pozostają ukryte przed aplikacjami AI, chyba że odblokujesz ten folder w IndexOne, a kopie Personal i Twoich organizacji nie są czytelne, gdy sam IndexOne jest zablokowany. Zobacz [Model blokad](/docs/lock-model/).
+1. W aplikacji na Maca otwórz Ustawienia › Moi agenci.
+2. W sekcji **Lokalny serwer MCP** wybierz **Uruchom**. W nowej instalacji serwer jest wyłączony.
+3. Wybierz **Kopiuj konfigurację**.
+4. Wklej ją do konfiguracji MCP swojej aplikacji AI i uruchom tę aplikację ponownie.
 
-Aplikacje AI mogą przeszukiwać spotkania, transkrypcje, notatki i zaimportowane dokumenty, według słów lub według znaczenia; czytać notatkę, transkrypcję i tematy spotkania; wyświetlać otwarte zobowiązania; budować podsumowanie wszystkiego o danej osobie lub projekcie; oraz przeglądać Twoje przestrzenie robocze, foldery notatek, projekty i zadania organizacji.
+> [!WARNING]
+> Połączona aplikacja może wysyłać to, co czyta, do swojego dostawcy AI. Łącz tylko aplikacje, którym powierzasz swoje spotkania.
 
-## Włączanie
-
-1. Otwórz Settings › Connectors i znajdź **Local server for Claude**.
-2. Włącz **Turn on the local server**. Claude Desktop i Claude Code mogą się połączyć tylko wtedy, gdy jest włączony.
-3. W sekcji **Config** wybierz **Copy config**.
-4. Dodaj ją do konfiguracji Claude, a potem uruchom Claude ponownie.
-
-Skopiowana konfiguracja wygląda tak, z Twoim własnym kluczem w miejscu symbolu zastępczego:
+Skopiowana konfiguracja ma Twój klucz w miejscu `<your-token>`:
 
 ```json
 {
@@ -39,48 +32,43 @@ Skopiowana konfiguracja wygląda tak, z Twoim własnym kluczem w miejscu symbolu
 }
 ```
 
-> [!WARNING]
-> Konfiguracja zawiera prywatny klucz do Twojego lokalnego serwera. Każdy, kto go ma, może czytać Twoje spotkania, więc zachowaj go dla siebie i nigdy nie wklejaj go do zgłoszenia ani na czat.
+Klucz otwiera Twoje spotkania każdemu programowi na Macu, który go ma, więc trzymaj go w tajemnicy. Serwer nasłuchuje tylko na Twoim Macu i nie można się z nim połączyć z internetu. Działa, gdy działa IndexOne.
 
-Jeśli karta informuje, że inna aplikacja używa portu, zamknij tę aplikację. IndexOne połączy się sam, bez ponownego uruchamiania.
+Jeśli karta informuje, że z portu korzysta inna aplikacja, zamknij ją. IndexOne połączy się wtedy sam.
 
-## Wybierz, które przestrzenie mogą czytać aplikacje AI
+## Wybierz, co aplikacja może czytać
 
-W sekcji **Workspaces Claude can read** każda przestrzeń ma własny przełącznik: On this Mac (notatki i spotkania przechowywane na tym Macu), Personal i każda z Twoich organizacji.
+**Zakres odczytu** na tej samej karcie ma dwie opcje:
 
-- On this Mac i Personal są włączone, dopóki ich nie wyłączysz.
-- **Organizacje są wyłączone**, dopóki ich nie włączysz.
-- Aplikacja AI czyta organizację tylko wtedy, gdy w swoim żądaniu poda jej nazwę.
+- **Na tym Macu** ogranicza aplikacje do tego, co trzymasz na tym Macu.
+- **Wybrane miejsca** daje każdemu miejscu osobny przełącznik.
 
-Jeśli aplikacja AI korzystała z organizacji przed [3.17](/changelog/#v3.17.0), włącz tę organizację ponownie.
+Na tym Macu i Osobiste są włączone, dopóki tego nie zmienisz. Organizacje są wyłączone, dopóki ich nie włączysz, a aplikacja czyta organizację tylko wtedy, gdy poprosi o nią z nazwy.
 
-## Programy uruchamiane przez IndexOne
+Zablokowane foldery, notatki i spotkania pozostają ukryte przed aplikacjami, dopóki ich nie odblokujesz. Gdy sam IndexOne jest zablokowany, aplikacje nie mogą niczego czytać. Zobacz [Blokada aplikacji i folderów](/docs/app-lock/).
 
-Zanim IndexOne uruchomi program w Twoim imieniu, na przykład nową ścieżkę do Claude Code ustawioną w Settings › Connectors, prosi Cię o potwierdzenie w oknie, które podaje nazwę programu. Jeśli odmówisz, nic się nie uruchomi.
+## Połącz aplikację z miejscami w chmurze
 
-## Zdalny MCP dla przestrzeni w chmurze
+To działa bez aplikacji na Maca. Adres serwera to `https://api.index-one.io/mcp`.
 
-Przestrzenie Personal i organizacji znajdują się w IndexOne w sieci i mają własny serwer MCP tylko do odczytu pod adresem `https://api.index-one.io/mcp`. Działa bez aplikacji na Maca.
+1. W [aplikacji w przeglądarce](https://app.index-one.io/) otwórz Ustawienia › Moi agenci i wybierz **Nowy token**.
+2. Nazwij go, wskaż, które miejsca może czytać i kiedy wygasa, a potem wybierz **Utwórz token**.
+3. Skopiuj konfigurację dla **Claude Code**, **Codex** lub **Cursor i inne**. Token jest pokazywany tylko raz.
 
-1. W IndexOne w sieci otwórz Settings › Connectors i utwórz osobisty token MCP. Wybierz, które organizacje może czytać i kiedy wygasa.
-2. Skopiuj token. Jest pokazywany tylko raz.
-3. Dodaj serwer do swojej aplikacji AI razem z tokenem. Na przykład w Claude Code:
+Dla Claude Code polecenie wygląda tak:
 
 ```bash
 claude mcp add --transport http --scope user index-one https://api.index-one.io/mcp --header "Authorization: Bearer <your-token>"
 ```
 
-- Czyta spotkania, transkrypcje, notatki, dokumenty, osoby i zobowiązania, które możesz czytać w tych przestrzeniach, i nigdy niczego nie zapisuje.
-- Treści, których nie możesz otworzyć, oraz przestrzenie z wyłączonym przetwarzaniem AI pozostają dla niego niewidoczne.
-- Organizacja jest czytelna tylko wtedy, gdy jej właściciele i administratorzy zezwalają na dostęp przez MCP. W nowej organizacji jest on wyłączony.
-- Usuń lub wygeneruj ponownie token w Settings › Connectors, aby natychmiast odciąć aplikację.
+Aplikacja widzi tylko przestrzenie, które możesz otworzyć. **Zmień** edytuje nazwę tokena i miejsca, **Odnów** zastępuje token, a **Unieważnij** natychmiast odcina każdą aplikację, która z niego korzysta.
 
-> [!WARNING]
-> Każdy, kto ma token, może czytać treści, na które on pozwala. Zachowaj go dla siebie i nigdy nie wklejaj go do zgłoszenia ani na czat.
+## Zezwól na agentów w organizacji
 
-## Naucz swojego agenta IndexOne
+Właściciele i administratorzy decydują, czy tokeny mogą czytać organizację. Otwórz Ustawienia › Agenci organizacji i przy pozycji **Zdalny MCP** użyj **Włącz** lub **Wyłącz**. **Ostatnie odczyty** na tej samej stronie pokazują, kto czytał organizację przez agenta, jakim narzędziem i kiedy. To ustawienie nie zmienia lokalnego serwera na niczyim Macu.
 
-Jeśli używasz Claude Code lub innego agenta na swoich notatkach, daj mu dwa publiczne przewodniki z repozytorium IndexOne. Opisują one konwencje notatek IndexOne i każde narzędzie MCP, dzięki czemu agent pyta serwer zamiast przeszukiwać pliki:
+## Naucz agenta, czym jest IndexOne
 
-- Przewodnik dla agenta: [use-with-your-agent.md](https://github.com/monoone-dev/index-one-landing-page/blob/main/docs/use-with-your-agent.md)
-- Pakiet umiejętności: [vault-skills](https://github.com/monoone-dev/index-one-landing-page/tree/main/vault-skills)
+[Przewodnik dla agenta](https://github.com/monoone-dev/index-one-landing-page/blob/main/docs/use-with-your-agent.md) i [pakiet umiejętności](https://github.com/monoone-dev/index-one-landing-page/tree/main/vault-skills) opisują dostępne narzędzia, dzięki czemu agent wie, kiedy pytać IndexOne.
+
+Aby Ivy czytała z innych usług, zobacz [Z czego Ivy korzysta i co pamięta](/docs/ivy-tools/).

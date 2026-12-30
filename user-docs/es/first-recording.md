@@ -1,71 +1,59 @@
 ---
 title: Tu primera grabación
-description: Del primer arranque a una nota de reunión terminada: configuración, la pantalla Record, la barra flotante, procesar más tarde y dónde aparece tu nota.
-keywords: primera grabación, inicio rápido, bienvenida, configuración, captura, grabar, guardar en, barra flotante, procesar más tarde, consentimiento, atajo
+description: Completa la configuración, haz una grabación corta de prueba y abre la nota terminada. Incluye el modelo de voz, los permisos de macOS y dónde mirar.
+keywords: primera grabación, configuración, onboarding, inicio rápido, modelo de voz, permiso, micrófono, consentimiento, empezar a grabar, finalizar, primera nota, first recording
 ---
 
-Esta página te lleva del primer arranque a una nota terminada. Solo necesitas unos minutos, casi todos para la descarga única del modelo de voz.
+Esta página te lleva desde el primer arranque hasta una nota terminada. La mayor parte del tiempo se va en una descarga, la del modelo que convierte la voz en texto.
 
-## Primer arranque
+## Completa la configuración
 
-![La tarjeta de bienvenida del primer arranque con el texto Welcome to IndexOne y un botón Get started](shot:onboarding "La tarjeta de bienvenida en el primer arranque")
+Abre IndexOne y elige **Empezar**.
 
-El primer arranque abre una configuración breve. Elige **Get started** y sigue estos pasos:
+1. **Elige tu modelo de transcripción.** Selecciona el idioma que hablas en las reuniones o **Detectar automáticamente**. Deja la calidad recomendada y elige **Descargar el modelo**. Se descarga una sola vez.
+2. **Elige quién escribe tus notas y respuestas.** **Ivy en este Mac** deja el texto en tu Mac. **Claude Code** y **Codex** reciben el texto después de que IndexOne elimine las direcciones de correo electrónico, los números de teléfono, los números de tarjeta y los números de cuenta bancaria. Puedes cambiarlo más tarde en Ajustes › Procesamiento.
+3. **Activar Ivy.** Dos modelos pequeños ayudan a Ivy a recordar datos sobre ti y a buscar en tus notas por significado. Los dos se ejecutan en tu Mac. Elige **Omitir por ahora** si todavía no los quieres.
+4. **Termina.** La última tarjeta muestra los atajos principales. Elige **Empezar a grabar** para cerrar la configuración. Esto todavía no inicia ninguna grabación.
 
-1. **Elige tu modelo de transcripción.** Whisper convierte la voz en texto en tu Mac. Elige el idioma de tus reuniones (o Auto-detect) y una calidad, y después **Download model**. La descarga se hace una sola vez. Con ella llega también un pequeño modelo adicional para los subtítulos en directo.
-2. **AI on this Mac.** Elige quién escribe tus notas y respuestas en On this Mac: **Ivy on this Mac** (se genera en este Mac, nada sale hacia una IA externa), **Claude Code** o **Codex**. Con Claude Code o Codex, la transcripción sigue haciéndose en tu Mac, y el texto se censura antes de salir. Puedes cambiarlo más tarde en Settings › AI Models.
-3. **Enable Ivy.** Dos pequeños modelos opcionales permiten que Ivy recuerde datos sobre ti y busque en tus notas por significado, todo en tu Mac. Puedes omitir este paso y hacerlo más tarde desde la página de Ivy.
-4. **You're all set.** La última tarjeta muestra los atajos que verás más abajo. Elige **Start recording** para ir a la pantalla Record.
+Si no has iniciado sesión, IndexOne te pregunta entonces dónde quieres trabajar. Elige **En este Mac** para continuar sin cuenta. Puedes iniciar sesión más tarde.
 
-## Antes de grabar
+## Haz una grabación de prueba
 
-La primera vez que inicias una grabación, IndexOne te pide que avises a los asistentes: todas las personas de la reunión deben saber que se está grabando. Avísales cada vez que grabes. IndexOne muestra este recordatorio solo una vez.
+Pruébalo con un minuto de tu propia voz antes de una reunión de verdad.
 
-Para grabar a los demás participantes, activa **Capture system audio** en Settings › Audio & Capture y concede en macOS el permiso **Screen & System Audio Recording**. Usa auriculares para que sus voces no entren en la pista de tu micrófono.
+1. Elige **Grabar una reunión** en la barra lateral.
+2. Marca **Los participantes saben que se graba y quién tendrá acceso.** Hay que hacerlo cada vez que empiezas desde esta pantalla.
+3. Elige **Empezar a grabar**. La primera vez, IndexOne te recuerda que avises a los demás. Elige **Les avisaré**.
+4. Si macOS pide acceso al micrófono, permítelo.
+5. Di unas cuantas frases. Por ejemplo: «Enviaremos el borrador el viernes. La semana que viene elegimos el sitio».
+6. Elige **Finalizar** en la barra roja de la parte superior.
 
-## La pantalla Record
+![La pantalla Grabar una reunión con la casilla de confirmación y el botón Empezar a grabar](shot:record-setup "Marca la casilla para activar Empezar a grabar")
 
-Ábrela con **Capture**, en la parte inferior de la barra lateral, o pulsa `⌘R` para iniciar y detener la grabación.
+## Abre tu nota
 
-Encima de **Start recording**, la fila **Saves to** muestra tres cosas en una línea:
+IndexOne guarda la grabación y después escribe la transcripción y la nota. Puedes usar la app mientras tanto.
 
-- **Dónde se guarda la grabación.** On this Mac, Personal o un espacio de una de tus organizaciones. Haz clic para elegir. Si no has iniciado sesión, solo se ofrece On this Mac. Consulta [Organizaciones y Personal](/docs/organizations/).
-- **Una insignia de procesamiento.** Indica quién genera la transcripción y la nota, por ejemplo **Ivy on this Mac** o **Ivy on the web**. Pasa el cursor por encima para ver los detalles.
-- **El tiempo restante.** En On this Mac indica cuándo se detiene sola la grabación, por ejemplo "stops at 4:00:00": allí una grabación dura como máximo cuatro horas. Un lugar de tu cuenta muestra además cuánto almacenamiento queda libre.
+1. Elige **Abrir la reunión guardada**. También la encontrarás en **Reuniones**, en la barra lateral.
+2. Lee la pestaña **Transcripción** para comprobar que las palabras son correctas.
+3. Abre la pestaña **Nota de Ivy** para leer la nota.
 
-Si hay una aplicación de reuniones abierta, la pantalla Record puede ofrecerse a iniciar la grabación por ti.
+¿Hay algo mal en la transcripción? Comprueba el idioma y el modelo en Ajustes › Sonido e interlocutores.
 
-![Una grabación en curso: el editor de notas, el panel de transcripción en directo, las insignias On this Mac e Ivy on this Mac, y Ask Ivy y Process later en la parte inferior](shot:hero-record "Grabando: tus notas a la izquierda, los subtítulos en directo a la derecha")
+## Antes de tu primera llamada
 
-Mientras grabas, la barra superior muestra la hora, dónde se guarda, la insignia de procesamiento y el tiempo restante. Escribe tus propias notas en el editor; Ivy las usa para dar forma al resumen. Los subtítulos en directo aparecen en el panel de transcripción, divididos en **Me** (tu micrófono) y **Others** (audio del sistema). En la parte inferior puedes silenciar tu micrófono y usar **Ask Ivy** para preguntar sobre la reunión hasta ese momento. Consulta [Grabación](/docs/recording/) para todo lo que ofrece esta pantalla.
+Para grabar a las demás personas de una llamada, IndexOne necesita oír el sonido de tu Mac.
 
-## La barra flotante
+1. Abre Ajustes › Sonido e interlocutores.
+2. Junto a **Audio del sistema**, elige **Comprobar**.
+3. Si macOS lo pide, permite **Grabación de pantalla y audio del sistema** para IndexOne.
+4. Ponte auriculares para que tu micrófono no recoja las otras voces.
 
-Elige **Pop out**, o pulsa `⌘⇧R` desde cualquier aplicación, para abrir la pequeña barra de grabación flotante. Muestra dónde se guarda la grabación, la insignia de procesamiento y el tiempo restante, y tiene los mismos botones de parada que la pantalla Record. IndexOne también tiene un icono en la barra de menús.
+> [!TIP]
+> Pulsa `⌘⇧R` en cualquier app para mostrar una pequeña barra de grabación por encima de la llamada.
 
-## Detener: ahora o más tarde
+## Qué leer después
 
-Hay dos formas de detener la grabación:
-
-- **El botón de detener** crea la nota ahora: la transcripción se termina e Ivy escribe una nota estructurada.
-- **Process later** (un pequeño botón con icono junto a los demás controles; en la barra, **Later**) detiene la grabación y la guarda en la cola de este Mac. Úsalo cuando necesites tu Mac para otra cosa.
-
-Las grabaciones que procesas más tarde esperan en Browse › **Processing queue**. **Process now** procesa las que seleccionas, **Process all** procesa todas, y una grabación que no se pudo procesar indica el motivo y ofrece **Retry** o **Remove**.
-
-> [!NOTE]
-> Process later no se ofrece cuando una grabación se procesa en el servidor de IndexOne (Ivy on the web).
-
-## Dónde aparece la nota
-
-Al detener la grabación, IndexOne muestra **Recording complete** con la ubicación de la reunión. Una grabación nueva en On this Mac empieza sin archivar, así que aparece en la barra lateral, en **Inbox › Meetings**, y en Browse › **Meetings**. Elige **Open saved meeting** para leerla, o **Move recording** para archivarla en una carpeta. Una grabación guardada en Personal o en una organización aparece en el espacio que elegiste. Consulta [Espacios de trabajo y carpetas](/docs/workspaces/).
-
-Desde la reunión puedes leer la nota y la transcripción, [preguntar a Ivy](/docs/ivy/) sobre ella, o copiarla y guardarla como Markdown o PDF. Consulta [Notas](/docs/notes/).
-
-## Atajos
-
-| Atajo | Qué hace |
-| --- | --- |
-| `⌘R` | Iniciar o detener la grabación |
-| `⌘⇧R` | Abrir la barra de grabación flotante, desde cualquier aplicación |
-
-Más en [Atajos de teclado](/docs/shortcuts/).
+- [Grabar una reunión](/docs/recording/) explica las notas durante la reunión, el procesamiento posterior y los límites de duración.
+- [Reuniones](/docs/meetings/) muestra lo que puedes hacer con una reunión terminada.
+- [Idiomas](/docs/languages/) ayuda cuando te reúnes en un idioma y escribes en otro.

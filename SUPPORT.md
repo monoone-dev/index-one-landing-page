@@ -2,10 +2,10 @@
 
 ## Start with the docs
 
-- [Documentation](https://index-one.io/docs.html) — setup, every feature, settings and shortcuts.
-- [Your first recording](https://index-one.io/docs.html#first-recording)
-- [What never leaves your Mac](https://index-one.io/docs.html#data-flow)
-- [Known limitations](https://index-one.io/docs.html#known-limitations) — what is not shipped yet,
+- [Documentation](https://index-one.io/docs/) — setup, every feature, settings and shortcuts.
+- [Your first recording](https://index-one.io/docs/#first-recording)
+- [What never leaves your Mac](https://index-one.io/docs/#data-flow)
+- [Known limitations](https://index-one.io/docs/#known-limitations) — what is not shipped yet,
   or only works on a signed build.
 - [Use IndexOne with your own AI agent](docs/use-with-your-agent.md)
 - [FAQ in the README](README.md#faq)
@@ -38,7 +38,7 @@ ask for a private channel.
 
 ## Information that helps
 
-- **IndexOne version** — Settings → About.
+- **IndexOne version** — Settings › Updates.
 - **macOS version** — Apple menu → About This Mac.
 - **Your Mac** — the chip (IndexOne needs Apple Silicon, M1 or later).
 - **The AI connection** you use for notes (Ivy on this Mac, Ivy on the web, Claude Code, Codex or a
@@ -47,7 +47,7 @@ ask for a private channel.
 
 ### The diagnostics bundle — keep it private
 
-For crashes and hangs, IndexOne can export its log as one file: Settings → Developer → turn on
+For crashes and hangs, IndexOne can export its log as one file: Settings › Diagnostics, turn on
 **Developer mode**, open **Logs**, choose **Save diagnostics bundle**. The file,
 `index-one-diagnostics.txt`, is saved in `~/Library/Application Support/MeetNotes/`.
 
@@ -63,7 +63,7 @@ The log holds stage names, counts and errors — never note text, transcripts, t
 
 Uninstalling IndexOne does not delete your IndexOne account. To delete it, sign in to IndexOne on the
 web at [app.index-one.io](https://app.index-one.io/) and choose **Delete account** in
-Settings → Account. If you cannot sign in, email [support@index-one.io](mailto:support@index-one.io)
+Settings › Account. If you cannot sign in, email [support@index-one.io](mailto:support@index-one.io)
 from the address of the account. What you keep in the On this Mac space stays on your Mac.
 
 ## Response times

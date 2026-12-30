@@ -1,65 +1,70 @@
 ---
-title: Skills d'Ivy
-description: Les skills d'Ivy façonnent la manière dont Ivy rédige vos notes et répond. Installez-les, écrivez les vôtres, testez-les sur une note et partagez-les.
-keywords: skills d'ivy, ivy skills, skills, mes skills, communauté, partager un skill, style des notes, style des réponses, étagère de skills, rewrite, barre d'enregistrement, ask ivy, skills d'organisation, connexion
+title: Compétences d’Ivy
+description: Activez des compétences qui changent la façon dont Ivy rédige, écrivez vos consignes, essayez-les sur une note et partagez-les.
+keywords: compétences d’ivy, skills, mes compétences, catalogue, communauté, partager, style des notes, style des réponses, compétences utilisées, organisation, consignes
 ---
 
-Les skills d'Ivy changent la façon dont Ivy écrit : le style et la forme de vos notes de réunion et de ses réponses dans Ask. Un skill ne change jamais ce que dit une note. Ivy s'en tient toujours à ce qui a été dit pendant la réunion, conserve les décisions et les engagements tels quels, et écrit dans la langue que vous avez choisie. Les skills sont arrivés dans la [3.19](/changelog/#v3.19.0).
+Une compétence est un ensemble de consignes de style et de mise en page. Elle change la façon dont Ivy rédige vos notes de réunion, répond aux questions, ou les deux.
 
-## Avant de commencer
+## Activer une compétence
 
-- **Connectez-vous.** Les skills d'Ivy viennent du catalogue d'IndexOne : vous les parcourez et les installez avec votre compte IndexOne. Sans connexion, aucun skill ne s'applique.
-- **Choisissez votre IA.** Les skills sont conçus pour guider les notes et les réponses rédigées avec Ivy dans le cloud. Ivy on this Mac reçoit aussi vos skills, mais son modèle plus petit peut ne pas les suivre de façon fiable. L'IA de chaque espace se règle dans Settings › AI Models ; voir [Modèles d'IA](/docs/ai-models/).
+1. Ouvrez **Demander à Ivy** et choisissez **Compétences**. Réglages › Compétences d’Ivy ouvre la même page.
+2. Dans **Catalogue**, cherchez ou filtrez par **Tout**, **Notes** ou **Réponses d’Ivy**.
+3. Ouvrez une compétence. Beaucoup montrent un exemple de note sans et avec elle.
+4. Choisissez **Activer** et indiquez où elle doit agir : sur ce Mac, dans votre compte ou dans une organisation. Seuls les administrateurs d’une organisation peuvent activer une compétence pour tout le monde.
 
-## Parcourir les skills
+La compétence s’applique à la prochaine note ou réponse. Les notes déjà rédigées ne changent pas.
 
-Ouvrez **Plugins** dans la barre de gauche. Dans **Discover**, le filtre **Ivy skills** n'affiche que les skills ; **All** affiche ensemble les plugins et les skills. Ouvrez un skill pour voir sa page :
+Jusqu’à cinq compétences peuvent agir à la fois dans un même lieu. Quand vous atteignez la limite, IndexOne vous demande d’en désactiver une d’abord.
 
-- **What it does**, en quelques lignes.
-- **See the difference** : la même réunion d'exemple, une fois sans le skill et une fois avec.
-- Où il est installé, le cas échéant.
+## Voir les compétences actives
 
-Un skill n'a rien à configurer. Une fois activé, il fonctionne tout seul.
+L’onglet **Actifs** liste les compétences qui agissent là où vous êtes. Dans une organisation, celles activées par ses administrateurs viennent en premier et les vôtres s’y ajoutent. Une compétence marquée **Défini par un administrateur** ne peut être désactivée que par un administrateur, pour tout le monde.
 
-## Installer un skill
+Une note de réunion indique ses **Compétences utilisées**. Pour réécrire une ancienne note, ouvrez la réunion, choisissez ⋯ › **Nouvelle version de la note** puis **Résumer à nouveau**. Vous comparez les deux versions avant tout remplacement.
 
-Choisissez **Install** et indiquez où il doit fonctionner : **On this Mac**, **Personal** ou l'une de vos organisations. Un skill ne fonctionne que dans les espaces où vous l'installez, et vous pouvez l'ajouter à d'autres plus tard. Seuls les administrateurs d'une organisation peuvent installer des skills pour elle, et ils s'appliquent alors à tous les membres.
+> [!IMPORTANT]
+> Ivy sur ce Mac n’applique que les compétences d’IndexOne. Vos propres compétences et celles de la communauté nécessitent Ivy dans le cloud. Choisissez l’IA dans Réglages › Traitement ; consultez [Choisir votre IA](/docs/ai-models/).
 
-Les notes déjà écrites ne changent pas. Pour appliquer vos skills à une note plus ancienne, utilisez **Rewrite** sur la note, comme décrit plus bas.
+## Écrire votre propre compétence
 
-## Vos skills dans cet espace
+Vous devez être connecté.
 
-En haut de Plugins, **Your skills in** (On this Mac, Personal ou l'organisation) liste les skills en vigueur là où vous travaillez, avec la personne qui a activé chacun :
+1. Dans l’onglet **Les miennes**, créez une compétence.
+2. Donnez-lui un nom de 60 caractères au maximum. La description est facultative.
+3. Remplissez **Comment rédiger les notes ?**, **Comment répondre aux questions ?** ou les deux. Chaque champ accepte jusqu’à 4 000 caractères.
+4. Sous **Essayez-le sur votre note**, choisissez une réunion avec transcription et choisissez **Essayer**. Ivy rédige une note d’essai et l’original ne change pas.
+5. Choisissez **Enregistrer en privé**.
+6. Activez la compétence. Tant que vous ne le faites pas, elle est seulement enregistrée.
 
-- **You** : un skill que vous avez installé. Désactivez-le avec son interrupteur.
-- **Organization … · for everyone** : un skill d'organisation que vous pouvez désactiver pour tout le monde, parce que vous êtes administrateur.
-- **Organization … · turned on by an admin** : un skill d'organisation affiché avec un cadenas. Seuls ses administrateurs peuvent le désactiver.
+L’essai tourne dans le cloud sur une réunion de votre compte, avec un nombre limité par heure. Il ne montre que des notes.
 
-## Écrire vos propres skills
+Une compétence ne peut changer ni la langue d’une note ni ses faits. Les noms, les chiffres et les échéances restent tels qu’ils ont été dits.
 
-Ouvrez **My skills** pour créer un skill, le modifier et l'activer ou le désactiver. Un skill peut être privé, pour que vous seul le voyiez, ou désactivé pendant que vous travaillez dessus.
+## Partager une compétence
 
-Avant d'activer un skill, essayez-le sur une note de votre compte. IndexOne montre le résultat et laisse la note d'origine telle quelle.
+Ouvrez votre compétence et choisissez qui peut la voir :
 
-## Partager et découvrir des skills
+- **Vous seul** : personne d’autre ne la voit ni ne l’installe.
+- **Toute personne avec le lien** : les personnes qui ont le lien peuvent lire son texte et l’installer. Elle n’est pas dans la boutique.
+- **Étagère « Communauté »** : tout le monde la voit dans la boutique, avec les notes d’évaluation.
 
-- **Share** : partagez un skill avec un lien, ou placez-le sur l'étagère de la communauté. Avant d'installer un skill partagé, chacun peut lire ses instructions.
-- Les pages de skills montrent un badge de vérification, le nombre de personnes qui ont installé le skill et sa note.
-- Vous pouvez noter un skill partagé ou signaler un skill qui semble incorrect. Quand une version plus récente apparaît, vous pouvez la consulter avant de mettre à jour.
-- Pour proposer un skill dans la boutique, soumettez-le à examen.
+Au premier partage, vous choisissez un pseudonyme public. Les autres ne voient ni votre nom, ni votre e-mail, ni votre organisation. Les changements ultérieurs n’atteignent les personnes que lorsque vous les publiez.
 
-## Où voir les skills à l'œuvre
+> [!WARNING]
+> Toute personne qui peut ouvrir une compétence partagée peut lire tout son texte. N’y mettez pas de noms de clients ni rien de confidentiel.
 
-Les skills apparaissent sous forme de petites pastilles avec l'icône d'Ivy :
+## Utiliser une compétence de la communauté
 
-- **La barre d'enregistrement** : « The note will be written by Ivy with skills: » liste les skills de l'espace dans lequel vous enregistrez. La liste reste la même pendant tout l'enregistrement.
-- **Une note de réunion** : « Written by Ivy with skills: » nomme les skills avec lesquels une note a été rédigée. **Rewrite** réécrit la note avec les skills activés aujourd'hui.
-- **Ask Ivy** : à côté du champ de question, les pastilles nomment les skills qui façonnent les réponses d'Ivy à cet endroit. Cliquez sur l'une d'elles pour ouvrir vos skills dans Plugins.
+Les compétences de la communauté sont écrites par d’autres personnes. Une compétence marquée **Non vérifiée** n’a pas été contrôlée par IndexOne : lisez **Ce qu’il dit exactement à Ivy** avant de l’installer.
 
-Une réunion utilise les skills de l'espace où elle se trouve, et un enregistrement utilise ceux de l'espace dans lequel vous enregistrez.
+- **L’auteur ne peut pas voir vos notes.** La compétence ne lit et n’envoie rien.
+- **Vous décidez des mises à jour.** Votre version reste tant que vous n’en acceptez pas une nouvelle.
+- **Faire ma propre copie** vous donne une version modifiable. Vous pouvez avoir jusqu’à 50 compétences à vous.
+- **Signaler ce skill** informe IndexOne d’un problème. L’auteur ne voit pas qui l’a signalé.
 
 ## Pages associées
 
-- [Plugins](/docs/plugins/) : installation, espaces et plugins d'organisation.
-- [Découvrir Ivy](/docs/ivy/)
-- [Notes et éditeur](/docs/notes/)
+- [Plugins](/docs/plugins/)
+- [Demander à Ivy](/docs/ivy/)
+- [Notes](/docs/notes/)

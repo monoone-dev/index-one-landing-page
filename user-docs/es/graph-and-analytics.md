@@ -1,71 +1,72 @@
 ---
-title: Grafo, personas y analíticas
-description: Las personas y los proyectos que IndexOne encuentra en tus reuniones, el grafo completo de Ivy y Analytics, con el registro de todo lo que ha salido de tu Mac.
-keywords: grafo, grafo de conocimiento, personas, proyectos, entidades, ficha, compromisos, datos, registro de decisiones, grafo completo de ivy, analíticas, estadísticas, hilos de temas, resumen semanal, qué sale de este mac, llamadas a la nube, tokens
+title: Mapa, personas y estadísticas
+description: Explora las personas y los proyectos de tus reuniones, corrige un perfil, mira cuánto te reúnes y revisa qué se envió a modelos de IA en la nube.
+keywords: mapa de conocimiento, grafo, personas, proyectos, conexiones, compromisos, corregir perfil, combinar personas, estadísticas, temas, llamadas a modelos, tokens, knowledge map, analytics
 ---
 
-Mientras grabas y escribes, IndexOne reconoce a las personas y los proyectos de los que hablas y los conecta en un grafo, en tu Mac. Browse › Graph y Browse › People te permiten explorarlo, la página de Ivy lo dibuja todo como un único mapa, y Browse › Analytics muestra cuánto te reúnes y qué ha salido exactamente de tu Mac.
+IndexOne reconoce a las personas y los proyectos de tus reuniones y los conecta. El mapa crece a medida que grabas, sin que tengas que configurar nada.
 
-## El grafo se construye solo
+## Explorar el mapa de conocimiento
 
-Cada nota de reunión nombra a las personas y los proyectos que menciona. IndexOne los enlaza entre reuniones de forma automática, sin configuración: abre una persona o un proyecto y verás todas las reuniones en las que apareció. **Link people & projects**, en el menú More de una reunión, enlaza las personas y los proyectos de su nota.
+1. En la barra lateral, abre **Más** y elige **Grafo** (**Mapa de conocimiento** en la web). En ambos casos la página se llama **Mapa de conocimiento**.
+2. Usa **Buscar en el mapa** o **Filtros** para acotarlo.
+3. Selecciona una persona o un proyecto para ver sus detalles junto al mapa.
 
-El grafo solo muestra lo que puedes abrir. Los elementos de una carpeta bloqueada permanecen ocultos hasta que la desbloqueas, y la página avisa cuando algo está oculto. On this Mac muestra solo las reuniones que no pertenecen a una organización.
+![El mapa de conocimiento con las personas como círculos, los proyectos como cuadrados y los detalles de una persona a la derecha](shot:graph "El mapa de conocimiento en este Mac")
 
-## Graph
+En este Mac puedes cambiar entre dos vistas:
 
-Browse › **Graph** enumera las personas y los proyectos de tus reuniones, con la frecuencia con que se menciona cada uno.
+- **Conexiones** muestra personas y proyectos. Un elemento más grande se menciona más a menudo y una línea más gruesa significa más reuniones compartidas.
+- **Materiales** añade las propias reuniones, notas y documentos. Los enlaces sugeridos por Ivy se activan o desactivan en **Filtros**.
 
-![La página Graph con People y Projects, cada uno con su número de menciones](shot:graph "Browse › Graph")
+Arrastra para mover el mapa y desplázate para acercar o alejar. Los botones junto a **Filtros** alternan entre mapa y lista.
 
-- **Search people and projects…** acota la lista.
-- **All**, **People** y **Projects** filtran por tipo.
-- **Sort** por **Most mentioned** o **Name**.
+En tu cuenta, el mapa abarca los espacios que puedes leer. Elige un espacio o **Todos los Spaces**, y filtra por personas, proyectos y conclusiones.
 
-Abre uno para ver sus detalles: las reuniones en las que está **Mentioned in**, las entidades con las que aparece y un registro de decisiones con los **Changes** de los últimos 90 días o de todo el tiempo. Cada entrada enlaza con su reunión de origen. Consulta [Recibos](/docs/receipts/).
+## Consultar una persona
 
-## People
+Abre Más › **Personas**, busca un nombre y ordena por **Recientes** o **Apellido A–Z**. En este Mac, la página de una persona tiene tres pestañas:
 
-Browse › **People** enumera a todas las personas de tus reuniones: cuándo hablaste con ellas por última vez, cuántos compromisos abiertos y cuántos datos conocidos tienen. Abre una persona para ver su ficha:
+- **Ahora**: sus compromisos abiertos con fechas límite y lo que Ivy sabe. Cada dato enlaza con su reunión.
+- **Conexiones**: personas y proyectos que comparten reuniones con ella.
+- **Historial**: las reuniones que la mencionan y los datos que han cambiado.
 
-- **Timeline**: las reuniones que la mencionan.
-- **Who owes what**: los compromisos abiertos, con sus fechas de vencimiento.
-- **Facts**: lo que IndexOne sabe de ella ahora, y **What changed** con el tiempo.
-- **Also appears with**: las personas y los proyectos con los que aparece más a menudo.
+## Corregir un perfil
 
-## El grafo completo de Ivy
+Elige **Corregir perfil** cuando un nombre esté mal o una persona aparezca dos veces. En este Mac puedes:
 
-En la página de Ivy (Browse › Ivy), **Full Ivy graph** dibuja todo, reuniones, notas, documentos, personas y proyectos, como un único mapa.
+- añadir otro nombre, como un apodo o las iniciales,
+- elegir **Combinar con otra persona** cuando dos entradas son la misma persona,
+- **Separar** las entradas más adelante.
 
-![El grafo completo de Ivy con grupos de reuniones, notas, documentos y personas](shot:ivy-graph "El grafo completo de Ivy con la disposición Clusters")
+Al combinar no se borra nada. Los cambios que hagas aquí se aplican a este Mac y no a una cuenta. En una cuenta, tu rol en el espacio decide si haces un cambio o lo propones.
 
-- **Layers** o **Clusters** organiza el mapa.
-- **Nodes** muestra u oculta People & projects, Meetings, Notes y Documents.
-- **Links** muestra u oculta cada tipo de conexión: Co-occurrence, Mentions, Wikilinks, Companion, Manual y Semantic, además de los enlaces **Suggested**.
-- El tamaño indica lo conectado que está un elemento y el grosor de la línea indica la fuerza de un enlace. Arrastra para desplazarte, usa la rueda para acercar o alejar, haz clic para enfocar y doble clic para abrir. **List** muestra los mismos elementos en forma de lista y **Fit** ajusta el mapa a la ventana.
+## Ver cuánto te reúnes
 
-El grafo también se puede usar con el teclado: las flechas pasan al elemento más cercano, Re Pág y Av Pág recorren todos los elementos, Intro abre el elemento seleccionado y Escape borra la selección.
+Más › **Estadísticas** abarca los últimos 30 días en este Mac: el número de reuniones, cuántas están listas o en curso, la más larga y un gráfico por días. **Temas** enumera los asuntos que se repiten, con las reuniones y los momentos en que surgieron. Para ver los totales desde el inicio, elige ⋯ › **Desde el principio**.
 
-## Analytics
+En **Resumen de Ivy**, escoge 7 o 30 días y elige **Preparar el resumen** para obtener un resumen escrito de las notas de tus reuniones. Lo escribe la IA definida en Ajustes › Procesamiento.
 
-Browse › **Analytics** resume tus reuniones:
+## Revisar qué se envió a un modelo
 
-- **Total meetings**, **Total time**, **This week** y **Avg length**.
-- **Activity**: reuniones por día en los últimos 30 días.
-- **By status**, **Longest session**, **Notes created** y **Recording since**.
-- **Topic threads**: temas que reaparecen en varias reuniones.
+Elige **Llamadas a modelos** en Estadísticas, o abre Ajustes › Llamadas a modelos estando en «En este Mac». El registro abarca 7, 30 o 90 días y muestra:
 
-### Resumen semanal
+- el número de llamadas y de tokens,
+- cuántos correos electrónicos, números de teléfono, números de tarjeta y nombres se eliminaron,
+- cada llamada reciente. **Detalles** muestra su destino, la hora, el tamaño y las imágenes, si las hubo.
 
-Elige 7 o 30 días y selecciona **Generate digest** para obtener un resumen escrito de ese periodo. Lo genera la IA elegida para el espacio de trabajo, con la censura habitual.
+El registro deja constancia de que hubo una llamada, sin lo que se dijo. Una llamada marcada como **Nombres sin ocultar** se envió durante una grabación, mientras el enmascarado de nombres estaba en pausa.
 
-### Qué sale de este Mac
+> [!NOTE]
+> El enmascarado puede pasar por alto nombres y otros datos personales. El recuento solo incluye los patrones reconocidos. Consulta [Enmascarado y procesamiento en la nube](/docs/redaction/).
 
-Este es el registro que respalda la censura: cada llamada que IndexOne hizo a una IA en la nube, en 7, 30 o 90 días.
+## Dónde funcionan estas páginas
 
-- **Cloud calls** y **Tokens sent** (un token equivale aproximadamente a ¾ de palabra).
-- **Emails, phones and cards removed** antes del envío, y restaurados en tus notas, además de cuántos nombres se enmascararon cuando el enmascaramiento de nombres está activado.
-- Desgloses **By model** y **By day**, y las **Recent calls**, incluidas las imágenes enviadas.
-- Una llamada enviada sin enmascarar nombres se marca como **Names not masked**. Una llamada enviada durante una grabación indica que solo se aplicó la censura por patrones, porque el modelo de nombres del dispositivo estaba en pausa.
+- **Estadísticas** y el registro de llamadas a modelos solo existen en la app para Mac, en «En este Mac».
+- El **Mapa de conocimiento** y **Personas** funcionan en este Mac y en tu cuenta, cada uno con sus propios datos.
+- Los elementos de una carpeta bloqueada están ocultos. El mapa avisa cuando falta algo.
 
-Cuando no se ha enviado nada, indica que todo se quedó en este Mac. Consulta [Censura de datos](/docs/redaction/) y [Flujo de datos](/docs/data-flow/).
+## Páginas relacionadas
+
+- [Qué puede usar y recordar Ivy](/docs/ivy-tools/)
+- [Qué sale de tu Mac](/docs/data-flow/)

@@ -6,7 +6,7 @@
   --round-lg: var(--radius);
   --round-xl: calc(var(--radius) * 1.4);
   --round-pill: 999px;
-  --maxw: 1120px;
+  --maxw: 1168px;
   --icon-tile-from: #ffffff;
   --icon-tile-to: #f1f6fc;
   --icon-edge: rgb(255 255 255 / 0.75);
@@ -65,21 +65,13 @@ body {
   margin: 0;
   font-family: var(--font);
   color: var(--text-primary);
-  background: var(--sky-base);
+  background: var(--page);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   // clip, not hidden: hidden would make body a scroll container and break `position: sticky`.
   overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 
-  &::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background: var(--sky);
-    pointer-events: none;
-    z-index: 0;
-  }
 }
 
 h1,
@@ -117,70 +109,55 @@ code {
   padding: 0 24px;
 }
 
-.eyebrow {
-  display: inline-block;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--accent-text);
-
-  &--safe {
-    color: var(--safe-text);
-  }
-}
-
 .section {
   position: relative;
-  padding: 96px 0;
+  padding: clamp(48px, 5vw, 76px) 0;
 
   @include below(sm) {
-    padding: 64px 0;
-  }
-
-  // Kept for markup that asks for it; on the sky a section needs no rule.
-  &--ruled {
-    border: 0;
+    padding: 44px 0;
   }
 }
 
 .section-head {
-  max-width: 640px;
-  margin: 0 auto 56px;
+  max-width: 760px;
+  margin: 0 auto clamp(40px, 5vw, 64px);
   text-align: center;
 
   h1,
   h2 {
-    font-size: clamp(28px, 4vw, 44px);
-    line-height: 1.1;
-    margin: 14px 0 16px;
+    font-size: clamp(34px, 4.35vw, 60px);
+    font-weight: 640;
+    line-height: 1.05;
   }
 
-  &--page h1 {
-    font-size: clamp(34px, 5vw, 56px);
-    letter-spacing: -0.03em;
+  &--page {
+    max-width: 940px;
+
+    h1 {
+      font-size: clamp(38px, 5.6vw, 80px);
+      line-height: 1.02;
+      letter-spacing: -0.034em;
+    }
   }
 
   p {
+    max-width: 36em;
+    margin: 20px auto 0;
     color: var(--text-secondary);
-    font-size: clamp(16px, 1.8vw, 17px);
+    font-size: clamp(17px, 1.42vw, 20px);
+    line-height: 1.46;
+    text-wrap: balance;
   }
 }
 
-// Surface building blocks: a white island, the glass frame around a featured one, and glass.
+// A panel: one flat soft ground, no border and no shadow.
 .island {
-  border-radius: var(--radius);
-  background: var(--surface-raised);
-  box-shadow: var(--island-shadow);
-}
+  border-radius: 22px;
+  background: var(--soft);
 
-.framed {
-  box-shadow: 0 0 0 var(--gap) var(--glass-frame), var(--pop);
-}
-
-.glass {
-  background: var(--glass);
-  -webkit-backdrop-filter: var(--glass-filter);
-  backdrop-filter: var(--glass-filter);
-  box-shadow: 0 0 0 1px var(--border);
+  @include below(sm) {
+    border-radius: 18px;
+  }
 }
 
 .reveal {
@@ -200,47 +177,79 @@ code {
   }
 }
 
-// Scroll scenes (the home page acts, `useScrollScene`). A `.scene` is a tall track; its
-// `.scene__sticky` child stays pinned while the track scrolls past and the scene reads `--p` (0..1).
-// Outside the cinema query (phones, short windows, reduced motion) both are plain blocks, so every act
-// reads as a static stack with all its content and actions.
-.scene {
+// The home page: large centred type, one idea to a section, a lot of air between them.
+.home {
   position: relative;
   z-index: 1;
-}
+  background: var(--page);
 
-.scene__sticky {
-  position: relative;
-}
-
-@media (min-width: 821px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
-  .scene {
-    height: var(--scene-track, 300vh);
+  h2 {
+    font-size: clamp(34px, 4.35vw, 62px);
+    font-weight: 640;
+    line-height: 1.05;
   }
 
-  .scene__sticky {
-    position: sticky;
-    top: 0;
-    height: 100vh;
-    height: 100svh;
-    overflow: clip;
+  p {
+    color: var(--text-secondary);
+    font-size: clamp(17px, 1.42vw, 20px);
+    line-height: 1.46;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+
+  h2 + p {
+    margin-top: 20px;
   }
 }
 
-// The frame around a scrubbed frame sequence (`FrameCanvas`) and its static stills: a clean card on
-// the sequence's own light surface, a hairline edge and a soft shadow that fit both themes.
-.story-frame {
-  position: relative;
-  margin: 0;
-  overflow: hidden;
-  border-radius: var(--round-xl);
-  background: var(--story-frame-surface);
-  box-shadow: 0 0 0 1px var(--story-frame-edge), var(--story-frame-shadow);
+.home-wide,
+.home-inner {
+  width: calc(100% - 2 * clamp(20px, 6vw, 92px));
+  max-width: 1264px;
+  margin-inline: auto;
+}
 
-  > img {
-    display: block;
-    width: 100%;
-    height: auto;
+.home-inner {
+  max-width: 1120px;
+}
+
+.home-wide {
+  @include below(sm) {
+    width: calc(100% - 24px);
+  }
+}
+
+.home-block {
+  margin-top: clamp(82px, 10vw, 150px);
+}
+
+.home-split {
+  display: grid;
+  grid-template-columns: 0.86fr 1.14fr;
+  gap: 32px 8%;
+  align-items: center;
+
+  > * {
+    min-width: 0;
+  }
+
+  @include below(md) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.home-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 24px;
+  color: var(--accent-text);
+  font-size: 17px;
+  font-weight: 570;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 }
 

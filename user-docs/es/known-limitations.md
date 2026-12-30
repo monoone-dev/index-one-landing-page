@@ -1,43 +1,54 @@
 ---
 title: Limitaciones conocidas
-description: Lo que IndexOne no hace o necesita para funcionar: requisitos de Mac y macOS, duración de las grabaciones, memoria, cuentas y controles de privacidad.
-keywords: limitaciones conocidas, requisitos, apple silicon, intel, macos, límite de grabación, memoria, sin conexión, enmascaramiento de nombres, límites
+description: Mira qué necesita IndexOne y dónde están sus límites, como las versiones de macOS, la duración de las grabaciones, nombres, bloqueos y trabajo sin conexión.
+keywords: limitaciones conocidas, requisitos, apple silicon, macos, límite de grabación, duración del vídeo, memoria, sin conexión, enmascarado de nombres, copias, known limitations, requirements
 ---
 
-Esta página enumera, sin rodeos, los límites de IndexOne con los que puedes encontrarte. Todos son ciertos en la aplicación tal como se distribuye.
+Consulta esta página antes de confiar a IndexOne algo importante o cuando te falte una función en tu Mac.
 
 ## Mac y macOS
 
-- IndexOne funciona en Mac con Apple Silicon (M1 o posterior) y macOS 13.4 o posterior. Desde la versión 3.19 ya no se admiten los Mac Intel. Consulta [Instalación y actualizaciones](/docs/install-and-updates/).
-- Grabar la pantalla requiere macOS 14 o posterior y el plugin Screen recording. En sistemas más antiguos, la opción está oculta. Consulta [Grabación de pantalla](/docs/screen-recording/).
+- IndexOne necesita un Mac con Apple Silicon (M1 o posterior) y macOS 13.4 o posterior. No funciona en Mac con Intel.
+- La [grabación de pantalla](/docs/screen-recording/) necesita macOS 14 o posterior.
+- Ivy en este Mac necesita memoria suficiente. Si la tuya es poca, Ajustes › Procesamiento › Más dice **Este Mac no tiene memoria suficiente para Ivy.** Ahí puedes elegir otra IA. Consulta [Elige tu IA](/docs/ai-models/).
 
-## Grabación
+## Duración de las grabaciones
 
-- Una grabación procesada en este Mac se detiene a las 4 horas. IndexOne te avisa antes de llegar al límite.
-- Una grabación procesada en los servidores de IndexOne, con Ivy on the web, se detiene a las 2 horas.
-- Cuando el almacenamiento de tu cuenta de IndexOne está lleno, las nuevas subidas y grabaciones en tu cuenta se pausan hasta que liberes espacio. Consulta [Almacenamiento](/docs/storage/).
-- Si una organización desactiva el procesamiento en los servidores de IndexOne, una grabación guardada allí no recibe transcripción ni nota del servidor hasta que un propietario o administrador lo vuelva a activar.
+| Qué grabas o importas | Duración máxima |
+| --- | --- |
+| Una grabación en «En este Mac», o en Personal cuando tu Mac hace la transcripción | 4 horas |
+| Una grabación procesada en los servidores de IndexOne | 2 horas |
+| Una grabación guardada en una organización | 2 horas |
+| Un vídeo importado | 2 horas |
 
-## Ivy on this Mac
+IndexOne te avisa 10 minutos antes de que una grabación llegue al límite. Para una reunión más larga, termina la grabación y empieza otra. Si queda poco almacenamiento en la cuenta, el tiempo puede reducirse aún más.
 
-- Cada modelo de Ivy necesita una cantidad mínima de memoria. Si tu Mac tiene menos de la que el modelo necesita, Settings › AI Models muestra "This Mac doesn't have enough memory for Ivy". IndexOne elige un modelo que se ajuste a la memoria de tu Mac. Consulta [Modelos de IA](/docs/ai-models/).
-- Los modelos se descargan una vez antes de poder ejecutarse. Hasta entonces, Ivy on this Mac no está disponible.
+## Privacidad
 
-## Cuentas e internet
+- **Los nombres se envían a la IA externa.** En la versión 3.42 no se puede descargar el modelo de enmascarado de nombres, así que el enmascarado solo funciona en los Mac que ya lo tienen. Incluso en ellos puede pasar nombres por alto. Consulta [Enmascarado y procesamiento en la nube](/docs/redaction/).
+- **Las imágenes no se pueden enmascarar.** Si permites enviar imágenes, las caras, la letra manuscrita y el texto que contengan van tal cual.
+- **El contenido de la cuenta no está cifrado de extremo a extremo.** Consulta [Qué sale de tu Mac](/docs/data-flow/).
 
-- Personal y los espacios de organización requieren que inicies sesión y una conexión la primera vez que se cargan. Después, su copia en este Mac se abre sin conexión, y las ediciones se envían cuando vuelves a estar en línea.
-- Ivy on the web necesita conexión.
-- Explorar e instalar plugins y skills de Ivy requiere tu cuenta de IndexOne. Los plugins instalados siguen funcionando sin conexión.
+## Bloqueos
 
-## Controles de privacidad
+- Las carpetas protegidas solo funcionan en «En este Mac».
+- Bloquear la app no detiene una grabación en curso.
+- La pantalla compartida se detecta a partir de las ventanas de apps conocidas, así que puede no detectarse.
+- Una carpeta protegida solo se abre con la clave del llavero de ese Mac. Si se pierde la clave, el contenido no se puede recuperar. Consulta [Bloquear la app y las carpetas](/docs/app-lock/).
 
-- El enmascaramiento de nombres está desactivado hasta que descargas su modelo, y solo cubre nombres en polaco e inglés. No puede ejecutarse durante una grabación; consulta [Censura de datos y procesamiento en la nube](/docs/redaction/).
-- Los rostros, la escritura a mano y cualquier otra cosa visible en una imagen no se pueden enmascarar. Las imágenes solo salen del Mac si activas **Send note images to the AI model** o si permites que Claude Code o Codex vean las imágenes de un vídeo que importes. En los espacios Personal y de organización, Study notes y las preguntas sobre imágenes envían las imágenes o fotogramas de vídeo seleccionados al proveedor de IA en la nube.
-- Una vez permitido el procesamiento en la nube, Settings no tiene ningún interruptor para revocarlo. Para detenerlo, elige Ivy on this Mac en cada espacio de trabajo.
-- El bloqueo de la aplicación no detiene la grabación ni las aplicaciones conectadas. Una aplicación de IA conectada mediante el servidor MCP local puede seguir leyendo los espacios de trabajo que permitiste mientras la aplicación está bloqueada. Consulta [Bloqueo de la aplicación y Touch ID](/docs/app-lock/).
-- Los bloqueos y la protección solo están disponibles en On this Mac, no en Personal ni en los espacios de organización.
+## Copias de seguridad
 
-## Copias de seguridad y cambio a un Mac nuevo
+- Las copias de seguridad no incluyen el audio, las grabaciones de pantalla, las tareas, la papelera ni las carpetas protegidas.
+- Los archivos de las copias no están cifrados.
+- No hay copias programadas. Consulta [Copias de seguridad](/docs/backups/).
 
-- Las copias de seguridad excluyen las carpetas bloqueadas, incluso si están desbloqueadas durante esta sesión. Tampoco incluyen la papelera, las tareas ni los elementos compartidos contigo. Todo lo demás se guarda sin cifrar en la carpeta que elijas. Consulta [Copias de seguridad](/docs/backups/).
-- La clave que cifra tu biblioteca permanece en el llavero de tu Mac anterior. Para pasar a un Mac nuevo, crea una copia de seguridad con **Restorable in IndexOne** activado y restáurala en el Mac nuevo desde Settings › Imports.
+## Trabajar sin conexión
+
+- «En este Mac» funciona sin conexión una vez descargados los modelos, siempre que uses Ivy en este Mac.
+- Personal y las organizaciones necesitan conexión la primera vez. Después puedes abrir sin conexión la copia de tu Mac, y tus cambios se envían cuando vuelves a estar en línea.
+- Claude Code, Codex, Ivy en la web y los servicios conectados necesitan conexión.
+
+## Lugares de la cuenta
+
+- Cuando el almacenamiento de la cuenta está lleno, las grabaciones nuevas y las subidas a la cuenta quedan en pausa. Consulta [Almacenamiento](/docs/storage/).
+- Las fuentes de las respuestas de Ivy solo muestran la hora en la grabación en Personal y en las organizaciones. En «En este Mac», una fuente abre la grabación sin hora.

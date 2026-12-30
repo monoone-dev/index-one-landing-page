@@ -1,43 +1,54 @@
 ---
 title: Known limitations
-description: What IndexOne does not do or needs before it works, from Mac and macOS requirements to recording length, memory, accounts and privacy controls.
-keywords: known limitations, requirements, apple silicon, intel, macos, recording limit, memory, offline, name masking, limits
+description: Check what IndexOne needs and where it stops, including Mac and macOS versions, recording length, name masking, folder locks and offline work.
+keywords: known limitations, requirements, apple silicon, macos, recording limit, video length, memory, offline, name masking, backups
 ---
 
-This page lists the limits of IndexOne that you may run into, stated plainly. Each one is true of the shipped app.
+Check this page before you rely on IndexOne for something important, or when a feature is missing on your Mac.
 
 ## Mac and macOS
 
-- IndexOne runs on Apple Silicon Macs (M1 or later) with macOS 13.4 or later. Intel Macs are no longer supported as of 3.19. See [Install and updates](/docs/install-and-updates/).
-- Recording your screen needs macOS 14 or later and the Screen recording plugin. On older systems the option is hidden. See [Screen recording](/docs/screen-recording/).
+- IndexOne needs a Mac with Apple Silicon (M1 or later) and macOS 13.4 or later. It does not run on Intel Macs.
+- [Screen recording](/docs/screen-recording/) needs macOS 14 or later.
+- Ivy on this Mac needs enough memory. If yours is too small, Settings › Processing › More says **This Mac doesn't have enough memory for Ivy.** You can choose another AI there. See [Choose your AI](/docs/ai-models/).
 
-## Recording
+## Recording length
 
-- A recording processed on this Mac stops at 4 hours. IndexOne warns you before it reaches the limit.
-- A recording processed on IndexOne's servers, with Ivy on the web, stops at 2 hours.
-- When the storage of your IndexOne account is full, new uploads and recordings to your account pause until you free up space. See [Storage](/docs/storage/).
-- If an organization turns off processing on IndexOne's servers, a recording saved there gets no transcript or note from the server until an owner or admin turns it back on.
+| What you record or import | Longest length |
+| --- | --- |
+| A recording in On this Mac, or in Personal when your Mac makes the transcript | 4 hours |
+| A recording processed on IndexOne servers | 2 hours |
+| A recording saved to an organization | 2 hours |
+| An imported video | 2 hours |
 
-## Ivy on this Mac
+IndexOne warns you 10 minutes before a recording reaches its limit. For a longer meeting, finish the recording and start another one. Low account storage can shorten the time further.
 
-- Each Ivy model needs a minimum amount of memory. If your Mac has less than the model needs, Settings › AI Models says "This Mac doesn't have enough memory for Ivy". IndexOne picks a model that fits your Mac's memory. See [AI models](/docs/ai-models/).
-- Models are downloaded once before they can run. Until then, Ivy on this Mac is not available.
+## Privacy
 
-## Accounts and the internet
+- **Names are sent to outside AI.** In version 3.42 the name masking model cannot be downloaded, so masking works only on Macs that already have it. Even there it can miss names. See [Redaction and cloud processing](/docs/redaction/).
+- **Pictures cannot be masked.** If you allow images to be sent, faces, handwriting and text in them go as they are.
+- **Account content is not end-to-end encrypted.** See [What leaves your Mac](/docs/data-flow/).
 
-- Personal and organization spaces need you to sign in, and a connection the first time they load. After that, their copy on this Mac opens offline, and edits are sent when you are back online.
-- Ivy on the web needs a connection.
-- Browsing and installing plugins and Ivy skills needs your IndexOne account. Installed plugins keep working offline.
+## Locks
 
-## Privacy controls
+- Protected folders work only in On this Mac.
+- Locking the app does not stop a recording in progress.
+- Screen sharing is detected from the windows of known apps, so a share can be missed.
+- A protected folder opens only with the key in that Mac's Keychain. If the key is lost, the contents cannot be recovered. See [Lock the app and folders](/docs/app-lock/).
 
-- Name masking is off until you download its model, and it covers names in Polish and English only. It cannot run during a recording; see [Redaction and cloud processing](/docs/redaction/).
-- Faces, handwriting and anything else visible in an image cannot be masked. Images leave the Mac only if you turn on **Send note images to the AI model**, or allow Claude Code or Codex to look at the pictures of a video you import. In Personal and organization spaces, Study notes and questions about images send selected images or video frames to the cloud AI provider.
-- Once cloud processing is allowed, Settings has no switch to take it back. To stop, choose Ivy on this Mac for each workspace.
-- App lock does not stop recording or connected apps. An AI app connected through the local MCP server can still read the workspaces you allowed while the app is locked. See [App lock and Touch ID](/docs/app-lock/).
-- Locks and protection are available in On this Mac only, not in Personal or organization spaces.
+## Backups
 
-## Backups and moving to a new Mac
+- Backups leave out audio, screen recordings, tasks, the trash and protected folders.
+- Backup files are not encrypted.
+- There are no scheduled backups. See [Backups](/docs/backups/).
 
-- Backups leave out locked folders, even when they are unlocked for this session. Trash, tasks and items shared with you are not included either. Everything else is saved unencrypted in the folder you choose. See [Backups](/docs/backups/).
-- The key that encrypts your library stays in your previous Mac's Keychain. To move to a new Mac, create a backup with **Restorable in IndexOne** turned on, then restore it on the new Mac from Settings › Imports.
+## Working offline
+
+- On this Mac works offline once the models are downloaded, as long as you use Ivy on this Mac.
+- Personal and organizations need a connection the first time. After that you can open the copy on your Mac offline, and your edits are sent when you are back online.
+- Claude Code, Codex, Ivy on the web and connected services need a connection.
+
+## Account places
+
+- When account storage is full, new recordings and uploads to the account are paused. See [Storage](/docs/storage/).
+- Sources in Ivy's answers show the time in the recording only in Personal and organizations. In On this Mac a source opens the recording without a time.

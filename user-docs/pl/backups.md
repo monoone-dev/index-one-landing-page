@@ -1,60 +1,56 @@
 ---
-title: Kopie zapasowe i Health Check
-description: Zrób kopię wszystkiego z tego Maca jako zwykły Markdown, przywróć ją w IndexOne na tym lub nowym Macu i sprawdź, czy wszystko w IndexOne działa.
-keywords: kopia zapasowa, kopie zapasowe, backup, przywracanie, restorable in indexone, markdown, front matter, index-one.backup, nowy mac, health check, uprawnienia, modele, szyfrowana baza danych
+title: Kopie zapasowe
+description: Zapisz kopię notatek, transkrypcji i folderów z tego Maca, przywróć ją w IndexOne i przenieś pracę z miejsca „Na tym Macu” na nowego Maca.
+keywords: kopia zapasowa, backup, przywracanie, markdown, eksport, nowy mac, przenoszenie, chronione foldery, archiwum do webu, kopie i eksport
 ---
 
-Settings › Backups przechowuje pełną, czytelną kopię Twoich danych w postaci zwykłych plików Markdown. Settings › Health Check pokazuje jednym rzutem oka, czy wszystko, czego potrzebuje IndexOne, działa.
+Kopia zapasowa zapisuje notatki, dokumenty, transkrypcje i obrazy z miejsca „Na tym Macu” w wybranym folderze. Pliki możesz czytać w dowolnym edytorze tekstu albo przywrócić w IndexOne.
 
-## Zrób kopię wszystkiego
+## Zrób kopię zapasową
 
-Wybierz **Create backup** w Settings › Backups i wskaż folder. IndexOne zapisze w nim folder `index-one.backup`. Każda kopia trafia do nowego folderu z datą, więc wcześniejsze kopie nigdy nie są nadpisywane.
+1. Otwórz Ustawienia › Kopie i eksport.
+2. W sekcji **Zapis na Macu** wybierz folder. Dysk zewnętrzny chroni Cię przed awarią Maca.
+3. Zostaw format **Markdown + struktura**.
+4. Wybierz **Zapisz kopię** i poczekaj na komunikat **Kopia zapasowa gotowa**.
+5. Wybierz **Pokaż w Finderze**, aby zobaczyć pliki.
 
-Kopia zawiera:
+Każda kopia trafia do osobnego folderu, więc starsze nie są nadpisywane. IndexOne nie tworzy kopii według harmonogramu. Zrób nową przed dużą zmianą lub przenosinami na innego Maca.
 
-- **Meetings**: każdą notatkę ze spotkania i jej pełną transkrypcję.
-- **Notes**: Twoje notatki i dokumenty w ich strukturze folderów.
-- **Images**: każdy obraz, z odnośnikiem w notatkach, które go używają.
+> [!WARNING]
+> Kopia zapasowa nie jest szyfrowana. Każdy, kto otworzy folder, może ją przeczytać. Trzymaj ją na zaszyfrowanym dysku i usuń, gdy przestanie być potrzebna.
 
-Wszystko jest zapisane jako zwykłe pliki `.md`, z nagłówkiem YAML front matter notatki i łączami `[[wikilinks]]` między notatkami, więc otworzysz je w dowolnej aplikacji obsługującej Markdown.
+## Wybierz format
 
-Kosz, zadania i elementy udostępnione Tobie nie są uwzględniane. Zablokowane foldery są zawsze pomijane, nawet jeśli odblokowałeś je na czas bieżącej sesji.
+| Format | Do czego służy |
+| --- | --- |
+| **Markdown + struktura** | Przywracanie spotkań i folderów w IndexOne |
+| **Sam Markdown** | Zachowanie czytelnego tekstu. Przywrócenie nie odtwarza przestrzeni, projektów ani spotkań |
+| **Archiwum do webu** | Jednorazowy import Twojej pracy do IndexOne w przeglądarce |
 
-IndexOne pokazuje postęp, a potem liczbę plików i miejsce zapisu, wraz z przyciskiem **Show in Finder**. Lista **Your backups** pokazuje Twoje wcześniejsze kopie.
+## Czego kopia nie obejmuje
 
-### Restorable in IndexOne
+- nagrań dźwięku i ekranu
+- chronionych folderów, nawet gdy są otwarte
+- zadań i kosza
+- materiałów należących do innych osób
 
-Zostaw włączoną opcję **Restorable in IndexOne**, aby kopię można było przywrócić. Dodaje ona plik `index-one-backup.json`, który zapisuje Twoje przestrzenie (Spaces), projekty, foldery, notatki i spotkania wraz z transkrypcjami. Bez niej kopia zawiera tylko pliki `.md`: czytelne w każdej aplikacji, ale po ich zaimportowaniu wrócą same notatki, bez struktury przestrzeni roboczych i bez spotkań.
+Aby uwzględnić chroniony folder, najpierw usuń jego ochronę. Zobacz [Blokada aplikacji i folderów](/docs/app-lock/). Aby zachować nagranie, przed usunięciem czegokolwiek wyeksportuj jego dźwięk ze spotkania. Zobacz [Import i eksport](/docs/imports-and-export/).
 
 ## Przywróć kopię
 
-Otwórz Settings › Imports i wybierz **Restore an IndexOne backup**. Wskaż folder `index-one.backup` (użyta zostanie najnowsza kopia w środku) albo jeden folder z datą. Zanim cokolwiek zostanie zapisane, zobaczysz, co się stanie.
+1. Otwórz Ustawienia › Kopie i eksport.
+2. Znajdź kopię w sekcji **Kopie na Macu** i wybierz **Odtwórz kopię**.
+3. Sprawdź **Co to zrobi**.
+4. Wybierz **Przywróć**. Przycisk pokazuje liczbę elementów.
 
-- Kopia zrobiona z włączoną opcją **Restorable in IndexOne** odtwarza dokładnie Twoje przestrzenie, projekty, foldery i spotkania, a każda transkrypcja wraca na swoje miejsce. Foldery o tej samej nazwie, które już tu są, zostaną użyte ponownie, więc nic się nie zdubluje.
-- Każda inna kopia wraca do nowego folderu **Restored from backup**: notatki trafiają do folderów swoich przestrzeni roboczych, notatki ze spotkań i transkrypcje do folderu **Meetings**, a obrazy zostają ponownie dołączone. Nic, co już masz, nie jest nadpisywane.
+Jeśli istnieje folder o tej samej nazwie, przywracane elementy trafiają do niego. W przypadku kopii spoza listy użyj Ustawienia › Import danych i wskaż jej folder.
 
-Inne źródła importu opisuje strona [Import i eksport](/docs/imports-and-export/).
+## Przenieś się na nowego Maca
 
-### Przenosiny na nowego Maca
+Zrób kopię **Markdown + struktura** na dysku zewnętrznym i przywróć ją na nowym Macu. Wszystkie kroki opisuje [Instalacja i aktualizacja IndexOne](/docs/install-and-updates/).
 
-Twoja biblioteka jest szyfrowana kluczem przechowywanym na Macu. Aby przenieść się na nowego Maca, zrób kopię na starym z włączoną opcją **Restorable in IndexOne**, a potem przywróć ją na nowym w Settings › Imports. Zachowaj bibliotekę ze starego Maca, dopóki nie sprawdzisz nowej.
+Klucze otwierające bibliotekę i chronione foldery zostają w Pęku kluczy starego Maca. Skopiowanie plików samej aplikacji na innego Maca nie zastępuje kopii zapasowej.
 
-Jeśli IndexOne znajdzie zaszyfrowaną bibliotekę, której klucza nie może odczytać, nie tworzy nowego klucza, dzięki czemu żadne spotkanie nie stanie się nieczytelne, i objaśnia te kroki.
+## Kopie treści z konta
 
-## Health Check
-
-Settings › Health Check uruchamia się po otwarciu i ponownie po wybraniu **Run again**. Podsumowanie na górze mówi, czy wszystko ważne jest połączone, czy coś wymaga Twojej uwagi, czy coś ważnego nie działa. Kontrole są pogrupowane jako **Needs attention**, **Working** i **Optional**.
-
-Sprawdza:
-
-- zaszyfrowaną bazę danych i jej spójność
-- klucze silnika Ivy
-- dostawcę AI do notatek
-- połączenie dla innych aplikacji ([lokalny serwer MCP](/docs/mcp/))
-- logowanie do konta
-- dostęp do mikrofonu, nagrywanie ekranu i dźwięku systemu oraz dostęp do kalendarza
-- model zamiany mowy na tekst, model Ivy działający na urządzeniu, model wyszukiwania semantycznego i model maskowania imion i nazwisk
-
-Zainstalowane wtyczki mogą dodawać własne kontrole; wtyczka Screen recording sprawdza swoje uprawnienie.
-
-Większość wierszy proponuje naprawę. Brakujące uprawnienie ma przycisk **Allow** lub **Open System Settings**, a brakujący model lub ustawienie ma przycisk otwierający właściwą sekcję Settings. Jeśli kontrola bazy danych wykryje problem, poprosi o zrobienie kopii zapasowej, zanim cokolwiek się zmieni.
+Osobiste i organizacje są przechowywane na koncie, więc po zalogowaniu pojawią się na nowym Macu. Aby pobrać kopię, otwórz w tym miejscu Ustawienia › Kopie i eksport i w sekcji **Eksport z serwera** wybierz **Przygotuj w webie**. W organizacji mogą to zrobić właściciele i administratorzy.

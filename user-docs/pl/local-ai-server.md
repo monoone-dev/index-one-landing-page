@@ -1,67 +1,46 @@
 ---
-title: Local AI server
-description: Pozwól, aby model uruchomiony przez Ciebie w Ollama, LM Studio, oMLX lub llama.cpp pisał notatki i odpowiedzi IndexOne, na tym Macu lub w Twojej sieci.
-keywords: local ai server, lokalny serwer ai, ollama, lm studio, omlx, llama.cpp, zgodny z openai, limit kontekstu, klucz api, keychain, test połączenia, wczytaj modele, serwer w sieci
+title: Własny serwer AI
+description: Połącz IndexOne z modelem uruchomionym w Ollama, LM Studio, oMLX lub innym serwerze zgodnym z OpenAI, na Macu albo w swojej sieci.
+keywords: lokalny serwer ai, ollama, lm studio, omlx, zgodny z openai, limit kontekstu, num_ctx, klucz api, sprawdź połączenie, local ai server
 ---
 
-Jeśli już uruchamiasz własne modele, IndexOne może z nich korzystać. Sekcja Local AI server pozwala, aby Ollama, LM Studio, oMLX, llama.cpp lub inny serwer zgodny z OpenAI pisał Twoje notatki i odpowiedzi Ivy. Domyślnie nadal działa Ivy; to zaawansowana opcja, która jest wyłączona, dopóki jej nie skonfigurujesz.
+Jeśli masz już model w Ollama, LM Studio, oMLX lub innym serwerze zgodnym z OpenAI, może on pisać notatki i odpowiedzi w aplikacji na Maca. Transkrypcję nadal tworzy Twój Mac.
 
-## Skonfiguruj
+## Połącz swój serwer
 
-1. Otwórz Settings › AI Models i rozwiń **Local AI server (advanced)** na dole.
-2. Wpisz **Address** serwera. Zwykle są to:
+1. Uruchom serwer i upewnij się, że jest w nim dostępny model.
+2. Otwórz Ustawienia › Przetwarzanie › Więcej i rozwiń **Lokalny serwer AI (zaawansowane)**.
+3. Wpisz **Adres**. Zwykle to `http://localhost:11434` dla Ollama, `http://localhost:1234` dla LM Studio i `http://localhost:8000` dla oMLX.
+4. Jeśli serwer wymaga klucza, wpisz go w polu **Klucz API (opcjonalnie)**.
+5. Wybierz **Wczytaj modele** i wskaż jeden albo wpisz jego nazwę.
+6. Wybierz **Sprawdź połączenie**. Działający serwer odpowiada nazwą modelu i czasem odpowiedzi.
+7. Wybierz **Zapisz**.
 
-   | Serwer | Adres |
-   | --- | --- |
-   | Ollama | `http://localhost:11434` |
-   | LM Studio | `http://localhost:1234` |
-   | oMLX | `http://localhost:8000` |
+## Użyj go w miejscu
 
-3. Jeśli Twój serwer o to prosi, wpisz jego **API key (optional)**.
-4. Wpisz nazwę w polu **Model** albo wybierz **Load models** i wskaż jeden z modeli, które oferuje serwer.
-5. Ustaw **Context allowance**.
-6. Wybierz **Test connection**, a potem **Save**.
+Zapisanie serwera jeszcze niczego nie przełącza. Przejdź do miejsca, w którym chcesz z niego korzystać, otwórz Ustawienia › Przetwarzanie, przy pozycji **Wykonawca tekstu** wybierz **Zmień** i wskaż **Lokalny serwer AI**. IndexOne sprawdza serwer stałym testowym poleceniem, które nie zawiera tekstu ze spotkań.
 
-Po zapisaniu sekcja pokazuje **On**, a **Local AI server** staje się jeszcze jednym wyborem w **AI in this workspace**. Wybierz go dla każdej przestrzeni roboczej, w której chcesz go używać; zobacz [AI w każdej przestrzeni roboczej](/docs/ai-models/). Aby przestać go używać, wybierz **Turn off**.
+Jeśli serwer później przestanie odpowiadać, pozostaje AI tego miejsca i nic nie jest wysyłane gdzie indziej. Uruchom serwer ponownie albo [wybierz inne AI](/docs/ai-models/).
 
-Transkrypcja nadal działa na tym Macu z Whisper. Serwer pisze notatki i odpowiedzi.
+## Ustaw limit kontekstu
 
-## Limit kontekstu
+**Limit kontekstu** to ilość tekstu, jaką model może przyjąć naraz, tak jak `num_ctx` w Ollama. Domyślnie wynosi 32 768 tokenów, a minimum to 16 384.
 
-Limit kontekstu (context allowance) to ilość tekstu, jaką model może przeczytać naraz: jego okno kontekstu, tak samo jak `num_ctx` w Ollama. Najmniejsza wartość to 16K (16 384 tokenów), więc żądanie notatki zawsze się mieści; domyślnie jest to 32K.
+- Ollama dostaje tę wartość przy każdym zapytaniu.
+- W innych serwerach załaduj model z oknem co najmniej tej wielkości.
 
-- Ollama dostaje Twój limit kontekstu z każdym żądaniem.
-- W przypadku innych serwerów wczytaj model z oknem o co najmniej takiej wielkości.
+Zbyt długa transkrypcja jest skracana częściami, aby się zmieściła. Większy limit wymaga więcej pamięci, więc zmniejsz go lub wybierz mniejszy model, jeśli serwerowi jej zabraknie.
 
-Długie spotkanie jest streszczane fragment po fragmencie, tak aby zmieściło się w limicie, zamiast być ucinane. Miejsce zostające na transkrypcję jest mierzone na podstawie rzeczywistego żądania, łącznie z wpisanymi przez Ciebie notatkami i powiązanymi notatkami. Jeśli serwer zatrzyma notatkę na limicie długości, IndexOne zgłasza ją jako niekompletną i jej nie zapisuje.
+## Serwer na innym komputerze
 
-## Klucz API
+Serwer pod adresem `localhost` działa na Twoim Macu, więc tekst zostaje na nim. Przy każdym innym adresie IndexOne traktuje serwer jak zewnętrzne AI:
 
-Pole klucza API jest dla serwerów, które o niego proszą, na przykład oMLX z ustawionym kluczem API. Klucz jest przechowywany w Keychain na Twoim Macu, nigdy w ustawieniach IndexOne, i jest wysyłany tylko pod wpisany przez Ciebie adres. Jeśli zmienisz adres, wpisz klucz ponownie. **Remove key** go usuwa.
+- Tekst ze spotkań trafia na tamten komputer. Zanim zapiszesz, musisz zaznaczyć **Wysyłaj tekst spotkań do** z jego nazwą.
+- Adresy e-mail, numery telefonów, numery kart i numery kont bankowych są najpierw maskowane. Imiona i nazwiska są maskowane tylko przy włączonym maskowaniu imion. Zobacz [Maskowanie i przetwarzanie w chmurze](/docs/redaction/).
+- Klucz API można wysłać tylko przez HTTPS.
 
-## Test connection
+IndexOne łączy się tylko z wpisanym adresem. Jeśli serwer przekierowuje na inny, test to sygnalizuje, a Ty samodzielnie wpisujesz nowy adres.
 
-Gdy serwer odpowie, Test connection pokazuje model i czas odpowiedzi, na przykład „Connected · your-model answered in 850 ms”. Gdy coś pójdzie nie tak, mówi, co się stało:
+## Usuń klucz lub serwer
 
-| Komunikat | Co zrobić |
-| --- | --- |
-| Your local AI server didn't answer. | Sprawdź, czy działa oraz czy adres i port są poprawne. |
-| Your local AI server asks for an API key. | Wpisz go w polu API key. |
-| Your local AI server refused the API key. | Skopiuj klucz z ustawień serwera i wpisz go ponownie. |
-| Your local AI server doesn't have this model. | Naciśnij Load models i wybierz jeden z oferowanych. |
-| Your local AI server ran out of memory for this model. | Zmniejsz limit kontekstu albo wybierz mniejszy model. |
-| Your local AI server redirected to another address. | Wpisz adres, na który przekierowuje. |
-| Something answers at this address, but it isn't an Ollama or OpenAI-compatible AI server. | Sprawdź port. |
-| Your local AI server answered with an error. | Przyczynę podaje jego własne okno lub dziennik. |
-
-## Serwer na tym Macu lub w Twojej sieci
-
-Dokąd trafia Twój tekst, zależy wyłącznie od adresu.
-
-- **Na tym Macu** (`localhost`, `127.0.0.1` lub `::1`): nic nie opuszcza Twojego Maca. Wybór w przestrzeni roboczej brzmi „Nothing goes to an outside AI.”
-- **Gdziekolwiek indziej w Twojej sieci**: IndexOne traktuje go jak zewnętrzne AI. Sekcja ostrzega, że tekst spotkań zostanie wysłany do tego hosta, a przed zapisaniem musisz zaznaczyć **Send meeting text to** ten host. Imiona i nazwiska są wcześniej maskowane; zobacz [Redakcja danych](/docs/redaction/).
-
-IndexOne łączy się tylko z adresem, który wpisałeś i potwierdziłeś. Nie podąża za przekierowaniami i nie używa proxy ze środowiska, więc tekst spotkań i klucz API nigdy nie trafiają do innego hosta.
-
-> [!NOTE]
-> Starsze notatki napisane z użyciem dawnego dostawcy Ollama są oznaczone „Ollama on this Mac”. Sekcja Local AI server pojawiła się w [3.17.1](/changelog/#v3.17.1); klucze API i szczegółowe komunikaty testu w [3.17.2](/changelog/#v3.17.2).
+Klucz API jest przechowywany w Pęku kluczy Maca i trafia tylko na adres, z którym został zapisany. **Usuń klucz** go usuwa. **Wyłącz** odłącza serwer, a miejsca, które z niego korzystały, wracają do domyślnego AI.

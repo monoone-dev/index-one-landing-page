@@ -1,58 +1,66 @@
 ---
 title: Projekte
-description: Bringen Sie Notizen, Aufnahmen, Dokumente und Personen auf eine Projektseite, lesen Sie sie durch fünf Ansichten, halten Sie lebende Antworten aktuell und fragen Sie das Projekt.
-keywords: Projekte, Dashboards, Boards, Kacheln, Ansichten, Brief, Überblick, Zusagen, Quellen, Personen, lebende Antwort, Promise ledger, Projekt fragen
+description: Meetings, Notizen, Dokumente und offene Zusagen auf einer Seite sammeln, nach Wunsch anordnen und Ivy zum Material des Projekts befragen.
+keywords: projekte, projektseite, neues projekt, material hinzufügen, zusagen, person, frage an ivy, anordnung ändern, lösen, nach dem projekt fragen, projekt löschen, projects
 ---
 
-Ein Projekt bringt die Dinge, die Ihnen wichtig sind, auf eine Seite und lässt Sie sie durch die Ansicht lesen, die Sie gerade brauchen. Vor 3.1 hießen Projekte Dashboards oder Boards.
-
-Projekte gehören zu On this Mac. Organisationen und Personal haben keine Projekte.
+Ein Projekt ist eine Seite, die Aufnahmen, Notizen und Dokumente zu einem Thema zusammenführt. Projekte gibt es in der Mac-App, unter **Auf diesem Mac**.
 
 ## Ein Projekt erstellen
 
-- Wählen Sie **+** unten in der Seitenleiste und dann **New project**.
-- Oder öffnen Sie Browse › **Projects** und wählen Sie **New project**.
+1. Öffnen Sie in der Seitenleiste **Mehr** und wählen Sie **Projekte**.
+2. Wählen Sie **Neues Projekt**, geben Sie einen Namen ein und wählen Sie **Speichern**.
+3. Wählen Sie auf der Projektseite **Hinzufügen**.
+4. Suchen Sie eine Notiz, eine Aufnahme oder ein Dokument und wählen Sie es aus.
 
-Ein Projekt steht in Ihrem Workspaces-Baum wie ein Ordnerelement, sodass Sie es neben der Arbeit ablegen können, zu der es gehört.
+Sie können auch über **Erstellen** in der Seitenleiste beginnen.
 
-## Kacheln
+![Eine Projektseite mit einer Frage an Ivy, einer Liste von Zusagen, einem Meeting und einem Dokument](shot:dashboard "Ein Projekt auf diesem Mac")
 
-Wählen Sie an einem Projekt **Compose**, um es anzuordnen. **Add tile** öffnet die Palette, und Sie können Kacheln ziehen oder mit Move earlier und Move later umsortieren. Wählen Sie **Done**, wenn Sie fertig sind. Es gibt sieben Arten von Kacheln:
+Beim Hinzufügen wird das Material nicht verschoben. Eine Notiz oder Aufnahme bleibt in ihrem Ordner.
 
-| Kachel | Was sie zeigt |
-| --- | --- |
-| Note | Eine Notiz aus Ihrer Bibliothek mit ihren ersten Zeilen. |
-| Recording | Ein aufgenommenes Meeting: wann es lief, wie lange und sein Audio. |
-| Document | Ein PDF, eine Präsentation oder ein Dokument, das Sie importiert haben. |
-| Person | Wie oft Sie sich treffen und was sie Ihnen noch schuldet. |
-| Promise ledger | Wer was zugesagt hat und ob es pünktlich geklappt hat. |
-| Reminders | Ihre offenen Erinnerungen, die nächste zuerst. |
-| Living answer | Eine gespeicherte Frage mit ihrer letzten Antwort. |
+## Eine Ansicht hinzufügen
 
-Die Kacheln Note, Recording, Document und Person sind Material: das, was das Projekt lesen kann. Die Kacheln Promise ledger, Reminders und Living answer sind Ansichten, die aus diesem Material abgeleitet werden. Sie fügen nichts Neues hinzu, was Ask lesen könnte.
+**Hinzufügen** bietet außerdem Blöcke, die sich selbst aus Ihren Meetings und Notizen füllen:
 
-## Lebende Antworten
+- **Person** zeigt, was über jemanden bekannt ist.
+- **Zusagen** listet Verpflichtungen aus Ihren Meetings auf, mit der Person, die sie gemacht hat, und der Fälligkeit.
+- **Erinnerungen** zeigt die Erinnerungen dieses Mac.
+- **Frage an Ivy** hält eine Frage und ihre Antwort auf der Seite fest.
 
-Eine lebende Antwort ist eine Frage, die das Projekt immer wieder beantwortet, zum Beispiel „What still blocks the release?“. Die Kachel zeigt die Antwort und wann sie beantwortet wurde. **Re-answer** fragt noch einmal, anhand dessen, was das Projekt jetzt lesen kann.
+## Eine Antwort aktuell halten
 
-Kann eine Quelle, auf die sich die Antwort stützte, nicht mehr gelesen werden, zum Beispiel weil Sie ihren Ordner gesperrt haben, hält die Kachel die Antwort zurück, statt eine aus Material zu zeigen, das Sie nicht mehr sehen können.
+Ein Block **Frage an Ivy** zeigt die Antwort und wann sie geschrieben wurde. Er ändert sich nicht von selbst. Wählen Sie **Aktualisieren**, um erneut zu fragen, oder **Jetzt beantworten**, wenn es noch keine Antwort gibt.
 
-## Fünf Ansichten
+Hat die Antwort womöglich Material genutzt, das jetzt gesperrt ist, verbirgt IndexOne sie, bis Sie dieses Material entsperren.
 
-Die Tabs oben in einem Projekt lesen dieselben Kacheln auf unterschiedliche Weise. Keine Ansicht behält eine zweite Kopie von irgendetwas.
+## Nach dem ganzen Projekt fragen
 
-![Die Ansicht Brief eines Projekts mit einer zwischengespeicherten Antwort, einer Karte Needs attention, einer Karte Recent evidence und der Zeile Project boundary](shot:dashboard "Die Ansicht Brief eines Projekts")
+1. Prüfen Sie unter **Nach dem Projekt fragen**, welche Quellen aufgeführt sind.
+2. Wählen Sie **Ivy fragen**.
+3. Tippen Sie Ihre Frage und senden Sie sie.
 
-- **Brief**: die Zusammenfassung. Die angeheftete lebende Antwort, was **Needs attention** braucht (etwa eine verspätete Zusage) und die **Recent evidence**, auf die sich das Projekt stützte.
-- **Overview**: die Kacheln selbst.
-- **Commitments**: jede Zusage und Erinnerung, die das Projekt auflösen kann, mit dem, was noch offen ist.
-- **Sources**: das Material, das das Projekt lesen kann, getrennt von den daraus abgeleiteten Ansichten.
-- **People**: die Personen im Projekt.
+Ivy nutzt die Quellen des Projekts. Gesperrte Elemente bleiben außen vor, und die Seite nennt ihre Anzahl. Die Antwort schreibt die KI aus Einstellungen › Verarbeitung; siehe [Ivy fragen](/docs/ivy/).
 
-Ganz unten sagt die Zeile **Project boundary**, wie viele lesbare Quellen das Projekt hat und wie viele abgeleitete Ansichten. Elemente in einem gesperrten Ordner werden als versiegelt gezählt und ausgelassen. So können Sie „nichts zu berichten“ von „das Projekt kann das Material nicht sehen“ unterscheiden.
+## Die Seite anordnen
 
-## Ein Projekt fragen
+1. Wählen Sie **Anordnung ändern**.
+2. Ziehen Sie einen Block oder nutzen Sie die Schaltflächen, die ihn nach vorn oder hinten verschieben.
+3. Um einen Block von der Seite zu nehmen, wählen Sie **Lösen**. Die Aufnahme, Notiz oder das Dokument bleibt, wo es ist.
+4. Wählen Sie **Fertig**.
 
-Wählen Sie **Ask**, um **Ask this project** zu öffnen. Die Antwort nutzt nur, was im Projekt liegt, nie den Rest Ihrer Bibliothek. Vorgeschlagene Fragen helfen beim Einstieg, etwa „What needs attention?“ oder „Which commitments are still open?“.
+## Ein Projekt umbenennen, anheften oder löschen
 
-Ask nutzt die KI, die Sie für On this Mac in Settings › AI Models gewählt haben. Siehe [Ivy](/docs/ivy/) und [KI-Modelle](/docs/ai-models/).
+Öffnen Sie ⋯ auf der Projektseite, um es umzubenennen oder anzuheften. **Projekt löschen** entfernt die Seite und ihre Anordnung. Die Aufnahmen und Notizen bleiben auf diesem Mac.
+
+## Grenzen
+
+- Projekte gibt es weder in Ihrem persönlichen Konto noch in Organisationen. Um dort an gemeinsamem Material zu arbeiten, nutzen Sie einen Space; siehe [Spaces und Ordner](/docs/workspaces/).
+- Ein Projekt wird nicht mit anderen geteilt.
+- Projekte werden beim Export fürs Web nicht mitgenommen. Siehe [Import und Export](/docs/imports-and-export/).
+
+## Verwandte Seiten
+
+- [Notizen](/docs/notes/)
+- [Aufgaben und Erinnerungen](/docs/tasks-and-reminders/)
+- [Was Ivy nutzen und sich merken kann](/docs/ivy-tools/), einschließlich geplanter Briefs

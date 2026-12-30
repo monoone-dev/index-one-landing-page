@@ -80,6 +80,7 @@ export const docsGroupIcons = [
   'i-lucide-rocket',
   'i-lucide-folder-tree',
   'i-lucide-mic',
+  'i-lucide-notebook-pen',
   'i-lucide-sparkles',
   'i-lucide-plug',
   'i-lucide-settings',

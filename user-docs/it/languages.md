@@ -1,87 +1,70 @@
 ---
-title: Lingue e traduzione
-description: Scegli la lingua delle note, traduci nota e trascrizione di una riunione, traduci i sottotitoli in tempo reale e usa il plugin Languages con il suo glossario.
-keywords: lingue, traduzione, tradurre, lingua delle note, seconda lingua, confronta con l'originale, traduzione in tempo reale, traduzione della trascrizione, glossario, plugin languages, multilingue
+title: Lingue
+description: Imposta la lingua del parlato, delle note e dell’app, traduci una riunione finita o i sottotitoli e insegna a IndexOne i nomi e i termini che usi.
+keywords: lingue, tradurre, traduzione, lingua della nota, lingua parlata, lingua dell’app, glossario, traduzione in diretta, seconda versione, plugin, languages
 ---
 
-IndexOne può scrivere le tue note nella lingua che scegli, qualunque sia la lingua della riunione, e tradurre in seguito la nota e la trascrizione di una riunione. L'originale non viene mai modificato. I sottotitoli in tempo reale possono essere tradotti mentre registri. Il plugin Languages aggiunge una seconda copia di ogni nota, un pulsante della lingua su ogni riunione e un glossario.
+Puoi fare una riunione in una lingua, leggere la nota in un’altra e usare l’app in una terza. Questa pagina mostra dove impostare ciascuna e come tradurre una riunione.
 
-## La lingua delle tue note
+## Impostare le lingue
 
-Settings › Notes › **Notes language** imposta la lingua in cui Ivy scrive le note:
-
-- **Auto — match the meeting**: l'intera nota, titoli compresi, è scritta nella lingua parlata nella riunione.
-- Una lingua: ogni nota è scritta in quella lingua, qualunque cosa sia stata detta.
-
-Questa impostazione è disponibile anche senza il plugin. La trascrizione mantiene la lingua rilevata, oppure quella che hai impostato in Settings › Transcription.
-
-Settings › Notes ha anche un **Workspace glossary**: una grafia per riga, con alias facoltativi dopo il segno di uguale, così i nomi risultano uguali in ogni nota.
-
-## Tradurre una riunione
-
-Qualsiasi riunione con una nota o una trascrizione può essere tradotta in inglese, polacco, tedesco, spagnolo, francese, italiano, portoghese, ucraino, olandese, cinese o giapponese.
-
-1. Apri la nota o la trascrizione della riunione.
-2. Nella barra di traduzione, scegli una lingua e premi **Translate**.
-3. Quando ha finito, un selettore passa tra **Original** e ciascuna traduzione.
-
-- Le traduzioni sono di sola lettura. Passa a Original per modificare la nota.
-- In una trascrizione tradotta, **Show original** mette la riga originale sotto ogni riga tradotta.
-- Quando l'originale cambia, la sua traduzione viene contrassegnata come **Outdated**. **Re-translate** la aggiorna.
-- Ogni lingua si può eliminare da sola con il pulsante del cestino.
-- Le traduzioni vengono conservate con la riunione e si bloccano e sbloccano insieme alla sua cartella.
-
-La traduzione usa l'IA scelta per il workspace in Settings › AI Models, con le stesse impostazioni di privacy e la stessa oscuratura delle note.
-
-## Traduzione in tempo reale
-
-Durante una registrazione, apri il menu **Translate** in alto nel pannello Live transcript e scegli una lingua. Ogni riga dei sottotitoli riceve la sua traduzione sotto. Scegli **Translate: Off** per fermarla.
-
-Con un'IA sul dispositivo, la traduzione in tempo reale non può funzionare insieme ai sottotitoli in tempo reale. IndexOne lo segnala, e la trascrizione finale viene tradotta dopo che hai fermato la registrazione.
-
-## Il plugin Languages
-
-Il plugin gratuito Languages funziona sul Mac e sul web, per te o per un'intera organizzazione. Installalo da **Plugins** nella barra a sinistra: devi aver effettuato l'accesso. Vedi [Plugins](/docs/plugins/).
-
-Le sue impostazioni si trovano in Settings, sotto Plugins › Languages:
-
-| Impostazione | Cosa fa |
+| Per cambiare | Vai in |
 | --- | --- |
-| Notes language | La stessa impostazione di Settings › Notes. |
-| Also write every note in | Una seconda copia di ogni nota, scritta contemporaneamente in un'altra lingua. Scegli None per disattivarla. |
-| Quick languages | Le lingue elencate per prime quando traduci. |
-| Translate the transcript too | Ogni riga della trascrizione riceve la sua traduzione, con l'originale accanto. |
-| Glossary | Nomi e termini che Ivy lascia invariati o traduce come vuoi tu. |
+| La lingua parlata dalle persone | Impostazioni › Audio e interlocutori › **Lingua parlata** |
+| La lingua in cui Ivy scrive le note | Impostazioni › Note e modelli › **Lingua della nota** |
+| La lingua dell’app | Impostazioni › Aspetto e scorciatoie |
 
-### Per ogni registrazione
+**Lingua parlata** può riconoscere la lingua da sola. Se la trascrizione esce nella lingua sbagliata, scegli la tua dall’elenco.
 
-La schermata Record ottiene una riga **Note language**. Imposta la lingua della nota di quella singola registrazione e mostra quella che usi di solito.
+**Lingua della nota** è impostata in base alla riunione. Puoi invece scegliere inglese, polacco, tedesco, spagnolo, francese, italiano, portoghese, ucraino o olandese. Per cambiarla in una sola riunione, scegli **Altro** nella schermata di registrazione prima di iniziare.
 
-### Su una riunione
+## Tradurre una riunione finita
 
-Il plugin aggiunge alla nota un pulsante della lingua:
+Questi passaggi valgono per l’app per Mac senza il plugin Lingue.
 
-- **Read in** elenca l'originale e tutte le lingue della riunione, compresa la tua seconda copia.
-- **Translate to another language…** traduce la riunione più tardi. La nuova lingua viene aggiunta al pulsante, e puoi tradurre anche la trascrizione.
-- **Compare with original** mostra una traduzione e l'originale affiancati.
+1. Apri la riunione e scegli **⋯** › **Dettagli, tag e lingue**.
+2. Apri la scheda **Nota di Ivy** o **Trascrizione**, secondo cosa vuoi tradurre.
+3. Scegli una lingua e seleziona **Traduci**.
+4. Passa dall’originale alla traduzione quando vuoi.
 
-Un banner sopra una nota tradotta indica da quale lingua è stata tradotta. Una traduzione segue le modifiche dell'originale e si aggiorna quando questo cambia.
+Qui sono disponibili anche cinese e giapponese, oltre alle nove lingue sopra.
 
-### Glossario
+Non puoi modificare una traduzione. Se cambi l’originale, la traduzione viene segnata come **Non aggiornata**. Scegli **Traduci di nuovo** per aggiornarla.
 
-Usa **Add term** per aggiungere un nome o un termine. Per ciascuno, scegli di lasciarlo com'è (**Never translate**) oppure indica la parola da usare in una lingua. Le traduzioni mostrano "glossary applied" quando è stato usato.
+La traduzione è fatta dall’AI scelta per quel luogo. Se è Claude Code o Codex, il testo lascia il tuo Mac. Vedi [Scegliere la tua AI](/docs/ai-models/).
 
-### In un'organizzazione
+## Tradurre i sottotitoli in diretta
 
-Proprietari e amministratori impostano le lingue per l'intera organizzazione nelle sue impostazioni:
+1. Avvia una registrazione sul Mac.
+2. Scegli **⋯** › **Mostra tutti i sottotitoli**.
+3. Apri il menu **Traduci: disattivato** e scegli una lingua.
 
-- **Notes language** sostituisce l'impostazione personale dei membri all'interno dell'organizzazione. I membri vedono "Notes in (language) — set by (organization)" nelle proprie impostazioni.
-- **Also write every note in** aggiunge una seconda copia per l'intera organizzazione.
-- **Members can translate for themselves** decide se i membri possono aggiungere le proprie traduzioni.
-- L'organizzazione può avere un proprio glossario, usato insieme al tuo.
+Il luogo deve usare Claude Code o Codex, e i sottotitoli vengono inviati a quello strumento durante la riunione. Non funziona quando il luogo usa un modello sul tuo Mac, come Ivy su questo Mac. In quel caso IndexOne traduce la trascrizione finale dopo che hai fermato la registrazione.
 
-## Pagine correlate
+## Insegnare a IndexOne le tue parole
 
-- [Recording and transcription](/docs/recording/)
-- [AI models](/docs/ai-models/)
-- [Redaction](/docs/redaction/)
+Nomi e termini di prodotto vengono spesso capiti male. Aggiungili al glossario:
+
+1. Apri Impostazioni › Note e modelli.
+2. Sotto **Glossario**, scegli **Aggiungi parola**.
+3. Scrivi la grafia corretta. Aggiungi le altre forme che vedi nelle trascrizioni, separate da virgole. Per esempio, la parola «Kestrel» con le altre forme «Kestral, Castrel».
+
+## Avere ogni nota in due lingue
+
+Il plugin gratuito Lingue aggiunge una seconda versione di ogni nota, per esempio in polacco accanto all’inglese. Funziona in Personale e nelle organizzazioni, su Mac e sul web. Non è disponibile in «Su questo Mac».
+
+1. Scegli **Plugin** nella barra laterale, apri **Lingue** e installalo.
+2. Nelle impostazioni del plugin, imposta **Lingua della nota** e **Seconda versione**.
+3. Attiva **Includi la trascrizione** se vuoi tradurre anche la trascrizione.
+
+In una riunione, usa il pulsante della lingua per cambiare cosa leggi, per **Traduci in un’altra lingua…** o per **Confronta con l’originale**. La traduzione si aggiorna quando modifichi l’originale.
+
+Per cambiare le lingue di una sola registrazione, scegli **Altro** nella schermata di registrazione.
+
+### Mantenere coerenti i termini
+
+In **Il mio glossario**, scegli **Aggiungi termine**. Segna il termine come **Non tradurre mai**, oppure indica la parola da usare in ogni lingua.
+
+### In un’organizzazione
+
+Un amministratore imposta la lingua predefinita delle note, la seconda versione, **Chi può tradurre** e il **Glossario del team**. Il glossario del team si aggiunge al tuo.

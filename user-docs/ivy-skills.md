@@ -1,65 +1,70 @@
 ---
 title: Ivy skills
-description: Ivy skills shape how Ivy writes your notes and answers your questions. Install them, write your own, try them on a note and share them.
-keywords: ivy skills, skills, my skills, community, share a skill, note style, answer style, skill shelf, rewrite, recording bar, ask ivy, organization skills, sign in
+description: Turn on ready-made skills that change how Ivy writes notes and answers, write your own instructions, try them on a note and share them.
+keywords: ivy skills, skills, my skills, catalog, community skills, share a skill, note style, answer style, used skills, organization skills, skill limit, own instructions
 ---
 
-Ivy skills change how Ivy writes: the style and form of your meeting notes and of its answers in Ask. A skill never changes what a note says. Ivy still sticks to what was said in the meeting, keeps decisions and commitments as they were, and writes in the language you chose. Skills arrived in [3.19](/changelog/#v3.19.0).
+A skill is a set of instructions about style and layout. It changes how Ivy writes your meeting notes, how it answers questions, or both.
 
-## Before you start
+## Turn on a skill
 
-- **Sign in.** Ivy skills come from the IndexOne catalog, so you browse and install them with your IndexOne account. Signed out, no skill applies.
-- **Choose your AI.** Skills are designed to guide notes and answers written with Ivy in the cloud. Ivy on this Mac also receives your skills, but its smaller model may not follow them reliably. The AI for each place is set in Settings › AI Models; see [AI models](/docs/ai-models/).
+1. Open **Ask Ivy** and choose **Skills**. Settings › Ivy skills opens the same page.
+2. In **Catalog**, search or filter by **All**, **Notes** or **Ivy's answers**.
+3. Open a skill. Many show a sample note without the skill and with it.
+4. Choose **Turn on** and pick where it should work: on this Mac, in your account or in an organization. Only an organization's admins can turn a skill on for everyone.
 
-## Browse skills
+The skill applies to the next note or answer. Notes that are already written stay as they are.
 
-Open **Plugins** in the left rail. In **Discover**, the **Ivy skills** filter shows only skills; **All** shows plugins and skills together. Open a skill to see its page:
+Up to five skills can work at once in one place. When you reach the limit, IndexOne asks you to turn one off first.
 
-- **What it does**, in a few lines.
-- **See the difference**: the same sample meeting, once without the skill and once with it.
-- Where it is installed, if it is.
+## See which skills are on
 
-A skill has nothing to set up. Once it is on, it works by itself.
+The **Active** tab lists the skills that work where you are now. In an organization, the skills its admins turned on come first and your own are added to them. A skill marked **Set by an admin** can be turned off only by an admin, for everyone.
 
-## Install a skill
+A meeting note lists its **Used skills**. To write an older note again, open the meeting, choose ⋯ › **New version of the note** and then **Re-summarize**. You compare both versions before anything is replaced.
 
-Choose **Install** and pick where it should work: **On this Mac**, **Personal** or one of your organizations. A skill works only in the places you install it, and you can add it to more places later. Only an organization's admins can install skills for that organization, and then they apply to every member.
+> [!IMPORTANT]
+> Ivy on this Mac applies only skills from IndexOne. Your own skills and community skills need Ivy in the cloud. Choose the AI in Settings › Processing; see [Choose your AI](/docs/ai-models/).
 
-Notes already written don't change. To apply your skills to an older note, use **Rewrite** on the note, described below.
+## Write your own skill
 
-## Your skills in this place
+You need to be signed in.
 
-At the top of Plugins, **Your skills in** (On this Mac, Personal or the organization) lists the skills in force where you are working, with who turned each one on:
+1. On the **Mine** tab, create a skill.
+2. Give it a name of up to 60 characters. A description is optional.
+3. Fill in **How to write notes?**, **How to answer questions?** or both. Each holds up to 4,000 characters.
+4. Under **Try it on your note**, pick a meeting that has a transcript and choose **Try it**. Ivy writes a trial note and the original doesn't change.
+5. Choose **Save privately**.
+6. Turn the skill on. Until you do, it is only saved.
 
-- **You**: a skill you installed. Turn it off with its switch.
-- **Organization … · for everyone**: an organization skill you can turn off for everyone, because you are an admin.
-- **Organization … · turned on by an admin**: an organization skill shown with a lock. Only its admins can turn it off.
+The trial runs in the cloud on a meeting from your account, with a limited number per hour. It shows notes only.
 
-## Write your own skills
+A skill can't change the language of a note or its facts. Names, numbers and deadlines stay as they were in the conversation.
 
-Open **My skills** to create a skill, edit it and turn it on or off. A skill can be private, so only you see it, or disabled while you work on it.
+## Share a skill
 
-Before you turn a skill on, try it on a note from your account. IndexOne shows the result and leaves the original note as it was.
+Open your skill and choose who can see it:
 
-## Share and discover skills
+- **Only you**: nobody else sees or installs it.
+- **Anyone with the link**: people with the link can read its text and install it. It is not in the store.
+- **"Community" shelf**: everyone sees it in the store, with ratings.
 
-- **Share** a skill with a link, or put it on the community shelf. Before anyone installs a shared skill, they can read its instructions.
-- Skill pages show a verified badge, how many people installed the skill and its rating.
-- You can rate a shared skill or report one that looks wrong. When a newer version appears, you can review it before you update.
-- To list a skill in the store, submit it for review.
+The first time you share, you choose a public nickname. Others don't see your name, email or organization. Later changes reach people only when you publish them.
 
-## Where you see skills at work
+> [!WARNING]
+> Anyone who can open a shared skill can read its full text. Leave out client names and anything confidential.
 
-Skills show up as small chips with Ivy's icon:
+## Use a community skill
 
-- **The recording bar**: "The note will be written by Ivy with skills:" lists the skills of the place you are recording to. The list stays the same for the whole recording.
-- **A meeting note**: "Written by Ivy with skills:" names the skills a note was written with. **Rewrite** writes the note again with the skills that are on today.
-- **Ask Ivy**: next to the question field, the chips name the skills that shape Ivy's answers there. Click one to open your skills in Plugins.
+Community skills are written by other people. A skill marked **Unverified** has not been checked by IndexOne, so read **What exactly it tells Ivy** before you install it.
 
-A meeting uses the skills of the place it lives in, and a recording uses those of the place you record to.
+- **The author can't see your notes.** The skill reads and sends nothing.
+- **You decide about updates.** Your version stays until you accept a new one.
+- **Make my own copy** gives you a version you can edit. You can have up to 50 skills of your own.
+- **Report this skill** tells IndexOne about a problem. The author doesn't see who reported it.
 
 ## Related pages
 
-- [Plugins](/docs/plugins/): installing, places and organization plugins.
-- [Meet Ivy](/docs/ivy/)
-- [Notes and the editor](/docs/notes/)
+- [Plugins](/docs/plugins/)
+- [Ask Ivy](/docs/ivy/)
+- [Notes](/docs/notes/)

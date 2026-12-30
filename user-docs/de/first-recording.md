@@ -1,71 +1,59 @@
 ---
 title: Ihre erste Aufnahme
-description: Vom ersten Start bis zur fertigen Meeting-Notiz: Einrichtung, Aufnahme-Bildschirm, schwebende Leiste, spätere Verarbeitung und der Ort Ihrer neuen Notiz.
-keywords: erste aufnahme, schnellstart, einrichtung, erfassen, aufnehmen, speichern unter, schwebende leiste, später verarbeiten, einwilligung, tastenkürzel
+description: Einrichtung durchlaufen, kurze Testaufnahme machen und die fertige Notiz öffnen. Mit Sprachmodell, macOS-Berechtigungen und Fundorten.
+keywords: erste aufnahme, einrichtung, onboarding, schnellstart, sprachmodell, berechtigung, mikrofon, einwilligung, aufnahme starten, beenden, erste notiz
 ---
 
-Diese Seite führt Sie vom ersten Start bis zur fertigen Notiz. Das dauert nur wenige Minuten, die meiste Zeit davon der einmalige Download des Sprachmodells.
+Diese Seite führt Sie vom ersten Start bis zur fertigen Notiz. Die meiste Zeit geht in einen einzigen Download: das Modell, das Sprache in Text umwandelt.
 
-## Erster Start
+## Die Einrichtung durchlaufen
 
-![Die Willkommenskarte beim ersten Start mit dem Text Welcome to IndexOne und der Schaltfläche Get started](shot:onboarding "Die Willkommenskarte beim ersten Start")
+Öffnen Sie IndexOne und wählen Sie **Los geht’s**.
 
-Beim ersten Start öffnet sich eine kurze Einrichtung. Wählen Sie **Get started** und dann:
+1. **Wähl dein Transkriptionsmodell.** Wählen Sie die Sprache, die Sie in Meetings sprechen, oder **Automatisch erkennen**. Behalten Sie die empfohlene Qualität und wählen Sie **Modell laden**. Sie laden es nur einmal herunter.
+2. **Wählen Sie, wer Ihre Notizen und Antworten schreibt.** Mit **Ivy auf diesem Mac** bleibt der Text auf Ihrem Mac. **Claude Code** und **Codex** erhalten den Text, nachdem IndexOne E-Mail-Adressen, Telefonnummern, Kartennummern und Kontonummern entfernt hat. Sie können das später unter Einstellungen › Verarbeitung ändern.
+3. **Ivy aktivieren.** Zwei kleine Modelle helfen Ivy, sich Fakten über Sie zu merken und Ihre Notizen nach Bedeutung zu durchsuchen. Beide laufen auf Ihrem Mac. Wählen Sie **Vorerst überspringen**, wenn Sie sie noch nicht möchten.
+4. **Abschließen.** Die letzte Karte zeigt die wichtigsten Kurzbefehle. Wählen Sie **Aufnahme starten**, um die Einrichtung zu schließen. Damit beginnt noch keine Aufnahme.
 
-1. **Choose your transcription model.** Whisper wandelt Sprache auf Ihrem Mac in Text um. Wählen Sie die Sprache Ihrer Meetings (oder Auto-detect) und eine Qualität, dann **Download model**. Der Download geschieht einmal. Ein kleines Zusatzmodell für Live-Untertitel wird mitgeladen.
-2. **AI on this Mac.** Legen Sie fest, wer in On this Mac Ihre Notizen und Antworten schreibt: **Ivy on this Mac** (wird auf diesem Mac erstellt, nichts geht an eine externe KI), **Claude Code** oder **Codex**. Bei Claude Code oder Codex findet die Transkription weiterhin auf Ihrem Mac statt, und der Text wird geschwärzt, bevor er hinausgeht. Sie können das später unter Settings › AI Models ändern.
-3. **Enable Ivy.** Zwei kleine, optionale Modelle lassen Ivy sich Fakten über Sie merken und Ihre Notizen nach Bedeutung durchsuchen, alles auf Ihrem Mac. Sie können das überspringen und später auf der Ivy-Seite nachholen.
-4. **You're all set.** Die letzte Karte listet die unten stehenden Tastenkürzel auf. Wählen Sie **Start recording**, um zum Aufnahme-Bildschirm zu gelangen.
+Wenn Sie nicht angemeldet sind, fragt IndexOne danach, wo Sie arbeiten möchten. Wählen Sie **Auf diesem Mac**, um ohne Konto weiterzumachen. Sie können sich später anmelden.
 
-## Bevor Sie aufnehmen
+## Eine Testaufnahme machen
 
-Beim ersten Start einer Aufnahme bittet IndexOne Sie, die Beteiligten zu informieren: Alle im Meeting müssen wissen, dass aufgenommen wird. Sagen Sie es ihnen bei jeder Aufnahme. IndexOne zeigt diesen Hinweis nur einmal.
+Probieren Sie es vor einem echten Meeting mit einer Minute Ihrer eigenen Stimme aus.
 
-Um die anderen Teilnehmer aufzunehmen, schalten Sie **Capture system audio** in Settings › Audio & Capture ein und erteilen Sie in macOS die Berechtigung **Screen & System Audio Recording**. Tragen Sie Kopfhörer, damit ihre Stimmen nicht auf Ihre Mikrofonspur gelangen.
+1. Wählen Sie **Meeting aufnehmen** in der Seitenleiste.
+2. Kreuzen Sie **Die Teilnehmenden wissen von der Aufnahme und wer Zugriff erhält.** an. Das tun Sie jedes Mal, wenn Sie von diesem Bildschirm aus starten.
+3. Wählen Sie **Aufnahme starten**. Beim ersten Mal erinnert IndexOne Sie daran, die anderen zu informieren. Wählen Sie **Ich sage Bescheid**.
+4. Wenn macOS nach Zugriff auf das Mikrofon fragt, erlauben Sie ihn.
+5. Sagen Sie ein paar Sätze. Zum Beispiel: „Wir schicken den Entwurf am Freitag. Nächste Woche wählen wir den Ort aus.“
+6. Wählen Sie **Beenden** in der roten Leiste oben.
 
-## Der Aufnahme-Bildschirm
+![Der Aufnahmebildschirm mit dem Bestätigungsfeld und der Schaltfläche zum Starten der Aufnahme](shot:record-setup "Kreuzen Sie das Feld an, um die Schaltfläche zum Starten freizuschalten")
 
-Öffnen Sie ihn mit **Capture** unten in der Seitenleiste, oder drücken Sie `⌘R`, um die Aufnahme zu starten und zu beenden.
+## Die Notiz öffnen
 
-Über **Start recording** zeigt die Zeile **Saves to** drei Angaben in einer Zeile:
+IndexOne sichert die Aufnahme und schreibt dann das Transkript und die Notiz. Währenddessen können Sie die App weiter nutzen.
 
-- **Wo die Aufnahme gespeichert wird.** On this Mac, Personal oder ein Space in einer Ihrer Organisationen. Klicken Sie darauf, um zu wählen. Ohne Anmeldung wird nur On this Mac angeboten. Siehe [Organisationen und Personal](/docs/organizations/).
-- **Ein Verarbeitungs-Abzeichen.** Es zeigt, wer Transkript und Notiz erstellt, zum Beispiel **Ivy on this Mac** oder **Ivy on the web**. Fahren Sie mit der Maus darüber, um Details zu sehen.
-- **Die verbleibende Zeit.** On this Mac zeigt, wann die Aufnahme von selbst endet, zum Beispiel „stops at 4:00:00“: Dort dauert eine Aufnahme höchstens vier Stunden. Bei einem Ort in Ihrem Konto sehen Sie außerdem, wie viel Speicher frei ist.
+1. Wählen Sie **Gesichertes Meeting öffnen**. Sie finden es auch unter **Meetings** in der Seitenleiste.
+2. Lesen Sie den Tab **Transkript** und prüfen Sie, ob die Wörter stimmen.
+3. Öffnen Sie den Tab **Ivy-Notiz**, um die Notiz zu lesen.
 
-Läuft eine Meeting-App, bietet der Aufnahme-Bildschirm möglicherweise an, die Aufnahme für Sie zu starten.
+Stimmt etwas im Transkript nicht? Prüfen Sie Sprache und Modell unter Einstellungen › Ton und Sprecher.
 
-![Eine laufende Aufnahme: der Notiz-Editor, das Panel mit dem Live-Transkript, die Abzeichen On this Mac und Ivy on this Mac sowie Ask Ivy und Process later am unteren Rand](shot:hero-record "Aufnahme: links Ihre Notizen, rechts die Live-Untertitel")
+## Vor Ihrem ersten Call
 
-Während der Aufnahme zeigt die obere Leiste die Zeit, den Speicherort, das Verarbeitungs-Abzeichen und die verbleibende Zeit. Schreiben Sie Ihre eigenen Notizen in den Editor. Ivy nutzt sie, um die Zusammenfassung zu gestalten. Live-Untertitel erscheinen im Transkript-Panel, getrennt nach **Me** (Ihr Mikrofon) und **Others** (Systemton). Unten können Sie Ihr Mikrofon stummschalten und **Ask Ivy** zum bisherigen Meeting fragen. Alles zu diesem Bildschirm finden Sie unter [Aufnahme](/docs/recording/).
+Um die anderen Personen in einem Call aufzunehmen, muss IndexOne den Ton Ihres Mac hören.
 
-## Die schwebende Leiste
+1. Öffnen Sie Einstellungen › Ton und Sprecher.
+2. Wählen Sie neben **Systemaudio** die Option **Prüfen**.
+3. Wenn macOS fragt, erlauben Sie IndexOne die **Bildschirm- & Systemaudioaufnahme**.
+4. Setzen Sie Kopfhörer auf, damit Ihr Mikrofon die anderen Stimmen nicht mit aufnimmt.
 
-Wählen Sie **Pop out** oder drücken Sie in jeder App `⌘⇧R`, um die kleine schwebende Aufnahmeleiste zu öffnen. Sie zeigt, wo die Aufnahme gespeichert wird, das Verarbeitungs-Abzeichen und die verbleibende Zeit, und hat dieselben Stopp-Schaltflächen wie der Aufnahme-Bildschirm. IndexOne hat außerdem ein Symbol in der Menüleiste.
+> [!TIP]
+> Drücken Sie in jeder App `⌘⇧R`, um eine kleine Aufnahmeleiste über Ihrem Call einzublenden.
 
-## Beenden: jetzt oder später
+## Wie es weitergeht
 
-Sie können auf zwei Arten beenden:
-
-- **Die Stopp-Schaltfläche** erstellt die Notiz sofort: Das Transkript wird fertiggestellt, und Ivy schreibt eine strukturierte Notiz.
-- **Process later** (eine kleine Symbolschaltfläche neben den anderen Bedienelementen; in der Leiste **Later**) beendet die Aufnahme und legt sie in die Warteschlange auf diesem Mac. Nutzen Sie das, wenn Sie Ihren Mac für etwas anderes brauchen.
-
-Aufnahmen, die Sie später verarbeiten, warten unter Browse › **Processing queue**. **Process now** verarbeitet die ausgewählten, **Process all** verarbeitet alle. Bei einer Aufnahme, die nicht verarbeitet werden konnte, steht der Grund, und es gibt **Retry** oder **Remove**.
-
-> [!NOTE]
-> Process later wird nicht angeboten, wenn eine Aufnahme auf dem IndexOne-Server verarbeitet wird (Ivy on the web).
-
-## Wo die Notiz erscheint
-
-Wenn Sie beenden, zeigt IndexOne **Recording complete** mit dem Ort des Meetings. Eine neue Aufnahme in On this Mac ist zunächst nicht einsortiert. Sie erscheint in der Seitenleiste unter **Inbox › Meetings** und unter Browse › **Meetings**. Wählen Sie **Open saved meeting**, um sie zu lesen, oder **Move recording**, um sie in einen Ordner zu legen. Eine Aufnahme in Personal oder einer Organisation erscheint in dem Space, den Sie gewählt haben. Siehe [Workspaces und Ordner](/docs/workspaces/).
-
-Im Meeting können Sie die Notiz und das Transkript lesen, [Ivy dazu fragen](/docs/ivy/) oder sie kopieren und als Markdown oder PDF speichern. Siehe [Notizen](/docs/notes/).
-
-## Tastenkürzel
-
-| Tastenkürzel | Was es tut |
-| --- | --- |
-| `⌘R` | Aufnahme starten oder beenden |
-| `⌘⇧R` | Die schwebende Aufnahmeleiste öffnen, aus jeder App |
-
-Mehr unter [Tastenkürzel](/docs/shortcuts/).
+- [Ein Meeting aufnehmen](/docs/recording/) erklärt Notizen während des Meetings, späteres Verarbeiten und Zeitlimits.
+- [Meetings](/docs/meetings/) zeigt, was Sie mit einem fertigen Meeting tun können.
+- [Sprachen](/docs/languages/) hilft, wenn Sie in einer Sprache sprechen und in einer anderen schreiben.

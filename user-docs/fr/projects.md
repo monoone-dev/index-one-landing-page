@@ -1,58 +1,66 @@
 ---
-title: Projects
-description: Réunissez notes, enregistrements, documents et personnes sur une page de projet, lisez-la sous cinq angles et interrogez le projet.
-keywords: projets, tableaux de bord, boards, tuiles, angles, brief, vue d'ensemble, engagements, sources, personnes, réponse vivante, registre des promesses, interroger un projet
+title: Projets
+description: Rassemblez réunions, notes, documents et promesses en cours sur une page, disposez-les à votre façon et interrogez Ivy sur leur contenu.
+keywords: projets, page de projet, nouveau projet, ajouter, promesses, personne, question pour ivy, disposition, détacher, interroger le projet, supprimer, projects
 ---
 
-Un projet rassemble sur une même page ce qui compte pour vous, puis vous laisse le lire sous l'angle dont vous avez besoin. Avant la version 3.1, les projets s'appelaient des dashboards ou des boards.
-
-Les projets font partie de On this Mac. Les organisations et Personal n'ont pas de projets.
+Un projet est une page qui rassemble les enregistrements, notes et documents d’un même sujet. Les projets fonctionnent dans l’app Mac, dans « Sur ce Mac ».
 
 ## Créer un projet
 
-- Choisissez **+** en bas de la barre latérale, puis **New project**.
-- Ou ouvrez Browse › **Projects** et choisissez **New project**.
+1. Dans la barre latérale, ouvrez **Plus** et choisissez **Projets**.
+2. Choisissez **Nouveau projet**, saisissez un nom et choisissez **Enregistrer**.
+3. Sur la page du projet, choisissez **Ajouter**.
+4. Cherchez une note, un enregistrement ou un document et sélectionnez-le.
 
-Un projet se place dans votre arborescence Workspaces comme un dossier, ce qui vous permet de le ranger à côté du travail auquel il appartient.
+Vous pouvez aussi partir de **Créer** dans la barre latérale.
 
-## Tuiles
+![La page d’un projet avec une question pour Ivy, une liste de promesses, une réunion et un document](shot:dashboard "Un projet sur ce Mac")
 
-Choisissez **Compose** sur un projet pour l'organiser. **Add tile** ouvre la palette, et vous pouvez faire glisser les tuiles, ou utiliser Move earlier et Move later, pour les réordonner. Choisissez **Done** quand vous avez terminé. Il existe sept types de tuiles :
+Ajouter un élément ne le déplace pas. Une note ou un enregistrement reste dans son dossier.
 
-| Tuile | Ce qu'elle montre |
-| --- | --- |
-| Note | Une note de votre bibliothèque, avec ses premières lignes. |
-| Recording | Une réunion enregistrée : quand elle a eu lieu, sa durée et son audio. |
-| Document | Un PDF, une présentation ou un document que vous avez importé. |
-| Person | À quelle fréquence vous la rencontrez, et ce qu'elle vous doit encore. |
-| Promise ledger | Qui s'est engagé à quoi, et si cela a été tenu à temps. |
-| Reminders | Vos rappels en cours, les plus proches en premier. |
-| Living answer | Une question enregistrée avec sa dernière réponse. |
+## Ajouter une vue
 
-Les tuiles Note, Recording, Document et Person sont de la matière : ce que le projet peut lire. Les tuiles Promise ledger, Reminders et Living answer sont des vues dérivées de cette matière ; elles n'ajoutent rien de nouveau qu'Ask puisse lire.
+**Ajouter** propose aussi des blocs qui se remplissent à partir de vos réunions et de vos notes :
 
-## Réponses vivantes
+- **Personne** montre ce que l’on sait d’une personne.
+- **Promesses** liste les engagements pris en réunion, avec leur auteur et leur échéance.
+- **Rappels** affiche les rappels de ce Mac.
+- **Question pour Ivy** garde sur la page une question et sa réponse.
 
-Une réponse vivante est une question à laquelle le projet continue de répondre, par exemple « Qu'est-ce qui bloque encore la livraison ? ». La tuile montre la réponse et le moment où elle a été donnée. **Re-answer** pose la question de nouveau à partir de ce que le projet peut lire maintenant.
+## Garder une réponse à jour
 
-Si une source sur laquelle la réponse s'appuyait ne peut plus être lue, par exemple parce que vous avez verrouillé son dossier, la tuile retient la réponse au lieu d'en montrer une tirée d'un contenu que vous ne voyez plus.
+Un bloc **Question pour Ivy** montre la réponse et la date de sa rédaction. Il ne change pas tout seul. Choisissez **Actualiser** pour reposer la question, ou **Répondre maintenant** s’il n’y a pas encore de réponse.
 
-## Cinq angles
+Si la réponse a pu s’appuyer sur des éléments désormais verrouillés, IndexOne la masque jusqu’à ce que vous les déverrouilliez.
 
-Les onglets en haut d'un projet lisent les mêmes tuiles de différentes manières. Aucun angle ne garde de seconde copie de quoi que ce soit.
+## Interroger tout le projet
 
-![L'angle Brief d'un projet avec une réponse en cache, une carte Needs attention, une carte Recent evidence et la ligne de limite du projet](shot:dashboard "L'angle Brief d'un projet")
+1. Sous **Interroger le projet**, vérifiez les sources listées.
+2. Choisissez **Demander à Ivy**.
+3. Saisissez votre question et envoyez-la.
 
-- **Brief** : la lecture résumée. La réponse vivante épinglée, ce qui demande de l'**attention** (**Needs attention**, comme une promesse en retard) et les éléments récents (**Recent evidence**) sur lesquels le projet s'est appuyé.
-- **Overview** : les tuiles elles-mêmes.
-- **Commitments** : chaque promesse et chaque rappel que le projet peut résoudre, avec ce qui reste ouvert.
-- **Sources** : la matière que le projet peut lire, à part des vues qui en sont dérivées.
-- **People** : les personnes du projet.
+Ivy utilise les sources du projet. Les éléments verrouillés sont écartés, et la page indique combien. La réponse est rédigée par l’IA définie dans Réglages › Traitement ; consultez [Demander à Ivy](/docs/ivy/).
 
-En bas, la ligne **Project boundary** indique combien de sources lisibles le projet possède et combien de vues dérivées. Les éléments d'un dossier verrouillé sont comptés comme scellés et exclus. Vous pouvez ainsi distinguer « rien à signaler » de « le projet ne voit pas la matière ».
+## Disposer la page
 
-## Interroger un projet
+1. Choisissez **Modifier la disposition**.
+2. Faites glisser un bloc, ou utilisez les boutons qui l’avancent ou le reculent.
+3. Pour retirer un bloc de la page, choisissez **Détacher**. L’enregistrement, la note ou le document reste à sa place.
+4. Choisissez **Terminé**.
 
-Choisissez **Ask** pour ouvrir **Ask this project**. La réponse n'utilise que ce qui se trouve dans le projet, jamais le reste de votre bibliothèque. Des questions suggérées vous aident à démarrer, comme « What needs attention? » ou « Which commitments are still open? ».
+## Renommer, épingler ou supprimer un projet
 
-Ask utilise l'IA que vous avez choisie pour On this Mac dans Settings › AI Models. Voir [Ivy](/docs/ivy/) et [Modèles d'IA](/docs/ai-models/).
+Ouvrez ⋯ sur la page du projet pour le renommer ou l’épingler. **Supprimer le projet** retire la page et sa disposition. Les enregistrements et les notes restent sur ce Mac.
+
+## Limites
+
+- Les projets ne sont pas disponibles dans votre compte personnel ni dans les organisations. Pour y travailler sur des éléments partagés, utilisez un espace ; consultez [Espaces et dossiers](/docs/workspaces/).
+- Un projet n’est pas partagé avec d’autres personnes.
+- Les projets ne sont pas inclus dans un export pour le web. Consultez [Importation et export](/docs/imports-and-export/).
+
+## Pages associées
+
+- [Notes](/docs/notes/)
+- [Tâches et rappels](/docs/tasks-and-reminders/)
+- [Ce qu’Ivy peut utiliser et retenir](/docs/ivy-tools/), dont les briefs programmés

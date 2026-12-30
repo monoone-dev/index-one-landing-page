@@ -1,59 +1,53 @@
 ---
 title: Plugins
-description: Parcourez et installez les plugins IndexOne depuis l’écran Plugins, choisissez où chacun fonctionne et retrouvez ses réglages dans Settings.
-keywords: plugins, écran plugins, installer, désinstaller, screen recording, languages, study notes, meeting bot, organisation, administrateurs, personal, on this mac, discover, installed
+description: Ajoutez l’enregistrement d’écran, des notes en d’autres langues, des notes d’étude ou un bot Google Meet, et choisissez les lieux de chaque plugin.
+keywords: plugins, installer, désinstaller, catalogue, installations, enregistrement d’écran, langues, notes d’étude, bot de réunion, organisation, administrateur
 ---
 
-Les plugins ajoutent des fonctions à IndexOne, pour vous ou pour toute une organisation. Ils ont leur propre écran, accessible depuis la barre de gauche, et chacun ne fonctionne que dans les endroits où vous l’installez.
+Les plugins ajoutent des fonctions à IndexOne. Vous installez chacun dans les lieux où vous le voulez : « Sur ce Mac », votre lieu Personnel ou une organisation.
 
-## L’écran Plugins
+## Installer un plugin
 
-Ouvrez-le avec le bouton **Plugins** près du bas de la barre de gauche. Il propose deux vues :
+1. Cliquez sur **Extensions** dans la barre latérale. L’onglet **Catalogue** liste ce que vous pouvez ajouter.
+2. Ouvrez un plugin. **À propos** explique ce qu’il fait, à quoi il a accès et comment votre contenu est traité.
+3. Ouvrez **Installations** et choisissez **Installer** à côté d’un lieu.
+4. Confirmez l’installation.
 
-- **Discover** liste tout ce que vous pouvez installer, avec un filtre pour tous les plugins ou les compétences Ivy et des catégories comme Recording, AI & notes, Integrations et For teams. Ouvrez un plugin pour lire ce qu’il fait, voir ses captures d’écran, ce qui change dans IndexOne, ses autorisations et ce qui se passe si vous le désinstallez.
-- **Installed** liste les plugins que vous avez, avec l’endroit où chacun est installé.
+Le plugin ne fonctionne que dans les lieux choisis. Pour ajouter un autre lieu plus tard, revenez à **Installations**.
 
-La page d’un plugin indique aussi où il est installé, par qui et quand, avec un lien pour le gérer.
+Dans une organisation, seuls les propriétaires et les administrateurs peuvent installer des plugins, et le plugin fonctionne alors pour tous ses membres. Si vous ne pouvez pas en ajouter, **Qui peut l’ajouter ?** indique qui le peut.
 
-Les plugins ont quitté Settings pour cet écran dans la [3.18](/changelog/#v3.18.0). Les anciens liens vers les plugins dans Settings ouvrent le nouvel écran.
+## Plugins disponibles
 
-Les compétences Ivy sont listées sur le même écran ; voir [Compétences Ivy](/docs/ivy-skills/).
-
-## Vous devez être connecté
-
-Les plugins nécessitent votre compte IndexOne. Si vous êtes déconnecté, l’écran Plugins vous demande de vous connecter. Les plugins s’activent dès que vous êtes connecté, et une fois installés, ils continuent de fonctionner quand votre Mac est hors ligne.
-
-Si IndexOne ne peut pas confirmer un plugin avec votre compte, il affiche « Couldn't turn on this plugin. » avec un bouton **Try again**. Vérifiez votre connexion et réessayez.
-
-## Choisir où un plugin fonctionne
-
-Quand vous installez un plugin, IndexOne demande où il doit fonctionner :
-
-- **On this Mac**
-- **Personal**
-- l’une de vos **organisations**
-
-Un plugin ne s’exécute que là où il est installé, et chaque endroit a ses propres réglages. L’écran Record utilise les plugins de l’endroit où vous enregistrez, et une réunion utilise les plugins de l’endroit où elle se trouve. Vous pouvez ajouter un plugin à d’autres endroits plus tard. Quand vous changez d’organisation, les plugins et les réglages de la précédente disparaissent aussitôt.
-
-Seuls les propriétaires et les administrateurs d’une organisation peuvent installer ou modifier des plugins pour cette organisation. Les autres membres voient « Only admins can install for an organization ». Un plugin qui fonctionne aussi pour une seule personne peut toujours être installé dans vos propres espaces.
-
-## Les plugins
-
-Il y en a quatre. L’installation d’un plugin est gratuite ; le tableau indique quand une fonction nécessite un forfait.
-
-| Plugin | Où | Ce qu’il fait |
+| Plugin | Ce qu’il fait | Où l’installer |
 | --- | --- | --- |
-| Screen recording | Pour vous ou une organisation, sur le Mac et sur le web | Enregistre votre écran avec une réunion et ajoute des images de cet enregistrement à la note. Tant qu’il n’est pas installé, les commandes d’enregistrement de l’écran sont masquées. Sur le Mac, voix + écran nécessite macOS 14 ou plus récent et est gratuit ; sauvegarder des enregistrements d’écran dans le cloud nécessite Personal ou Team. Voir [Enregistrement de l’écran](/docs/screen-recording/). |
-| Languages | Pour vous ou une organisation, sur le Mac et sur le web | Rédige les notes dans la langue de votre choix, ajoute une seconde langue, traduit les réunions plus tard et tient un glossaire. Inclus dans tous les forfaits. Voir [Langues](/docs/languages/). |
-| Study notes | Pour vous, une organisation ou On this Mac, sur le Mac et sur le web | Transforme un enregistrement ou une vidéo importée en note d’étude avec chapitres, questions de révision, schémas et captures d’écran légendées. Inclus dans tous les forfaits ; dans le cloud, il utilise vos unités Ivy. Il a sa propre section dans Settings. |
-| Meeting bot | Organisations uniquement ; fonctionne sur IndexOne sur le web | Rejoint un appel Google Meet comme participant pour l’enregistrer et le transcrire pour l’organisation. Inclus dans Team. |
+| **Enregistrement de l’écran** | Enregistre votre écran avec la réunion et ajoute les écrans clés à la note. Voir [Enregistrement de l’écran](/docs/screen-recording/). | Sur ce Mac, Personnel, organisations |
+| **Langues** | Rédige les notes dans la langue choisie et traduit les réunions. Voir [Langues](/docs/languages/). | Personnel, organisations |
+| **Notes d’étude** | Transforme un cours ou un tutoriel enregistré en une note avec chapitres, diagrammes et questions de contrôle. Sur Mac, il part d’une vidéo. | Sur ce Mac, Personnel, organisations |
+| **Bot de réunion** | Rejoint des appels Google Meet pour les enregistrer pour l’équipe. | Organisations, dans l’app web uniquement |
 
-## Les réglages des plugins restent dans Settings
+L’installation est gratuite, mais deux fonctions demandent une offre payante. Enregistrer les vidéos d’écran dans le cloud demande Personal ou Team, et le bot de réunion demande Team. Les notes d’étude créées dans le cloud consomment votre quota Ivy. Consultez [Offres et facturation](/docs/plans-and-billing/).
 
-Les réglages propres à un plugin se trouvent dans Settings, pas sur l’écran Plugins. Quand un plugin qui a des réglages est activé, Settings reçoit un groupe **Plugins** avec une section portant son nom, comme Screen recording, Languages ou Study notes. Chaque section appartient à l’endroit où vous travaillez.
+## Utiliser des plugins sans compte
 
-Les réglages de plugin d’une organisation forment un onglet dans Settings › Organization, que gèrent les propriétaires et les administrateurs.
+Les plugins utilisables dans « Sur ce Mac » sont listés sous **Disponibles sans compte** : Enregistrement de l’écran et Notes d’étude. Connectez-vous pour voir les autres et installer des plugins dans Personnel ou une organisation.
+
+## Modifier les réglages d’un plugin
+
+Ouvrez **Extensions** › **Installés**, qui liste chaque installation par lieu, et choisissez **Réglages** à côté du plugin. Les plugins avec des réglages ont aussi une ligne sous **Extensions** dans la barre latérale.
+
+Les réglages sont propres à chaque lieu. Dans une organisation, les propriétaires et les administrateurs les gèrent.
 
 ## Désinstaller un plugin
 
-Ouvrez le plugin sur l’écran Plugins et choisissez **Uninstall**. Sa page indique d’avance ce qui se passe si vous le désinstallez à cet endroit.
+1. Ouvrez **Extensions** › **Installés**.
+2. Trouvez le plugin sous le lieu d’où le retirer et ouvrez ses **Réglages**.
+3. Choisissez **Désinstaller**. IndexOne montre ce qui va changer, puis vous confirmez.
+
+Les enregistrements et les notes d’étude existants restent. Si vous réinstallez le plugin, vos réglages reviennent.
+
+## Si un plugin ne s’active pas
+
+« Couldn't turn on this plugin » signifie qu’IndexOne n’a pas pu le confirmer auprès de votre compte. Vérifiez votre connexion et choisissez **Réessayer**.
+
+Pour les compétences qui changent la façon dont Ivy écrit et répond, consultez [Compétences d’Ivy](/docs/ivy-skills/).

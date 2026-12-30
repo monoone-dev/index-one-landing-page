@@ -1,53 +1,67 @@
 ---
-title: Tastenkürzel
-description: Die Tastenkürzel in IndexOne, vom einen globalen Kürzel für die Aufnahmeleiste bis zum Notiz-Editor, Ask Ivy und Dateivorschauen.
-keywords: tastenkürzel, globales kürzel, aufnahmeleiste, schnellsuche, neue notiz, fett, kursiv, durchgestrichen, checkliste, überschrift, slash-menü, ask ivy, cmd j, escape, dateivorschau
+title: Tastaturkurzbefehle
+description: Kurzbefehle für IndexOne auf dem Mac zu Aufnahme, Suche, Tabs, Notizeditor, Menüs und Dateivorschau, dazu einer, der in jeder App funktioniert.
+keywords: tastaturkurzbefehle, hotkeys, tasten, befehl, aufnehmen, suchen, neue notiz, aufnahmeleiste, editor, markdown, slash-menü, ivy fragen, keyboard shortcuts
 ---
 
-IndexOne hält seine Tastenkürzel kurz und vorhersehbar. Nur eines funktioniert überall auf Ihrem Mac, die übrigen funktionieren im IndexOne-Fenster. Wo eine Tabelle ⌘ nennt, funktioniert auch die Control-Taste.
+Mit diesen Tasten nehmen Sie auf, suchen und schreiben, ohne zur Maus zu greifen. Alle funktionieren in der Mac-App. Nur einer funktioniert, während Sie in einer anderen App sind.
 
-## Global
+## In jeder App
 
-| Tastenkürzel | Was es tut |
+| Tasten | Was passiert |
 | --- | --- |
-| ⌘⇧R | Zeigt oder verbirgt die schwebende Aufnahmeleiste, aus jeder App. Es steht auch im Menü der Menüleiste als **Recorder bar**. |
+| `⌘⇧R` | Blendet die schwebende Aufnahmeleiste ein oder aus |
 
-Das ist das einzige Kürzel, das IndexOne systemweit registriert.
+Sie können die Leiste auch über das IndexOne-Symbol in der Menüleiste öffnen, mit **Recorder bar**. Siehe [Ein Meeting aufnehmen](/docs/recording/).
 
-## In der App
+## Im IndexOne-Fenster
 
-| Tastenkürzel | Was es tut |
+| Tasten | Was passiert |
 | --- | --- |
-| ⌘K | Öffnet oder schließt die Schnellsuche mit den Modi Search und Ask Ivy |
-| ⌘N oder ⌘T | Erstellt eine neue Notiz. In On this Mac öffnet es das Panel zum Erstellen mit gewählter Notiz, in Personal oder einer Organisation öffnet es sofort eine leere Notiz. |
-| ⌘W | Schließt den aktuellen Tab |
-| Esc | Schließt die Schnellsuche, Settings oder was gerade geöffnet ist |
-| ⌘R | Auf dem Aufnahme-Bildschirm: startet eine Aufnahme oder beendet sie und erstellt die Notiz |
-| ⌘↩ | Im Verschieben-Dialog: bestätigt das Ziel. In Smart organize: erzeugt die Vorschau. |
+| `⌘R` | Startet eine Aufnahme oder beendet die laufende und erstellt die Notiz |
+| `⌘K` | Öffnet oder schließt die Suche |
+| `⌘N` oder `⌘T` | Beginnt eine neue Notiz |
+| `⌘W` | Schließt den aktuellen Tab |
+| `Esc` | Schließt die Suche oder ein geöffnetes Feld |
 
-## Im Notiz-Editor
+Auf dem Aufnahmebildschirm startet `⌘R` eine Aufnahme erst, wenn Sie das Feld angekreuzt haben, dass die Teilnehmenden davon wissen.
 
-| Tastenkürzel | Was es tut |
+## In einer Notiz
+
+| Tasten | Was passiert |
 | --- | --- |
-| ⌘B | Fett |
-| ⌘I | Kursiv |
-| ⌘⇧X | Durchgestrichen |
-| ⌘⇧9 | Checklisten-Eintrag |
-| ⌘1, ⌘2, ⌘3 | Überschrift der Ebene 1, 2 oder 3 |
-| / am Zeilenanfang | Öffnet das Slash-Menü, das einen Eintrag Ask Ivy enthält |
-| ↑ und ↓, dann ↩ oder Tab | Durch das Slash-Menü oder die Linkauswahl bewegen, dann einfügen |
-| [[ | Öffnet die Linkauswahl, um eine andere Notiz zu verlinken |
-| Esc | Schließt das Slash-Menü, die Linkauswahl oder die Auswahlblase |
-| ⌘V | Fügt einen Screenshot, ein Bild oder eine andere Datei in die Notiz ein |
+| `⌘B` | Fett |
+| `⌘I` | Kursiv |
+| `⌘⇧X` | Durchgestrichen |
+| `⌘1`, `⌘2`, `⌘3` | Überschrift 1, 2 oder 3 |
+| `⌘⇧9` | Checkliste |
+| `⌘V` | Fügt Text oder ein kopiertes Bild ein |
+| `⌘J` | Fragt Ivy zum markierten Text |
+| `Return` | Setzt die aktuelle Liste fort |
 
-## Ask Ivy zu einer Auswahl
+`⌘J` funktioniert auch für Text, den Sie in einer Meeting-Notiz markieren.
 
-Markieren Sie eine Passage in einer Notiz oder Meeting-Notiz, und daneben erscheint eine Schaltfläche Ask Ivy. Drücken Sie ⌘J, um sie per Tastatur zu öffnen. Sie führt zu den Aktionen des Ivy-Menüs, die Sie in Settings › Ivy kürzen können. Siehe [Notizen](/docs/notes/).
+### Ein Menü durch Tippen öffnen
 
-## Dateivorschauen
+- Tippen Sie `/` am Zeilenanfang, um die Liste der Blöcke zu öffnen, die Sie einfügen können.
+- Tippen Sie `[[`, um mit einer anderen Notiz zu verknüpfen.
 
-| Tastenkürzel | Was es tut |
+In beiden Menüs bewegen Sie sich mit `↑` und `↓`, wählen mit `Return` oder `Tab` und schließen mit `Esc`. Siehe [Notizen schreiben](/docs/notes/).
+
+## In einer Dateivorschau
+
+| Tasten | Was passiert |
 | --- | --- |
-| ← und → | Vorherige oder nächste Datei |
-| ⌘F | In einem Dokument suchen |
-| Esc | Schließt die Vorschau |
+| `←` und `→` | Vorherige oder nächste Datei |
+| `⌘F` | Sucht Text in der Datei |
+| `Esc` | Schließt die Vorschau |
+
+## Beim Verschieben
+
+Im Fenster, in dem Sie einen neuen Ort für eine Notiz oder ein Meeting wählen, bestätigen Sie das ausgewählte Ziel mit `⌘↩`.
+
+## Wenn ein Kurzbefehl nichts tut
+
+- Klicken Sie zuerst in das IndexOne-Fenster. Außer `⌘⇧R` funktionieren die Kurzbefehle nur dort.
+- Wenn `⌘⇧R` nichts tut, nutzt vielleicht eine andere App dieselben Tasten. Öffnen Sie die Leiste dann über das Symbol in der Menüleiste.
+- Wenn `⌘N` nichts tut, gibt es an dem geöffneten Ort vielleicht keine Notizen. Wechseln Sie oben in der Seitenleiste zu einem anderen Ort.

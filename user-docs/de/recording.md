@@ -1,91 +1,101 @@
 ---
-title: Aufnahme und Transkription
-description: Wie IndexOne das Mikrofon und, bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung, die Gegenseite eines Anrufs aufnimmt, im lokalen Modus mit Whisper auf Ihrem Mac oder im Servermodus auf den Servern von IndexOne transkribiert, Live-Untertitel zeigt und eine fehlgeschlagene Aufnahme rettet.
-keywords: aufnahme, transkription, whisper, live-untertitel, systemton, mikrofon, me others, später verarbeiten, aufnahme wiederherstellen, notiz neu erstellen, vier-stunden-limit, echo, sprecher
+title: Ein Meeting aufnehmen
+description: Aufnahme am Mac oder im Web starten, steuern und beenden, Ton und Speicherort wählen, später verarbeiten und abgebrochene wiederherstellen.
+keywords: aufnahme, meeting aufnehmen, mikrofon, systemaudio, live-untertitel, aufnahmeleiste, später verarbeiten, warteschlange, wiederherstellen, sprecher, zeitlimit, recording
 ---
 
-IndexOne zeichnet Ihr Mikrofon und, bei aktivierter Systemaudio-Erfassung und erteilter macOS-Berechtigung, die Gegenseite des Anrufs auf, macht daraus ein Transkript und lässt dann Ivy die Notiz schreiben. Im lokalen Modus transkribiert IndexOne die Aufnahme mit Whisper auf Ihrem Mac. Im Servermodus (Ivy on the web) entsteht das Transkript auf den Servern von IndexOne. Diese Seite behandelt, was während der Aufnahme passiert, welche Einstellungen es beeinflussen und was zu tun ist, wenn aus einer Aufnahme keine Notiz wird.
+Nehmen Sie einen Call oder ein Gespräch im Raum auf, und IndexOne macht daraus ein Transkript und eine Notiz. Diese Seite behandelt den Start, was Sie während des Meetings tun können und was danach passiert.
 
-![Eine laufende Aufnahme, bei der Ivy neben dem Live-Transkript eine Frage beantwortet](shot:record-ivy "Aufnahme mit dem Live-Transkript rechts und geöffnetem Ask Ivy über der Notiz")
+## Eine Aufnahme starten
 
-## Zwei Spuren, ein Transkript
+1. Wählen Sie **Meeting aufnehmen** in der Seitenleiste.
+2. Prüfen Sie die Zeile unter dem Titel. Sie zeigt das Mikrofon, ob andere Teilnehmende aufgenommen werden und wo das Meeting gespeichert wird. Wählen Sie sie, um etwas davon zu ändern.
+3. Sagen Sie allen, dass Sie aufnehmen. Kreuzen Sie dann **Die Teilnehmenden wissen von der Aufnahme und wer Zugriff erhält.** an.
+4. Wählen Sie **Aufnahme starten**.
 
-IndexOne nimmt zwei Quellen getrennt auf:
+Auf diesem Bildschirm kreuzen Sie das Feld bei jeder Aufnahme an. Die schwebende Leiste, die Menüleiste und `⌘R` auf anderen Seiten starten ohne dieses Feld. Informieren Sie die Personen also, bevor Sie sie nutzen. Bei der ersten Aufnahme bittet IndexOne Sie außerdem zu bestätigen, dass Sie die Personen informieren.
 
-- **Me**: Ihr Mikrofon. Welches, wählen Sie unter Settings › Audio & Capture › Microphone. „System default“ folgt Ihrem macOS-Eingang. Ein gewähltes Gerät fällt auf den Standard zurück, wenn es abgesteckt wird.
-- **Others**: der Ton des Anrufs auf Ihrem Mac, aus Zoom, Meet, Teams oder jeder anderen App. Schalten Sie ihn mit **Capture system audio** in Settings › Audio & Capture ein oder aus. Beim ersten Mal bittet macOS Sie, IndexOne unter Screen & System Audio Recording zuzulassen.
+![Der Aufnahmebildschirm mit dem Bestätigungsfeld, der Schaltfläche zum Starten und dem Abschnitt für weitere Optionen](shot:record-setup "Prüfen Sie Ton und Speicherort, bevor Sie starten")
 
-Jede Spur wird für sich transkribiert, und beide werden nach Zeit zu einem Transkript mit Me und Others zusammengeführt.
+## Diese Aufnahme einrichten
 
-> [!TIP]
-> Tragen Sie Kopfhörer, wenn Sie den Systemton erfassen. Über Lautsprecher gelangen die Stimmen der anderen Teilnehmer auch in Ihr Mikrofon. Wenn Sie doch über Lautsprecher aufnehmen, entfernt **Remove speaker echo from recordings** in Settings › Audio & Capture nach jeder Aufnahme deren Stimmen auf Ihrem Mac aus Ihrer Mikrofonspur.
+Wählen Sie **Mehr** auf dem Aufnahmebildschirm, um Folgendes zu ändern:
 
-## Starten und beenden
+- **Ton:** das Mikrofon und für die anderen Teilnehmenden **Systemaudio** oder **Aus**.
+- **Speichern:** der Ort und der Ordner. Wählen Sie **Ändern**, um einen anderen zu wählen.
+- **Verarbeitung:** wer die Notiz schreibt. Die Wahl gehört zu dem Ort, an dem Sie speichern. Siehe [Ihre KI wählen](/docs/ai-models/).
+- **Name des Meetings:** optional.
+- **Ivy-Notizen:** die Sprache der Notiz. Siehe [Sprachen](/docs/languages/).
 
-Starten Sie eine Aufnahme über den Aufnahme-Bildschirm, die schwebende Aufnahmeleiste oder das IndexOne-Symbol in der Menüleiste. Die Leiste lässt sich aus dem Hauptfenster lösen und bleibt so über Ihrem Anruf.
+Um auch das Bild aufzunehmen, fügen Sie das Plugin [Bildschirmaufnahme](/docs/screen-recording/) hinzu.
 
-Bevor Sie starten, zeigt die Zeile **Saves to** auf dem Aufnahme-Bildschirm, wohin die Aufnahme geht (On this Mac, Personal oder ein Space in einer Organisation), ein Abzeichen dafür, wo Transkript und Notiz erstellt werden, und wie lange Sie aufnehmen können. Beim ersten Aufnehmen erinnert IndexOne Sie daran, allen im Meeting zu sagen, dass aufgenommen wird. Zur Aufnahme in einen Space siehe [Organisationen](/docs/organizations/).
+### Die anderen Teilnehmenden aufnehmen
 
-Wenn Sie beenden, haben Sie die Wahl:
+IndexOne nimmt Ihr Mikrofon als **Ich** auf und den Ton Ihres Mac als **Andere**. Für Letzteres braucht es in macOS die Berechtigung **Bildschirm- & Systemaudioaufnahme**. Fehlt sie, wählen Sie auf dem Aufnahmebildschirm **Zugriff in macOS erlauben**.
 
-- **Stop and create the note now**: IndexOne stellt das Transkript fertig, und Ivy schreibt die Notiz.
-- **Process later**: Die Aufnahme wartet auf diesem Mac in der Processing queue (Browse › Processing queue). Mit **Process now** verarbeiten Sie eine Aufnahme, mit **Process all** alle. Bis Sie sie verarbeiten, wird nichts geschrieben oder gesendet.
+Tragen Sie Kopfhörer. Ohne sie nimmt Ihr Mikrofon auch die anderen Stimmen auf.
 
-Sie können weiterarbeiten, während eine lange Aufnahme transkribiert wird.
+## Während des Meetings
 
-> [!NOTE]
-> Im Bereich „Auf diesem Mac“ (On this Mac) ist eine einzelne Aufnahme auf 4 Stunden begrenzt. Eine auf den Servern von IndexOne verarbeitete Aufnahme endet nach 2 Stunden, eine in einer Organisation gespeicherte standardmäßig nach 2 Stunden. IndexOne warnt Sie einige Minuten vor dem Limit, beendet dann die Aufnahme und schreibt die Notiz. Wenn Sie in Ihr Konto aufnehmen, kann die verbleibende Zeit auch durch Ihren Speicher begrenzt sein.
+Eine rote Leiste oben zeigt die Zeit, **Mikrofon** zum Stummschalten Ihres Mikrofons und **Beenden**. Sie bleibt, wenn Sie andere Seiten öffnen. **Zurück zur Aufnahme** bringt Sie zurück.
 
-### Freihändig starten
+Auf der Aufnahmeseite können Sie:
 
-Ist **Voice trigger** an (Settings › Audio & Capture), starten Sie mit den Worten „start recording“ die Aufnahme. IndexOne hört im Leerlauf mit Ihrem Whisper-Modell auf Ihrem Mac zu.
+- in **Meine Notizen** schreiben,
+- mit **Lesezeichen hinzufügen** die aktuelle Zeit in Ihre Notizen setzen,
+- mit **Ivy fragen** nach dem bisherigen Verlauf des Meetings fragen,
+- **Live-Untertitel** lesen. Den vollständigen Text sehen Sie über **⋯** › **Alle Untertitel zeigen**.
 
-## Transkription
+![Die Aufnahmeseite mit der roten Aufnahmeleiste oben, Live-Untertiteln und einem Feld für eigene Notizen](shot:record-ivy "Während der Aufnahme Notizen schreiben und Ivy fragen")
 
-Im lokalen Modus transkribiert IndexOne die Aufnahme mit Whisper auf Ihrem Mac. Im Servermodus (Ivy on the web) entsteht das Transkript auf den Servern von IndexOne. Für die Transkription auf dem Mac stellen Sie in Settings › Transcription ein:
+Auf dem Mac gibt es keine Pause. Schalten Sie das Mikrofon stumm oder beenden Sie die Aufnahme. Stummschalten stoppt nicht den Ton der anderen Teilnehmenden.
 
-- **Language**: Auto-detect oder eine feste Sprache. Eine feste Sprache hilft, wenn Sie meist eine Sprache sprechen, denn die automatische Erkennung kann bei kurzen Clips danebenliegen.
-- **Model**: IndexOne empfiehlt eine Größe für Ihren Mac und lädt sie einmal herunter. **Show every size** listet die anderen auf. Größere Modelle sind genauer und langsamer.
-- **Custom model file**: Verweisen Sie IndexOne stattdessen auf Ihre eigene Whisper-Modelldatei.
+Untertitel, Notizen und **Ivy fragen** auf dieser Seite sind nicht verfügbar, wenn die Aufnahme auf IndexOne-Servern verarbeitet wird. Das Transkript erhalten Sie nach dem Meeting.
 
-Optionale Extras in Settings › Audio & Capture:
+## Die schwebende Leiste nutzen
 
-- **Smart speech detection** überspringt Stille für sauberere, schnellere Transkripte. Empfohlen.
-- **Keep high-fidelity masters** behält für Ihr Mikrofon und für den Systemton je eine separate Datei in voller Qualität. Das verdoppelt etwa den Speicherplatz, den ein Meeting braucht. Exportieren Sie sie im More-Menü des Meetings mit **Export master (mic)…** und **Export master (system)…**.
-- **Split "Others" into individual speakers** kennzeichnet Personen auf der Gegenseite als Speaker 1, 2, 3. Das ist experimentell, braucht den Systemton und lädt beim ersten Mal etwa 40 MB an Modellen herunter.
-- **Recognise speakers across meetings** erkennt denselben Sprecher in späteren Meetings, auf Ihrem Mac. Das ist experimentell und freiwillig und speichert einen Stimmabdruck entfernter Teilnehmer. **Forget** entfernt einen, **Forget all** entfernt alle.
+Drücken Sie in jeder App `⌘⇧R`, um eine kleine Aufnahmeleiste ein- oder auszublenden, die über Ihrem Call bleibt. Sie enthält die Zeitanzeige, das Mikrofon und **Beenden**. Auch das IndexOne-Symbol in der Menüleiste kann eine Aufnahme starten und stoppen.
 
-## Live-Untertitel
+## Beenden
 
-Während Sie aufnehmen, zeigt das Panel **Live transcript** Untertitel, während Personen sprechen. Sie stammen von einem kleinen Untertitelmodell auf dem Gerät, das IndexOne zusammen mit Ihrem Transkriptionsmodell herunterlädt. IndexOne führt nie ein großes Modell live aus, damit Ihr Mac kühl bleibt. Der Status des Panels zeigt, wessen Stimme es verfolgen kann, zum Beispiel **Me + Others** oder **Me only**.
+Wählen Sie **Beenden**. IndexOne sichert die Aufnahme, schreibt das Transkript und danach die Notiz. Wählen Sie **Gesichertes Meeting öffnen**, um dorthin zu gelangen. Sofern Sie keinen Ordner gewählt haben, liegt ein auf diesem Mac aufgenommenes Meeting unter Eingang › Meetings. Siehe [Meetings](/docs/meetings/).
 
-Untertitel sind nur eine Vorschau. Das gespeicherte Transkript entsteht aus der vollständigen Aufnahme, nachdem Sie beendet haben. Bleiben die Untertitel stehen, pausieren sie, damit Ihr Mac abkühlt, oder sind sie ausgeblendet, weil ein Ordner gesperrt ist, läuft die Aufnahme selbst weiter. **Restart captions** versucht es erneut.
+### Später verarbeiten
 
-Das Panel kann Untertitel auch übersetzen, während sie eintreffen. Wählen Sie eine Sprache im Menü **Translate** oben im Panel. Siehe [Sprachen und Übersetzung](/docs/languages/).
+Wenn Sie zu einer anderen Zeit verarbeiten wollen, wählen Sie statt **Beenden** die Option **⋯** › **Später verarbeiten**. In der schwebenden Leiste öffnen Sie den Pfeil neben **Beenden** und wählen **Beenden · später verarbeiten**.
 
-Ivy kann während des Meetings Fragen beantworten. Siehe [Lernen Sie Ivy kennen](/docs/ivy/#ivy-while-you-record).
+Die Aufnahme wartet auf Ihrem Mac. Um sie zu verarbeiten, öffnen Sie **Aktivität** und dann **Verarbeitungswarteschlange öffnen**. Markieren Sie die Aufnahmen und wählen Sie **Starten**. **Aus Warteschlange entfernen** behält die Aufnahme unter **Meetings**.
 
-## Wenn die Erfassung schiefgeht
+Diese Option gibt es nicht für Aufnahmen, die auf IndexOne-Servern verarbeitet werden.
 
-IndexOne sagt es Ihnen auf dem Bildschirm, statt stillschweigend weiterzumachen:
+## Zeitlimits auf dem Mac
 
-- Bricht der Systemton unerwartet ab, sagt IndexOne das und nimmt Ihr Mikrofon weiter auf, damit Sie wissen, dass die Gegenseite fehlen kann.
-- Stoppt ein Geräte- oder Speicherproblem das Audio, behält IndexOne das Aufgenommene und schreibt daraus die Notiz.
-- Eine Aufnahme ohne Sprache meldet „Nothing to send — no speech was recorded“ und bleibt auf diesem Mac.
+| Wo gespeichert oder verarbeitet | Längste Aufnahme |
+| --- | --- |
+| Auf diesem Mac | 4 Stunden |
+| Auf IndexOne-Servern verarbeitet | 2 Stunden |
+| Eine Organisation | 2 Stunden |
 
-### Eine Aufnahme, aus der keine Notiz wurde
+IndexOne warnt Sie 10 Minuten vor dem Limit. Dann stoppt es und erstellt die Notiz. Wenig freier Speicher in Ihrem Konto kann die Zeit verkürzen.
 
-Ihr Audio wird nicht gelöscht, wenn etwas fehlschlägt. Es wird erst entfernt, nachdem eine Notiz erstellt wurde.
+## Die Standardwerte ändern
 
-- **Transcribe again**: Die Transkription wurde nicht fertig, aber die Aufnahme liegt noch auf der Festplatte. Führen Sie sie erneut aus, um Transkript und Notiz zu erhalten.
-- **Recover recording**: Das Meeting endete mit einem Fehler, hat aber noch sein Audio. IndexOne transkribiert es und schreibt die Notiz. Schlägt es erneut fehl, zeigt es den Grund, und **Copy error** kopiert ihn für eine Meldung.
-- **Generate note again**: Das Transkript ist fertig, aber die Notiz ist fehlgeschlagen. Das schreibt die Notiz aus dem gespeicherten Transkript, ohne die Aufnahme erneut zu transkribieren.
+Öffnen Sie Einstellungen › Ton und Sprecher.
 
-**Settings › Storage › Recordings to recover** listet aufbewahrte Aufnahmen auf, die kein Meeting haben. **Recover** macht aus einer ein Meeting mit Transkript und Notiz. **Export as WAV** speichert eine Kopie in Ihrem Ordner Downloads und verändert nie das Original. Die Liste erscheint nur, wenn es etwas zu retten gibt.
+- **Prüfen** testet Mikrofon und Systemaudio.
+- **Gesprochene Sprache** und **Modell auf dem Mac** steuern das Transkript.
+- **Stimmen in der Aufnahme unterscheiden** trennt die anderen Sprecher. Die Option ist standardmäßig an.
+- **Stimmen über Meetings hinweg merken** ist experimentell und standardmäßig aus. Es speichert Stimmabdrücke anderer Personen auf Ihrem Mac. **Alle Stimmen vergessen** entfernt sie.
+- **Bei erkannter Sprache starten** beginnt eine Aufnahme, wenn Sie „start recording“ sagen. Die Option ist standardmäßig aus und hört auf Ihrem Mac zu.
+- **Kopie in hoher Qualität behalten** speichert besseren Ton und verdoppelt etwa die Größe der Audiodatei.
 
-## Verwandte Seiten
+## Im Browser aufnehmen
 
-- [Ihre erste Aufnahme](/docs/first-recording/)
-- [Das Plugin Screen recording](/docs/screen-recording/)
-- [Speicher](/docs/storage/): Grenzen dafür, wie viel Platz Aufnahmen belegen.
-- [Tastenkürzel](/docs/shortcuts/)
+IndexOne im Web kann ebenfalls aufnehmen, und dort können Sie pausieren und fortsetzen. Um den Ton Ihres Computers mit aufzunehmen, nutzen Sie Chrome oder Edge. Lange Aufnahmen werden alle 2 Stunden in Teile zerlegt.
+
+## Wenn etwas schiefgeht
+
+- **„Das Mikrofon ist blockiert“:** Wählen Sie **Zugriff in macOS erlauben**.
+- **„Das Mikrofon ist nicht angeschlossen“:** Wählen Sie **Anderes wählen**.
+- **Speicher ist voll:** Geben Sie Speicher frei oder speichern Sie diese Aufnahme auf Ihrem Mac.
+- **Die App wurde während der Aufnahme geschlossen:** Öffnen Sie **Aktivität** und suchen Sie **Wiederherstellbare Aufnahmen**. Wählen Sie **Wiederherstellen…** oder **WAV sichern**, um nur den Ton zu behalten.

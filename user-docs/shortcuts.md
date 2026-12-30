@@ -1,53 +1,67 @@
 ---
 title: Keyboard shortcuts
-description: The keyboard shortcuts in IndexOne, from the one global shortcut for the recorder bar to the note editor, Ask Ivy and file previews.
-keywords: keyboard shortcuts, global shortcut, recorder bar, quick search, new note, bold, italic, strikethrough, checklist, heading, slash menu, ask ivy, cmd j, escape, file preview
+description: Keyboard shortcuts for IndexOne on the Mac, for recording, search, tabs, the note editor, menus and file previews, and one that works in any app.
+keywords: keyboard shortcuts, hotkeys, keys, command, record, search, new note, floating bar, editor, markdown, slash menu, ask ivy
 ---
 
-IndexOne keeps its shortcuts short and predictable. Only one works from anywhere on your Mac; the rest work inside the IndexOne window. Where a table says ⌘, the Control key works too.
+Use these keys to record, search and write without reaching for the mouse. All of them work in the Mac app. Only one works while you are in another app.
 
-## Global
+## In any app
 
-| Shortcut | What it does |
+| Keys | What happens |
 | --- | --- |
-| ⌘⇧R | Shows or hides the floating recorder bar, from any app. It is also in the menu-bar menu as **Recorder bar**. |
+| `⌘⇧R` | Shows or hides the floating recorder bar |
 
-This is the only shortcut IndexOne registers system-wide.
+You can also open the bar from the IndexOne icon in the menu bar, with **Recorder bar**. See [Record a meeting](/docs/recording/).
 
-## In the app
+## In the IndexOne window
 
-| Shortcut | What it does |
+| Keys | What happens |
 | --- | --- |
-| ⌘K | Opens or closes quick search, with a Search and an Ask Ivy mode |
-| ⌘N or ⌘T | Creates a new note. In On this Mac it opens the create panel with Note chosen; in Personal or an organization it opens a blank note straight away. |
-| ⌘W | Closes the current tab |
-| Esc | Closes quick search, Settings or whatever is open |
-| ⌘R | On the Record screen: starts a recording, or stops it and creates the note |
-| ⌘↩ | In the move picker: confirms the destination. In Smart organize: generates the preview. |
+| `⌘R` | Starts a recording, or stops the current one and creates the note |
+| `⌘K` | Opens or closes search |
+| `⌘N` or `⌘T` | Starts a new note |
+| `⌘W` | Closes the current tab |
+| `Esc` | Closes search or an open panel |
 
-## In the note editor
+On the Record screen, `⌘R` starts a recording only after you tick the box that says participants know about it.
 
-| Shortcut | What it does |
+## In a note
+
+| Keys | What happens |
 | --- | --- |
-| ⌘B | Bold |
-| ⌘I | Italic |
-| ⌘⇧X | Strikethrough |
-| ⌘⇧9 | Checklist item |
-| ⌘1, ⌘2, ⌘3 | Heading level 1, 2 or 3 |
-| / at the start of a line | Opens the slash menu, which includes an Ask Ivy entry |
-| ↑ and ↓, then ↩ or Tab | Move through the slash menu or the link picker, then insert |
-| [[ | Opens the link picker, to link another note |
-| Esc | Closes the slash menu, the link picker or the selection bubble |
-| ⌘V | Pastes a screenshot, an image or another file into the note |
+| `⌘B` | Bold |
+| `⌘I` | Italic |
+| `⌘⇧X` | Strikethrough |
+| `⌘1`, `⌘2`, `⌘3` | Heading 1, 2 or 3 |
+| `⌘⇧9` | Checklist |
+| `⌘V` | Pastes text, or an image you copied |
+| `⌘J` | Asks Ivy about the text you selected |
+| `Return` | Continues the current list |
 
-## Ask Ivy about a selection
+`⌘J` also works on text you select in a meeting note.
 
-Select a passage in a note or a meeting note, and an Ask Ivy button appears beside it. Press ⌘J to open it from the keyboard. It leads to the Ivy menu's actions, which you can trim in Settings › Ivy. See [Notes](/docs/notes/).
+### Open a menu by typing
 
-## File previews
+- Type `/` at the start of a line to open the list of blocks you can insert.
+- Type `[[` to link to another note.
 
-| Shortcut | What it does |
+In both menus, use `↑` and `↓` to move, `Return` or `Tab` to choose, and `Esc` to close. See [Write notes](/docs/notes/).
+
+## In a file preview
+
+| Keys | What happens |
 | --- | --- |
-| ← and → | Previous or next file |
-| ⌘F | Find in a document |
-| Esc | Closes the preview |
+| `←` and `→` | Previous or next file |
+| `⌘F` | Finds text in the file |
+| `Esc` | Closes the preview |
+
+## When you move something
+
+In the window where you choose a new place for a note or meeting, press `⌘↩` to confirm the selected destination.
+
+## If a shortcut does nothing
+
+- Click inside the IndexOne window first. Apart from `⌘⇧R`, shortcuts work only there.
+- If `⌘⇧R` does nothing, another app may be using the same keys. Open the bar from the menu bar icon instead.
+- If `⌘N` does nothing, notes may not be available in the place you have open. Switch to another place at the top of the sidebar.

@@ -1,53 +1,67 @@
 ---
 title: Atalhos de teclado
-description: Os atalhos de teclado do IndexOne, do único atalho global da barra do gravador ao editor de notas, ao Ask Ivy e às pré-visualizações de arquivos.
-keywords: atalhos de teclado, atalho global, barra do gravador, busca rápida, nova nota, negrito, itálico, tachado, lista de tarefas, título, menu de barra, ask ivy, cmd j, escape, pré-visualização de arquivo
+description: Atalhos de teclado do IndexOne no Mac para gravação, busca, abas, editor de notas, menus e pré-visualização de arquivos, e um que vale em qualquer app.
+keywords: atalhos de teclado, teclas, comando, gravar, buscar, nova nota, barra flutuante, editor, markdown, menu de barra, perguntar à ivy, keyboard shortcuts
 ---
 
-O IndexOne mantém seus atalhos curtos e previsíveis. Só um funciona de qualquer lugar do seu Mac; os demais funcionam dentro da janela do IndexOne. Onde uma tabela mostra ⌘, a tecla Control também funciona.
+Use estas teclas para gravar, pesquisar e escrever sem pegar o mouse. Todas funcionam no app para Mac. Só uma funciona enquanto você está em outro app.
 
-## Globais
+## Em qualquer app
 
-| Atalho | O que faz |
+| Teclas | O que acontece |
 | --- | --- |
-| ⌘⇧R | Mostra ou oculta a barra flutuante do gravador, em qualquer app. Ela também está no menu da barra de menus como **Recorder bar**. |
+| `⌘⇧R` | Mostra ou oculta a barra de gravação flutuante |
 
-Este é o único atalho que o IndexOne registra em todo o sistema.
+Você também pode abrir a barra pelo ícone do IndexOne na barra de menus, com **Recorder bar**. Veja [Gravar uma reunião](/docs/recording/).
 
-## No app
+## Na janela do IndexOne
 
-| Atalho | O que faz |
+| Teclas | O que acontece |
 | --- | --- |
-| ⌘K | Abre ou fecha a busca rápida, com um modo Search e um modo Ask Ivy |
-| ⌘N ou ⌘T | Cria uma nova nota. Em On this Mac, abre o painel de criação com Note escolhido; em Personal ou em uma organização, abre uma nota em branco na hora. |
-| ⌘W | Fecha a aba atual |
-| Esc | Fecha a busca rápida, as Settings ou o que estiver aberto |
-| ⌘R | Na tela Record: inicia uma gravação, ou a para e cria a nota |
-| ⌘↩ | No seletor de destino: confirma o destino. Em Smart organize: gera a prévia. |
+| `⌘R` | Inicia uma gravação, ou para a atual e cria a nota |
+| `⌘K` | Abre ou fecha a busca |
+| `⌘N` ou `⌘T` | Começa uma nota nova |
+| `⌘W` | Fecha a aba atual |
+| `Esc` | Fecha a busca ou um painel aberto |
 
-## No editor de notas
+Na tela de gravação, `⌘R` só começa a gravar depois que você marca a caixa que diz que os participantes sabem.
 
-| Atalho | O que faz |
+## Em uma nota
+
+| Teclas | O que acontece |
 | --- | --- |
-| ⌘B | Negrito |
-| ⌘I | Itálico |
-| ⌘⇧X | Tachado |
-| ⌘⇧9 | Item de lista de tarefas |
-| ⌘1, ⌘2, ⌘3 | Título de nível 1, 2 ou 3 |
-| / no início de uma linha | Abre o menu de barra, que inclui uma entrada Ask Ivy |
-| ↑ e ↓, depois ↩ ou Tab | Percorrem o menu de barra ou o seletor de links e, em seguida, inserem |
-| [[ | Abre o seletor de links, para ligar a outra nota |
-| Esc | Fecha o menu de barra, o seletor de links ou a bolha de seleção |
-| ⌘V | Cola uma captura de tela, uma imagem ou outro arquivo na nota |
+| `⌘B` | Negrito |
+| `⌘I` | Itálico |
+| `⌘⇧X` | Tachado |
+| `⌘1`, `⌘2`, `⌘3` | Título 1, 2 ou 3 |
+| `⌘⇧9` | Lista de verificação |
+| `⌘V` | Cola um texto ou uma imagem copiada |
+| `⌘J` | Pergunta à Ivy sobre o texto selecionado |
+| `Return` | Continua a lista atual |
 
-## Ask Ivy sobre uma seleção
+`⌘J` também funciona em um texto selecionado na nota de uma reunião.
 
-Selecione um trecho em uma nota ou em uma nota de reunião, e um botão Ask Ivy aparece ao lado. Pressione ⌘J para abri-lo pelo teclado. Ele leva às ações do menu do Ivy, que você pode reduzir em Settings › Ivy. Veja [Notas](/docs/notes/).
+### Abrir um menu digitando
 
-## Pré-visualizações de arquivos
+- Digite `/` no começo de uma linha para abrir a lista de blocos que você pode inserir.
+- Digite `[[` para criar um link para outra nota.
 
-| Atalho | O que faz |
+Nos dois menus, use `↑` e `↓` para navegar, `Return` ou `Tab` para escolher e `Esc` para fechar. Veja [Escrever notas](/docs/notes/).
+
+## Na pré-visualização de um arquivo
+
+| Teclas | O que acontece |
 | --- | --- |
-| ← e → | Arquivo anterior ou seguinte |
-| ⌘F | Procura em um documento |
-| Esc | Fecha a pré-visualização |
+| `←` e `→` | Arquivo anterior ou próximo |
+| `⌘F` | Procura um texto no arquivo |
+| `Esc` | Fecha a pré-visualização |
+
+## Ao mover algo
+
+Na janela em que você escolhe um novo lugar para uma nota ou reunião, pressione `⌘↩` para confirmar o destino selecionado.
+
+## Se um atalho não fizer nada
+
+- Primeiro, clique dentro da janela do IndexOne. Com exceção de `⌘⇧R`, os atalhos só funcionam ali.
+- Se `⌘⇧R` não fizer nada, outro app pode estar usando as mesmas teclas. Abra a barra pelo ícone na barra de menus.
+- Se `⌘N` não fizer nada, talvez as notas não estejam disponíveis no lugar aberto. Troque de lugar no topo da barra lateral.

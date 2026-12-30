@@ -1,58 +1,66 @@
 ---
 title: Projekty
-description: Zbierz notatki, nagrania, dokumenty i osoby na jednej stronie projektu, czytaj ją w pięciu widokach, aktualizuj żywe odpowiedzi i zadawaj pytania projektowi.
-keywords: projekty, pulpity, tablice, kafelki, widoki, brief, przegląd, zobowiązania, źródła, osoby, żywa odpowiedź, rejestr obietnic, zapytaj projekt
+description: Zbierz spotkania, notatki, dokumenty i otwarte obietnice na jednej stronie, ułóż je po swojemu i pytaj Ivy o materiały zebrane w projekcie.
+keywords: projekty, strona projektu, nowy projekt, dodaj materiał, obietnice, osoba, pytanie do ivy, zmień układ, odepnij, zapytaj o projekt, usuń projekt, projects
 ---
 
-Projekt zbiera na jednej stronie rzeczy, na których Ci zależy, a potem pozwala czytać je w takim widoku, jakiego potrzebujesz. Przed wersją 3.1 projekty nazywały się pulpitami (dashboards) lub tablicami (boards).
-
-Projekty są częścią On this Mac. Organizacje i Personal nie mają projektów.
+Projekt to strona, która zbiera nagrania, notatki i dokumenty na jeden temat. Projekty działają w aplikacji na Maca, w miejscu „Na tym Macu”.
 
 ## Utwórz projekt
 
-- Wybierz **+** na dole paska bocznego, a potem **New project**.
-- Albo otwórz Browse › **Projects** i wybierz **New project**.
+1. Na pasku bocznym otwórz **Więcej** i wybierz **Projekty**.
+2. Wybierz **Nowy projekt**, wpisz nazwę i wybierz **Zapisz**.
+3. Na stronie projektu wybierz **Dodaj**.
+4. Wyszukaj notatkę, nagranie lub dokument i wskaż go.
 
-Projekt leży w drzewie Workspaces jak element folderu, więc możesz go złożyć obok pracy, do której należy.
+Możesz też zacząć od przycisku **Utwórz** na pasku bocznym.
 
-## Kafelki
+![Strona projektu z pytaniem do Ivy, listą obietnic, spotkaniem i dokumentem](shot:dashboard "Projekt na tym Macu")
 
-Wybierz **Compose** w projekcie, aby go ułożyć. **Add tile** otwiera paletę, a kafelki możesz przeciągać albo użyć Move earlier i Move later, aby zmienić ich kolejność. Gdy skończysz, wybierz **Done**. Jest siedem rodzajów kafelków:
+Dodanie materiału go nie przenosi. Notatka lub nagranie zostaje w swoim folderze.
 
-| Kafelek | Co pokazuje |
-| --- | --- |
-| Note | Notatkę z Twojej biblioteki, z jej pierwszymi wierszami. |
-| Recording | Nagrane spotkanie: kiedy się odbyło, jak długo trwało i jego dźwięk. |
-| Document | Zaimportowany PDF, prezentację lub dokument. |
-| Person | Jak często się spotykacie i co jeszcze Ci wisi. |
-| Promise ledger | Kto się do czego zobowiązał i czy zrobił to na czas. |
-| Reminders | Twoje otwarte przypomnienia, od najbliższego. |
-| Living answer | Zapisane pytanie z ostatnią odpowiedzią. |
+## Dodaj widok
 
-Kafelki Note, Recording, Document i Person to materiał: to, co projekt może czytać. Kafelki Promise ledger, Reminders i Living answer to widoki wyprowadzone z tego materiału; nie dodają niczego nowego, co Ask mógłby czytać.
+**Dodaj** oferuje też bloki, które wypełniają się same na podstawie spotkań i notatek:
 
-## Żywe odpowiedzi
+- **Osoba** pokazuje, co o kimś wiadomo.
+- **Obietnice** to lista zobowiązań ze spotkań z informacją, kto i kiedy je złożył oraz jaki mają termin.
+- **Przypomnienia** pokazują przypomnienia z tego Maca.
+- **Pytanie do Ivy** trzyma na stronie jedno pytanie i odpowiedź na nie.
 
-Żywa odpowiedź to pytanie, na które projekt stale odpowiada, na przykład „Co jeszcze blokuje wydanie?”. Kafelek pokazuje odpowiedź i czas, kiedy jej udzielono. **Re-answer** pyta ponownie na podstawie tego, co projekt może teraz czytać.
+## Aktualizuj odpowiedź
 
-Jeśli źródła, z którego korzystała odpowiedź, nie można już odczytać, na przykład dlatego, że zablokowałeś jego folder, kafelek wstrzymuje odpowiedź, zamiast pokazywać taką, która pochodzi z materiału, którego już nie widzisz.
+Blok **Pytanie do Ivy** pokazuje odpowiedź i datę jej powstania. Sam się nie zmienia. Wybierz **Odśwież**, aby zapytać ponownie, albo **Odpowiedz teraz**, jeśli odpowiedzi jeszcze nie ma.
 
-## Pięć widoków
+Jeśli odpowiedź mogła korzystać z materiału, który jest teraz zablokowany, IndexOne ukrywa ją, dopóki go nie odblokujesz.
 
-Karty u góry projektu odczytują te same kafelki na różne sposoby. Żaden widok nie trzyma drugiej kopii niczego.
+## Zapytaj o cały projekt
 
-![Widok Brief projektu z odpowiedzią z pamięci podręcznej, kartą Needs attention, kartą Recent evidence i linią granicy projektu](shot:dashboard "Widok Brief projektu")
+1. W sekcji **Zapytaj o projekt** sprawdź, które źródła są na liście.
+2. Wybierz **Zapytaj Ivy**.
+3. Wpisz pytanie i wyślij je.
 
-- **Brief**: czytanie w skrócie. Przypięta żywa odpowiedź, to, co **Needs attention** (na przykład spóźniona obietnica), i **Recent evidence**, z którego projekt korzystał.
-- **Overview**: same kafelki.
-- **Commitments**: każda obietnica i przypomnienie, które projekt może rozstrzygnąć, wraz z tym, co jest jeszcze otwarte.
-- **Sources**: materiał, który projekt może czytać, oddzielnie od widoków z niego wyprowadzonych.
-- **People**: osoby w projekcie.
+Ivy korzysta ze źródeł projektu. Zablokowane elementy są pomijane, a strona informuje, ile ich jest. Odpowiedź pisze AI ustawione w Ustawienia › Przetwarzanie; zobacz [Zapytaj Ivy](/docs/ivy/).
 
-Na dole linia **Project boundary** mówi, ile czytelnych źródeł ma projekt i ile widoków pochodnych. Elementy w zablokowanym folderze są liczone jako zapieczętowane i pomijane. Dzięki temu odróżnisz „nie ma nic do zgłoszenia” od „projekt nie widzi materiału”.
+## Ułóż stronę
 
-## Zapytaj projekt
+1. Wybierz **Zmień układ**.
+2. Przeciągnij blok albo użyj przycisków, które przesuwają go wcześniej lub później.
+3. Aby zdjąć blok ze strony, wybierz **Odepnij**. Samo nagranie, notatka czy dokument zostaje tam, gdzie jest.
+4. Wybierz **Gotowe**.
 
-Wybierz **Ask**, aby otworzyć **Ask this project**. Odpowiedź korzysta tylko z tego, co jest w projekcie, nigdy z reszty Twojej biblioteki. Podpowiedziane pytania pomagają zacząć, na przykład „What needs attention?” lub „Which commitments are still open?”.
+## Zmień nazwę, przypnij lub usuń projekt
 
-Ask używa AI wybranego dla On this Mac w Settings › AI Models. Zobacz [Ivy](/docs/ivy/) i [Modele AI](/docs/ai-models/).
+Otwórz ⋯ na stronie projektu, aby zmienić jego nazwę lub go przypiąć. **Usuń projekt** usuwa stronę i jej układ. Nagrania i notatki zostają na tym Macu.
+
+## Ograniczenia
+
+- Projekty nie są dostępne na koncie osobistym ani w organizacjach. Do pracy nad wspólnymi materiałami użyj tam przestrzeni; zobacz [Przestrzenie i foldery](/docs/workspaces/).
+- Projektu nie udostępnia się innym osobom.
+- Projekty nie przenoszą się z eksportem do przeglądarki. Zobacz [Import i eksport](/docs/imports-and-export/).
+
+## Powiązane strony
+
+- [Notatki](/docs/notes/)
+- [Zadania i przypomnienia](/docs/tasks-and-reminders/)
+- [Z czego Ivy korzysta i co pamięta](/docs/ivy-tools/), w tym briefy według harmonogramu

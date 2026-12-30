@@ -1,47 +1,60 @@
 ---
 title: Welcome to IndexOne
-description: What IndexOne is, where your notes live (On this Mac, Personal, organizations), what stays local, and the Mac you need to run it.
-keywords: welcome, overview, getting started, local-first, on this mac, personal, organizations, system requirements, apple silicon
+description: What IndexOne does, where your meetings and notes are kept, what you need to run it on a Mac, and which page of these docs to read first.
+keywords: welcome, overview, getting started, on this mac, personal, organization, requirements, apple silicon, web, sidebar, ivy
 ---
 
-IndexOne records your meetings, transcribes them and writes a clean note from each one. Out of the box this all happens on your Mac, and your notes can leave the app as plain Markdown whenever you want them.
+IndexOne records your meetings, transcribes them and writes a note for each one. This page explains where your work is kept, how the app is laid out and where to start.
 
+## Start here
 
-For cloud plans and allowances, see [Plans and billing](/docs/plans-and-billing/). Standard cloud content is stored and processed on servers readable by the operator, not end-to-end encrypted. Local Mac locks do not change that boundary. Pattern masking is not complete anonymization.
+1. Check that your Mac has an Apple silicon chip (M1 or later) and macOS 13.4 or later.
+2. [Install IndexOne](/docs/install-and-updates/).
+3. Go through the setup and [record your first meeting](/docs/first-recording/).
 
-## Three places your work lives
+You can use IndexOne on a Mac without an account.
 
-The space switcher at the top of the sidebar picks where you work. There are three kinds of place, and each one says in a short line where its notes live.
+## Where your work is kept
 
-| Place | Who sees it | Where it is stored |
+The switcher at the top of the sidebar shows the place you are working in. Select it to change places.
+
+| Place | Who can see it | Where it is kept |
 | --- | --- | --- |
-| **On this Mac** | Only you | In an encrypted library on this Mac. No account needed. |
-| **Personal** | Just you | In your IndexOne account, with an encrypted copy on this Mac. |
-| An **organization** | The members of each space | In the organization in your IndexOne account, with an encrypted copy on this Mac. |
+| **On this Mac** | You | On your Mac. No account needed. |
+| **Personal** | You | In your IndexOne account |
+| An organization | Its members, depending on their access | In the organization's account |
 
-On this Mac is where you start. It works without an account and without a network connection. Personal and organizations appear after you sign in to an IndexOne account. Their content is stored in the account, so other people in an organization, and IndexOne on the web, see the same spaces you do. The copy on your Mac lets them open offline too. See [Organizations and Personal](/docs/organizations/).
+Personal and organizations appear after you sign in. You can also open them in IndexOne on the web. The web app does not show what you keep in On this Mac.
 
-## Local-first
+Each place has its own meetings, notes and AI setting. To learn how folders and spaces work inside a place, see [Spaces and folders](/docs/workspaces/). To work with other people, see [Personal and organizations](/docs/organizations/).
 
-- **On this Mac stays on this Mac.** Recording and transcription run on your Mac. By default Ivy, the AI assistant, writes notes and answers with a model on your Mac too (Ivy on this Mac).
-- **Cloud AI is a choice.** Each place has one AI setting in Settings › AI Models. Claude Code, Codex and, for Personal and organizations, Ivy on the web are opt-in. Before text goes to Claude Code or Codex, IndexOne removes emails, phone numbers and card numbers, and can mask names. See [AI models](/docs/ai-models/).
-- **One store.** On this Mac, an encrypted database holds your library. The app and the local MCP server read the same store, so there is never a second copy to drift apart.
-- **Yours to keep.** A meeting can be copied or saved as Markdown or a PDF, and a backup writes your notes and transcripts as plain `.md` files.
+## What leaves your Mac
 
-> [!NOTE]
-> Some things do use the network. IndexOne checks GitHub for a new version at launch, sends one small usage message a day (no notes, recordings or names; anonymous only while you are signed out), and both can be turned off in Settings › Privacy & Security. Personal and organization content lives in your IndexOne account. Plugins and Ivy skills need you to be signed in, and a feedback report you send goes to the IndexOne team. [Data flow](/docs/data-flow/) lists everything that leaves your Mac.
+In On this Mac, IndexOne makes the transcript on your Mac. What happens to the text next depends on the AI you choose:
 
-## System requirements
+- **Ivy on this Mac** writes notes and answers on your Mac. Nothing goes to an outside AI.
+- **Claude Code** and **Codex** receive text from your meetings and notes. IndexOne first removes email addresses, phone numbers, card numbers and bank account numbers.
 
-- A Mac with Apple Silicon (M1 or later). Intel Macs are not supported from 3.19.
-- macOS 13.4 or later.
-- Disk space for the speech model you choose and for your recordings.
+Work in Personal and organizations is stored in an account, so it leaves your Mac. The Mac app also sends usage statistics once a day. They never include your meetings, notes or recordings. You can turn them off in Settings › Report a problem. [What leaves your Mac](/docs/data-flow/) has the full list.
+
+## Find your way around
+
+![The IndexOne window with the sidebar on the left and a folder open, listing its meetings and notes](shot:hero-spaces "The sidebar leads to everything in the place you have open")
+
+- **Search** looks through your meetings and notes. Press `⌘K` to open it.
+- **Meetings**, **Notes** and **Tasks** list what you have in this place.
+- **Ask Ivy** opens a conversation with Ivy, the assistant that answers from your own meetings and notes.
+- **Spaces** holds your folders and projects. New recordings land in the **Inbox**.
+- **Plugins** adds features such as screen recording.
+- **More** holds the pages you need less often, such as projects, people and analytics.
+- **Record a meeting** opens the Record screen.
+- **Activity** shows what is being processed and what needs your attention.
+- The gear opens [Settings](/docs/settings/).
 
 ## Where to go next
 
-- [Your first recording](/docs/first-recording/): from launch to a finished note.
-- [Workspaces and folders](/docs/workspaces/): how On this Mac is organized.
-- [Organizations and Personal](/docs/organizations/): sign in, share work with a team.
-- [Ivy](/docs/ivy/): ask questions about your meetings and notes.
-- [AI models](/docs/ai-models/): choose who writes your transcripts, notes and answers.
-- [Data flow](/docs/data-flow/): what stays on your Mac and what leaves it.
+- [Record a meeting](/docs/recording/) covers sound, captions and time limits.
+- [Meetings](/docs/meetings/) shows how to read, correct and export a meeting.
+- [Ask Ivy](/docs/ivy/) explains what you can ask.
+- [Imports and export](/docs/imports-and-export/) brings in notes from other apps.
+- [Get help](/docs/diagnostics/) is the place to go when something doesn't work.

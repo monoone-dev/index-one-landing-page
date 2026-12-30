@@ -7,28 +7,14 @@ const c = useContent()
 </script>
 
 <template>
-  <section id="privacy" class="section section--ruled" aria-labelledby="privacy-title">
+  <section id="privacy" class="section" aria-labelledby="privacy-title">
     <div class="wrap">
-      <SectionHead id="privacy-title" :level="level" :eyebrow="c.privacy.eyebrow" :title="c.privacy.title" tone="safe">
+      <SectionHead id="privacy-title" :level="level" :title="c.privacy.title">
         <span v-html="c.privacy.leadHtml" />
         <span class="requirement">{{ c.privacy.requirement }}</span>
       </SectionHead>
 
-      <ul class="cards">
-        <li
-          v-for="card in privacyCards"
-          :key="card.id"
-          v-reveal
-          class="card island"
-          :class="{ 'card--safe': card.tone === 'safe', 'card--wide': card.wide }"
-        >
-          <span class="card__icon"><UIcon :name="card.icon" /></span>
-          <component :is="sub" class="card__title">{{ c.privacy.cards[card.id].title }}</component>
-          <p v-html="c.privacy.cards[card.id].body" />
-        </li>
-      </ul>
-
-      <div id="providers" v-reveal class="egress island">
+      <div id="providers" v-reveal class="egress">
         <div class="egress__scroll">
           <table>
             <caption class="sr-only">{{ c.privacy.tableCaption }}</caption>
@@ -59,6 +45,17 @@ const c = useContent()
         </div>
         <p class="egress__foot">{{ c.privacy.footnote }}</p>
       </div>
+      <ul class="cards">
+        <li
+          v-for="card in privacyCards"
+          :key="card.id"
+          v-reveal
+          class="card"
+        >
+          <component :is="sub" class="card__title"><UIcon :name="card.icon" />{{ c.privacy.cards[card.id].title }}</component>
+          <p v-html="c.privacy.cards[card.id].body" />
+        </li>
+      </ul>
     </div>
   </section>
 </template>
@@ -75,60 +72,53 @@ const c = useContent()
 }
 
 .cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--gap);
-  margin: 0;
+  margin: clamp(64px, 7vw, 104px) 0 0;
   padding: 0;
+  border-top: 1px solid var(--rule);
   list-style: none;
-
-  @include below(lg) {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  @include below(sm) {
-    grid-template-columns: 1fr;
-  }
 }
 
+// One fact to a row: its name on the left, what it means on the right.
 .card {
-  padding: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 8px 40px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--rule);
 
-  &--wide {
-    grid-column: 1 / -1;
-  }
-
-  &__icon {
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    margin-bottom: 14px;
-    border-radius: 10px;
-    background: var(--accent-soft);
-    color: var(--accent-text);
-    font-size: 21px;
-  }
-
-  &--safe &__icon {
-    background: var(--safe-soft);
-    color: var(--safe-text);
+  @include below(md) {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 22px 0;
   }
 
   &__title {
-    margin-bottom: 8px;
-    font-size: 18px;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    font-size: clamp(20px, 1.9vw, 25px);
+    line-height: 1.25;
+
+    .iconify {
+      flex: none;
+      color: var(--accent-text);
+      font-size: 22px;
+      transform: translateY(3px);
+    }
   }
 
   p {
     color: var(--text-secondary);
-    font-size: 14.5px;
+    font-size: 17px;
+    line-height: 1.5;
+
+    @include below(sm) {
+      font-size: 16px;
+    }
   }
 }
 
 .egress {
-  margin-top: calc(var(--gap) * 4);
-  overflow: hidden;
+  margin-top: 0;
 
   &__scroll {
     overflow-x: auto;
@@ -141,31 +131,65 @@ const c = useContent()
   }
 
   thead th {
-    padding: 10px 20px;
-    border-bottom: 1px solid var(--border);
-    background: var(--surface-sunken);
+    padding: 10px 24px 10px 0;
+    border-bottom: 1px solid var(--rule);
     color: var(--text-muted);
-    font-size: 12.5px;
+    font-size: 14px;
     font-weight: 500;
     text-align: left;
   }
 
   tbody th,
   tbody td {
-    padding: 16px 20px;
-    border-top: 1px solid var(--border-subtle);
+    padding: 20px 24px 20px 0;
+    border-bottom: 1px solid var(--rule);
     color: var(--text-secondary);
-    font-size: 14.5px;
+    font-size: 16px;
     text-align: left;
-  }
-
-  tbody tr:first-child > * {
-    border-top: 0;
   }
 
   tbody th {
     color: var(--text-primary);
     font-weight: 600;
+  }
+
+  // On a phone each provider is its own short list, so nothing is cut off at the edge.
+  @include below(sm) {
+    table,
+    tbody,
+    tr,
+    tbody th,
+    tbody td {
+      display: block;
+    }
+
+    table {
+      min-width: 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    thead {
+      display: none;
+    }
+
+    tr {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    tbody th,
+    tbody td {
+      padding: 0;
+      border: 0;
+    }
+
+    tbody th {
+      font-size: 18px;
+    }
+
+    tbody td {
+      margin-top: 8px;
+    }
   }
 
   &__ivy {
@@ -178,15 +202,19 @@ const c = useContent()
   }
 
   &__shot {
-    padding: 32px 28px 0;
+    margin-top: clamp(48px, 6vw, 80px);
+    padding: 6.5% 9%;
+    border-radius: 24px;
+    background: #125bc4 var(--shore) center / cover;
   }
 
   &__foot {
-    padding: 14px 20px;
-    margin-top: 32px;
-    border-top: 1px solid var(--border);
+    max-width: 52em;
+    margin: 20px auto 0;
     color: var(--text-muted);
-    font-size: 13px;
+    font-size: 15px;
+    text-align: center;
+    text-wrap: balance;
   }
 }
 
@@ -195,8 +223,8 @@ const c = useContent()
   align-items: center;
   padding: 4px 10px;
   border-radius: 6px;
-  font-size: 12.5px;
-  font-weight: 500;
+  font-size: 14px;
+  font-weight: 550;
 
   &--no {
     background: var(--safe-soft);

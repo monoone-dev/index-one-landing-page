@@ -1,14 +1,20 @@
 {
   "groups": [
     "Primeros pasos",
-    "Organiza tu trabajo",
-    "Grabación y notas",
-    "Ivy",
-    "IA e integraciones",
-    "Ajustes y ayuda",
-    "Privacidad y seguridad"
+    "Reuniones",
+    "Notas y tareas",
+    "Preguntar a Ivy",
+    "Espacios y equipos",
+    "IA y conexiones",
+    "Privacidad y seguridad",
+    "Ajustes y ayuda"
   ],
-  "callouts": { "note": "Nota", "tip": "Consejo", "warning": "Advertencia", "important": "Importante" },
+  "callouts": {
+    "note": "Nota",
+    "tip": "Consejo",
+    "warning": "Advertencia",
+    "important": "Importante"
+  },
   "docs": "Documentación",
   "docsSuffix": "Documentación de IndexOne",
   "docsName": "Documentación de IndexOne",
@@ -26,12 +32,11 @@
   "checked": "Verificado con IndexOne {version}, publicada el {date}.",
   "helpLead": "¿Falta algo o está desactualizado?",
   "helpLink": "Cuéntanoslo en GitHub Discussions",
-  "helpTail": "o envía un informe desde IndexOne con Send feedback.",
+  "helpTail": "o elige el bocadillo en la parte inferior de la barra lateral de IndexOne.",
   "homeTitle": "Documentación de IndexOne: grabación, Ivy, organizaciones y privacidad",
   "homeDescription": "Cómo grabar y transcribir reuniones, preguntar a Ivy, trabajar en organizaciones, elegir tu IA y mantener tus datos privados en IndexOne {version} para macOS.",
-  "eyebrow": "Documentación",
   "heading": "Cómo funciona IndexOne",
-  "lead": "Graba y transcribe reuniones en tu Mac, pregunta a Ivy sobre ellas, trabaja con tu equipo en organizaciones y elige qué IA se ejecuta y dónde. La documentación describe la aplicación tal como se distribuye.",
+  "lead": "Graba una reunión, encuéntrala después, pregunta a Ivy sobre ella y decide qué sale de tu Mac.",
   "releaseNotes": "Notas de la versión",
   "searchPlaceholder": "Busca en la documentación: prueba “organización”, “Ollama” o “Touch ID”",
   "startHere": "Empieza aquí",

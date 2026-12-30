@@ -194,8 +194,9 @@ onBeforeUnmount(() => observer?.disconnect())
 
     h1 {
       margin: 0;
-      font-size: clamp(30px, 4.2vw, 42px);
-      line-height: 1.1;
+      font-size: clamp(34px, 4.2vw, 56px);
+      font-weight: 640;
+      line-height: 1.04;
       letter-spacing: -0.03em;
     }
   }

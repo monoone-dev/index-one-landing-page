@@ -1,53 +1,69 @@
 ---
 title: Tarefas e lembretes
-description: Tarefas são trabalho compartilhado dentro de uma organização; lembretes são acompanhamentos privados neste Mac, ligados às reuniões e notas de onde vieram.
-keywords: tarefas, lembretes, status, prazo, subtarefas, lista de verificação, organização, acompanhamento, repetir, lembretes inteligentes, atrasado
+description: Crie tarefas na sua conta, atribua-as em uma organização e defina lembretes privados neste Mac ou na sua conta, com notificações.
+keywords: tarefas, lembretes, atribuir, prazo, tarefas da equipe, próximos passos, adiar, repetir, lembrete recorrente, lembretes inteligentes, notificações, tasks, reminders
 ---
 
-Tarefas e lembretes são duas coisas diferentes, de propósito. Tarefas são trabalho compartilhado que pertence a uma organização. Lembretes são os seus próprios acompanhamentos, guardados em On this Mac.
+As tarefas ficam na sua conta e podem ser compartilhadas com uma organização. Os lembretes são só seus, e você também pode criá-los neste Mac sem uma conta.
 
-## Tarefas
+| | Neste Mac | Pessoal | Organização |
+| --- | --- | --- | --- |
+| Tarefas novas | Não | Sim | Sim, com responsável |
+| Lembretes | Sim, guardados neste Mac | Sim, na sua conta | Sim, só você os vê |
 
-As tarefas ficam em uma organização, então você precisa estar logado na sua conta IndexOne. Abra Browse › **Tasks** com uma organização selecionada para ver o trabalho dela, compartilhado com os membros de cada espaço.
+## Criar uma tarefa
 
-- Encontre uma tarefa pelo nome, filtre por espaço e alterne entre **Open**, **To do**, **In progress**, **Done** e **All**.
-- Uma tarefa tem um título, uma descrição, um **Status** (To do, In progress ou Done) e uma data **Due**.
-- Em **Subtasks**, mantenha uma lista de verificação com passos menores.
-- Adicione imagens a uma tarefa e ligue tarefas relacionadas.
-- Escolha **New task** para criar uma em um espaço da organização.
+1. Mude para sua conta pessoal ou uma organização e abra **Tarefas**.
+2. Escolha **Nova tarefa**.
+3. Digite um título. Adicione um prazo e, em uma organização, um responsável.
+4. Abra **Mais opções** para descrição, espaço, status ou lembrete privado.
+5. Escolha **Criar tarefa**.
 
-As tarefas excluídas vão para a Lixeira da organização. Uma tarefa na Lixeira só pode ser restaurada.
+Você também pode criar uma tarefa a partir de uma reunião, de uma linha da transcrição ou do menu ⋯ de uma nota.
 
-![A tela Tasks com uma tarefa aberta, mostrando o status In progress, um prazo e uma lista de verificação de subtarefas](shot:tasks "Uma tarefa com status, prazo e subtarefas")
+## Trabalhar com as tarefas
 
-> [!NOTE]
-> Em On this Mac, Tasks mostra as tarefas das organizações de versões anteriores do IndexOne, guardadas neste Mac. O novo trabalho compartilhado pertence a uma das suas organizações; veja [Organizações e Personal](/docs/organizations/).
+Em uma organização, **Minhas** mostra suas tarefas e **Da equipe** mostra as de todos. Filtre por status, espaço ou responsável e agrupe por prazo ou por reunião.
 
-## Lembretes
+Abra uma tarefa para marcá-la como concluída, editá-la, movê-la para outro espaço ou para a lixeira. Quem tem acesso somente de leitura pode ler as tarefas e criar os próprios lembretes, mas não pode mudar as tarefas.
 
-Os lembretes fazem parte de On this Mac e ficam guardados neste Mac. Organizações e Personal não têm lembretes. Abra-os em Browse › **Reminders**.
+## Criar um lembrete neste Mac
 
-![A tela Reminders com a aba Inbox aberta, mostrando dois lembretes atrasados, cada um ligado à reunião de onde veio](shot:reminders "Lembretes, cada um ligado à reunião de onde veio")
+1. Em Neste Mac, abra **Tarefas** e escolha **Lembrete**.
+2. Digite um título e escolha data e hora, ou um atalho como **Amanhã** ou **Próxima semana**.
+3. Para repetir, escolha um intervalo de 1 a 365 dias, semanas, meses ou anos.
+4. Adicione até 20 notas ou reuniões como fontes.
+5. Escolha **Criar lembrete**.
 
-As abas:
+![Lembretes neste Mac agrupados pelo prazo](shot:reminders "Lembretes neste Mac")
 
-- **Inbox**: lembretes **Overdue** ou **Due now**. Eles ficam até você concluí-los ou dispensá-los.
-- **Upcoming**: lembretes que ainda não venceram.
-- **Completed**: lembretes concluídos.
+Você também pode escolher **Lembrar-me** no menu ⋯ de uma reunião ou abaixo de uma resposta da Ivy.
 
-### Criar um lembrete
+## Criar um lembrete na sua conta
 
-Escolha **New reminder** na tela Reminders, ou **+** na parte de baixo da barra lateral. Um lembrete tem:
+Abra a aba **Lembretes** em **Tarefas**, ou escolha **Lembrar-me** em uma tarefa ou reunião. Um lembrete pode tocar uma vez ou se repetir a cada dia, semana, mês ou ano. Excluí-lo não apaga a tarefa.
 
-- um **Title** e, se quiser, **Details**,
-- uma **Date** e uma **Time**,
-- **Repeat**, a cada tantos dias, semanas, meses ou anos,
-- **Sources**: até 20 notas ou reuniões a que ele pertence.
+## Quando chega a hora de um lembrete
 
-Cada lembrete mantém um link de volta para as fontes dele, então um acompanhamento sempre diz de onde veio. Os lembretes que você cria a partir de uma nota continuam ligados a essa nota e aparecem na sua caixa de entrada de Reminders quando vencem.
+O IndexOne mostra um cartão e um contador ao lado de **Tarefas** na barra lateral. Você pode abrir a fonte, concluir o lembrete ou adiá-lo por uma hora.
 
-Em uma nota de reunião, **Add to Reminders**, em uma tarefa da lista, transforma-a em um lembrete.
+O app para Mac também pode notificar você quando a janela está oculta. O IndexOne pergunta sobre isso primeiro, e depois o macOS pede permissão. O app acompanha o lugar em que você está: este Mac, sua conta pessoal ou uma organização. A notificação diz que você tem um lembrete.
 
-### Lembretes inteligentes
+## Usar próximos passos e sugestões
 
-Em uma reunião ou nota, **Smart reminders** sugere acompanhamentos a partir do que foi dito ou escrito de fato. Revise cada sugestão: crie-a como lembrete ou dispense-a. O IndexOne nunca cria as sugestões como lembretes automaticamente.
+- **Próximos passos**, no menu ⋯ de uma reunião, lista o que saiu da conversa. Marque os itens ou escolha **Adicionar aos Lembretes**.
+- **Lembretes inteligentes** sugere lembretes a partir de uma reunião ou nota neste Mac. Escolha **Editar e criar** ou **Dispensar**. Nada é criado até você confirmar.
+
+## Tarefas de versões anteriores
+
+Em Neste Mac, **Tarefas anteriores** mantém as tarefas criadas em versões antigas do app, com subtarefas, links e anexos. Tarefas novas são criadas em uma conta e não têm subtarefas.
+
+![Tarefas anteriores neste Mac, com uma tarefa atrasada aberta e suas subtarefas](shot:tasks "Tarefas anteriores neste Mac")
+
+> [!WARNING]
+> Não é possível desfazer a exclusão de uma tarefa anterior.
+
+## Páginas relacionadas
+
+- [Reuniões](/docs/meetings/)
+- [Pessoal e organizações](/docs/organizations/)

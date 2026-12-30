@@ -1,14 +1,20 @@
 {
   "groups": [
     "Primeiros passos",
-    "Organize seu trabalho",
-    "Gravação e notas",
-    "Ivy",
-    "IA e integrações",
-    "Ajustes e ajuda",
-    "Privacidade e segurança"
+    "Reuniões",
+    "Notas e tarefas",
+    "Perguntar à Ivy",
+    "Espaços e equipes",
+    "IA e conexões",
+    "Privacidade e segurança",
+    "Ajustes e ajuda"
   ],
-  "callouts": { "note": "Nota", "tip": "Dica", "warning": "Aviso", "important": "Importante" },
+  "callouts": {
+    "note": "Nota",
+    "tip": "Dica",
+    "warning": "Aviso",
+    "important": "Importante"
+  },
   "docs": "Documentação",
   "docsSuffix": "Documentação do IndexOne",
   "docsName": "Documentação do IndexOne",
@@ -26,12 +32,11 @@
   "checked": "Verificado com o IndexOne {version}, lançado em {date}.",
   "helpLead": "Falta algo ou está desatualizado?",
   "helpLink": "Conte para nós no GitHub Discussions",
-  "helpTail": "ou envie um relatório pelo IndexOne com Send feedback.",
+  "helpTail": "ou escolha o balão de fala no rodapé da barra lateral do IndexOne.",
   "homeTitle": "Documentação do IndexOne: gravação, Ivy, organizações e privacidade",
-  "homeDescription": "Como gravar e transcrever reuniões, perguntar ao Ivy, trabalhar em organizações, escolher sua IA e manter seus dados privados no IndexOne {version} para macOS.",
-  "eyebrow": "Documentação",
+  "homeDescription": "Como gravar e transcrever reuniões, perguntar à Ivy, trabalhar em organizações, escolher sua IA e manter seus dados privados no IndexOne {version} para macOS.",
   "heading": "Como o IndexOne funciona",
-  "lead": "Grave e transcreva reuniões no seu Mac, pergunte ao Ivy sobre elas, trabalhe com sua equipe em organizações e escolha qual IA roda onde. A documentação descreve o app como ele é entregue.",
+  "lead": "Grave uma reunião, encontre-a depois, pergunte à Ivy sobre ela e decida o que sai do seu Mac.",
   "releaseNotes": "Notas de versão",
   "searchPlaceholder": "Pesquise na documentação: tente “organização”, “Ollama” ou “Touch ID”",
   "startHere": "Comece aqui",

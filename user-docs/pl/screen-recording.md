@@ -1,78 +1,72 @@
 ---
-title: Wtyczka Screen recording
-description: Nagrywaj ekran razem ze spotkaniem, wybierz ekran, okno lub aplikację, odtwarzaj nagranie zsynchronizowane z transkrypcją i wstawiaj kluczowe klatki do notatki.
-keywords: nagrywanie ekranu, wtyczka, głos i ekran, wybór źródła, ukryj indexone, karta recording, odtwarzacz, zapisz wideo, ekrany w notatkach ai, klatki, rozdzielczość, liczba klatek, macos 14
+title: Nagrywanie ekranu
+description: Dodaj wtyczkę Nagrywanie ekranu, aby zapisywać obraz z dźwiękiem spotkania, wybieraj, co nagrywać, ukrywaj go i używaj kadrów w notatkach.
+keywords: nagrywanie ekranu, wideo, wtyczka, dźwięk i obraz, okno, aplikacja, cały ekran, ukryj obraz, kadry, jakość wideo, zapisz wideo, mp4
 ---
 
-Bezpłatna wtyczka Screen recording nagrywa ekran razem z Twoim głosem. Wideo odtwarza się zsynchronizowane z transkrypcją, a kilka kluczowych klatek może trafić do notatki. Dopóki nie zainstalujesz wtyczki, elementy sterowania nagrywaniem ekranu są ukryte. Nagrywanie ekranu na Macu jest bezpłatne, a zapisywanie nagrań ekranu w chmurze wymaga Personal lub Team.
+Bezpłatna wtyczka Nagrywanie ekranu zapisuje obraz z ekranu razem z dźwiękiem spotkania. Przydaje się, gdy slajdy lub demo są równie ważne jak słowa.
 
-## Zainstaluj ją
+Na Macu potrzebujesz macOS 14 lub nowszego. Wtyczka działa w miejscu „Na tym Macu” bez konta, w Osobistych i w organizacjach.
 
-1. Zaloguj się na swoje konto IndexOne. Wtyczki wymagają konta; po zainstalowaniu działają dalej, gdy Mac jest offline.
-2. Otwórz **Plugins** na lewym pasku i wybierz **Screen recording**.
-3. Wybierz **Install** i wskaż, gdzie ma działać: On this Mac, Personal lub organizacja. Wtyczka działa tylko w miejscach, w których ją zainstalujesz, a każde miejsce ma własne ustawienia. Tylko administratorzy organizacji mogą ją zainstalować dla tej organizacji.
+## Dodaj wtyczkę
 
-Jak działają wtyczki w ogólności, opisuje strona [Wtyczki](/docs/plugins/).
+1. Wybierz **Wtyczki** na pasku bocznym i otwórz **Nagrywanie ekranu**.
+2. Wybierz **Zainstaluj** i wskaż miejsce, w którym chcesz z niej korzystać.
+3. Potwierdź instalację.
 
-> [!NOTE]
-> Nagrywanie ekranu na Macu wymaga macOS 14 lub nowszego. W macOS 13 opcja pokazuje „Voice + screen needs macOS 14 or later.” Za pierwszym razem macOS prosi o zezwolenie dla IndexOne w sekcji Screen & System Audio Recording; w oknie wyboru źródła jest przycisk, który otwiera właściwe miejsce w System Settings.
+W organizacji wtyczkę instaluje dla wszystkich właściciel lub administrator.
 
-## Tylko głos albo głos + ekran
+## Nagraj ekran
 
-Na ekranie Record i na pasku nagrywania wybierz, co nagrywać:
+1. Wybierz **Nagraj spotkanie**.
+2. Przełącz **Tylko dźwięk** na **Dźwięk i obraz**.
+3. Wybierz **Wybierz źródło**. Jeśli macOS nie przyznał jeszcze uprawnienia, najpierw wybierz **Włącz dostęp w macOS**.
+4. Wybierz zakładkę: **Cały ekran**, **Okno** lub **Aplikacja**. Zaznacz, co nagrywać, i wybierz **Wybierz**.
+5. Zaznacz pole dotyczące uczestników i wybierz **Rozpocznij nagrywanie**.
 
-- **Voice**: Twój mikrofon i dźwięk systemu, jak zwykle.
-- **Voice + screen**: to samo, a do tego ekran.
+Pływający pasek ma ten sam wybór pod nazwami **Głos** i **Głos + ekran**.
 
-Ustawienie domyślne dla nowych nagrań wybierasz w ustawieniach wtyczki.
+Na zakładce **Cały ekran** opcja **Wycinaj IndexOne z nagrań** sprawia, że okna samej aplikacji nie trafiają do obrazu. Pływający pasek nigdy nie jest nagrywany.
 
-## Wybierz źródło
+### W przeglądarce
 
-Przy Voice + screen otwiera się okno wyboru źródła. Jego karty wymieniają Twoje ekrany (**Entire screen**), pojedyncze okna (**Window**) ze wszystkich pulpitów i aplikacje (**App**), z podglądami na żywo i polem wyszukiwania. Pamięta ostatnie użyte źródło.
+IndexOne w przeglądarce też nagrywa ekran. Wybierz **Wybierz w przeglądarce** i w oknie, które otworzy przeglądarka, wskaż, co udostępnić. Aby nagrać udostępniany dźwięk, użyj Chrome lub Edge.
 
-Okno zminimalizowane, ukryte lub znajdujące się na innym pulpicie jest tak oznaczone. Jeśli macOS nie może go przechwycić, IndexOne nagrywa tylko Twój głos i o tym informuje.
+## Ukryj lub zmień obraz
 
-Podczas nagrywania możesz:
+W trakcie nagrywania:
 
-- **Hide screen**: na jakiś czas przestać nagrywać obraz. Twój głos nadal się nagrywa.
-- **Change source**: przełączyć się na inny ekran, okno lub aplikację. Twój głos nagrywa się dalej bez przerwy.
+- **Ukryj obraz** przestaje pokazywać Twój ekran w nagraniu. **Wznów obraz** go przywraca.
+- **⋯** › **Zmień źródło obrazu** przełącza na inne okno, aplikację lub ekran.
 
-### Ukryj IndexOne w nagraniach
+> [!WARNING]
+> Ukrycie obrazu nie zatrzymuje dźwięku. Aby Cię nie było słychać, wycisz mikrofon.
 
-Gdy nagrywasz cały ekran, **Hide IndexOne from recordings** (na karcie Entire screen w oknie wyboru i w ustawieniach wtyczki) decyduje, czy główne okno IndexOne pojawia się na wideo. Jest to domyślnie włączone. Wyłącz, jeśli chcesz nagrać sam IndexOne. Pasek nagrywania i inne nakładki IndexOne nigdy nie są nagrywane. Przełącznik działa od razu, także podczas nagrywania.
+Jeśli IndexOne nie może przechwycić wybranego okna, nagrywa sam dźwięk i Cię o tym informuje.
 
-## Odtwarzanie
+## Oglądaj i zapisz wideo
 
-Spotkanie z nagraniem ekranu ma kartę **Recording**. Odtwarzacz odtwarza wideo z ekranu zsynchronizowane z dźwiękiem, a na osi czasu jest ścieżka **Screen**: kliknij ją, aby przeskoczyć do danego momentu. Kreskowane części ścieżki pokazują, gdzie ekran był ukryty i nagrywano tylko Twój głos.
+Otwórz spotkanie. Wideo odtwarza się w tym samym odtwarzaczu co dźwięk, obok transkrypcji. Na Macu wybierz **⋯** › **Nagranie ekranu**, aby zobaczyć większy widok. Przy spotkaniach przechowywanych na tym Macu jest tam też **Zapisz wideo**, a przez **⋯** › **Eksportuj** zapiszesz plik MP4 z dźwiękiem. Zobacz [Spotkania](/docs/meetings/).
 
-Odtwarzacz możesz zadokować, zmniejszyć do małego miniodtwarzacza, pokazać w trybie obraz w obrazie lub na pełnym ekranie albo zamknąć.
+## Kadry w notatkach
 
-Aby zachować kopię, wybierz **Save video…** w menu More spotkania. Zapisuje ono wideo z ekranu razem z dźwiękiem spotkania.
+IndexOne może dodawać do notatki nieruchome kadry z wideo. Włączysz to lub wyłączysz opcją **Dodawaj kadry** w ustawieniach wtyczki. Domyślnie jest włączona. W organizacji obowiązuje jedna zasada dla wszystkich.
 
-## Ekrany w Twoich notatkach
+Dodawanie kadrów do notatki i wysyłanie ich do AI to osobne wybory. Na Macu otwórz Ustawienia › Przetwarzanie i znajdź **Wysyłaj obrazy z notatek do modelu AI**. Gdy opcja jest wyłączona, kadry z Twoich spotkań nie są wysyłane do AI jako obrazy. Gdy jest włączona, do 36 kadrów na spotkanie trafia do Claude Code razem z transkrypcją. Codex i Ivy na tym Macu dostają tylko tekst rozpoznany na kadrach. Dla importowanego wideo wybierasz osobno.
 
-Gdy spotkanie ma nagranie ekranu, IndexOne wybiera momenty, w których ekran miał znaczenie, i dodaje z nich do notatki kilka klatek jako obrazy.
+Opcja **Przekazuj wybrane kadry do Ivy** w ustawieniach wtyczki na Macu zmienia to samo uprawnienie.
 
-Przełącznik to **Screens in AI notes** w ustawieniach wtyczki, w sekcji **All your devices**. Jest domyślnie włączony i zapisywany na Twoim koncie.
+IndexOne nie potrafi ukryć twarzy, pisma odręcznego ani niczego innego na obrazie tak, jak ukrywa adres e-mail w tekście. Zobacz [Co opuszcza Twojego Maca](/docs/data-flow/).
 
-> [!NOTE]
-> Na Twoim Macu tekst z każdej klatki jest odczytywany i używany jako tekst. Same obrazy trafiają do AI tylko wtedy, gdy wybierzesz **Allow sending images**, i otrzymuje je wyłącznie Claude Code, do 36 klatek na notatkę ze spotkania. Codex i Ivy on this Mac dostają rozpoznany tekst. Twarzy, pisma ręcznego ani niczego innego widocznego na obrazie nie da się maskować tak jak tekstu. Każde wysłanie jest wymienione w Analytics w sekcji What leaves this Mac. Zobacz [Redakcja danych](/docs/redaction/).
+## Zmień ustawienia
 
-## Ustawienia
+Wybierz **Wtyczki**, otwórz **Nagrywanie ekranu** i przejdź do jej ustawień.
 
-Otwórz Settings i wybierz **Screen recording** w sekcji Plugins. Ustawienia **This Mac** zostają na tym urządzeniu:
+- **Jakość wideo:** 1080p lub 720p, 15 albo 30 klatek na sekundę. Domyślnie 1080p i 15.
+- **Ukrywaj okna IndexOne:** domyślnie włączone.
+- **Pamiętaj źródło obrazu:** ponownie proponuje ostatni wybór.
+- **Domyślny tryb:** start z samym głosem albo z głosem i ekranem.
 
-| Ustawienie | Opcje |
-| --- | --- |
-| Default mode | Voice lub Voice + screen |
-| Quality | 1080p lub 720p, każda z rozmiarem na godzinę |
-| Frame rate | 15 fps lub 30 fps, każda z rozmiarem na godzinę |
-| Hide IndexOne from recordings | On lub off |
+Wideo zajmuje dużo więcej miejsca niż dźwięk. O automatycznym usuwaniu starych nagrań wideo przeczytasz w [Miejsce na dane](/docs/storage/).
 
-Strona pokazuje też, mniej więcej ile godzin ekranu zmieści się w Twoim wolnym miejscu, i czy macOS pozwala IndexOne nagrywać ekran.
-
-## Miejsce i zablokowane foldery
-
-Wideo z ekranu zostaje na Twoim Macu tak jak dźwięk. W zablokowanym folderze jest szyfrowane razem z osią czasu tytułów okien.
-
-Wideo z ekranu wlicza się do limitu miejsca w Settings › Storage. Gdy IndexOne zwalnia tam miejsce, najpierw usuwa wideo z ekranu najstarszych nagrań, a dopiero potem ich dźwięk. Notatki i transkrypcje są zachowywane, a spotkanie informuje, że wideo usunięto, aby zaoszczędzić miejsce. Zobacz [Miejsce na dane](/docs/storage/).
+Po odinstalowaniu wtyczki nadal możesz oglądać nagrania, które już masz.

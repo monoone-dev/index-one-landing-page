@@ -1,87 +1,70 @@
 ---
-title: Languages and translation
-description: Choose the language of your notes, translate a meeting's note and transcript, translate live captions, and use the Languages plugin and its glossary.
-keywords: languages, translation, translate, notes language, second language, compare with original, live translation, transcript translation, glossary, languages plugin, multilingual
+title: Languages
+description: Set the language of speech, notes and the app, translate a finished meeting or live captions, and teach IndexOne the names and terms you use.
+keywords: languages, translate, translation, note language, speech language, app language, glossary, live translation, second version, plugin
 ---
 
-IndexOne can write your notes in the language you choose, whatever language the meeting was in, and translate a meeting's note and transcript afterwards. The original is never changed. Live captions can be translated while you record. The Languages plugin adds a second copy of every note, a language button on each meeting and a glossary.
+You can meet in one language, read the note in another and use the app in a third. This page shows where to set each one and how to translate a meeting.
 
-## The language of your notes
+## Set your languages
 
-Settings › Notes › **Notes language** sets the language Ivy writes notes in:
-
-- **Auto — match the meeting**: the whole note, headings included, is written in the language spoken in the meeting.
-- A language: every note is written in that language, whatever was spoken.
-
-This setting is available without the plugin. Transcription keeps the language it detected, or the one you set in Settings › Transcription.
-
-Settings › Notes also has a **Workspace glossary**: one spelling per line, with optional aliases after an equals sign, so names come out the same way in every note.
-
-## Translate a meeting
-
-Any meeting with a note or transcript can be translated into English, Polish, German, Spanish, French, Italian, Portuguese, Ukrainian, Dutch, Chinese or Japanese.
-
-1. Open the meeting's note or transcript.
-2. In the translation bar, pick a language and choose **Translate**.
-3. When it is done, a switch moves between **Original** and each translation.
-
-- Translations are read-only. Switch to Original to edit the note.
-- In a translated transcript, **Show original** puts the original line under each translated one.
-- When the original changes, its translation is marked **Outdated**. **Re-translate** brings it up to date.
-- Each language can be deleted on its own with the trash button.
-- Translations are kept with the meeting and locked and unlocked with its folder.
-
-Translation uses the AI chosen for the workspace in Settings › AI Models, with the same privacy settings and redaction as notes.
-
-## Live translation
-
-During a recording, open the **Translate** menu at the top of the Live transcript panel and choose a language. Each caption line gets its translation underneath. Choose **Translate: Off** to stop.
-
-With an on-device AI, live translation can't run next to live captions. IndexOne then says so, and the final transcript is translated after you stop recording instead.
-
-## The Languages plugin
-
-The free Languages plugin works on the Mac and on the web, for yourself or for a whole organization. Install it from **Plugins** in the left rail; you need to be signed in. See [Plugins](/docs/plugins/).
-
-Its settings are in Settings, under Plugins › Languages:
-
-| Setting | What it does |
+| To change | Go to |
 | --- | --- |
-| Notes language | The same setting as Settings › Notes. |
-| Also write every note in | A second copy of each note, written at the same time in another language. Choose None to turn it off. |
-| Quick languages | The languages listed first when you translate. |
-| Translate the transcript too | Each transcript line gets its translation, with the original next to it. |
-| Glossary | Names and terms Ivy keeps as they are or translates your way. |
+| The language people speak | Settings › Sound and speakers › **Speech language** |
+| The language Ivy writes notes in | Settings › Notes and templates › **Note language** |
+| The language of the app | Settings › Appearance and shortcuts |
 
-### Per recording
+**Speech language** can detect the language by itself. If the transcript comes out in the wrong language, choose yours from the list.
 
-The Record screen gets a **Note language** row. It sets the language of this one recording's note and shows what you usually use.
+**Note language** is set to match the meeting. You can choose English, Polish, German, Spanish, French, Italian, Portuguese, Ukrainian or Dutch instead. To change it for one meeting, choose **More** on the Record screen before you start.
 
-### On a meeting
+## Translate a finished meeting
 
-The plugin adds a language button to the note:
+These steps are for the Mac app without the Languages plugin.
 
-- **Read in** lists the original and every language the meeting has, including your second copy.
-- **Translate to another language…** translates the meeting later. The new language is added to the button, and you can translate the transcript as well.
-- **Compare with original** shows a translation and the original side by side.
+1. Open the meeting and choose **⋯** › **Details, tags and languages**.
+2. Open the **Ivy note** or **Transcript** tab, depending on what you want to translate.
+3. Pick a language and choose **Translate**.
+4. Switch between the original and the translation at any time.
 
-A banner over a translated note says which language it was translated from. A translation follows edits of the original and updates when it changes.
+Chinese and Japanese are available here as well as the nine languages above.
 
-### Glossary
+You cannot edit a translation. If you change the original, the translation is marked **Outdated**. Choose **Re-translate** to update it.
 
-Use **Add term** to add a name or term. For each one, choose to keep it as it is (**Never translate**) or give the word to use in a language. Translations show "glossary applied" when it was used.
+The AI you chose for the place does the translation. If that is Claude Code or Codex, the text leaves your Mac. See [Choose your AI](/docs/ai-models/).
+
+## Translate live captions
+
+1. Start a recording on your Mac.
+2. Choose **⋯** › **Show all captions**.
+3. Open the **Translate: Off** menu and pick a language.
+
+The place must use Claude Code or Codex, and the captions are sent to it during the meeting. This doesn't work when the place uses a model on your Mac, such as Ivy on this Mac. In that case, IndexOne translates the final transcript after you stop recording.
+
+## Teach IndexOne your words
+
+Names and product terms are often misheard. Add them to the glossary:
+
+1. Open Settings › Notes and templates.
+2. Under **Glossary**, choose **Add a word**.
+3. Type the correct spelling. Add other forms you see in transcripts, separated by commas. For example, the word "Kestrel" with the other forms "Kestral, Castrel".
+
+## Get every note in two languages
+
+The free Languages plugin adds a second version of each note, for example Polish next to English. It works in Personal and in organizations, on the Mac and on the web. It is not available in On this Mac.
+
+1. Choose **Plugins** in the sidebar, open **Languages** and install it.
+2. In the plugin's settings, set **Note language** and **Second version**.
+3. Turn on **Include the transcript** if you want the transcript translated too.
+
+In a meeting, use the language button to change what you read, to **Translate to another language…** or to **Compare with original**. The translation updates when you edit the original.
+
+To change the languages for one recording, choose **More** on the Record screen.
+
+### Keep terms consistent
+
+In **My glossary**, choose **Add term**. Mark the term as **Never translate**, or give the word to use in each language.
 
 ### In an organization
 
-Owners and admins set languages for the whole organization in its settings:
-
-- **Notes language** replaces members' own setting inside the organization. Members see "Notes in (language) — set by (organization)" in their own settings.
-- **Also write every note in** adds a second copy for the whole organization.
-- **Members can translate for themselves** decides whether members can add their own translations.
-- The organization can keep its own glossary, used together with yours.
-
-## Related pages
-
-- [Recording and transcription](/docs/recording/)
-- [AI models](/docs/ai-models/)
-- [Redaction](/docs/redaction/)
+An administrator sets the default note language, the second version, **Who can translate** and **The team's glossary**. The team's glossary is added to your own.

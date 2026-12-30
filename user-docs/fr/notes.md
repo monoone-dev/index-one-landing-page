@@ -1,76 +1,74 @@
 ---
-title: Notes et éditeur
-description: Écrivez des notes autonomes et des notes de réunion dans l'éditeur Markdown d'IndexOne, ajoutez des fichiers, des tags et modifiez une sélection avec Ivy.
-keywords: notes, éditeur, markdown, note autonome, note de réunion, fichiers, pièces jointes, barre de mise en forme, barre d'outils, dock, menu ivy, ask ivy, tags, liens, verrou, aperçu, wikilinks
+title: Notes
+description: Écrivez et mettez en forme des notes, reliez-les, modifiez un texte avec Ivy, revenez à une version antérieure et réglez les notes de réunion.
+keywords: notes, nouvelle note, éditeur, menu slash, cases à cocher, liens, fichiers, demander à ivy, raccourcir, traduire, historique des versions, épingler, modèles
 ---
 
-Chaque réunion a une note, et vous pouvez aussi écrire vos propres notes. Les deux utilisent le même éditeur Markdown, vivent dans les mêmes dossiers et sont lues par Ivy de la même façon. Cette page traite de l'écriture et de la modification ; la manière dont Ivy rédige la note de réunion est décrite dans [Enregistrement et transcription](/docs/recording/).
+Les notes réunissent ce que vous écrivez et les notes qu’Ivy rédige à partir des réunions. Les modifications s’enregistrent au fil de la saisie.
 
-![L'éditeur de notes avec le menu de commandes d'Ivy ouvert sur un passage sélectionné](shot:notes-editor-ivy-menu "Sélectionnez du texte et Ask Ivy propose ses actions")
+## Écrire une note
 
-## Notes de réunion
+1. Ouvrez **Notes** dans la barre latérale et choisissez **Nouveau**, ou appuyez sur ⌘T.
+2. Saisissez un titre, puis cliquez dans la note et commencez à écrire.
+3. Tapez `/` pour ajouter un titre, une liste, une liste de cases à cocher, un tableau, une citation, un bloc de code, un encadré ou un séparateur.
+4. Déposez ou collez un fichier pour le joindre. « Sur ce Mac », les images s’affichent dans le texte.
 
-Quand un enregistrement est traité, Ivy rédige une note structurée à partir de la transcription : un résumé, les décisions, les tâches et les citations marquantes. La note d'une réunion se trouve à côté de sa transcription et, s'il y en a un, de son enregistrement.
+Dans votre compte, vous choisissez d’abord l’espace. Toute personne ayant accès à cet espace peut lire la note.
 
-- **Écrire pendant la réunion.** Tout ce que vous tapez dans la note pendant l'enregistrement influence le résumé. Dans Settings › Notes › Your typed notes, **Enhance** (recommandé) utilise vos notes comme plan et les complète à partir de la transcription ; **Append** les conserve mot pour mot à la fin.
-- **Modèles.** Settings › Notes définit la structure par défaut, et vous pouvez ajouter vos propres modèles. Pour une seule réunion, choisissez **Choose note template** dans son menu More.
-- **Réécriture.** **Re-summarize** dans le menu More réécrit la note à partir de la transcription. Sur le Mac, le panneau de la note affiche la progression pendant le travail et garde la note actuelle lisible. En cas d'échec, vous voyez pourquoi et vous pouvez réessayer.
-- **Affirmations non étayées.** Avec **Flag potentially unsupported claims** activé dans Settings › Notes, IndexOne compare la note à la transcription après l'avoir rédigée et marque les lignes qui méritent un second regard. Cela s'exécute sur votre Mac. Un marqueur invite à vérifier : ce n'est une preuve ni dans un sens ni dans l'autre.
-- **Convert to note.** **Convert to note** dans le menu More transforme une réunion en note autonome liée.
+![Une note ouverte dans l’éditeur avec la liste des notes à côté](shot:note-open "Une note sur ce Mac")
 
-## Notes autonomes
+Une barre de mise en forme apparaît en bas pendant la saisie. Pour la garder en haut, activez **Toujours afficher la barre de l’éditeur** dans Réglages › Apparence et raccourcis.
 
-Créez une note avec **New note** (⌘T), **Quick note** dans la barre latérale, ou depuis un dossier. Browse › Notes les liste, **All notes** montrant tout ce que vous pouvez ouvrir dans l'espace actuel. Une note que vous écrivez fait partie de ce qu'Ivy peut lire, juste à côté de vos enregistrements.
+« Sur ce Mac », une note peut contenir jusqu’à 100 fichiers de 2 Go chacun au maximum.
 
-### Fichiers dans les notes
+## Retrouver une note
 
-Une note peut contenir n'importe quel fichier : images, PDF, enregistrements, documents. Utilisez **Add file**, collez avec ⌘V ou déposez un fichier sur la note. Les images et les liens de fichiers s'affichent dans le texte, avec des aperçus pour les images, PDF, audios, vidéos et textes. Une note peut contenir jusqu'à 100 fichiers de 2 Go chacun au maximum.
+Dans **Notes**, utilisez **Rechercher des notes**, ou affichez **Tout**, **Issues de réunions** ou **Autres**. Vous pouvez aussi limiter la liste à un dossier ou à un espace. Dans un compte, épinglez une note pour la garder sous **Épinglées**.
 
-## Écrire
+## Relier des notes
 
-L'éditeur écrit en Markdown et l'affiche mis en forme au fil de la frappe.
+Tapez `[[` et choisissez une note. **Liens**, sous le titre, montre ce vers quoi la note pointe, ce qui pointe vers elle et des suggestions. Choisissez-y **Lier une note** pour relier une note sans modifier le texte.
 
-- **Blocs.** Tapez `/` pour les blocs : titres, listes, listes de contrôle, citations, blocs de code, tableaux, séparateurs, encadrés, images et **Link to note**.
-- **Collage.** Le texte enrichi que vous collez, y compris les tableaux et les images, est converti en Markdown.
-- **Tab** indente les éléments de liste et passe d'une cellule de tableau à l'autre.
-- **Write / Preview.** Passez de la modification à un aperçu en lecture seule.
-- **Liens.** Les `[[wikilinks]]` relient notes, réunions et personnes. Les liens web s'ouvrent dans votre navigateur ; la fenêtre d'IndexOne reste sur IndexOne.
-- **Lock.** **Lock** dans le menu More d'une note la met en lecture seule (« Locked — read-only ») jusqu'à ce que vous le désactiviez. Cela ne concerne pas le verrouillage d'un dossier ; voir [Verrouillage de l'app](/docs/app-lock/).
-- **Front matter.** Tout YAML front matter déjà présent dans une note est conservé tel quel.
+## Modifier un texte avec Ivy
 
-### La barre de mise en forme
+1. Sélectionnez du texte et appuyez sur ⌘J.
+2. Choisissez **Raccourcir**, **Affiner** ou **Traduire**, ouvrez **Plus**, ou écrivez votre propre consigne.
+3. Vérifiez le résultat, puis choisissez **Remplacer la sélection** ou **Insérer en dessous**. Vous pouvez ensuite annuler.
 
-La barre de mise en forme comprend un menu **Headings** (Heading 1 à Heading 6), gras, italique, barré, code en ligne, lien et wikilink, listes à puces, numérotées et de tâches, citation, bloc de code, augmenter et diminuer le retrait, et un modèle de nouvelle section. **Ask Ivy** se trouve à son extrémité droite.
+![Du texte sélectionné dans une note avec le menu d’actions d’Ivy](shot:notes-editor-ivy-menu "Les actions d’Ivy sur un texte sélectionné")
 
-Choisissez son emplacement dans Settings › Appearance › Formatting toolbar :
-
-- **Top bar** : toujours fixée au-dessus de la note.
-- **Dock** : une barre flottante en bas de la fenêtre.
-
-## Le menu de commandes d'Ivy
-
-Sélectionnez du texte dans n'importe quelle note et un bouton **Ask Ivy** apparaît à côté. Cliquez dessus, ou appuyez sur ⌘J. Le menu propose dix-neuf actions en cinq groupes :
+**Plus** regroupe toutes les actions :
 
 | Groupe | Actions |
 | --- | --- |
-| Edit | Refine, Fix grammar, Shorten, Expand, Simplify, Change tone, Translate |
-| Structure | Bullet points, Table, Key points |
-| From your Ivy | Enhance context, Find related, Link entities, Fact-check, Ask about this |
-| Extract | Action items, Decisions |
-| Create | Draft follow-up, Spin-off note |
+| Améliorer le texte | Raccourcir, Affiner, Simplifier, Développer, Corriger la grammaire |
+| Langue et forme | Changer de ton, Traduire, Liste à puces, Tableau, Points clés |
+| Vérifier et relier | Vérifier les faits, Trouver des éléments liés, Poser une question, Lier les entités, Enrichir le contexte |
+| À partir du texte | Actions à mener, Décisions, Rédiger un suivi, Note dérivée |
 
-Ou tapez ce que vous voulez dans **Ask Ivy to edit…** et appuyez sur Retour pour l'exécuter comme votre propre instruction. Ivy montre d'abord le résultat ; vous pouvez **Accept**, **Insert** ou **Discard**. Les actions de « From your Ivy » utilisent vos propres réunions et notes, comme le fait [Ask Ivy](/docs/ivy/).
+Le bouton en forme de bouclier, **Que verra Ivy ?**, montre ce que l’action lit. Les actions utilisent l’IA définie dans Réglages › Traitement. Vous pouvez désactiver des actions une à une dans Réglages › Mémoire et index d’Ivy, sous **Plus**.
 
-Les actions s'exécutent sur l'IA choisie pour le workspace dans Settings › AI Models. Quand cette IA est dans le cloud, les informations sensibles sont supprimées avant que le texte quitte votre Mac. Pour masquer les actions que vous n'utilisez pas, ouvrez Settings › Ivy › Note assistant et désactivez des actions seules ou des groupes entiers ; elles restent disponibles depuis la zone de commande. Plus de détails sur chaque action dans [Ce qu'Ivy sait faire](/docs/ivy-tools/).
+## Protéger une note
 
-## Tags
+Le menu ⋯ d’une note propose **Verrouiller la modification**, qui évite les changements accidentels, ainsi que **Déplacer vers…**, **Créer une copie** et **Mettre à la corbeille**. Sur votre Mac, ⋯ › Plus contient aussi **Protéger…** ; consultez [Verrouiller l’app et les dossiers](/docs/app-lock/). **Qui a accès ?** montre qui peut lire la note.
 
-Ajoutez des tags à une réunion avec **+ Add tag**. La liste Meetings peut être filtrée par tag, et la liste des notes affiche une colonne Tags. Les tags que vous ajoutez sont séparés de ceux qu'IndexOne suggère. Ils sont inclus dans les sauvegardes et dans le serveur MCP local. Les tags des réunions d'un dossier verrouillé restent masqués tant que vous ne le déverrouillez pas.
+Dans un compte, vous disposez aussi de :
 
-## Notes dans une organisation
+- **Historique des versions** : comparer une version antérieure, la conserver comme copie ou choisir **Restaurer cette version**.
+- **Comparer les versions** : proposé quand une autre personne a modifié la note pendant que vous l’éditiez.
 
-Dans un espace d'organisation, les notes viennent de votre compte IndexOne et s'ouvrent de la même façon. Si vous n'avez qu'un accès en lecture, l'éditeur l'indique. Si quelqu'un d'autre a modifié une note pendant que vous la modifiiez, IndexOne conserve votre texte et vous laisse choisir **Load the organization's version** ou **Keep my version**. Une note écrite hors ligne est enregistrée sur votre Mac et envoyée dès que vous êtes de nouveau en ligne. Voir [Organisations](/docs/organizations/).
+## Régler l’aspect des notes de réunion
 
-## Emporter vos notes
+Réglages › Notes et modèles définit la langue, le style et le modèle des notes qu’Ivy rédige :
 
-Le menu More d'une réunion propose **Copy Markdown**, **Save Markdown…** et **Save as PDF**. Voir [Imports et export](/docs/imports-and-export/).
+- **Style** peut être Standard, Concis, Détaillé ou Tâches d’abord.
+- **Mes notes** détermine si ce que vous avez saisi pendant la réunion sert à la rédaction ou est ajouté à la fin.
+- **Nouveau modèle** crée votre propre ensemble de sections, avec une consigne pour chacune.
+
+Pour réécrire la note d’une seule réunion, ouvrez-la et choisissez ⋯ › **Nouvelle version de la note**. **Résumer à nouveau** affiche la proposition d’Ivy à côté de la note enregistrée. **Créer une note** en fait une note distincte.
+
+## Pages associées
+
+- [Réunions](/docs/meetings/)
+- [Compétences d’Ivy](/docs/ivy-skills/)
+- [Importation et export](/docs/imports-and-export/)

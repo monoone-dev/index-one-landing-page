@@ -1,66 +1,57 @@
 ---
-title: AI in each workspace
-description: Choose one AI per workspace in Settings › AI Models: Ivy on this Mac, Ivy on the web, Claude Code, Codex or your own local AI server.
-keywords: ai models, ai in this workspace, ivy on this mac, ivy on the web, claude code, codex, local ai server, whisper, transcription, download ivy, organization ai processing
+title: Choose your AI
+description: Choose which AI writes your notes and answers in each place, from Ivy on this Mac or on the web to Claude Code, Codex or your own server.
+keywords: processing, ai models, ivy on this mac, ivy on the web, claude code, codex, cloud processing, whisper, transcription model, download ivy
 ---
 
-Every workspace in IndexOne has one AI setting. That one choice decides who makes the transcript, the note and Ivy's answers for everything in that workspace. You set it in Settings › AI Models.
+You decide which AI writes your notes and answers, and whether that happens on your Mac. On this Mac, Personal and each organization keep their own choice.
 
-## One choice per workspace
+![The Processing page in Settings for On this Mac: Ivy on this Mac writes the text, with the Cloud processing and Images and masking sections below](shot:settings-ai "Settings › Processing")
 
-Settings › AI Models starts with **AI in this workspace**. Its subtitle names the workspace it applies to, such as "Applies only to On this Mac." Switch workspaces in the space switcher to set the others: On this Mac, Personal and each of your organizations keep their own choice.
+## Change the AI for a place
 
-The choice is used for transcription, notes, Ask Ivy, people and topics, facts, translation and the in-meeting assistant.
+1. Go to the place in the switcher at the top of the sidebar.
+2. Open Settings › Processing.
+3. Next to **Who writes the text**, choose **Change**.
+4. Pick an AI. IndexOne shows what would be sent and where, then asks you to confirm.
 
-![The AI Models settings page with Ivy on this Mac selected for On this Mac, the Ivy on this Mac download row and the collapsed Local AI server section](shot:settings-models "Settings › AI Models for On this Mac")
+The change applies from the next note or question. What you already have stays as it is. **Review**, next to **Sample request**, shows the route your text takes now.
 
-## The choices and where your text goes
+## What each choice does
 
-Each choice carries a badge that says where the work happens.
-
-| Choice | Where it is offered | What happens |
+| Choice | Transcript | Notes and answers |
 | --- | --- | --- |
-| Ivy on this Mac | Every workspace | Made on this Mac. In On this Mac, nothing goes to an outside AI. In Personal or an organization, the recording, transcript and note are then saved to that workspace, with no outside AI. |
-| Ivy on the web | Personal and organizations | Recordings go to IndexOne servers, which make the transcript, note and answers. |
-| Claude Code | Every workspace | Transcribed on this Mac. Notes and answers go to Claude Code, redacted first. |
-| Codex | Every workspace | Transcribed on this Mac. Notes and answers go to Codex, redacted first. |
-| Local AI server | Every workspace, once you have set one up | Transcribed on this Mac. A model you run yourself writes notes and answers. See [Local AI server](/docs/local-ai-server/). |
+| **Ivy on this Mac** | On this Mac | On this Mac |
+| **Ivy on the web** (Personal and organizations only) | On IndexOne servers | On IndexOne servers |
+| **Claude Code** | On this Mac | Sent to Claude Code |
+| **Codex** | On this Mac | Sent to Codex |
+| **Local AI server** (once you set it up) | On this Mac | On the server you run |
 
-Ivy on this Mac is the default. In Personal or an organization, a Mac that does not have enough memory for Ivy starts on Ivy on the web instead.
+Ivy on this Mac is the default. In Personal and organizations, a Mac without enough memory for it starts with Ivy on the web.
 
-Claude Code and Codex are set up once in Settings › Connectors under **AI connections**, then you can pick them in any workspace. A choice that is not ready yet shows **Needs setup**. Before the first request leaves this Mac, IndexOne asks for your one-time permission, and every request is redacted first; see [Redaction](/docs/redaction/) and [What leaves your Mac](/docs/data-flow/).
+With Ivy on this Mac, nothing goes to an outside AI. In Personal or an organization, the finished recording, transcript and note are still saved to that place. [What leaves your Mac](/docs/data-flow/) has the full picture.
 
-- **Claude Code** uses the Claude command-line tool installed on your Mac. You can point IndexOne at a different Claude binary in Connectors; IndexOne asks you to confirm before it uses a new program.
-- **Codex** uses your installed Codex command-line tool. If its card says setup is needed, run `codex login` in Terminal. Each request is ephemeral, and Codex tools, workspace reads, web search and connectors are disabled.
+## Download Ivy
 
-> [!NOTE]
-> Ollama, the Anthropic API, the AI gateway and Parakeet transcription were removed as separate providers in [3.15](/changelog/#v3.15.0). Ollama and similar servers came back through the Local AI server section in [3.17.1](/changelog/#v3.17.1). If a workspace used one of the removed providers, it now uses Ivy on this Mac, and IndexOne tells you so once.
+Ivy on this Mac needs a model, which you download once. Open Settings › Processing › More. The **Ivy on this Mac** row shows the size and a **Download** button, or **Ready** when the model is in place. If your Mac can't run it, the row says so.
 
-## Downloading Ivy
+## Use Claude Code or Codex
 
-Ivy on this Mac needs its model on your Mac. Nothing is bundled with the app. Under the workspace choices, the **Ivy on this Mac** row shows its state:
+Both use the command-line tool installed on your Mac and your own login there.
 
-- **Not downloaded**, with the size and a **Download** button.
-- A progress bar while it downloads.
-- **Ready**, with the size on disk, once it is in place.
-- "This Mac doesn't have enough memory for Ivy." on a Mac that cannot run it.
+1. Install the tool and sign in to it. Codex must be version 0.147 or later.
+2. Open Settings › Processing › More and check its card under **AI connections**. If something is missing, the card says what to do.
+3. Choose the tool under **Who writes the text**.
+4. If cloud processing is off, choose **Allow and use**.
 
-When Ivy is ready, the row also names the model it uses for notes and answers, with its quantisation and context window. After the download, Ivy on this Mac works with the network off.
+That permission covers both tools in every place that uses them. To withdraw it, choose **Turn off** under **Cloud processing**. After that, they can't write new notes or answers until you allow it again.
 
-## Transcription with Whisper
+Emails, phone numbers, card numbers and bank account numbers are masked before text is sent. Names are masked only when name masking is on with a model already on your Mac. In version 3.42 that model cannot be downloaded. See [Redaction and cloud processing](/docs/redaction/).
 
-When a workspace makes its transcripts on this Mac (every choice except Ivy on the web), speech is transcribed by Whisper, on your Mac. Pick the transcription language and model in Settings › Transcription. The model is downloaded once and reused for every recording. You can also point IndexOne at your own Whisper model file under **Custom model file**.
+## Choose the transcription model
 
-With Ivy on the web, the IndexOne server makes the transcript instead.
+Transcripts made on your Mac use Whisper. Open Settings › Sound and speakers to set the **Speech language**, see the **Model on this Mac** and download another one. **Own file** lets you use a Whisper model file you already have.
 
-## AI processing in an organization
+## When an organization turns processing off
 
-An organization has one **AI processing** setting for all of its spaces, including new ones. Owners and admins change it in Settings › Organization › General.
-
-When an organization turns processing on IndexOne servers off:
-
-- Ivy on the web shows "Turned off by your organization" and cannot be picked.
-- A workspace that used Ivy on the web moves to Ivy on this Mac, and IndexOne tells you once.
-- A recording saved to a space that is processed on the server gets no transcript or note until an owner or admin turns processing back on.
-
-See [Organizations](/docs/organizations/) for the rest of the organization settings.
+Owners and admins can turn off processing on IndexOne servers. Ivy on the web then shows "Turned off by your organization" and can't be picked. Processing on your Mac keeps working. See [Personal and organizations](/docs/organizations/).

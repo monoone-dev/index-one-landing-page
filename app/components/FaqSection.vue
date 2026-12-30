@@ -6,17 +6,17 @@ const items = computed(() => c.value.faq.items.map((f, i) => ({ label: f.questio
 </script>
 
 <template>
-  <section id="faq" class="section section--ruled" aria-labelledby="faq-title">
+  <section id="faq" class="section" aria-labelledby="faq-title">
     <div class="wrap faq">
-      <SectionHead id="faq-title" :level="level" :eyebrow="c.faq.eyebrow" :title="c.faq.title">
+      <SectionHead id="faq-title" :level="level" :title="c.faq.title">
         <span v-html="c.faq.leadHtml" />
       </SectionHead>
-      <div v-reveal class="faq__list island">
+      <div v-reveal class="faq__list">
       <UAccordion
         :items="items"
         type="multiple"
         :unmount-on-hide="false"
-        :ui="{ trigger: 'text-base font-semibold text-highlighted py-4', body: 'text-[15px] text-toned pb-5' }"
+        :ui="{ trigger: 'text-lg font-semibold text-highlighted py-5', body: 'text-base text-toned pb-6' }"
       />
       </div>
     </div>
@@ -25,10 +25,10 @@ const items = computed(() => c.value.faq.items.map((f, i) => ({ label: f.questio
 
 <style lang="scss" scoped>
 .faq {
-  max-width: 780px;
+  max-width: 880px;
 
   &__list {
-    padding: 4px 20px;
+    border-block: 1px solid var(--rule);
   }
 
   :deep(.section-head a) {

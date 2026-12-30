@@ -1,76 +1,74 @@
 ---
-title: Notatki i edytor
-description: Pisz samodzielne notatki i notatki ze spotkań w edytorze Markdown IndexOne, dodawaj pliki, używaj paska formatowania i tagów oraz edytuj zaznaczenia z Ivy.
-keywords: notatki, edytor, markdown, samodzielna notatka, notatka ze spotkania, pliki, załączniki, pasek formatowania, dock, menu ivy, ask ivy, tagi, łącza, blokada, podgląd, wikilinks
+title: Notatki
+description: Pisz i formatuj notatki, łącz je ze sobą, zmieniaj zaznaczony tekst z Ivy, wracaj do wcześniejszych wersji i wybierz wygląd notatek ze spotkań.
+keywords: notatki, nowa notatka, edytor, menu ukośnika, lista kontrolna, linki, wikilinki, pliki, zapytaj ivy, edycja z ivy, skróć, przetłumacz, historia wersji, przypinanie, szablony, notes, markdown editor
 ---
 
-Każde spotkanie dostaje notatkę, a Ty możesz pisać też własne. Obie korzystają z tego samego edytora Markdown, leżą w tych samych folderach i Ivy czyta je tak samo. Ta strona opisuje pisanie i edycję; to, jak Ivy pisze notatkę ze spotkania, jest w [Nagrywanie i transkrypcja](/docs/recording/).
+W Notatkach Twoje własne teksty leżą obok notatek, które Ivy tworzy ze spotkań. Zmiany zapisują się w trakcie pisania.
 
-![Edytor notatek z otwartym menu poleceń Ivy nad zaznaczonym fragmentem](shot:notes-editor-ivy-menu "Zaznacz tekst, a Ask Ivy zaproponuje swoje działania")
+## Napisz notatkę
 
-## Notatki ze spotkań
+1. Otwórz **Notatki** na pasku bocznym i wybierz **Nowa** albo naciśnij ⌘T.
+2. Wpisz tytuł, potem kliknij w treść i zacznij pisać.
+3. Wpisz `/`, aby dodać nagłówek, listę, listę kontrolną, tabelę, cytat, blok kodu, wyróżnienie lub separator.
+4. Upuść lub wklej plik, aby go załączyć. W miejscu „Na tym Macu” obrazy pojawiają się w tekście.
 
-Gdy nagranie zostanie przetworzone, Ivy pisze z transkrypcji uporządkowaną notatkę: streszczenie, decyzje, zadania i warte uwagi cytaty. Notatka spotkania leży obok jego transkrypcji i, jeśli jest, nagrania.
+Na koncie najpierw wybierasz przestrzeń. Notatkę mogą czytać wszyscy, którzy mają dostęp do tej przestrzeni.
 
-- **Pisanie w trakcie spotkania.** Wszystko, co wpiszesz w notatce podczas nagrywania, kształtuje streszczenie. W Settings › Notes › Your typed notes opcja **Enhance** (zalecana) używa Twoich notatek jako szkicu i uzupełnia je z transkrypcji; **Append** zostawia je słowo w słowo na końcu.
-- **Szablony.** Settings › Notes ustawia domyślną strukturę i możesz dodawać własne szablony. Dla jednego spotkania wybierz **Choose note template** w jego menu More.
-- **Przepisywanie.** **Re-summarize** w menu More pisze notatkę od nowa z transkrypcji. Na Macu panel notatki pokazuje postęp podczas pracy i zachowuje bieżącą notatkę do czytania. Jeśli się nie uda, zobaczysz dlaczego i możesz spróbować ponownie.
-- **Twierdzenia bez poparcia.** Gdy w Settings › Notes włączona jest opcja **Flag potentially unsupported claims**, IndexOne po napisaniu notatki porównuje ją z transkrypcją i oznacza wiersze, które mogą wymagać ponownego spojrzenia. Działa to na Twoim Macu. Oznaczenie to zachęta do sprawdzenia, a nie dowód w żadną stronę.
-- **Convert to note.** **Convert to note** w menu More zamienia spotkanie w powiązaną, samodzielną notatkę.
+![Notatka otwarta w edytorze, obok lista notatek](shot:note-open "Notatka na tym Macu")
 
-## Samodzielne notatki
+Podczas edycji u dołu pojawia się pasek formatowania. Aby był u góry, włącz **Zawsze pokazuj pasek edytora** w Ustawienia › Wygląd i skróty.
 
-Utwórz notatkę przez **New note** (⌘T), **Quick note** na pasku bocznym albo z poziomu folderu. Browse › Notes wyświetla je, a **All notes** pokazuje wszystko, co możesz otworzyć w bieżącym miejscu. Napisana przez Ciebie notatka staje się częścią tego, co Ivy może czytać, tuż obok Twoich nagrań.
+Na tym Macu notatka może mieć do 100 plików, każdy do 2 GB.
 
-### Pliki w notatkach
+## Znajdź notatkę
 
-Notatka może zawierać dowolny plik: obrazy, PDF-y, nagrania, dokumenty. Użyj **Add file**, wklej przez ⌘V albo upuść plik na notatkę. Obrazy i łącza do plików są w tekście, z podglądem obrazów, PDF-ów, dźwięku, wideo i tekstu. Notatka może zawierać do 100 plików, każdy do 2 GB.
+W sekcji **Notatki** użyj pola **Szukaj notatek** albo pokaż **Wszystkie**, **Ze spotkań** lub **Pozostałe**. Listę można też ograniczyć do jednego folderu lub przestrzeni. Na koncie przypnij notatkę, aby była w sekcji **Przypięte**.
 
-## Pisanie
+## Łącz notatki
 
-Edytor zapisuje Markdown i pokazuje go sformatowanego podczas pisania.
+Wpisz `[[` i wybierz notatkę. **Powiązania** pod tytułem pokazują, do czego notatka prowadzi, co prowadzi do niej, i sugestie. Wybierz tam **Połącz z notatką**, aby powiązać notatkę bez zmiany tekstu.
 
-- **Bloki.** Wpisz `/`, aby wstawić bloki: nagłówki, listy, listy kontrolne, cytaty, bloki kodu, tabele, separatory, wyróżnienia, obrazy i **Link to note**.
-- **Wklejanie.** Wklejony tekst sformatowany, w tym tabele i obrazy, jest zamieniany na Markdown.
-- **Tab** wcina elementy listy i przechodzi między komórkami tabeli.
-- **Write / Preview.** Przełączaj się między edycją a podglądem tylko do odczytu.
-- **Łącza.** `[[wikilinks]]` łączą notatki, spotkania i osoby. Łącza internetowe otwierają się w przeglądarce; okno IndexOne pozostaje przy IndexOne.
-- **Lock.** **Lock** w menu More notatki ustawia ją tylko do odczytu („Locked — read-only”), dopóki tego nie wyłączysz. To coś innego niż blokada folderu; zobacz [Blokada aplikacji](/docs/app-lock/).
-- **Front matter.** Każdy nagłówek YAML front matter, który notatka już ma, jest zachowywany bez zmian.
+## Zmieniaj tekst z Ivy
 
-### Pasek formatowania
+1. Zaznacz tekst i naciśnij ⌘J.
+2. Wybierz **Skróć**, **Popraw styl** lub **Przetłumacz**, otwórz **Więcej** albo wpisz własne polecenie.
+3. Sprawdź wynik, a potem wybierz **Zastąp zaznaczenie** lub **Wstaw poniżej**. Możesz to później cofnąć.
 
-Pasek formatowania ma menu **Headings** (Heading 1 do Heading 6), pogrubienie, kursywę, przekreślenie, kod w tekście, łącze i wikilink, listy punktowane, numerowane i zadań, cytat, blok kodu, zwiększanie i zmniejszanie wcięcia oraz szablon nowej sekcji. **Ask Ivy** jest po jego prawej stronie.
+![Zaznaczony tekst w notatce i menu poleceń Ivy](shot:notes-editor-ivy-menu "Polecenia Ivy dla zaznaczonego tekstu")
 
-Miejsce paska wybierasz w Settings › Appearance › Formatting toolbar:
+**Więcej** zawiera wszystkie polecenia w grupach:
 
-- **Top bar**: zawsze przypięty nad notatką.
-- **Dock**: pływający pasek na dole okna.
-
-## Menu poleceń Ivy
-
-Zaznacz tekst w dowolnej notatce, a obok pojawi się przycisk **Ask Ivy**. Kliknij go albo naciśnij ⌘J. Menu ma dziewiętnaście działań w pięciu grupach:
-
-| Grupa | Działania |
+| Grupa | Polecenia |
 | --- | --- |
-| Edit | Refine, Fix grammar, Shorten, Expand, Simplify, Change tone, Translate |
-| Structure | Bullet points, Table, Key points |
-| From your Ivy | Enhance context, Find related, Link entities, Fact-check, Ask about this |
-| Extract | Action items, Decisions |
-| Create | Draft follow-up, Spin-off note |
+| Popraw tekst | Skróć, Popraw styl, Uprość, Rozwiń, Popraw gramatykę |
+| Język i forma | Zmień ton, Przetłumacz, Wypunktuj, Tabela, Kluczowe punkty |
+| Sprawdź i połącz | Sprawdź fakty, Znajdź powiązania, Zapytaj o fragment, Dodaj linki, Uzupełnij kontekst |
+| Na podstawie tekstu | Zadania, Decyzje, Szkic wiadomości, Osobna notatka |
 
-Możesz też wpisać, czego chcesz, w **Ask Ivy to edit…** i nacisnąć Return, aby uruchomić to jako własne polecenie. Ivy najpierw pokazuje wynik; wybierz **Accept**, **Insert** lub **Discard**. Działania z grupy „From your Ivy” korzystają z Twoich własnych spotkań i notatek, tak samo jak [Ask Ivy](/docs/ivy/).
+Przycisk z tarczą, **Co zobaczy Ivy?**, pokazuje, co odczytuje dane polecenie. Polecenia korzystają z AI ustawionego w Ustawienia › Przetwarzanie. Pojedyncze polecenia wyłączysz w Ustawienia › Pamięć i indeks Ivy, w sekcji **Więcej**.
 
-Działania uruchamiają się na AI wybranym dla przestrzeni roboczej w Settings › AI Models. Gdy to AI jest w chmurze, dane wrażliwe są usuwane, zanim tekst opuści Twojego Maca. Aby ukryć działania, których nie używasz, otwórz Settings › Ivy › Note assistant i wyłącz pojedyncze działania lub całe grupy; pozostają dostępne z pola poleceń. Więcej o każdym działaniu w [Co potrafi Ivy](/docs/ivy-tools/).
+## Zabezpiecz notatkę
 
-## Tagi
+Menu ⋯ w notatce ma **Zablokuj edycję**, które chroni przed przypadkowymi zmianami, a także **Przenieś do…**, **Utwórz kopię** i **Przenieś do kosza**. Na Macu w ⋯ › Więcej jest też **Chroń…**; zobacz [Blokada aplikacji i folderów](/docs/app-lock/). **Kto ma dostęp?** pokazuje, kto może czytać notatkę.
 
-Dodawaj tagi do spotkania przyciskiem **+ Add tag**. Listę Meetings można filtrować według tagu, a lista notatek pokazuje kolumnę Tags. Dodane przez Ciebie tagi są oddzielone od tagów sugerowanych przez IndexOne. Są uwzględniane w kopiach zapasowych i w lokalnym serwerze MCP. Tagi spotkań w zablokowanym folderze pozostają ukryte, dopóki go nie odblokujesz.
+Na koncie masz też:
 
-## Notatki w organizacji
+- **Historia wersji**: porównaj wcześniejszą wersję, zachowaj ją jako kopię albo wybierz **Przywróć tę wersję**.
+- **Porównaj wersje**: pojawia się, gdy ktoś inny zmienił notatkę podczas Twojej edycji.
 
-W przestrzeni organizacji notatki pochodzą z Twojego konta IndexOne i otwierają się tak samo. Jeśli masz tylko dostęp do podglądu, edytor o tym informuje. Jeśli ktoś inny zmienił notatkę, gdy ją edytowałeś, IndexOne zachowuje Twój tekst i pozwala wybrać **Load the organization's version** albo **Keep my version**. Notatka napisana offline jest zapisywana na Macu i wysyłana, gdy znów jesteś online. Zobacz [Organizacje](/docs/organizations/).
+## Wygląd notatek ze spotkań
 
-## Notatki na wynos
+Ustawienia › Notatki i szablony określają język, styl i szablon notatek pisanych przez Ivy:
 
-Menu More spotkania ma **Copy Markdown**, **Save Markdown…** i **Save as PDF**. Zobacz [Import i eksport](/docs/imports-and-export/).
+- **Styl** może być Standardowy, Zwięzły, Szczegółowy lub Najpierw zadania.
+- **Moje notatki** decydują, czy to, co wpisujesz w trakcie spotkania, jest używane przy tworzeniu notatki, czy dołączane na końcu.
+- **Nowy szablon** tworzy Twój własny zestaw sekcji z instrukcją dla każdej.
+
+Aby napisać notatkę jednego spotkania od nowa, otwórz spotkanie i wybierz ⋯ › **Nowa wersja notatki**. **Podsumuj ponownie** pokazuje propozycję Ivy obok zapisanej notatki. **Utwórz notatkę** tworzy z niej osobną notatkę.
+
+## Powiązane strony
+
+- [Spotkania](/docs/meetings/)
+- [Umiejętności Ivy](/docs/ivy-skills/)
+- [Import i eksport](/docs/imports-and-export/)

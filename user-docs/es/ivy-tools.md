@@ -1,114 +1,73 @@
 ---
-title: Qué puede hacer Ivy
-description: Las herramientas de reunión, el menú de Ivy, a qué llega Ask, los conectores opcionales, y la memoria, los resúmenes programados y la auditoría del vault.
-keywords: ivy, acciones de reunión, menú more, re-summarize, menú de ivy, conectores, búsqueda web, jira, slack, notion, clickup, calendario, memoria, datos, resúmenes programados, auditoría del vault, fuentes de conocimiento
+title: Qué puede usar y recordar Ivy
+description: Conecta a Ivy la búsqueda web, Jira, Slack, Notion o ClickUp, gestiona lo que recuerda de ti y programa resúmenes y una revisión de tus notas.
+keywords: memoria de ivy, servicios conectados, búsqueda web, brave, jira, slack, notion, clickup, sobre mí, conclusiones, fuentes, resúmenes, contradicciones, olvidar, memory, web search
 ---
 
-Ivy trabaja en varios lugares: en una reunión, en el editor de notas, en Ask y en su propia página de Ivy. Esta página enumera lo que puede hacer en cada uno, a qué puede acceder y qué necesita tu consentimiento antes. Para lo básico, empieza por [Conoce a Ivy](/docs/ivy/).
+Ivy responde a partir de tus reuniones, notas y documentos. También puedes conectar otros servicios, controlar lo que recuerda y pedirle que prepare resúmenes y revise tus notas.
 
-## En una reunión
+## Conectar un servicio
 
-El menú **More** de una reunión contiene las herramientas de reunión de Ivy y las acciones de la reunión:
+Los servicios conectados funcionan en la app para Mac y están desactivados hasta que los configuras.
 
-- **Action items**, **Smart reminders** y **Live context**: paneles que se abren junto a la nota.
-- **Re-summarize**: vuelve a escribir la nota a partir de la transcripción.
-- **Choose note template**: la plantilla por defecto, una estructura integrada o una de tus propias plantillas de Settings › Notes.
-- **Convert to note**: convierte la reunión en una nota independiente enlazada.
-- **New reminder**, **Edit**, **Rename**, **Move…**, **Protect…** y **Link people & projects**.
-- **Copy Markdown**, **Save Markdown…**, **Save as PDF**, **Save audio…**, **Save video…** (con una grabación de pantalla) y **Export master (mic)…** / **Export master (system)…** (si se conservan los másteres de alta fidelidad).
+1. Abre Ajustes › Servicios conectados.
+2. Elige **Conectar** junto a un servicio.
+3. Lee qué sale de tu Mac y guarda tu propia clave o token. Se conserva en el llavero de macOS.
+4. Da el consentimiento una sola vez, por ejemplo **Permitir la búsqueda web**.
 
-El botón **Ask Ivy** junto al menú More pregunta sobre esta reunión. Consulta [Conoce a Ivy](/docs/ivy/#asking-about-one-meeting-or-note).
-
-## En el editor de notas
-
-Selecciona texto y elige **Ask Ivy** (o pulsa ⌘J) para ver diecinueve acciones:
-
-| Grupo | Acción | Qué hace |
+| Servicio | Qué puede leer Ivy | Qué necesitas |
 | --- | --- | --- |
-| Edit | Refine | Claridad, gramática y fluidez, con el mismo significado |
-| | Fix grammar | Solo ortografía y gramática |
-| | Shorten | Aproximadamente la mitad de largo, conservando todos los datos |
-| | Expand | Notas escuetas convertidas en prosa completa |
-| | Simplify | Lenguaje sencillo, sin jerga |
-| | Change tone | Professional, Casual, Confident, Friendly o Direct |
-| | Translate | A otro idioma |
-| Structure | Bullet points | De prosa a una lista limpia |
-| | Table | De filas a una tabla en Markdown |
-| | Key points | Un resumen breve |
-| From your Ivy | Enhance context | Añade un pasaje fundamentado en tus reuniones y notas |
-| | Find related | Notas, reuniones y personas que coinciden |
-| | Link entities | Convierte los nombres conocidos en `[[wikilinks]]` |
-| | Fact-check | Señala afirmaciones que chocan con tus notas |
-| | Ask about this | Le pregunta a Ivy sobre la selección |
-| Extract | Action items | Extrae las tareas pendientes en una lista de comprobación |
-| | Decisions | Extrae las decisiones tomadas |
-| Create | Draft follow-up | Un correo o mensaje listo para enviar |
-| | Spin-off note | Una nota nueva enlazada a partir de la selección |
+| Brave | Resultados de búsqueda web | Clave de la API de Brave Search |
+| Jira | Incidencias | Dirección del sitio, correo de la cuenta, token de API |
+| Slack | Mensajes que puedes abrir | Token de usuario con acceso a la búsqueda |
+| Notion | Páginas y bases de datos compartidas con la integración | Token de la integración |
+| ClickUp | Tareas actualizadas recientemente | ID del espacio de trabajo, token de API |
 
-También puedes escribir tu propia instrucción. Activa o desactiva acciones en Settings › Ivy › Note assistant. Consulta [Notas y el editor](/docs/notes/#the-ivy-command-menu).
+En Brave, Jira, Slack y Notion, al servicio va tu consulta de búsqueda con datos ocultos. En ClickUp, IndexOne lee tus tareas recientes. Tus notas y transcripciones no se envían a ninguno de ellos. Lo que Ivy encuentra en Jira y Slack pasa además por la IA que elegiste en Ajustes › Procesamiento.
 
-## A qué llega Ask
+**Desactivar** impide que Ivy lea un servicio. Tu clave sigue en el llavero hasta que eliges **Quitar clave**.
 
-Cuando Ivy responde una pregunta, decide cuáles de sus herramientas usar y basa la respuesta en lo que estas devuelven. Sus herramientas se dividen en tres niveles, y qué niveles puede usar una pregunta lo controla la app, no se deja al criterio del modelo:
+Para conectar otra herramienta, usa **Servidor MCP** en la misma página. Para que apps de IA lean tus reuniones, consulta [Conectar apps de IA con MCP](/docs/mcp/).
 
-| Nivel | Qué puede leer Ivy |
-| --- | --- |
-| Reunión actual | Solo la reunión que se está grabando |
-| Tu biblioteca | Tus reuniones, notas, documentos, proyectos, compromisos abiertos y las personas y proyectos de tu grafo |
-| Conectores | Los conectores que has activado, más abajo |
+## Gestionar lo que Ivy recuerda
 
-La página Ask puede usar los tres. Durante una grabación, Ivy empieza por la reunión actual y accede a tu biblioteca y a los conectores solo cuando la pregunta lo necesita.
+Abre **Preguntar a Ivy** y elige **Memoria**. Tiene tres pestañas:
 
-Ivy también puede preparar una nota por ti. Un borrador es solo una propuesta: se muestra como borrador con **Add to note** y **Dismiss**, y no se escribe nada hasta que lo aceptes. Ivy escribe una nota o crea un recordatorio por sí misma solo donde esa superficie lo permite de forma explícita.
+- **Conclusiones**: decisiones y otras afirmaciones de tu material, cada una con su fuente. En este Mac puedes elegir **Aceptar**, **Editar** o **Rechazar** una propuesta.
+- **Sobre mí**: datos sobre ti, como la forma en que te gusta trabajar.
+- **Fuentes**: las reuniones, notas y documentos que Ivy puede leer. **Añadir material** agrega un documento.
 
-## Conectores
+![La memoria de Ivy con las pestañas Conclusiones, Sobre mí y Fuentes](shot:ivy "La memoria de Ivy en este Mac")
 
-Los conectores permiten a Ivy mirar más allá de tus notas. Configúralos en Settings › Connectors. Están **desactivados por defecto**, y cada uno que envía algo fuera de tu Mac pide antes un consentimiento explícito y único.
+En este Mac, **Importar**, en **Sobre mí**, recibe texto pegado de ChatGPT o Claude y extrae datos de él. Para que Ivy deje de aprender sobre ti, desactiva **Recordar datos sobre ti** en Ajustes › Memoria e índice de Ivy, en **Más**.
 
-| Conector | Qué puede buscar Ivy | Qué necesita |
-| --- | --- | --- |
-| Web search | La web, a través de Brave Search | Tu propia clave de API de Brave Search |
-| Jira | Tus incidencias de Jira | Sitio, correo electrónico y token de API |
-| Slack | Tus mensajes de Slack | Un token de usuario |
-| Notion | Tus páginas y bases de datos de Notion | Un token de integración |
-| ClickUp | Tus tareas de ClickUp actualizadas recientemente | ID del workspace y token de API |
+En una cuenta, **Añadir recuerdo** te permite agregar un dato, hasta 100. Solo tú ves esta memoria. Las conclusiones pertenecen a un espacio, y tu rol en él decide si las cambias o propones un cambio.
 
-- Las respuestas se basan primero en tus notas. Los resultados de los conectores se añaden como fuentes adicionales, con etiquetas como «via web» o «via Jira».
-- Solo la consulta de búsqueda sale de tu Mac, nunca tus notas ni tu transcripción, y se redacta antes.
-- Las claves y los tokens se guardan en el llavero (Keychain) de macOS.
-- Notion y ClickUp son de solo lectura: IndexOne nunca crea ni edita nada allí.
+> [!WARNING]
+> En este Mac, olvidar un dato o borrarlos todos elimina también tu historial de Preguntar a Ivy en este Mac, incluidas conversaciones sin relación. Las reuniones, las transcripciones y las notas se quedan.
 
-Tu Calendario de macOS funciona de otra manera. Cuando permites el acceso al Calendario, Ivy puede consultar tu calendario en tu Mac, y las reuniones obtienen de él sus títulos y asistentes. Nada de eso sale de tu Mac.
+## Recibir un resumen periódico
 
-Settings › Connectors también conecta Claude Code y Codex, y activa el servidor local que permite a otras apps de IA leer tus reuniones. Consulta [Modelos de IA](/docs/ai-models/) y [MCP](/docs/mcp/).
+Los resúmenes condensan tu material reciente según una programación. Funcionan en «En este Mac».
 
-## La página de Ivy
+1. Abre Más › **Resúmenes** y elige **Añadir programación**.
+2. Indica un nombre, un día o cada día, una hora y cuántos días abarca, de 1 a 90. El tema es opcional.
+3. Elige **Guardar**.
 
-Browse › Ivy muestra todo lo sobre lo que Ivy puede razonar y el trabajo que hace por ti.
+Cuando un resumen espera revisión, elige **Guardar en Notas** o **Descartar**. Puedes pausar una programación o elegir **Actualizar ahora**. Un resumen no se muestra mientras una de sus fuentes esté bloqueada.
 
-![La página de Ivy con Knowledge sources y las secciones de conexiones, el grafo, la memoria, los resúmenes y la auditoría del vault](shot:ivy "Browse › Ivy")
+## Revisar tus notas en busca de problemas
 
-### Fuentes de conocimiento
+Más › **Revisión del conocimiento** busca contradicciones, referencias desactualizadas, notas antiguas, menciones sin enlazar y notas a las que nada enlaza. Funciona en «En este Mac».
 
-La parte superior de la página cuenta las reuniones, los documentos y las notas que Ivy puede leer, y enlaza con Ask. Elige una carpeta y usa **Add document** (archivos Markdown o de texto) o **Add note** para darle más material a Ivy. **Connections** muestra cómo se enlazan las personas y los proyectos en tu biblioteca, y **Full Ivy graph** dibuja todo como un único mapa; consulta [Grafo, personas y analíticas](/docs/graph-and-analytics/).
+1. Elige **Comprobar ahora**, o marca **Comprobar cada semana**.
+2. Elige **Revisar** junto a un hallazgo. **Explicar** pregunta a la IA que has elegido por qué importa.
+3. Aplica la corrección propuesta, si la hay, o elige **Descartar**.
 
-### Lo que Ivy sabe de ti
+Nada cambia hasta que lo confirmas. Las carpetas con bloqueo quedan fuera.
 
-Con **Cross-meeting memory** activada (Settings › Ivy), Ivy guarda datos breves sobre ti que aprende a lo largo de las reuniones, como tu forma de trabajar y de qué eres responsable, para que sus respuestas tengan contexto. Cada dato aparece con el lugar donde Ivy lo aprendió y **Forget**; **Forget all** lo borra todo. Los datos se guardan en tu Mac y respetan las carpetas bloqueadas. También puedes importar recuerdos exportados desde otro asistente. Si desactivas la memoria, no se guarda nada nuevo.
+## Páginas relacionadas
 
-La memoria también guarda **observaciones** útiles, como decisiones y compromisos, junto a citas de las reuniones de donde proceden. Revísalas y corrige o cierra una cuando las cosas cambien. Dale a las personas **alias** y relaciones para que Ivy sepa que dos nombres son una misma persona. Los resúmenes se pueden actualizar cuando cambian sus fuentes, y tus propias notas se mantienen separadas del texto que genera Ivy. Lo que ves siempre se comprueba con la fuente actual y con tus ajustes de privacidad. En la web, un Space tiene la misma memoria personal con la evidencia de su fuente.
-
-### Resúmenes programados
-
-Un resumen (brief) es un compendio periódico de tus reuniones recientes, de las tareas abiertas y de lo que IndexOne sabe, que se te propone para que lo revises. Ponle un **Name**, un **Day** (Daily o un día de la semana), una **Time**, hasta dónde **Look back** (de 1 a 90 días) y un **Focus** opcional, y elige **Schedule brief**. Cada programación se puede pausar, reanudar o eliminar.
-
-Un resumen terminado espera hasta que lo guardes con **Save as note** o lo descartes con **Dismiss**. Los resúmenes solo leen contenido que no está bloqueado.
-
-### Auditoría del vault
-
-**Audit now** revisa tus notas en busca de cinco tipos de problemas: contradicciones, notas obsoletas, enlaces rotos, menciones sin enlazar y notas huérfanas. Cada hallazgo espera tu revisión:
-
-- **Explain (AI)** le pregunta a la IA del workspace por qué importa. Las IA en la nube solo ven texto redactado.
-- **Accept** aplica la corrección sugerida. **Dismiss** oculta el hallazgo.
-
-No cambia nada hasta que aceptes. Para ejecutar la auditoría cada semana en tu Mac, activa **Weekly vault audit** en Settings › Ivy.
+- [Preguntar a Ivy](/docs/ivy/)
+- [Mapa, personas y estadísticas](/docs/graph-and-analytics/)
+- [Qué sale de tu Mac](/docs/data-flow/)

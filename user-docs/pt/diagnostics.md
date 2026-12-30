@@ -1,40 +1,55 @@
 ---
-title: Modo desenvolvedor e diagnóstico
-description: Ative o modo desenvolvedor para ler o log do IndexOne, filtrá-lo e salvar um pacote de diagnóstico quando precisar investigar um problema.
-keywords: modo desenvolvedor, logs, log do app, pacote de diagnóstico, depuração, falha, solução de problemas, retenção, sessão anterior, reveal in finder
+title: Obter ajuda
+description: Veja o que há de errado com o IndexOne no seu Mac, envie um relatório à equipe, acompanhe a resposta e salve logs quando o suporte pedir.
+keywords: ajuda, suporte, comunicar um problema, feedback, erro, ideia, diagnóstico, teste de som, permissões, modo desenvolvedor, logs, pacote de diagnóstico
 ---
 
-O modo desenvolvedor vem desativado por padrão. Ative-o quando algo der errado e você quiser ver o que o app realmente fez. Ele não muda nada na forma como o IndexOne grava, transcreve ou escreve notas.
+Quando algo não funcionar, comece pelo Diagnóstico. Se isso não resolver, envie um relatório pelo app e acompanhe a resposta ali.
 
-## Ativar o modo desenvolvedor
+## Ver o que está errado
 
-Em Settings › Developer, ative **Developer mode**. Um grupo **Developer mode** com o log do app aparece na barra lateral. Você também pode escolher **Open logs** na linha **Logs** da mesma página.
+1. Abra Ajustes › Diagnóstico.
+2. Escolha **Verificar de novo**.
+3. Olhe as linhas de microfone e gravação de tela e qualquer outro problema listado ali.
+4. Escolha **Corrigir** ao lado de um problema.
+5. Execute o **Teste de som** se uma gravação estiver sem som.
 
-## O log do app
+Abra **Mais** para ver a lista completa de verificações, agrupadas em **Requer atenção**, **Processando** e **Opcional**. Um item em Opcional, como um calendário que você não conectou, não é uma falha.
 
-O log é uma lista legível do que o IndexOne fez enquanto estava rodando: etapas, contagens e falhas. Ele guarda IDs e nomes de etapas, nunca o texto das suas notas, o texto das transcrições, os títulos nem as chaves.
+## Enviar um relatório
 
-- Alterne entre a sessão **Current** e a **Previous**. O IndexOne guarda o log da sessão anterior para que uma falha possa ser lida depois da reinicialização, incluindo as últimas palavras de uma execução que falhou.
-- Filtre por nível (**All**, **Errors**, **Warnings**, **Info**, **Debug**) ou pelo texto da mensagem.
-- Clique em uma linha para ver a entrada inteira, com horário, nível, destino, mensagem e texto bruto, e **Copy entry**.
-- Use **Auto-refresh**, **Refresh**, **Copy**, **Reveal in Finder** ou **Clear**.
+1. Escolha o balão de fala no rodapé da barra lateral.
+2. Selecione **Erro**, **Ideia** ou **Outro**.
+3. Adicione um título e descreva o que aconteceu. Em um erro, diga o que você fez e o que esperava.
+4. Adicione até três imagens, se ajudarem. Em um erro, você pode anexar a **Captura desta janela**.
+5. Confira **Incluir detalhes técnicos**. O formulário lista cada um: a versão do app e do macOS, a tela, o seu idioma, o ID do lugar em que você está e qualquer código de erro.
+6. Escolha **Enviar**.
 
-## Por quanto tempo o log é mantido
+Você não precisa de conta. Se não tiver entrado em uma conta, informe seu e-mail caso queira que o IndexOne possa escrever para você. Se o envio falhar, seu relatório é guardado para você tentar de novo.
 
-O log fica apenas neste Mac. O visualizador mostra as últimas 24 horas; as entradas mais antigas ficam só no arquivo de log. O próprio arquivo descarta entradas com mais de sete dias e nunca passa de 16 MB, o que ocorrer primeiro, então uma sessão longa ou barulhenta não consegue encher o disco.
+> [!IMPORTANT]
+> Olhe a captura de tela antes de enviá-la. Ela mostra tudo o que está na janela, inclusive texto de reuniões e nomes.
 
-## O pacote de diagnóstico
+## Acompanhar a resposta
 
-**Save diagnostics bundle**, na página do log, grava um arquivo de texto ao lado dos logs; **Reveal in Finder** abre essa pasta. Ele contém:
+Abra Ajustes › Comunicar um problema para ver seus relatórios e os números deles. Escolha **Detalhes** para ler a resposta e ver a etapa atual, de **Recebido** a um resultado como **Resolvido** ou **Não planeado**. Um ponto no balão de fala significa que há novidade.
 
-- a versão do app, o sistema operacional e a arquitetura do chip
-- os ajustes do log
-- os nomes dos arquivos dos modelos de fala no disco
-- as entradas de log da sessão atual e da anterior
+A mesma página tem as opções de relatórios de erro e estatísticas de uso. [O que sai do seu Mac](/docs/data-flow/) explica as duas.
 
-Ele lê apenas logs e nomes de arquivos de modelos, nunca as suas notas, gravações ou transcrições. Ainda assim, pode conter caminhos de arquivos do seu Mac, e eles podem incluir o seu nome de usuário do macOS.
+Para ajuda com sua conta ou um pagamento, escreva para [support@index-one.io](mailto:support@index-one.io).
 
-> [!WARNING]
-> Não anexe o pacote de diagnóstico a uma issue ou discussão pública. Descreva o problema lá ou use [Send feedback](/docs/feedback/). Se a equipe precisar do pacote, ela vai pedi-lo em particular.
+## Salvar logs para o suporte
 
-O arquivo fica no seu Mac. Ele só sai se você escolher enviá-lo.
+Você só precisa dos logs quando o suporte pedir ou quando quiser investigar um problema por conta própria.
+
+1. Abra Ajustes › Diagnóstico e ative o **Modo desenvolvedor** em **Ferramentas**.
+2. Escolha **Abrir logs**.
+3. Selecione **Atual** ou **Anterior**. Anterior cobre o período antes da última reinicialização.
+4. Restrinja a lista por nível ou digite em **Filtrar mensagens**.
+5. Abra o menu de ações do log e escolha **Salvar pacote de diagnóstico**.
+
+O modo desenvolvedor também adiciona **Logs** à barra lateral em Neste Mac. Ele não muda como o IndexOne grava ou escreve notas.
+
+O pacote contém as versões do app e do macOS, o chip, os nomes dos seus arquivos de modelo e os logs das duas sessões. Ele é salvo no seu Mac e não é enviado a lugar nenhum. Os logs podem conter caminhos de arquivos com o seu nome de usuário do Mac, então leia o pacote antes de compartilhá-lo.
+
+O arquivo de log no seu Mac pode guardar até sete dias de registros. **Limpar**, no mesmo menu, o esvazia.

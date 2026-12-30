@@ -16,7 +16,7 @@ Report it privately through GitHub:
 
 Please include:
 
-- the IndexOne version (Settings → About) and macOS version, or the browser you used on the web;
+- the IndexOne version (Settings › Updates) and macOS version, or the browser you used on the web;
 - what an attacker can do, and what they need first (local access, a shared screen, a malicious link…);
 - steps to reproduce, ideally with a minimal proof of concept;
 - whether you have told anyone else.
@@ -46,7 +46,7 @@ the problem still reproduces.
 
 In scope:
 
-- **The IndexOne macOS app** — for example: content from a locked Workspace or folder becoming readable
+- **The IndexOne macOS app** — for example: content from a locked space or folder becoming readable
   without unlocking (in the app, search, the graph, the MCP server, exports or the audio player);
   meeting text reaching a cloud provider without consent or without redaction; the local MCP server
   being reachable from another machine or without its token; key material in logs; signature or

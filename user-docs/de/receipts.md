@@ -1,38 +1,50 @@
 ---
-title: Receipts
-description: Receipts verknüpfen Aussagen in einer Meeting-Notiz mit ihrer wahrscheinlichen Quelle im Transkript, mit Zeitangabe und, wenn verfügbar, Sprecherlabel und Audioqualität.
-keywords: Receipts, Belege, Zitate, Quellen, Aussagen, Audio, Sprecher, Zeitstempel, Sicherheit, fundiert, nicht belegte Aussagen, Vertrauen
+title: Eine Notiz an der Quelle prüfen
+description: Mit Belegen die Stelle in der Aufnahme finden, die hinter einer Notizzeile steht, und sehen, welche Zeilen IndexOne nicht zuordnen konnte.
+keywords: belege, quellen, zitate, notiz prüfen, aussagen, transkript, zeitstempel, sprecher, audio klar, audio unklar, ungeprüft, vertrauen, receipts
 ---
 
-Eine Notiz ist nur nützlich, wenn Sie ihr vertrauen können. Mit Receipts können Sie das prüfen: Aussagen in einer Meeting-Notiz, die sich auf einen bestimmten Teil des Transkripts zurückführen lassen, erhalten ein Receipt. Auf dem Mac wählen Sie, wenn die Aufnahme verfügbar ist, einen Eintrag in der Karte **Receipts** unter der Notiz. IndexOne öffnet den Tab **Audio** und hebt die wahrscheinliche Passage im Transkript hervor. Ein Sprecherlabel erscheint, wenn es verfügbar ist.
+Ein Beleg verbindet eine Zeile in einer Meeting-Notiz mit dem Teil der Aufnahme, aus dem sie am wahrscheinlichsten stammt. Nutzen Sie Belege, um eine Entscheidung, eine Zahl oder einen Namen zu prüfen, bevor Sie sie weitergeben.
 
-![Eine Meeting-Notiz mit einer Receipts-Liste von Aussagen, mit Aufnahmezeiten und sichtbaren Sprecherlabels](shot:detail-receipts "Receipts mit Aufnahmezeiten und sichtbaren Sprecherlabels")
+Belege gibt es in der Mac-App, für Meetings unter **Auf diesem Mac**.
 
-## Wo Receipts erscheinen
+## Die Quelle einer Zeile öffnen
 
-Unter der Notiz eines Meetings listet die Karte **Receipts** jede Aussage auf, die IndexOne dem Audio zuordnen konnte, mit einer Anzahl. Jede Zeile zeigt:
+1. Öffnen Sie ein Meeting und wählen Sie den Tab **Ivy-Notiz**.
+2. Öffnen Sie oben rechts das Menü **⋯** und wählen Sie **Details, Tags und Sprachen**. Belege bleiben verborgen, bis Sie das tun.
+3. Scrollen Sie zur Karte **Belege** unter der Notiz.
+4. Wählen Sie einen Beleg. IndexOne wechselt zum Tab **Transkript**, springt im Player zu dieser Stelle und hebt die Passage hervor.
+5. Drücken Sie auf Wiedergabe, um sie zu hören.
 
-- die Aussage, auf eine Zeile gekürzt,
-- ein Sprecherlabel, etwa **Me** oder **Others**, wenn verfügbar,
-- die Zeit in der Aufnahme.
+![Eine Meeting-Seite mit eingeblendeten Details und der Belege-Karte mit drei Aussagen, jeweils mit Sprecherkennzeichnung und Zeit](shot:detail-receipts "Die Belege-Karte steht unter der Notiz, sobald die Details eingeblendet sind")
 
-Auf dem Mac wählen Sie, wenn die Aufnahme verfügbar ist, einen Eintrag in der Karte **Receipts** unter der Notiz. IndexOne öffnet den Tab **Audio** und hebt die wahrscheinliche Passage im Transkript hervor. Ein Sprecherlabel erscheint, wenn es verfügbar ist. Bei einem Meeting mit Bildschirmaufnahme heißt dieser Tab **Recording**.
+## Einen Beleg lesen
 
-## Ein Receipt lesen
+Jede Zeile zeigt eine gekürzte Fassung der Aussage, wer sie gesagt hat, und die Zeit in der Aufnahme. **Ich** ist Ihr Mikrofon. **Andere** ist der Ton der übrigen Teilnehmenden.
 
-Fahren Sie mit der Maus über ein Receipt, um seine Details zu sehen, zum Beispiel „Likely source · 3:34 · Others“. Weiß IndexOne, wie gut die Sprache dort erkannt wurde, fügt es **audio: clear** oder **audio: unclear** hinzu. Bei einer unklaren Quelle lohnt sich ein Anhören, bevor Sie sich auf die Aussage verlassen.
+Halten Sie den Zeiger über einen Beleg, um mehr zu sehen, zum Beispiel „Wahrscheinliche Quelle · 3:51 · Ich · Audio: klar“. Steht dort **Audio: unklar**, war die Sprache an dieser Stelle schwer zu erkennen. Hören Sie diesen Teil an, bevor Sie sich auf die Aussage verlassen.
 
-Ein Receipt zeigt auf die *wahrscheinliche* Quelle: den Teil des Transkripts, der am besten zur Aussage passt. Eine Zeile in der Notiz ohne Receipt wurde keinem einzelnen Moment zugeordnet, zum Beispiel weil sie mehrere Teile des Meetings zusammenfasst. Das ist ein Hinweis zum Prüfen, kein Beweis, dass sie falsch ist.
+Ein Beleg zeigt die wahrscheinliche Quelle. Er wird ausgewählt, weil seine Wörter am besten zur Aussage passen. Er beweist nicht, dass die Aussage richtig ist.
 
-## Receipts an anderen Stellen
+## Zeilen ohne Beleg
 
-- **Personen und Projekte.** Die Details einer Person oder eines Projekts im Graph enthalten einen Änderungsverlauf. Jeder Eintrag verlinkt auf sein Quell-Meeting. Siehe [Graph, Personen und Analytics](/docs/graph-and-analytics/).
-- **Ask Ivy.** Antworten listen ihre **Sources** auf, die Meetings und Notizen, aus denen sie stammen. Siehe [Lernen Sie Ivy kennen](/docs/ivy/).
+Manche Zeilen haben keinen Beleg, weil IndexOne sie keiner einzelnen Passage zuordnen konnte. Das passiert oft, wenn eine Zeile mehrere Teile des Meetings zusammenfasst. Suchen Sie im Transkript nach einem Wort aus der Zeile oder fragen Sie Ivy, woher sie stammt.
 
-## Nicht belegte Aussagen markieren
+## Aussagen ohne Quelle markieren
 
-Für eine zweite Prüfung schalten Sie in Settings › Notes **Flag potentially unsupported claims** ein. Nach dem Schreiben einer Notiz vergleicht IndexOne sie mit dem Transkript des Meetings und markiert Zeilen, die eine Überprüfung brauchen könnten. Die Prüfung läuft auf Ihrem Mac und löst keine Cloud-Anfrage aus. Ihre Schwellenwerte sind vorsichtig und noch nicht kalibriert, eine Markierung ist also kein Beweis, dass eine Aussage wahr oder falsch ist.
+IndexOne kann schwach belegte Zeilen auch direkt in der Notiz markieren. Nachdem eine Notiz geschrieben ist, vergleicht es die Wörter jeder Aussage mit dem Transkript. Der Vergleich läuft auf Ihrem Mac.
 
-## Receipts und gesperrte Ordner
+- **unverified** bedeutet, dass keine Passage gut genug passte.
+- **unverified (low audio confidence)** bedeutet, dass die nächstliegende Passage schwer zu verstehen war.
 
-Receipts folgen dem Meeting, zu dem sie gehören. Liegt ein Meeting in einem gesperrten Ordner, bleiben seine Notiz, sein Transkript und sein Audio und damit seine Receipts verborgen, bis Sie den Ordner entsperren. Siehe [Das Sperrmodell](/docs/lock-model/).
+Die Markierung wird unter der Zeile eingefügt. Die Zeile selbst wird nie gelöscht, Sie entscheiden also, ob Sie sie behalten, korrigieren oder entfernen.
+
+Diese Prüfung ist standardmäßig an. Ändern können Sie sie unter Einstellungen › Notizen und Vorlagen mit **Aussagen ohne Quelle kennzeichnen**.
+
+## Wenn es keine Belege gibt
+
+- Das Meeting ist gesperrt. Notiz, Transkript und Ton bleiben verborgen, solange es gesperrt ist. Siehe [App und Ordner sperren](/docs/app-lock/).
+- Das Meeting gehört zu **Persönlich** oder zu einer Organisation, oder Sie nutzen IndexOne im Web.
+- Das Meeting hat noch keine Notiz. Siehe [Meetings](/docs/meetings/).
+
+Antworten von Ivy nennen ihre eigenen Quellen. Siehe [Ivy fragen](/docs/ivy/).

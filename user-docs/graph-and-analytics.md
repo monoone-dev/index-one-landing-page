@@ -1,71 +1,72 @@
 ---
-title: Graph, people and analytics
-description: The people and projects IndexOne finds in your meetings, the full Ivy graph, and Analytics, including the record of everything that has left your Mac.
-keywords: graph, knowledge graph, people, projects, entities, dossier, commitments, facts, decision ledger, full ivy graph, analytics, statistics, topic threads, weekly digest, what leaves this mac, cloud calls, tokens
+title: Knowledge map, people and analytics
+description: Explore the people and projects from your meetings, correct a profile, see how much you meet and check what was sent to cloud AI models.
+keywords: knowledge map, graph, people, projects, connections, commitments, correct profile, merge people, analytics, topics, ivy digest, model calls, tokens, cloud calls
 ---
 
-As you record and write, IndexOne recognizes the people and projects you talk about and connects them into a graph, on your Mac. Browse › Graph and Browse › People let you explore it, the Ivy page draws everything as one map, and Browse › Analytics shows how much you meet and exactly what has left your Mac.
+IndexOne recognizes the people and projects in your meetings and connects them. The map grows as you record, with nothing to set up.
 
-## The graph builds itself
+## Explore the knowledge map
 
-Each meeting note names the people and projects it mentions. IndexOne links them across meetings automatically, with no setup: open a person or a project and you see every meeting they came up in. **Link people & projects** in a meeting's More menu links the people and projects in its note.
+1. In the sidebar, open **More** and choose **Graph** (**Knowledge map** on the web). The page is called **Knowledge map** in both.
+2. Use **Search the map** or **Filters** to narrow it down.
+3. Select a person or project to see its details beside the map.
 
-The graph only shows what you can open. Items in a locked folder are hidden until you unlock it, and the page says when something is hidden. On this Mac shows only meetings that are not in an organization.
+![Knowledge map with people as circles, projects as squares, and one person's details on the right](shot:graph "The knowledge map on this Mac")
 
-## Graph
+On this Mac you can switch between two views:
 
-Browse › **Graph** lists the people and projects across your meetings, with how often each one is mentioned.
+- **Connections** shows people and projects. A bigger item is mentioned more often, and a thicker line means more shared meetings.
+- **Materials** adds the meetings, notes and documents themselves. Ivy's suggested links can be turned on or off in **Filters**.
 
-![The Graph page with People and Projects, each with its mention count](shot:graph "Browse › Graph")
+Drag to move the map and scroll to zoom. The buttons next to **Filters** switch between a map and a list.
 
-- **Search people and projects…** narrows the list.
-- **All**, **People** and **Projects** filter by kind.
-- **Sort** by **Most mentioned** or **Name**.
+In your account, the map covers the Spaces you can read. Choose one Space or **All Spaces**, and filter by people, projects and findings.
 
-Open one to see its details: the meetings it is **Mentioned in**, the entities it appears with, and a decision ledger of **Changes** over the last 90 days or all time. Each entry links to its source meeting. See [Receipts](/docs/receipts/).
+## Look up a person
 
-## People
+Open More › **People**, search for a name, and sort by **Recent** or **Last name A–Z**. On this Mac a person's page has three tabs:
 
-Browse › **People** lists everyone across your meetings: how recently you talked, how many open commitments and known facts they have. Open a person for their dossier:
+- **Now**: their open commitments with due dates, and facts Ivy knows. Each links to its meeting.
+- **Connections**: people and projects that share meetings with them.
+- **History**: the meetings that mention them, and facts that have changed.
 
-- **Timeline**: the meetings that mention them.
-- **Who owes what**: open commitments, with due dates.
-- **Facts**: what IndexOne knows about them now, and **What changed** over time.
-- **Also appears with**: the people and projects they come up with most.
+## Correct a profile
 
-## The full Ivy graph
+Choose **Correct profile** when a name is wrong or one person appears twice. On this Mac you can:
 
-On the Ivy page (Browse › Ivy), **Full Ivy graph** draws everything, meetings, notes, documents, people and projects, as one map.
+- add another name, such as a nickname or initials,
+- choose **Merge with another person** when two entries are the same person,
+- **Split** them again later.
 
-![The full Ivy graph with clusters of meetings, notes, documents and people](shot:ivy-graph "The full Ivy graph in the Clusters layout")
+Nothing is deleted when you merge. Changes made here apply to this Mac and not to an account. In an account, your role in the Space decides whether you make a change or propose one.
 
-- **Layers** or **Clusters** arranges the map.
-- **Nodes** shows or hides People & projects, Meetings, Notes and Documents.
-- **Links** shows or hides each kind of connection: Co-occurrence, Mentions, Wikilinks, Companion, Manual and Semantic, plus **Suggested** links.
-- Size shows how connected an item is and line weight shows how strong a link is. Drag to pan, scroll to zoom, click to focus and double-click to open. **List** shows the same items as a list, and **Fit** fits the map to the window.
+## See how much you meet
 
-The graph can be used from the keyboard too: arrow keys move to the nearest item, Page Up and Page Down step through all of them, Enter opens the selected one and Escape clears the selection.
+More › **Analytics** covers the last 30 days on this Mac: the number of meetings, how many are ready or in progress, the longest one, and a chart by day. **Topics** lists subjects that come back, with the meetings and times where they came up. For totals from the start, choose ⋯ › **Since the beginning**.
 
-## Analytics
+Under **Ivy digest**, pick 7 or 30 days and choose **Prepare digest** for a written summary of your meeting notes. It is written by the AI set in Settings › Processing.
 
-Browse › **Analytics** sums up your meetings:
+## Check what was sent to a model
 
-- **Total meetings**, **Total time**, **This week** and **Avg length**.
-- **Activity**: meetings per day over the last 30 days.
-- **By status**, **Longest session**, **Notes created** and **Recording since**.
-- **Topic threads**: subjects that come back across meetings.
+Choose **Model calls** in Analytics, or open Settings › Model calls while you are in On this Mac. The log covers 7, 30 or 90 days and shows:
 
-### Weekly digest
+- the number of calls and tokens,
+- how many emails, phone numbers, card numbers and names were removed,
+- each recent call. **Details** shows its destination, time, size and any images.
 
-Pick 7 or 30 days and choose **Generate digest** for a written summary of that period. It is made by the AI chosen for the workspace, with the usual redaction.
+The log records that a call happened, without what was said. A call marked **Names not masked** was sent during a recording, while name masking was paused.
 
-### What leaves this Mac
+> [!NOTE]
+> Masking can miss names and other personal data. The count covers recognized patterns only. See [Redaction and cloud processing](/docs/redaction/).
 
-This is the record behind redaction: every call IndexOne made to a cloud AI, over 7, 30 or 90 days.
+## Where these pages work
 
-- **Cloud calls** and **Tokens sent** (a token is roughly ¾ of a word).
-- **Emails, phones and cards removed** before sending, and restored in your notes, plus how many names were masked when name masking is on.
-- Breakdowns **By model** and **By day**, and the **Recent calls**, including any images sent.
-- A call sent without name masking is marked **Names not masked**. A call sent during a recording notes that only pattern redaction applied, because the on-device name model was paused.
+- **Analytics** and the model calls log exist only in the Mac app, for On this Mac.
+- **Knowledge map** and **People** work on this Mac and in your account, each with its own data.
+- Items from a locked folder are hidden. The map says so when something is missing.
 
-When nothing was sent, it says that everything stayed on this Mac. See [Redaction](/docs/redaction/) and [Data flow](/docs/data-flow/).
+## Related pages
+
+- [What Ivy can use and remember](/docs/ivy-tools/)
+- [What leaves your Mac](/docs/data-flow/)

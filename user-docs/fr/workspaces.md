@@ -1,62 +1,62 @@
 ---
-title: Workspaces et dossiers
-description: Comment On this Mac est organisé : sélecteur d'espace, Inbox, arborescence Workspaces, menu Browse, classement manuel ou par règle, corbeille et verrouillage.
-keywords: workspaces, dossiers, barre latérale, inbox, browse, sélecteur d'espace, smart organize, classement automatique, corbeille, verrouiller, protéger
+title: Espaces et dossiers
+description: Créez des espaces et des dossiers sur votre Mac, classez-y notes et réunions, laissez Ivy trier votre bibliothèque et récupérez vos suppressions.
+keywords: espaces, workspaces, dossiers, barre latérale, boîte de réception, sélecteur de lieu, déplacer, organiser, classement automatique, corbeille, restaurer
 ---
 
-On this Mac garde tout ce que vous enregistrez et écrivez dans une seule arborescence de workspaces et de dossiers. Cette page explique la barre latérale, la façon dont les éléments sont classés, la corbeille et le verrouillage d'un workspace.
+Les espaces et les dossiers gardent en ordre les réunions, notes et projets de votre Mac. Cette page montre comment les créer, y classer des éléments et récupérer ce que vous avez supprimé.
 
-![La barre latérale avec le sélecteur d'espace sur On this Mac, l'Inbox avec trois réunions, et l'arborescence Workspaces avec Product, Engineering, Clients et un workspace verrouillé](shot:hero-spaces "La barre latérale de On this Mac")
+![Un dossier nommé Project Atlas avec six réunions et trois autres notes, à côté de la barre latérale avec la Boîte de réception et la liste des espaces](shot:hero-spaces "Un dossier dans un espace sur ce Mac")
 
-## Le sélecteur d'espace
+## Choisir où vous travaillez
 
-Le menu au-dessus de la barre latérale indique où vous travaillez : **On this Mac**, **Personal** ou l'une de vos organisations. Cliquez dessus pour ouvrir le panneau. Il montre l'espace actuel avec une courte ligne sur l'endroit où vivent ses notes, les autres espaces vers lesquels vous pouvez basculer et, quand vous êtes connecté, **New organization** et **Join organization**. Sans connexion, il propose **Sign in to open your workspaces**.
+Le sélecteur en haut de la barre latérale indique le lieu où vous êtes : **Sur ce Mac**, **Personnel** ou une organisation. Cliquez dessus pour en changer. Chaque lieu a ses propres espaces, notes et réunions.
 
-Cette page porte sur On this Mac. Personal et les organisations ont leurs propres espaces et dossiers : voir [Organisations et Personal](/docs/organizations/).
+« Sur ce Mac » ne demande aucun compte. Le reste de cette page le concerne. Pour les autres lieux, consultez [Personnel et organisations](/docs/organizations/).
 
-## La barre latérale
+## Créer un espace ou un dossier
 
-- **Inbox** contient ce que vous n'avez pas encore classé, comme un nouvel enregistrement. Faites glisser un élément sur l'Inbox pour le déclasser.
-- **Workspaces** est votre arborescence. Un workspace contient des dossiers, et les dossiers peuvent contenir des dossiers. Un dossier contient côte à côte vos enregistrements, notes, tâches et projets : la note d'une réunion se trouve donc à côté du travail auquel elle appartient. Utilisez **+** à côté de Workspaces pour créer un workspace ou un dossier.
-- Les icônes sont colorées selon leur type, pour distinguer facilement les espaces, les réunions et les notes.
-- En bas : **Capture** ouvre l'écran Record, le bouton de note crée une **Quick note**, et **+** crée une nouvelle note, un projet ou un rappel. Quand des éléments protégés sont déverrouillés, le pied de page indique combien, avec **Lock all**. Une fois connecté, une carte y montre aussi les limites de votre forfait ; voir [Forfaits et facturation](/docs/plans-and-billing/).
+Un espace est le niveau supérieur, par exemple un par client. Il contient des dossiers, et les dossiers peuvent en contenir d’autres.
 
-La barre étroite tout à gauche contient **Search** (`⌘K`), **Smart organize** et **Browse** en haut, et **Ask Ivy**, **Plugins**, **Send feedback**, **Settings** et votre compte en bas. Quand vous réduisez la barre latérale, Capture et Quick note passent dans cette barre.
+1. Cliquez sur **Espaces** dans la barre latérale, puis sur **Nouvel espace**.
+2. Donnez-lui un nom et créez-le.
+3. Ouvrez l’espace et choisissez **Ajouter** › **Nouveau dossier**. Dans un dossier, le même menu propose **Nouveau sous-dossier**.
 
-## Le menu Browse
+**Ajouter** permet aussi de lancer un enregistrement ou une nouvelle note dans le lieu ouvert. La page d’un espace ou d’un dossier liste son contenu, avec les onglets **Tout**, **Réunions** et **Notes**, un champ de recherche et le choix entre liste et arborescence.
 
-**Browse** liste tout par type, dans tous les dossiers :
+Pour renommer ou supprimer un espace ou un dossier, ouvrez son menu ⋯. Sa suppression conserve les éléments qu’il contient et les en sort. Supprimez d’abord les dossiers qu’il contient.
 
-| Groupe | Éléments |
-| --- | --- |
-| Work | Meetings, Processing queue, Notes, Tasks, Projects, Reminders |
-| Intelligence | Ivy |
-| Insights | Analytics, Graph, People |
-| Storage | Trash |
+## Classer une note ou une réunion
 
-## Classement
+Tout ce qui n’a pas de dossier attend dans la **Boîte de réception**, sous Espaces dans la barre latérale. Pour le classer, faites-le glisser sur un espace ou un dossier, ou choisissez **Déplacer…** dans son menu. Ramenez un élément vers la Boîte de réception pour le sortir de son dossier.
 
-Faites glisser un élément là où il doit aller, ou utilisez **Move…** dans son menu.
+## Laisser Ivy trier votre bibliothèque
 
-**Smart organize** (dans la barre étroite) réorganise toute la bibliothèque à partir d'une instruction formulée avec vos propres mots. Il planifie le changement, en créant, renommant et déplaçant des dossiers, des workspaces et des projets, et montre chaque étape dans un aperçu. Seul ce que vous acceptez est appliqué, et **Undo reorganization** remet tout en place. Un plan ne supprime jamais un projet. Si votre IA pour On this Mac est Claude Code ou Codex, Smart organize demande une fois l'autorisation de lui envoyer les titres, les étiquettes et les noms de dossiers.
+Ivy peut proposer une structure pour tout ce qui est sur ce Mac. Rien ne bouge sans votre confirmation.
 
-Une fois un plan appliqué, ses dossiers deviennent des règles pour les nouveaux éléments. **Automatic filing** dans Settings › Notes classe les nouvelles notes et les nouveaux enregistrements qui n'ont pas encore de dossier :
+1. Dans la barre latérale, ouvrez **Plus** › **Organisation**.
+2. Décrivez l’ordre voulu, par exemple « un espace par client, puis un dossier par projet ».
+3. Choisissez **Préparer un aperçu** et vérifiez ce qui serait déplacé.
+4. Choisissez **Vérifier et déplacer**, puis confirmez.
 
-- **Filing** : **Off**, **Trial** (montre ce qu'il aurait classé, sans rien déplacer) ou **On**.
-- **When the rules can't place an item** : **Rules only** laisse l'élément où il est, et rien n'est envoyé nulle part. **Rules, then ask the model** demande à votre IA où l'élément doit aller.
+**Annuler la réorganisation** remet tout en place. Les dossiers verrouillés sont exclus du plan, et un plan ne supprime jamais de projet. Si Claude Code ou Codex rédige le texte pour « Sur ce Mac », les titres, étiquettes et noms de dossiers lui sont envoyés.
 
-Tout ce que vous placez vous-même dans un dossier n'est jamais déplacé.
+## Classer automatiquement les nouveaux éléments
 
-## La corbeille
+Une fois un plan appliqué, ses dossiers deviennent des règles pour les nouveaux éléments. Ouvrez Réglages › Notes et modèles › Plus et trouvez **Classement automatique** :
 
-Les éléments supprimés vont d'abord dans Browse › **Trash**. **Restore** en remet un en place, **Delete for good** le supprime, et **Empty Trash** supprime tout. Les éléments sont conservés 30 jours par défaut ; vous pouvez choisir 7, 14, 30, 60 ou 90 jours. Les éléments d'un dossier verrouillé ne peuvent être vus ou restaurés qu'après que vous l'avez déverrouillé.
+- **Désactivé** laisse les nouveaux éléments dans la Boîte de réception.
+- **Essai** montre où iraient les éléments et ne déplace rien.
+- **Activé** classe les nouvelles notes et les nouveaux enregistrements qui n’ont pas encore de dossier.
 
-## Verrouiller un workspace
+Quand les règles ne permettent pas de placer un élément, **Règles uniquement** le laisse où il est et n’envoie rien nulle part. **Règles, puis demander au modèle** interroge l’IA choisie pour « Sur ce Mac ». Les éléments que vous avez classés vous-même ne sont jamais déplacés.
 
-Choisissez **Protect…** sur un workspace, un dossier, une note ou une réunion pour le verrouiller avec Touch ID ou le mot de passe de votre Mac. Tout ce qu'il contient est chiffré et masqué de la recherche, d'Ivy et des apps connectées jusqu'à ce que vous le déverrouilliez. Un workspace verrouillé n'affiche que son nom dans la barre latérale, car il faut le nom pour le déverrouiller : ni compteurs ni éléments. Les dossiers verrouillés restent toujours sur ce Mac.
+## Récupérer un élément de la Corbeille
 
-Les éléments déverrouillés se reverrouillent après un temps d'inactivité, ou tous à la fois avec **Lock all**. Voir [Ce que protège un verrou](/docs/lock-model/) et [Verrouillage de l'app](/docs/app-lock/).
+Ouvrez **Plus** › **Corbeille**. **Restaurer** rétablit un élément et **Supprimer définitivement** le retire. **Vider la corbeille** supprime tout ce qui n’est pas dans un dossier verrouillé.
 
-## Anciennes notes partagées
+Les éléments restent 30 jours, sauf si vous choisissez une autre durée en haut de la page : 7, 14, 30, 60 ou 90 jours. Déverrouillez un dossier verrouillé pour voir et restaurer ce qui en a été supprimé.
 
-Si vous utilisiez le partage chiffré de bout en bout des versions précédentes, tout ce qui a été partagé avec vous, et chaque ancienne organisation chiffrée présente sur ce Mac, se trouve dans **On this Mac › Shared**. Voir [Organisations et Personal](/docs/organizations/#what-happened-to-old-shared-notes).
+## Verrouiller un espace
+
+Choisissez **Protéger…** dans le menu d’un espace, d’un dossier, d’une note ou d’une réunion. Pour l’ouvrir à nouveau, utilisez **Déverrouiller sur ce Mac**. [Verrouiller l’app et les dossiers](/docs/app-lock/) explique ce que protège un verrou.

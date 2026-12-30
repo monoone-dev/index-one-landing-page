@@ -154,7 +154,7 @@
     overflow-x: auto;
     border-radius: var(--radius);
     background: var(--surface-raised);
-    box-shadow: var(--island-shadow);
+
   }
 
   table {
@@ -236,10 +236,10 @@
       overflow: hidden;
       border-radius: var(--radius);
       background: var(--surface-solid);
-      box-shadow: 0 0 0 var(--gap) var(--glass-frame), var(--pop);
+      box-shadow: 0 0 0 1px var(--border), 0 14px 40px -14px rgb(7 21 52 / 0.24);
 
       @include below(xs) {
-        box-shadow: 0 0 0 4px var(--glass-frame), var(--pop);
+        box-shadow: 0 0 0 1px var(--border);
       }
     }
 

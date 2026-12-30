@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { absoluteUrl } from '~/data/site'
-import { differentiators, features } from '~/data/shared'
+import { features } from '~/data/shared'
 
 const c = useContent()
 
@@ -10,7 +10,7 @@ usePageSeo({
   schema: () => [
     softwareApplicationSchema({
       description: c.value.meta.home.description,
-      featureList: differentiators.map(d => c.value.unique.items[d.id].title),
+      featureList: c.value.home.schema,
       screenshot: features.slice(0, 4).map(f => ({
         '@type': 'ImageObject',
         'url': absoluteUrl(f.shot.src),
@@ -24,15 +24,12 @@ usePageSeo({
 </script>
 
 <template>
-  <main id="main" class="story">
-    <StoryHeroStage />
-    <StoryHighlightsReel />
-    <StoryMacStoryStage />
-    <StoryIphoneStoryStage />
-    <StoryPrivacyStage />
-    <StoryChapterRail />
-    <WhatsNew />
-    <PricingSection compact />
+  <main id="main" class="home">
+    <HomeHero />
+    <HomeReceipts />
+    <HomeIvy />
+    <HomePrivacy />
+    <HomePricing />
     <CtaSection />
   </main>
 </template>

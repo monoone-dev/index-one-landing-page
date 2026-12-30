@@ -1,38 +1,50 @@
 ---
-title: Receipts
-description: Os Receipts ligam as afirmações de uma nota de reunião à provável origem na transcrição, com o horário e, quando há, o falante e a clareza do áudio.
-keywords: receipts, citações, fontes, afirmações, áudio, falante, marcação de tempo, confiança, fundamentado, afirmações sem apoio, confiança na nota
+title: Conferir uma nota na fonte
+description: Use recibos para achar o momento da gravação por trás de uma linha da nota e veja quais linhas o IndexOne não conseguiu ligar à transcrição.
+keywords: recibos, fontes, citações, conferir nota, afirmações, transcrição, horário, participante, áudio claro, áudio pouco claro, unverified, receipts
 ---
 
-Uma nota só é útil se você puder confiar nela. Os Receipts permitem conferir: as afirmações de uma nota de reunião que podem ser ligadas a um trecho específico da transcrição recebem um receipt. No Mac, quando a gravação está disponível, selecione uma entrada no cartão **Receipts** abaixo da nota. O IndexOne abre a aba **Audio** e destaca o provável trecho na transcrição. Um rótulo de falante aparece quando disponível.
+Um recibo liga uma linha da nota de uma reunião à parte da gravação de onde ela provavelmente veio. Use recibos para conferir uma decisão, um número ou um nome antes de repassar.
 
-![Uma nota de reunião com uma lista de Receipts de afirmações, com horários da gravação e rótulos de falante visíveis](shot:detail-receipts "Receipts com horários da gravação e rótulos de falante visíveis")
+Os recibos estão no app para Mac, para reuniões guardadas em **Neste Mac**.
 
-## Onde os receipts aparecem
+## Abrir a fonte de uma linha
 
-Abaixo da nota de uma reunião, o cartão **Receipts** lista cada afirmação que o IndexOne conseguiu ligar ao áudio, com uma contagem. Cada linha mostra:
+1. Abra uma reunião e escolha a aba **Nota da Ivy**.
+2. Abra o menu **⋯** no canto superior direito e escolha **Detalhes, tags e idiomas**. Os recibos ficam ocultos até você fazer isso.
+3. Role até o cartão **Recibos**, abaixo da nota.
+4. Selecione um recibo. O IndexOne muda para a aba **Transcrição**, leva o player àquele momento e destaca o trecho.
+5. Aperte o botão de reprodução para ouvir.
 
-- a afirmação, resumida em uma linha,
-- um rótulo de falante, como **Me** ou **Others**, quando disponível,
-- o horário na gravação.
+![A página de uma reunião com os detalhes visíveis e o cartão Recibos com três afirmações, cada uma com o rótulo de quem falou e um horário](shot:detail-receipts "O cartão Recibos fica abaixo da nota quando os detalhes são exibidos")
 
-No Mac, quando a gravação está disponível, selecione uma entrada no cartão **Receipts** abaixo da nota. O IndexOne abre a aba **Audio** e destaca o provável trecho na transcrição. Um rótulo de falante aparece quando disponível. Em uma reunião com gravação de tela, essa aba se chama **Recording**.
+## Ler um recibo
 
-## Ler um receipt
+Cada linha mostra uma versão encurtada da afirmação, quem a disse e o horário na gravação. **Eu** é o seu microfone. **Outros** é o som dos outros participantes.
 
-Passe o mouse sobre um receipt para ver os detalhes, por exemplo "Likely source · 3:34 · Others". Quando o IndexOne sabe quão bem a fala foi reconhecida ali, ele acrescenta **audio: clear** ou **audio: unclear**. Vale a pena ouvir uma origem pouco clara antes de confiar na afirmação.
+Mantenha o ponteiro sobre um recibo para ver mais, por exemplo “Provável fonte · 3:51 · Eu · áudio: claro”. Quando o rótulo diz **áudio: pouco claro**, a fala foi difícil de reconhecer ali. Ouça essa parte antes de confiar na afirmação.
 
-Um receipt aponta para a origem *provável*: o trecho da transcrição que melhor combina com a afirmação. Uma linha da nota sem receipt não foi ligada a um único momento, por exemplo porque resume várias partes da reunião. Isso é um sinal para conferir, não uma prova de que está errada.
+Um recibo mostra a fonte provável, escolhida porque as palavras combinam melhor com a afirmação. Ele não comprova que a afirmação está certa.
 
-## Receipts em outros lugares
+## Linhas sem recibo
 
-- **Pessoas e projetos.** Os detalhes de uma pessoa ou de um projeto no grafo incluem um histórico de mudanças. Cada entrada leva à reunião de origem. Veja [Grafo, pessoas e analytics](/docs/graph-and-analytics/).
-- **Ask Ivy.** As respostas listam suas **Sources**, as reuniões e notas de onde vieram. Veja [Conheça a Ivy](/docs/ivy/).
+Algumas linhas não têm recibo porque o IndexOne não conseguiu ligá-las a um único trecho. Isso acontece muito quando uma linha resume várias partes da reunião. Procure na transcrição uma palavra da linha ou pergunte à Ivy de onde ela veio.
 
-## Sinalizar afirmações sem apoio
+## Marcar afirmações sem fonte
 
-Para uma segunda conferência, ative **Flag potentially unsupported claims** em Settings › Notes. Depois de escrever uma nota, o IndexOne a compara com a transcrição da reunião e marca as linhas que podem precisar de revisão. A verificação roda no seu Mac e não faz nenhuma chamada à nuvem. Os limiares dela são conservadores e ainda não foram calibrados, então uma marca não prova que uma afirmação é verdadeira ou falsa.
+O IndexOne também pode marcar linhas fracas dentro da nota. Depois que uma nota é escrita, ele compara as palavras de cada afirmação com a transcrição. A comparação roda no seu Mac.
 
-## Receipts e pastas bloqueadas
+- **unverified** significa que nenhum trecho combinou bem o suficiente.
+- **unverified (low audio confidence)** significa que o trecho mais próximo era difícil de ouvir.
 
-Os receipts acompanham a reunião a que pertencem. Quando uma reunião está em uma pasta bloqueada, a nota, a transcrição e o áudio dela, e portanto os receipts, ficam ocultos até você desbloquear a pasta. Veja [O modelo de bloqueio](/docs/lock-model/).
+A marca é colocada abaixo da linha. A linha em si nunca é apagada, então você decide se a mantém, corrige ou remove.
+
+Essa verificação vem ativada por padrão. Para mudar, vá em Ajustes › Notas e modelos e use **Marcar afirmações sem fonte**.
+
+## Quando não há recibos
+
+- A reunião está bloqueada. A nota, a transcrição e o áudio ficam ocultos enquanto ela estiver bloqueada. Veja [Bloquear o app e as pastas](/docs/app-lock/).
+- A reunião pertence a Pessoal ou a uma organização, ou você está usando o IndexOne na web.
+- A reunião ainda não tem nota. Veja [Reuniões](/docs/meetings/).
+
+As respostas da Ivy listam as próprias fontes. Veja [Perguntar à Ivy](/docs/ivy/).

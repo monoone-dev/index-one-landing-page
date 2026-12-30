@@ -1,78 +1,72 @@
 ---
-title: The Screen recording plugin
-description: Record your screen with a meeting, pick a screen, window or app, play it back in sync with the transcript, and put key frames in the note.
-keywords: screen recording, plugin, voice and screen, source picker, hide indexone, recording tab, player, save video, screens in ai notes, frames, resolution, frame rate, macos 14
+title: Screen recording
+description: Add the Screen recording plugin to save the picture with the sound of a meeting, choose what is recorded, hide it, and use frames in your notes.
+keywords: screen recording, video, plugin, audio and video, window, app, entire screen, hide picture, frames, video quality, save video, mp4
 ---
 
-The free Screen recording plugin records your screen together with your voice. The video plays back in sync with the transcript, and a few key frames can go into the note. Until you install the plugin, the screen recording controls are hidden. Recording your screen on a Mac is free; saving screen recordings to the cloud needs Personal or Team.
+The free Screen recording plugin saves a picture of your screen together with the sound of a meeting. Use it when slides or a demo matter as much as the words.
 
-## Install it
+On a Mac you need macOS 14 or later. The plugin works in On this Mac without an account, in Personal, and in organizations.
 
-1. Sign in to your IndexOne account. Plugins need an account; once installed, they keep working when your Mac is offline.
-2. Open **Plugins** in the left rail and choose **Screen recording**.
-3. Choose **Install** and pick where it should work: On this Mac, Personal or an organization. The plugin works only in the places you install it, and each place has its own settings. Only an organization's admins can install it for that organization.
+## Add the plugin
 
-See [Plugins](/docs/plugins/) for how plugins work in general.
+1. Choose **Plugins** in the sidebar and open **Screen recording**.
+2. Choose **Install** and pick the place where you want to use it.
+3. Confirm the installation.
 
-> [!NOTE]
-> Recording your screen on the Mac needs macOS 14 or later. On macOS 13 the option shows "Voice + screen needs macOS 14 or later." The first time, macOS asks you to allow IndexOne under Screen & System Audio Recording; the source picker has a button that opens the right place in System Settings.
+In an organization, an owner or administrator installs it for everyone.
 
-## Voice only or voice + screen
+## Record the screen
 
-On the Record screen and the recording bar, choose what to record:
+1. Choose **Record a meeting**.
+2. Switch from **Audio only** to **Audio and video**.
+3. Choose **Choose source**. If macOS has not given permission yet, choose **Allow access in macOS** first.
+4. Pick a tab: **Entire screen**, **Window** or **App**. Select what to record and choose **Choose**.
+5. Tick the box about participants and choose **Start recording**.
 
-- **Voice**: your microphone and system audio, as usual.
-- **Voice + screen**: the same, plus the screen.
+The floating bar has the same choice, called **Voice** and **Voice + screen**.
 
-The default for new recordings is set in the plugin's settings.
+On the **Entire screen** tab, **Hide IndexOne from recordings** keeps the app's own windows out of the picture. The floating bar is never recorded.
 
-## Choose a source
+### In the browser
 
-With Voice + screen, a source picker opens. Its tabs list your screens (**Entire screen**), single windows (**Window**) from every desktop, and apps (**App**), with live thumbnails and a search field. It remembers the last source you used.
+IndexOne on the web can record the screen too. Choose **Choose in browser** and pick what to share in the window your browser opens. To include the shared sound, use Chrome or Edge.
 
-A window that is minimized, hidden or on another desktop is marked as such. If macOS can't capture it, IndexOne records your voice only and tells you.
+## Hide or change the picture
 
-While you record you can:
+During the recording:
 
-- **Hide screen**: stop recording the picture for a while. Your voice keeps recording.
-- **Change source**: switch to another screen, window or app. Your voice keeps recording without a break.
+- **Hide picture** stops showing your screen in the recording. **Resume picture** brings it back.
+- **⋯** › **Change the picture source** switches to another window, app or screen.
 
-### Hide IndexOne from recordings
+> [!WARNING]
+> Hiding the picture does not stop the sound. To silence yourself, mute the microphone.
 
-When you record an entire screen, **Hide IndexOne from recordings** (in the picker's Entire screen tab and in the plugin's settings) decides whether the main IndexOne window appears in the video. It is on by default. Turn it off if you want to record IndexOne itself. The recording bar and other IndexOne overlays are never recorded. The switch takes effect at once, also during a recording.
+If IndexOne cannot capture the window you chose, it records only the sound and tells you.
 
-## Play it back
+## Watch and save the video
 
-A meeting with a screen recording has a **Recording** tab. The player plays the screen video in sync with the audio, and the timeline has a **Screen** lane: click it to jump to a moment. Hatched parts of the lane show where the screen was hidden and only your voice was recorded.
+Open the meeting. The video plays in the same player as the sound, next to the transcript. On the Mac, choose **⋯** › **Screen recording** for a larger view. For meetings kept on this Mac, **Save video** is there too, and you can use **⋯** › **Export** to save an MP4 file with sound. See [Meetings](/docs/meetings/).
 
-You can dock the player, shrink it to a small mini player, show it in picture in picture or full screen, or close it.
+## Use frames in notes
 
-To keep a copy, choose **Save video…** in the meeting's More menu. It saves the screen video together with the meeting audio.
+IndexOne can add still frames from the video to the note. Turn this on or off with **Add frames** in the plugin's settings. It is on by default. In an organization, one rule applies to everyone.
 
-## Screens in your notes
+Adding frames to a note and sending them to an AI are separate choices. On the Mac, open Settings › Processing and find **Send note images to the AI model**. When it is off, frames from your meetings are not sent to an AI as pictures. When it is on, up to 36 frames per meeting go to Claude Code with the transcript. Codex and Ivy on this Mac get only the text recognized in the frames. For a video you import, you choose separately.
 
-When a meeting has a screen recording, IndexOne picks the moments where the screen mattered and adds a few frames from them to the note as images.
+**Send chosen frames to Ivy** in the plugin's settings on the Mac changes the same permission.
 
-The switch is **Screens in AI notes** in the plugin's settings, under **All your devices**. It is on by default and is saved to your account.
+IndexOne cannot hide faces, handwriting or anything else in a picture the way it hides an email address in text. See [What leaves your Mac](/docs/data-flow/).
 
-> [!NOTE]
-> On your Mac, the text in each frame is read and used as text. The pictures themselves go to the AI only if you choose **Allow sending images**, and only Claude Code receives them, up to 36 frames per meeting note. Codex and Ivy on this Mac get the recognized text. Faces, handwriting and anything else visible in a picture can't be masked the way text is. Every send is listed under What leaves this Mac in Analytics. See [Redaction](/docs/redaction/).
+## Change the settings
 
-## Settings
+Choose **Plugins**, open **Screen recording** and go to its settings.
 
-Open Settings and choose **Screen recording** under Plugins. The **This Mac** settings stay on this device:
+- **Video quality:** 1080p or 720p, at 15 or 30 frames per second. The default is 1080p at 15.
+- **Hide IndexOne windows:** on by default.
+- **Remember the picture source:** offers your last choice again.
+- **Default mode:** start with voice, or with voice and screen.
 
-| Setting | Options |
-| --- | --- |
-| Default mode | Voice or Voice + screen |
-| Quality | 1080p or 720p, each with its size per hour |
-| Frame rate | 15 fps or 30 fps, each with its size per hour |
-| Hide IndexOne from recordings | On or off |
+Video takes much more space than sound. To remove old video automatically, see [Storage](/docs/storage/).
 
-The page also shows about how many hours of screen fit in your free space, and whether macOS allows IndexOne to record your screen.
-
-## Storage and locked folders
-
-Screen videos stay on your Mac like audio. In a locked folder they are encrypted together with the timeline of window titles.
-
-Screen video counts toward the storage limit in Settings › Storage. When IndexOne frees space there, it removes the oldest recordings' screen video first and their audio after that. Notes and transcripts are kept, and the meeting says the video was removed to save space. See [Storage](/docs/storage/).
+If you uninstall the plugin, you can still watch the recordings you already have.

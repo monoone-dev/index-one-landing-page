@@ -13,6 +13,7 @@ description: Change what the IndexOne website says or shows — page copy in any
 | What is not translated: links, icons, screenshots, comparison values | `app/data/shared.ts`, `app/data/site.ts` |
 | Languages, default, browser detection | `i18n` block in `nuxt.config.ts`; flags in `app/data/site.ts` |
 | Language picker (flag button) | `app/components/LanguageSelect.vue` |
+| Home page | `app/components/home/*` in the order set by `app/pages/index.vue`; text in `c.home`. The film is `film` and `filmSteps`, the receipts example `receiptMoments` (`app/data/shared.ts`), files in `public/assets/home/`. A new film needs new `filmSteps` and both themes |
 | Pages | `app/pages/{index,features,privacy,pricing,changelog}.vue` and `app/pages/docs/`; one component per section in `app/components/` |
 | Changelog entries (English only) | `release-notes/vX.Y.Z.md`, turned into HTML at build time by `modules/release-notes.ts`; each file starts with `*Originally released on YYYY-MM-DD.*` |
 | SEO: meta, Open Graph, JSON-LD | `app/composables/usePageSeo.ts`; `hreflang` and canonical come from `@nuxtjs/i18n` |
@@ -23,6 +24,7 @@ description: Change what the IndexOne website says or shows — page copy in any
 | Docs screenshots | `![alt](shot:<name> "caption")` in a page; `<name>.webp` + `<name>-light.webp` in `public/assets/docs/` or `public/assets/screens/` (from the app's screenshot harness, never a real library) |
 | The app version the documentation describes | `version`, `released` and `updated` in `user-docs/nav.json` |
 | Old `docs.html#topic` links | `public/docs.html` forwards them to `/docs/<slug>/`; add a line there when a page is renamed |
+| Docs pages that were merged or renamed | `movedDocs` in `nuxt.config.ts` keeps the old `/docs/<slug>/` address working in every language |
 
 ## Content rules
 
@@ -33,6 +35,7 @@ description: Change what the IndexOne website says or shows — page copy in any
   in metadata. Authorship is MonoOne.
 - **Nothing private.** Link only public repositories and public sites; never internal paths or
   private repo names.
+- **Receipts are possible sources.** Say "may have come from", never that a sentence is proven.
 - **Privacy claims must be true of the shipped app.** "Nothing leaves your Mac" needs its qualifier
   when a feature can send data (opt-in cloud AI, end-to-end encrypted sharing, the update check).
 - **Competitor facts** come from the vendor's own pages, with the month they were checked; mark what
@@ -45,8 +48,8 @@ description: Change what the IndexOne website says or shows — page copy in any
   search snippet) and `keywords`; the first paragraph is the lede; headings start at `##`; no inline
   HTML. The build fails on an unknown `shot:` name, a link to a missing `/docs/` page, or a page
   missing from `nav.json`.
-- **Docs translations.** Every English docs page has a translation in each of the eight other languages, with the same sections in the same order (heading ids and anchors come from the English page), the same screenshots (`shot:` names) and the same links to other docs pages. Change the English page first, then every translation; `npm test` (`i18n/docs.test.ts`) and the build fail when one drifts. Keep `IndexOne`, `MonoOne` and `Ivy`, file names, menu labels as shown in the app (`Settings › Imports`), code and URLs as they are.
-- Short sentences, no marketing superlatives. In-app UI labels ("Settings → Privacy") stay in English.
+- **Docs translations.** Every English docs page has a translation in each of the eight other languages, with the same sections in the same order (heading ids and anchors come from the English page), the same screenshots (`shot:` names) and the same links to other docs pages. Change the English page first, then every translation; `npm test` (`i18n/docs.test.ts`) and the build fail when one drifts. Keep `IndexOne`, `MonoOne` and `Ivy`, file names, code and URLs as they are; write menu labels exactly as the app shows them in that language.
+- Short sentences, no marketing superlatives. In-app labels use the app's own wording in each language: the app is translated into all nine.
 - **No third-party requests.** No analytics, no CDN fonts or scripts, no runtime `fetch`, no `data:` URIs.
 
 ## Anti-slop rules
@@ -60,17 +63,16 @@ with the home page's decisions.
    - No gradient text (`background-clip: text`), least of all purple/indigo/blue.
    - No blurred radial blobs (`radial-gradient` with `filter: blur()`), neon or coloured glow
      shadows, or decorative accent stripes on a left edge.
-   - Use flat, high-contrast surfaces (`--surface-raised`), crisp 1px `--border` lines and only the
+   - Use flat, high-contrast surfaces (`--page`, `--soft`), crisp 1px `--rule` lines and only the
      tokens in `_themes.scss`.
-   - Allowed brand primitives: the painted Surface sky (`--sky`) behind the whole page, the official
-     IndexOne and Ivy marks, and `.glass` only on floating controls over moving content (play
-     buttons on video, the reel dock, chapter rail labels), never on static copy.
+   - Allowed brand primitives: the painted shore (`--shore`) under pictures of the app and once at the
+     bottom of a page, never under text, and the official IndexOne and Ivy marks.
 2. **Composition.**
    - Not "pill + centred headline + three equal cards with tinted square icons".
    - No border-inside-border boxes; group with spacing instead of another outline.
    - No eyebrow or pill badge above every heading; use one only where the heading does not say it.
      No decorative `01 / 02 / 03`.
-   - Vary the rhythm: full-width product stages, editorial splits, tables. One primary action and at
+   - Vary the rhythm: full-width product shots, editorial splits, tables. One primary action and at
      most three secondary ones per screen zone; badges only for real status ("Optional").
 3. **Real product material.**
    - Real screenshots, recordings and frame sequences from the app's screenshot harness, never from
@@ -81,7 +83,7 @@ with the home page's decisions.
 4. **Typography, motion and states.**
    - Keep the type scale and spacing tokens; no magic values and no single gradient or italic accent
      word.
-   - Motion has a purpose: one orchestrated sequence (the `useScrollScene` acts) or a state change,
+   - Motion has a purpose: one orchestrated sequence or a state change,
      never a fade-and-slide on every block. `prefers-reduced-motion: reduce` gets a static stack with
      all content.
    - Every view with data handles empty, loading, error and overflow (long German and Polish words),

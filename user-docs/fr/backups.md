@@ -1,60 +1,56 @@
 ---
-title: Sauvegardes et Health Check
-description: Sauvegardez tout ce qui est sur ce Mac en Markdown simple, restaurez-le dans IndexOne sur ce Mac ou sur un nouveau, et vérifiez que tout fonctionne.
-keywords: sauvegarde, sauvegardes, restaurer, restorable in indexone, markdown, front matter, index-one.backup, nouveau mac, health check, autorisations, modèles, base de données chiffrée
+title: Sauvegardes
+description: Enregistrez une copie de vos notes, transcriptions et dossiers de ce Mac, restaurez-la dans IndexOne et transférez-les vers un nouveau Mac.
+keywords: sauvegarde, copie, restaurer, markdown, export, nouveau mac, transférer, dossiers protégés, archive pour le web, copies et export, backup
 ---
 
-Settings › Backups conserve une copie complète et lisible de vos données sous forme de fichiers Markdown simples. Settings › Health Check montre d'un coup d'œil si tout ce dont IndexOne a besoin fonctionne.
+Une sauvegarde enregistre les notes, documents, transcriptions et images de « Sur ce Mac » dans le dossier de votre choix. Vous pouvez lire les fichiers dans tout éditeur de texte ou les restaurer dans IndexOne.
 
-## Tout sauvegarder
+## Faire une sauvegarde
 
-Choisissez **Create backup** dans Settings › Backups et sélectionnez un dossier. IndexOne y enregistre un dossier `index-one.backup`. Chaque sauvegarde est un nouveau dossier daté : les sauvegardes précédentes ne sont donc jamais écrasées.
+1. Ouvrez Réglages › Copies et export.
+2. Sous **Enregistrement sur le Mac**, choisissez un dossier. Un disque externe vous protège si le Mac tombe en panne.
+3. Gardez le format **Markdown + structure**.
+4. Choisissez **Enregistrer une copie** et attendez **Sauvegarde terminée**.
+5. Choisissez **Afficher dans le Finder** pour voir les fichiers.
 
-Une sauvegarde contient :
+Chaque sauvegarde va dans son propre dossier : les copies précédentes ne sont pas écrasées. IndexOne ne fait pas de sauvegardes programmées. Faites-en une avant un gros changement ou le passage à un autre Mac.
 
-- **Meetings** : chaque note de réunion et sa transcription complète.
-- **Notes** : vos notes et documents, avec leur arborescence de dossiers.
-- **Images** : toutes les images, liées depuis les notes qui les utilisent.
+> [!WARNING]
+> Une sauvegarde n’est pas chiffrée. Toute personne qui peut ouvrir le dossier peut la lire. Gardez-la sur un disque chiffré et supprimez-la quand vous n’en avez plus besoin.
 
-Tout est écrit en fichiers `.md` simples, avec le YAML front matter de la note et des `[[wikilinks]]` entre les notes : vous pouvez donc l'ouvrir dans n'importe quelle app Markdown.
+## Choisir un format
 
-La corbeille, les tâches et les éléments partagés avec vous ne sont pas inclus. Les dossiers verrouillés sont toujours exclus, même si vous les avez déverrouillés pour cette session.
+| Format | À utiliser pour |
+| --- | --- |
+| **Markdown + structure** | Restaurer les réunions et les dossiers dans IndexOne |
+| **Markdown seul** | Garder un texte lisible. Sa restauration ne reconstitue ni les espaces, ni les projets, ni les réunions |
+| **Archive pour le web** | Importer une fois votre travail dans IndexOne dans le navigateur |
 
-IndexOne affiche la progression pendant l'opération, puis le nombre de fichiers et leur emplacement, avec **Show in Finder**. **Your backups** liste vos sauvegardes précédentes.
+## Ce qu’une sauvegarde ne contient pas
 
-### Restorable in IndexOne
+- les enregistrements audio et d’écran
+- les dossiers protégés, même ouverts
+- les tâches et la corbeille
+- les contenus appartenant à d’autres personnes
 
-Laissez **Restorable in IndexOne** activé pour que la sauvegarde puisse être restaurée. Cette option ajoute un fichier `index-one-backup.json` qui enregistre vos Spaces, projets, dossiers, notes et réunions avec leurs transcriptions. Sans lui, la sauvegarde ne contient que les fichiers `.md` : lisibles dans n'importe quelle app, mais leur importation restitue les notes sans la structure de vos workspaces ni vos réunions.
+Pour inclure un dossier protégé, retirez d’abord sa protection. Consultez [Verrouiller l’app et les dossiers](/docs/app-lock/). Pour garder un enregistrement, exportez son audio depuis la réunion avant de supprimer quoi que ce soit. Consultez [Importation et export](/docs/imports-and-export/).
 
 ## Restaurer une sauvegarde
 
-Ouvrez Settings › Imports et choisissez **Restore an IndexOne backup**. Sélectionnez le dossier `index-one.backup` (la sauvegarde la plus récente qu'il contient est utilisée) ou l'un de ses dossiers datés. Vous voyez ce qui va se passer avant que quoi que ce soit soit écrit.
+1. Ouvrez Réglages › Copies et export.
+2. Trouvez la sauvegarde sous **Copies sur le Mac** et choisissez **Restaurer la copie**.
+3. Vérifiez **Ce que cela va faire**.
+4. Choisissez **Restaurer**. Le bouton indique le nombre d’éléments.
 
-- Une sauvegarde faite avec **Restorable in IndexOne** activé reconstruit exactement vos Spaces, projets, dossiers et réunions, chaque transcription étant à sa place. Les dossiers déjà présents ici avec le même nom sont réutilisés : rien n'est dupliqué.
-- Toute autre sauvegarde revient dans un nouveau dossier **Restored from backup** : les notes vont dans leurs dossiers de workspace, les notes de réunion et les transcriptions dans un dossier **Meetings**, et les images sont rattachées de nouveau. Rien de ce que vous avez déjà n'est écrasé.
+Si un dossier du même nom existe, les éléments restaurés y sont placés. Pour une sauvegarde absente de la liste, utilisez Réglages › Importer des données et sélectionnez son dossier.
 
-Voir [Imports et export](/docs/imports-and-export/) pour les autres sources d'importation.
+## Passer à un nouveau Mac
 
-### Passer à un nouveau Mac
+Faites une sauvegarde **Markdown + structure** sur un disque externe et restaurez-la sur le nouveau Mac. [Installer et mettre à jour IndexOne](/docs/install-and-updates/) détaille toutes les étapes.
 
-Votre bibliothèque est chiffrée avec une clé conservée sur votre Mac. Pour passer à un nouveau Mac, créez une sauvegarde sur l'ancien avec **Restorable in IndexOne** activé, puis restaurez-la sur le nouveau depuis Settings › Imports. Gardez la bibliothèque de l'ancien Mac jusqu'à ce que vous ayez vérifié le nouveau.
+Les clés qui ouvrent votre bibliothèque et les dossiers protégés restent dans le Trousseau de l’ancien Mac. Copier les fichiers de l’app sur un autre Mac ne remplace pas une sauvegarde.
 
-Si IndexOne trouve une bibliothèque chiffrée dont il ne peut pas lire la clé, il ne crée pas de nouvelle clé : aucune réunion ne devient donc illisible, et il vous explique ces étapes.
+## Copies du contenu du compte
 
-## Health Check
-
-Settings › Health Check s'exécute à son ouverture, puis chaque fois que vous choisissez **Run again**. Un résumé en haut indique si tout ce qui est important est connecté, si quelque chose demande votre attention, ou si un élément important ne fonctionne pas. Les vérifications sont regroupées en **Needs attention**, **Working** et **Optional**.
-
-Il vérifie :
-
-- la base de données chiffrée et son intégrité
-- les clés du moteur d'Ivy
-- le fournisseur d'IA pour les notes
-- la connexion pour les autres apps (le [serveur MCP local](/docs/mcp/))
-- la connexion à votre compte
-- l'accès au microphone, l'enregistrement de l'écran et de l'audio système, et l'accès au calendrier
-- le modèle de reconnaissance vocale, le modèle d'Ivy sur l'appareil, le modèle de recherche sémantique et le modèle de masquage des noms
-
-Les plugins installés peuvent ajouter leurs propres vérifications ; le plugin Screen recording vérifie son autorisation.
-
-La plupart des lignes proposent une solution. Une autorisation manquante offre **Allow** ou **Open System Settings**, et un modèle ou un réglage manquant a un bouton qui ouvre la bonne section de Settings. Si la vérification de la base de données détecte un problème, elle vous demande de faire une sauvegarde avant que quoi que ce soit d'autre change.
+Personnel et les organisations sont stockés dans votre compte : ils apparaissent donc sur un nouveau Mac après la connexion. Pour en télécharger une copie, ouvrez Réglages › Copies et export dans ce lieu et choisissez **Préparer sur le web** sous **Export depuis le serveur**. Dans une organisation, les propriétaires et les administrateurs peuvent le faire.

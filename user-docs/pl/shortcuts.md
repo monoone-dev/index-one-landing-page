@@ -1,53 +1,67 @@
 ---
 title: Skróty klawiszowe
-description: Skróty klawiszowe w IndexOne, od jedynego skrótu globalnego dla paska nagrywania po edytor notatek, Ask Ivy i podglądy plików.
-keywords: skróty klawiszowe, skrót globalny, pasek nagrywania, szybkie wyszukiwanie, nowa notatka, pogrubienie, kursywa, przekreślenie, lista kontrolna, nagłówek, menu ukośnika, ask ivy, cmd j, escape, podgląd pliku
+description: Skróty klawiszowe IndexOne na Macu obejmują nagrywanie, wyszukiwanie, karty, edytor notatek, menu i podgląd plików oraz jeden skrót działający wszędzie.
+keywords: skróty klawiszowe, klawisze, command, nagrywanie, szukaj, nowa notatka, pływający pasek, edytor, markdown, menu ukośnika, zapytaj ivy, hotkeys
 ---
 
-IndexOne utrzymuje swoje skróty krótkie i przewidywalne. Tylko jeden działa z dowolnego miejsca na Macu, a pozostałe działają w oknie IndexOne. Tam, gdzie tabela podaje ⌘, działa też klawisz Control.
+Skróty pozwalają nagrywać, szukać i pisać bez sięgania po mysz. Wszystkie działają w aplikacji na Maca. Tylko jeden działa, gdy jesteś w innej aplikacji.
 
-## Globalne
+## W dowolnej aplikacji
 
-| Skrót | Co robi |
+| Klawisze | Co się dzieje |
 | --- | --- |
-| ⌘⇧R | Pokazuje lub ukrywa pływający pasek nagrywania, z dowolnej aplikacji. Jest też w menu na pasku menu jako **Recorder bar**. |
+| `⌘⇧R` | Pokazuje lub ukrywa pływający pasek nagrywania |
 
-To jedyny skrót, który IndexOne rejestruje w całym systemie.
+Pasek otworzysz też z ikony IndexOne na pasku menu, pozycją **Recorder bar**. Zobacz [Nagrywanie spotkania](/docs/recording/).
 
-## W aplikacji
+## W oknie IndexOne
 
-| Skrót | Co robi |
+| Klawisze | Co się dzieje |
 | --- | --- |
-| ⌘K | Otwiera lub zamyka szybkie wyszukiwanie, z trybem Search i trybem Ask Ivy |
-| ⌘N lub ⌘T | Tworzy nową notatkę. W On this Mac otwiera panel tworzenia z wybraną opcją Note, a w Personal lub organizacji od razu otwiera pustą notatkę. |
-| ⌘W | Zamyka bieżącą kartę |
-| Esc | Zamyka szybkie wyszukiwanie, Settings lub cokolwiek innego, co jest otwarte |
-| ⌘R | Na ekranie nagrywania: rozpoczyna nagrywanie albo je zatrzymuje i tworzy notatkę |
-| ⌘↩ | W oknie przenoszenia: potwierdza miejsce docelowe. W Smart organize: generuje podgląd. |
+| `⌘R` | Rozpoczyna nagranie albo zatrzymuje bieżące i tworzy notatkę |
+| `⌘K` | Otwiera lub zamyka wyszukiwanie |
+| `⌘N` lub `⌘T` | Tworzy nową notatkę |
+| `⌘W` | Zamyka bieżącą kartę |
+| `Esc` | Zamyka wyszukiwanie lub otwarty panel |
 
-## W edytorze notatek
+Na ekranie nagrywania `⌘R` rozpoczyna nagranie dopiero po zaznaczeniu pola potwierdzającego, że uczestnicy o nim wiedzą.
 
-| Skrót | Co robi |
+## W notatce
+
+| Klawisze | Co się dzieje |
 | --- | --- |
-| ⌘B | Pogrubienie |
-| ⌘I | Kursywa |
-| ⌘⇧X | Przekreślenie |
-| ⌘⇧9 | Pozycja listy kontrolnej |
-| ⌘1, ⌘2, ⌘3 | Nagłówek poziomu 1, 2 lub 3 |
-| / na początku wiersza | Otwiera menu ukośnika, które zawiera pozycję Ask Ivy |
-| ↑ i ↓, potem ↩ lub Tab | Poruszają się po menu ukośnika lub wyborze linku, a potem wstawiają |
-| [[ | Otwiera wybór linku, aby powiązać inną notatkę |
-| Esc | Zamyka menu ukośnika, wybór linku lub dymek zaznaczenia |
-| ⌘V | Wkleja do notatki zrzut ekranu, obraz lub inny plik |
+| `⌘B` | Pogrubienie |
+| `⌘I` | Kursywa |
+| `⌘⇧X` | Przekreślenie |
+| `⌘1`, `⌘2`, `⌘3` | Nagłówek 1, 2 lub 3 |
+| `⌘⇧9` | Lista kontrolna |
+| `⌘V` | Wkleja tekst lub skopiowany obraz |
+| `⌘J` | Pyta Ivy o zaznaczony tekst |
+| `Return` | Kontynuuje bieżącą listę |
 
-## Ask Ivy o zaznaczenie
+`⌘J` działa też na tekście zaznaczonym w notatce ze spotkania.
 
-Zaznacz fragment w notatce lub notatce ze spotkania, a obok pojawi się przycisk Ask Ivy. Naciśnij ⌘J, aby otworzyć go z klawiatury. Prowadzi do działań menu Ivy, które możesz przycinać w Settings › Ivy. Zobacz [Notatki](/docs/notes/).
+### Otwieranie menu podczas pisania
 
-## Podglądy plików
+- Wpisz `/` na początku wiersza, aby otworzyć listę bloków do wstawienia.
+- Wpisz `[[`, aby utworzyć link do innej notatki.
 
-| Skrót | Co robi |
+W obu menu poruszasz się klawiszami `↑` i `↓`, wybierasz klawiszem `Return` lub `Tab`, a zamykasz klawiszem `Esc`. Zobacz [Notatki](/docs/notes/).
+
+## W podglądzie pliku
+
+| Klawisze | Co się dzieje |
 | --- | --- |
-| ← i → | Poprzedni lub następny plik |
-| ⌘F | Szukanie w dokumencie |
-| Esc | Zamyka podgląd |
+| `←` i `→` | Poprzedni lub następny plik |
+| `⌘F` | Wyszukuje tekst w pliku |
+| `Esc` | Zamyka podgląd |
+
+## Przy przenoszeniu
+
+W oknie, w którym wybierasz nowe miejsce dla notatki lub spotkania, naciśnij `⌘↩`, aby potwierdzić wybrany cel.
+
+## Gdy skrót nie działa
+
+- Najpierw kliknij w oknie IndexOne. Poza `⌘⇧R` skróty działają tylko tam.
+- Jeśli `⌘⇧R` nic nie robi, być może tych klawiszy używa inna aplikacja. Otwórz pasek z ikony na pasku menu.
+- Jeśli `⌘N` nic nie robi, notatki mogą być niedostępne w otwartym miejscu. Przełącz się na inne miejsce u góry paska bocznego.
